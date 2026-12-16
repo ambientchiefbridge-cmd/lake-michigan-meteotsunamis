@@ -49,3 +49,23 @@ python -m study.compare_locations
 The [buoy manifest](../data/offshore_sources.csv) lists 88 NOAA National Data Buoy Center standard meteorology files and seven unserved monthly requests. We used yearly files for 2012–25 and monthly files for 2026. The archive includes all 88 compressed station files and 1,749 additional regional radar grids. See the [NDBC measurement guide](https://www.ndbc.noaa.gov/faq/measdes.shtml) and [station links](OFFSHORE.md). A missing station, stale record or unusable sample is never treated as observed calm.
 
 The versioned offshore.npz arrays have year, station, ten-minute tick and field axes, starting May 1 UTC of each summer. Divide nonnegative observations by 10 to recover pressure in hPa, wind speed in m/s and direction in degrees. The station axis is stored in the same file. A value of -1 means missing. The standard replay uses the versioned grids and [lake echo](../data/lake_echo.csv) and [location comparison](../data/offshore_pairs.csv) tables. The source audits recompute both from the archived inputs. [Additional radar URLs](../data/extra_frames.csv) include frames already held in the original archive. The separate download scripts contact external servers and are unnecessary for these checks.
+
+## Holland and atmospheric pressure inputs · v0.3.0
+
+The [source archive](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.3.0/Propagation-inputs.zip) is optional. The main replay needs only the repository. Verify [checksums](PROPAGATION-SHA256SUMS), place the archive in a v0.3.0 checkout and run these commands from its root.
+
+```sh
+python -m zipfile -e Propagation-inputs.zip data
+python -m study.port_inputs
+python -m study.holland_radar
+python -m study.replay
+python -m unittest discover -s tests
+```
+
+- [Station manifest](../data/port_sources.csv) lists monthly URLs and SHA-256 hashes of decompressed responses. There are 145 [Holland](https://tidesandcurrents.noaa.gov/stationhome.html?id=9087031) water requests, 135 local pressure requests and 135 network requests. The May 2025 airport response had only a header. It is marked unavailable. NOAA no-data responses are preserved. Previously retrieved station months were reused. The release archive has 414 compressed responses.
+- [Iowa Environmental Mesonet ASOS archive](https://mesonet.agron.iastate.edu/ASOS/) provides station pressure from three instruments, sampled every five minutes. Require two readings in 24–32 inches Hg agreeing within 0.04. Use the median of all in-range readings and multiply by 33.86388667 for hPa. No interpolation. The station order is MKE, SBM, MSN, GRB, FLD, RAC and OSH. Each record's coordinates are checked against [the station list](../study/port_inputs.py). The archive is delayed. Replaying observation times assumes timely access to an equivalent feed.
+- In `data/inputs/ports.npz` the keys wYYYY and pYYYY hold six-minute Holland levels and pressure, and asosYYYY holds the seven-row airport grid. Each starts on 1 May UTC. NaN marks missing observations. The first audit verifies every saved value. Ludington pressure from before 2006 is in earlier_pressure.npz.
+- The [Holland radar manifest](../data/holland_frames.csv) records 1,670 N0R mosaic sources and hashes for 500 by 400 regional grids starting at 90° W, 45° N. The 0.01° grid moves one degree south of the Ludington archive to retain the full correlation window. The second audit checks every local file digest and rebuilds the 906 [gauge-active classifications](../data/holland_weather.csv) using the shared depth grid. Four classifications encountered a late image. No latest frame was missing for a borderline regional decision.
+- `python -m study.archive_ports` rebuilds the source ZIP after extraction. Acquisition options `python -m study.port_inputs --download --write` and `python -m study.holland_radar --download` refresh inputs and manifests in place. Use a separate checkout for acquisition. Updated archive records can differ from the frozen study.
+
+The [study guide](PROPAGATION.md) distinguishes water-level scoring from the later pressure checks. In the flag ledger, local_min is blank without a track or without complete pressure verification, zero for no qualifying jump, and positive for a matching jump that many minutes after issue. Columns starting with keep_ are the decisions made at the original issue time.

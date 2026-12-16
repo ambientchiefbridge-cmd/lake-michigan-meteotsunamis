@@ -4,11 +4,19 @@
 [![Code license MIT](https://img.shields.io/badge/code-MIT-08665c)](LICENSE)
 [![Research CC BY 4.0](https://img.shields.io/badge/research-CC_BY_4.0-175767)](https://creativecommons.org/licenses/by/4.0/)
 
-**Can radar and lake depth help a harbor gauge issue fewer false alarms without giving up advance notice?** This open study replays 101,234 hourly checks from 29 May–September seasons at Ludington, Michigan.
+**Can radar and lake depth help a harbor gauge issue fewer false alarms without giving up advance notice?** This open study replays 101,234 hourly checks at Ludington and 85,288 at Holland, Michigan, using May–September observations.
 
 [Download the interactive report](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.1.0/Combined-model.html) · [Methods](docs/METHODS.md) · [Wind analysis](docs/WIND.md) · [Data and earlier experiments](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.1.0)
 
 > **Research only.** We measure rapid gauge swings. Several processes can produce them, including weather-driven waves. The results do not establish the cause of any individual event or the time a hazard reaches a beach. This project does not issue warnings.
+
+## Pressure fronts and transfer to Holland · v0.3.0
+
+[Interactive comparison](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.3.0/Propagation.html) · [Findings and methods](docs/PROPAGATION.md) · [Source archive](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.3.0)
+
+The frozen regional model reduced Holland’s false hourly flags from 625 to 477 while preserving all eight earlier detections at the same issue times. Only eleven qualifying swings were observed. The seven-airport pressure test missed the recent retention targets at both ports. In Ludington it lost six of 25 detections, including two of five with at least one hour of notice.
+
+When station coverage was adequate, roughly 5% of flags with a pressure track preceded a qualifying swing at each port, compared with about 1% without a track. Many tracks also fit reversed station times. The [interactive report](reports/Propagation.html) shows the matched controls, actual timing errors and individual losses.
 
 ## Offshore weather experiment · v0.2.0
 
@@ -49,7 +57,7 @@ python -m study.replay
 python -m unittest discover -s tests -v
 ```
 
-The replay works offline once dependencies are installed. It reads [versioned inputs](data/), rewrites [result tables](results/) and rebuilds the [benchmark](reports/Combined-model.html) and [offshore](reports/Offshore.html) reports. Open the files locally to compare thresholds, periods, hourly flags and three-hour watches. GitHub displays HTML as source.
+The replay works offline once dependencies are installed. It reads [versioned inputs](data/), rewrites [result tables](results/) and rebuilds the [benchmark](reports/Combined-model.html), [offshore](reports/Offshore.html) and [two-harbor](reports/Propagation.html) reports. Open the files locally to compare thresholds, periods, hourly flags and three-hour watches. GitHub displays HTML as source.
 
 For deeper checks, see [data provenance and input audits](docs/DATA.md). The optional archives let you compare every gauge value against its original NOAA response and recompute all 12,960 radar classifications. No API keys, paid data or large-file extensions are required.
 
@@ -64,4 +72,4 @@ For deeper checks, see [data provenance and input audits](docs/DATA.md). The opt
 
 The [MIT license](LICENSE) covers original software, including the interactive report code. Original writing, charts and any copyrightable compilation of study results are available under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Cite the repository and version, credit the project contributors, link to the license and indicate changes.
 
-The project claims no rights over the observations. NOAA water levels, pressure, wind and bathymetry and Iowa Environmental Mesonet radar data retain their source status. See [source links and terms](docs/DATA.md). The project is independent of the data providers.
+The project claims no rights over the observations. NOAA water levels, pressure, wind and bathymetry and Iowa Environmental Mesonet radar and airport data retain their source status. See [source links and terms](docs/DATA.md). The project is independent of the data providers.
