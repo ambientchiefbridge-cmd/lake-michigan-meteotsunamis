@@ -19,3 +19,9 @@ Use May–September 2010–21 at Ludington for development, 2022–26 for a late
 5. Separately evaluate the estimated arrival on current flags against the strongest same-sign local ten-minute-scale pressure step (12 minutes on the local grid, at least 1 hPa) from 12–108 minutes after issue, requiring complete pressure data. Compare absolute timing error to always forecasting 60 minutes. Later pressure never determines eligibility for the water-level experiment.
 
 Report paired losses, long leads, median lead, false hours, season sensitivity and any exploratory changes. These labels identify gauge swings only. Repeated positive hours can belong to the same storm. No public alerts.
+
+## Follow-up after the 2010–26 comparisons
+
+The 22 cm rule missed both recent targets at Ludington. The last-hour alternative missed the 84-minute detection on 26 June 2024. Even 20 cm lost an hour-ahead detection. Do not adopt a new cutoff. Before obtaining earlier airport data, extend the **fixed** comparisons to 2000–09 and check two exploratory longer windows for the 10 cm rule, 90 and 120 minutes ending six minutes before issue. Compare each with and without the track allowance under identical coverage. Also show the gauge-only time windows without requiring any pressure coverage across all available summers. Evaluate the latter independently of the phase of airport coverage. No earlier Holland detections are available in 2000–09. An empty denominator is not success.
+
+The [IEM station archive](https://mesonet.agron.iastate.edu/ASOS/) is delayed and is used here to reconstruct observation times. These data would need a different delivery path for real-time use.

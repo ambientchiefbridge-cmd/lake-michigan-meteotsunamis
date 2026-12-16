@@ -1,0 +1,7 @@
+port,period,flags,covered,tracks,complete_local,jumps,swing_hits,median_error,fixed_median,closer,farther,within15,fixed_within15
+Ludington,development,1929,1833,274,262,103,13,24.0,24.0,51,49,41,29
+Ludington,recent,1141,936,111,107,43,7,18.0,18.0,20,20,17,13
+Ludington,pressure_years,3070,2769,385,369,146,20,21.0,24.0,71,69,58,42
+Holland,development,331,310,73,62,33,3,28.0,30.0,16,16,12,6
+Holland,recent,133,114,28,28,15,2,18.0,30.0,8,4,5,3
+Holland,pressure_years,464,424,101,90,48,5,22.0,30.0,24,20,17,9
