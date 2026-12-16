@@ -4,7 +4,7 @@ from functools import lru_cache
 
 import numpy as np
 
-from .cohort import ludington, read
+from .cohort import ludington, read, root
 from .fronts import detect, history, model
 from .port_inputs import holland
 from .score import Set
@@ -65,6 +65,9 @@ def seasonal(port):
 def observations(port, y, month):
     if month == 5:
         w, p = (ludington if port == "Ludington" else holland)(y)
+        if port == "Ludington" and 2000 <= y < 2006:
+            with np.load(root / "inputs" / "earlier_pressure.npz") as stored:
+                p = stored[str(y)]
         return w, p, None
     w, p = data(port, y, month)
     with np.load(INPUT) as z:
@@ -80,15 +83,14 @@ def signal(a, b):
     }
 
 
-def extract(s, summer, old):
+def extract(s, summer, old, first=2010, last=2026):
     """Keep flags separate from missed swings. Predictors do not use outcome timing."""
     rows = []
     events = []
     exposure = []
     months = np.array([int(q["utc"][5:7]) for q in s.r])
-    first = 2010
     for year, month in sorted(set(zip(s.y, months))):
-        if year < first:
+        if not first <= year <= last:
             continue
         use = (s.y == year) & (months == month)
         exposure.append(
@@ -104,7 +106,7 @@ def extract(s, summer, old):
                 "radar_gaps": int((s.active & ~s.observed & use).sum()),
             }
         )
-    for i in np.flatnonzero((s.y >= first) & (s.event | s.regional)):
+    for i in np.flatnonzero((s.y >= first) & (s.y <= last) & (s.event | s.regional)):
         q = s.r[i]
         year = int(s.y[i])
         month = int(months[i])
