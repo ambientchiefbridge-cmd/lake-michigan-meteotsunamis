@@ -9,7 +9,7 @@ from study.cohort import read
 from study.continuation import agreement, calm, earlier_drivers
 from study.dynamic import frequencies
 from study.dynamic_period import estimate, histories, target, variable_features
-from study.dynamic_replay import PANELS, RULES
+from study.dynamic_replay import PANELS, RULES, preserve_starts
 from study.harbor import features
 from study.season_inputs import EARLY, INPUT, OUTER, group, source
 
@@ -91,6 +91,23 @@ class PeriodTests(unittest.TestCase):
         for k, v in (("strong", 1), ("track", 1), ("local", 0.75)):
             self.assertFalse(calm({**row, k: v}))
 
+    def test_guard_follows_the_original_clock_including_gaps(self):
+        def flag(port, h):
+            return {
+                "port": port,
+                "utc": f"2019-04-05 {h:02d}:00",
+                "fixed_margin": 0,
+                "moving_margin": 0,
+                "wave_moving": 0,
+                "wave_alone": 0,
+            }
+
+        a = [flag("A", h) for h in (5, 2, 3, 4, 9)]
+        b = [flag("B", h) for h in (3, 4, 6)]
+        preserve_starts(a + b)
+        self.assertEqual([q["guard_wave"] for q in a], [1, 1, 0, 0, 1])
+        self.assertEqual([q["guard_wave"] for q in b], [1, 0, 1])
+
     def test_archive_routing(self):
         self.assertEqual(source(2026, 3), OUTER)
         self.assertEqual(source(2010, 11), OUTER)
@@ -112,6 +129,9 @@ class DynamicResults(unittest.TestCase):
             (q["panel"], q["port"], q["utc"]): q for q in read("resonance_flags.csv")
         }
         for q in self.flags:
+            if q["panel"] == "legacy":
+                self.assertEqual(q["calm_eligible"], "0")
+                continue
             if q["panel"] == "outer":
                 self.assertIn(int(q["month"]), (3, 11))
                 self.assertEqual(q["train_end"], "2021")
@@ -132,7 +152,13 @@ class DynamicResults(unittest.TestCase):
                 for name in RULES[1:]:
                     self.assertEqual(row[name], q[name])
             if float(q["range_cm"]) >= 30:
-                self.assertTrue(all(q[name] == q["two_hour"] for name in RULES[2:]))
+                self.assertTrue(
+                    all(
+                        q[name] == q["two_hour"]
+                        for name in RULES[2:]
+                        if not name.startswith("guard_") and name != "wave_alone"
+                    )
+                )
             if q["wave_moving"] != q["fixed_margin"]:
                 self.assertEqual(q["calm_eligible"], "1")
                 self.assertEqual(q["steady"], "1")
@@ -169,6 +195,32 @@ class DynamicResults(unittest.TestCase):
                         if q["panel"] == panel
                     )
                 )
+
+    def test_separate_clocks_and_legacy_failure(self):
+        rows = [
+            r
+            for r in self.counts
+            if r["group"] == "All" and r["port"] == "Both" and r["panel"] != "recent"
+        ]
+
+        def totals(key):
+            return tuple(
+                sum(int(r[k]) for r in rows if r["rule"] == key)
+                for k in ("hours", "swings", "false", "hits", "long")
+            )
+
+        self.assertEqual(totals("regional"), (246595, 265, 9224, 190, 86))
+        self.assertEqual(totals("guard_alone"), (246595, 265, 9093, 190, 86))
+        self.assertEqual(totals("moving_margin")[2:], (8976, 188, 84))
+        cases = {q["start"]: q for q in self.events if q["port"] == "Ludington"}
+        self.assertEqual(cases["1999-07-03 14:24"]["guard_wave"], "0")
+        self.assertEqual(cases["2013-11-17 22:24"]["guard_wave"], "1")
+        for q in read("dynamic_watch_leads.csv"):
+            self.assertEqual(q["regional"], q["guard_alone"])
+            self.assertEqual(q["regional"], q["guard_wave"])
+            if q["start"] == "2009-06-20 19:18":
+                self.assertEqual(q["fixed_margin"], "138")
+                self.assertEqual(q["wave_moving"], "")
 
     def test_changed_watch_leads_accounted_for(self):
         rows = read("dynamic_watch_leads.csv")

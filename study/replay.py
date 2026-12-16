@@ -6,6 +6,7 @@ from .compare_locations import compare
 from .context import context
 from .diagnostics import diagnostic
 from .dynamic_replay import run as dynamic
+from .dynamic_report import build_dynamic
 from .dynamic_watches import run as dynamic_watches
 from .exploratory import estimate
 from .offshore import evaluate
@@ -46,6 +47,7 @@ def run():
     watches()
     dynamic()
     dynamic_watches()
+    build_dynamic()
     build_resonance()
     build_priority()
     build()

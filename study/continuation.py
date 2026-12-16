@@ -100,6 +100,8 @@ def apply(s, flags, parameters):
         remove = weather & steady & (fit >= 0.5) & (skill >= 0.5)
         for i, q in enumerate(flags):
             q["wave_" + name] = int(base[i] and not remove[i])
+            if name == "moving":
+                q["wave_alone"] = int(not remove[i])
             q[name + "_fit"] = round(float(fit[i]), 6)
             q[name + "_continuation"] = round(float(skill[i]), 6)
             q["earlier_bin"] = float(earlier[i])

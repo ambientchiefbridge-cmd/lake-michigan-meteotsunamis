@@ -21,7 +21,7 @@ def run():
         for panel in PANELS:
             rows = [q for q in flags if q["port"] == port and q["panel"] == panel]
             starts = [q for q in events if q["port"] == port and q["panel"] == panel]
-            assert rows
+            assert rows or panel == "legacy"
             values = {k: {} for k in RULES}
             fp = dict.fromkeys(RULES, 0)
             censored = dict.fromkeys(RULES, 0)
@@ -42,6 +42,9 @@ def run():
                     values[k].update(leads)
                     fp[k] += no
                     censored[k] += missing
+            for k in ("guard_fixed", "guard_moving", "guard_wave", "guard_alone"):
+                assert values[k] == values["regional"]
+                assert fp[k] == fp["regional"] and censored[k] == censored["regional"]
             for q in starts:
                 ledger.append(
                     dict(

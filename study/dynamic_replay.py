@@ -11,17 +11,29 @@ from .dynamic import Sample, parameters, predict, train
 from .dynamic_period import VARIANTS
 from .priority_features import extract, seasonal
 from .resonance import CUTS, SITES, WINDOWS, inputs, prepare
-from .resonance_metrics import events_table, includes, tally
+from .resonance_metrics import events_table, tally
+from .resonance_metrics import includes as prior_includes
 from .season_inputs import NEW_MONTHS
 
-PANELS = {**WINDOWS, "outer": (2010, 2026)}
+PANELS = {**WINDOWS, "outer": (2010, 2026), "legacy": (1998, 1999)}
 RULES = (
     "regional",
     "two_hour",
     *(f"{m}_{c}" for c in CUTS for m in VARIANTS),
     "both",
     *EXTRA,
+    "guard_fixed",
+    "guard_moving",
+    "guard_wave",
+    "wave_alone",
+    "guard_alone",
 )
+
+
+def includes(row, panel):
+    if panel == "legacy":
+        return 1998 <= int(row["year"]) <= 1999 and 5 <= int(row["month"]) <= 9
+    return prior_includes(row, panel)
 
 
 def new_sample():
@@ -39,6 +51,29 @@ def new_sample():
         cells.extend(c)
     assert all(q["month"] in NEW_MONTHS for q in rows)
     return Sample.build(rows, outer=True), events, cells
+
+
+def preserve_starts(flags):
+    """Exploratory. Keep all regional three-hour watch starts, including censored ones.
+
+    Decide from issue timestamps alone, independently at each site. No knowledge
+    of future events, missing values or censoring is needed.
+    """
+    ready = {}
+    for q in sorted(flags, key=lambda r: (r["port"], r["utc"])):
+        port = q["port"]
+        now = int(np.datetime64(q["utc"], "h").astype(int))
+        opened = now >= ready.get(port, now)
+        if opened:
+            ready[port] = now + 3
+        q["opening"] = int(opened)
+        for key, source in (
+            ("guard_fixed", "fixed_margin"),
+            ("guard_moving", "moving_margin"),
+            ("guard_wave", "wave_moving"),
+            ("guard_alone", "wave_alone"),
+        ):
+            q[key] = int(opened or int(q[source]))
 
 
 def decisions(flags):
@@ -64,7 +99,7 @@ def evaluate(s, panel, params):
             )
     else:
         flags = predict(s, np.flatnonzero(mask), 2021, params)
-    if panel != "outer":
+    if panel in WINDOWS:
         previous = {
             (q["port"], q["utc"]): q
             for q in read("resonance_flags.csv")
@@ -166,6 +201,9 @@ def paired(flags, rules, panel):
     w = np.random.default_rng(2511 + lo).multinomial(n, np.full(n, 1 / n), size=5000)
     for a, b in [
         ("both", "fixed_margin"),
+        ("guard_wave", "guard_fixed"),
+        ("guard_wave", "regional"),
+        ("guard_alone", "regional"),
         ("wave_moving", "fixed_margin"),
         ("wave_moving", "wave_fixed"),
         ("wave_moving", "wave_center"),
@@ -212,6 +250,7 @@ def stability(s, samples):
             )
             flags = predict(data, ix, 2021, params, variants)
             apply(data, flags, params[0])
+            preserve_starts(flags)
             for key in (
                 "fixed_margin",
                 "center_margin",
@@ -220,6 +259,8 @@ def stability(s, samples):
                 "wave_fixed",
                 "wave_center",
                 "wave_moving",
+                "guard_wave",
+                "guard_alone",
             ):
                 missed = [q for q in flags if q["lead"] and not q[key]]
                 yield {
@@ -236,7 +277,7 @@ def stability(s, samples):
 
 
 def run(outer=True):
-    rows, events, cells = inputs()
+    rows, events, cells = inputs(first_summer=1998)
     s = Sample.build(rows)
     params = parameters(s)
     samples = {}
@@ -255,6 +296,7 @@ def run(outer=True):
         samples[panel] = data
         flags = evaluate(data, panel, params)
         apply(data, flags, params[0])
+        preserve_starts(flags)
         rules = decisions(flags)
         assert sum(int(q["swings"]) for q in sub) == len(starts)
         assert sum(int(q["regional"]) for q in starts) == sum(

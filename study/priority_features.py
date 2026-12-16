@@ -69,7 +69,7 @@ def seasonal(port, early=False, outer=False):
 def observations(port, y, month):
     if month == 5:
         w, p = (ludington if port == "Ludington" else holland)(y)
-        if port == "Ludington" and 2000 <= y < 2006:
+        if port == "Ludington" and 1998 <= y < 2006:
             with np.load(root / "inputs" / "earlier_pressure.npz") as stored:
                 p = stored[str(y)]
         return w, p, None
@@ -140,7 +140,10 @@ def extract(s, summer, old, first=2010, last=2026):
         assert feature["range_cm"] == float(q["range_cm"]) and feature[
             "last_cm"
         ] == float(q["last_hour_cm"])
-        if summer:
+        if summer and year < 2000:
+            # No five-minute airport series in these source archives.
+            a = b = {"available": 0}
+        elif summer:
             a = old[s.port, q["utc"]]
             b = {"available": a["delayed_available"], "track": a["delayed_track"]}
             assert feature["two_hour_cm"] == float(a["range120_cm"])

@@ -45,14 +45,14 @@ def prepare(row):
     return q
 
 
-def inputs():
+def inputs(first_summer=2000):
     rows, events, coverage = [
         read("priority_" + s + ".csv") for s in ("flags", "events", "coverage")
     ]
     old = {(q["port"], q["utc"]): q for q in read("propagation_flags.csv")}
     v4 = load_models()["full"]
     for port in SITES:
-        a, b, c = extract(sample(port), True, old, first=2000, last=2009)
+        a, b, c = extract(sample(port), True, old, first=first_summer, last=2009)
         extra = extract(seasonal(port, early=True), False, old, first=2000, last=2009)
         for out, other in zip((a, b, c), extra, strict=True):
             out.extend(other)

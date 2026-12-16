@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading the waves · Lake Michigan</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f4f0;color:#122f39;font:16px/1.5 system-ui,sans-serif;--dark:#103341;--sea:#006c69;--tint:#dbf2e9;--rule:#dae3e1;--rust:#a63e18;--muted:#506771}
+header{color:white;background:var(--dark);padding:32px 0;border-top:5px solid #69cec0}main,header div,footer{max-width:1072px;margin:auto;padding:0 24px}h1,h2,p{margin:0}h1{font:normal clamp(39px,5vw,62px)/1.05 Georgia,serif;letter-spacing:-1.6px;margin:18px 0 12px}header p{color:#dcf2ef;max-width:75ch;font-size:17px}header small{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;color:#82ded1}header small,label,th{font-weight:690;text-transform:uppercase;font-size:12px;letter-spacing:1px}
+section{background:white;border:1px solid var(--rule);border-radius:13px;margin:18px 0;padding:24px;min-width:0}h2{font-size:23px;letter-spacing:-.45px;line-height:1.24}p,footer,small{color:var(--muted);font-size:14px}section p{margin:10px 0 0;max-width:95ch}
+form{display:grid;grid-template-columns:1.2fr .78fr 1.33fr;gap:14px}label{color:var(--muted);min-width:0}select{display:block;border:1px solid #b0c4c9;background:white;font:600 15px system-ui;color:var(--dark);width:100%;padding:10px;border-radius:6px;margin:6px 0 0}
+select:focus-visible,summary:focus-visible{outline:3px solid #db7a32}
+#metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}#metrics div{border-left:3px solid #7bc7bc;padding:0 12px}#metrics b{display:block;font-size:clamp(24px,3vw,33px);letter-spacing:-1px}
+#result{border-radius:8px;background:var(--tint);font-weight:620;padding:12px 15px;max-width:none;color:#144740;font-size:15px}#result.bad,.warn{background:#fff1e4;color:var(--rust)}.bad{color:var(--rust)}
+.scroll{max-height:510px;overflow:auto;margin-top:14px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:15px}td,th{text-align:right;border-bottom:1px solid var(--rule);padding:10px 7px;white-space:nowrap}th{position:sticky;top:0;color:var(--muted);background:white;font-size:11px;letter-spacing:.5px}
+th:first-child,td:first-child{text-align:left}.hot{background:var(--tint);font-weight:700}
+summary{font-weight:650;color:var(--sea);cursor:pointer;margin-top:18px}
+#wave{margin-top:15px;max-width:600px}#plot{width:100%;margin:10px 0 0}
+#plot svg{display:block;width:100%;max-height:355px}.legend{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;font-size:14px;margin-top:15px}.legend b{color:var(--sea)}.legend b:nth-child(2){color:#8e4e11}.legend i{width:24px;border-top:3px solid;display:inline-block;vertical-align:middle;margin-right:8px}.legend b:nth-child(2) i{border-top-style:dashed}
+aside{border-left:3px solid #7bc7bc;padding-left:12px;margin-top:12px;font-size:14px}
+footer{margin:22px auto 36px}a{color:var(--sea)}[hidden]{display:none!important}
+@media(max-width:770px){main,header div,footer{padding:0 13px}section{padding:16px;margin:13px 0}header{padding:24px 0}header small{font-size:11px;gap:6px}h2{font-size:20px}form,#metrics{grid-template-columns:1fr 1fr;gap:12px}form label{grid-column:1/-1}select{font-size:16px;padding:10px 7px}#metrics div{padding:0 7px}td,th{padding:9px 6px}th{font-size:10px}td{font-size:13px}p,small{font-size:13px}#metrics small{display:block}#plot svg{max-height:none}.legend{font-size:13px;gap:6px 15px}}
+</style>
+<header><div>
+<small><span>Lake Michigan &nbsp; / &nbsp; Ludington + Holland</span><span>Research only &nbsp; · &nbsp; v0.6.0</span></small>
+<h1>Reading the waves</h1>
+<p>Does a changing oscillation period help distinguish a new water-level swing from a wave already underway? Compare hourly flags and three-hour watches on the same records.</p>
+</div></header>
+<main>
+<section>
+<form>
+<label>Test period<select id="panel">
+<option value="recent">2022–26 · April–October</option>
+<option value="outer">2010–26 · March &amp; November</option>
+<option value="rolling">2016–26 · annual refits</option>
+<option value="archive">2000–09 · May–September</option>
+<option value="extension">2000–09 · April &amp; October</option>
+<option value="legacy">1998–99 · older summers</option>
+</select></label>
+<label>Harbor<select id="port"><option value="Both">Both harbors</option><option>Ludington</option><option>Holland</option></select></label>
+<label>Method<select id="rule"></select></label>
+</form>
+<p id="description"></p>
+<div id="metrics"></div><p id="result" role="status"></p>
+<p id="context"></p>
+</section>
+<section>
+<h2>What happened to the advance notice?</h2>
+<p>A flag earns credit for a swing starting 30 to under 90 minutes later. A three-hour watch covers 30 to under 210 minutes and blocks repeats. An hour counted as false can still start a useful watch.</p>
+<div class="scroll"><table><thead><tr><th>Method</th><th>False hours</th><th>Hits</th><th>≥60 min</th><th>False watches</th><th>Watch hits</th><th>Delayed¹</th></tr></thead><tbody id="compare"></tbody></table></div>
+<p>¹ Compared with the original regional watch. Red rows lost a regional detection or delayed a watch. Select a method above to inspect its individual outcomes. Scroll across on small screens.</p>
+<aside id="changes"></aside>
+<details><summary>Every swing and its lead time in minutes</summary>
+<div class="scroll"><table><thead><tr><th>Start · UTC</th><th>Harbor</th><th>Original hour</th><th>Selected hour</th><th>Original watch</th><th>Selected watch</th></tr></thead><tbody id="cases"></tbody></table></div><p>A dash marks a miss. An event is a qualifying gauge swing. Its cause is unknown.</p></details>
+</section>
+<section>
+<h2>Could an existing wave explain the last hour?</h2>
+<p>Explore the separate continuation test below. The blue-green line shows the original six-minute observations. The dashed line fits the first two hours and projects forward over the shaded hour. All observations precede the hourly check.</p>
+<div id="viewer">
+<label>Hourly check · UTC<select id="wave"></select></label>
+<div class="legend"><b><i></i>Measured level</b><b><i></i>Fitted and projected level</b></div>
+<div id="plot"></div>
+<aside id="caption"></aside>
+</div>
+<p id="empty" hidden>No regional catches or continuation removals in this selection.</p>
+<p>Cases include every regional catch and every flag that the standalone continuation screen would remove. This plot follows the period and harbor filters. Its rule stays fixed so the same wave can be inspected across methods.</p>
+</section>
+<section><h2>How to read the comparisons</h2>
+<p><strong>Moving period</strong> uses mean water level, prior variability and available radar heading. Recentered uses the average training frequency at each site. Both retain the earlier two-hour check and seasonal offsets.</p>
+<p><strong>Continuation</strong> requires quiet weather observations, non-increasing gauge movement and agreement between a fitted oscillation and the last hour. The combined screen adds that test to the fixed v0.5 model. The standalone version begins with all regional flags.</p>
+<p><strong>Keep watch starts</strong> restores every regional three-hour opening. These exploratory versions can reduce repeated hourly flags. By design they leave the original watch schedule and the number of false watches unchanged.</p>
+<p>March and November are new seasonal tests with the neighboring April and October settings. Annual refits overlap the recent test. Older summers cover Ludington only in 1998–99. Avoid adding overlapping results.</p>
+</section>
+</main>
+<footer>Historical data only. Lead is measured to a gauge swing using observation times. Delivery delays can shorten available notice. <a href="https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/v0.6.0/docs/DYNAMIC.md">Methods and data</a> · MIT code · CC BY 4.0 research</footer>
+<script>
+const D=@@DATA@@;
+const el=id=>document.getElementById(id), fmt=x=>x.toLocaleString('en-US');
+const ref='regional', fixed='fixed_margin';
+const labels={
+regional:'Regional baseline',two_hour:'Two-hour check',fixed_margin:'Fixed period · v0.5',
+center_margin:'Recentered',level_margin:'Water level',motion_margin:'Prior motion',heading_margin:'Storm heading',moving_margin:'Moving period',reverse_margin:'Reversed shift',both:'Fixed and moving',
+wave_fixed:'Continuation · fixed',wave_center:'Continuation · recentered',wave_moving:'Continuation · moving',
+guard_wave:'Combined · keep watch starts',wave_alone:'Standalone continuation', guard_alone:'Standalone · keep watch starts',
+moving_all:'Moving · primary cutoff',moving_p95:'Moving · 95% cutoff',
+weather:'Weather screen only',non_growing:'Weather + non-growth',guard_fixed:'Fixed · keep watch starts',guard_moving:'Moving · keep watch starts'};
+for(const k of Object.keys(labels))el('rule').add(new Option(labels[k],k));
+el('rule').value='moving_margin';
+const panels={recent:'Frozen 2010–21 training fit. Earlier experiments used these outcomes.',rolling:'Each year uses only earlier training years beginning in 2010.',outer:'New seasonal test. November had only one regional hourly detection. The v0.5 and moving scores both missed it.',archive:'Backward transfer to earlier summers. All qualifying swings occurred at Ludington.',extension:'Earlier April and October observations. The model uses a later training period.',legacy:'Older Ludington records. No airport pressure tracks were available. The two-hour check missed a July 1999 flag.'};
+const row=(items,c='')=>'<tr class="'+c+'">'+items.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+const ratio=(a,b)=>b?fmt(a)+' / '+fmt(b):'—';
+const ntext=(n,unit)=>fmt(n)+' '+unit+(n===1?'':'s');
+const active=r=>r.panel===el('panel').value&&(el('port').value==='Both'||el('port').value===r.port);
+let waves=[];
+function show(){
+ const panel=el('panel').value,k=el('rule').value;
+ el('port').options[2].disabled=panel==='legacy';
+ if(panel==='legacy'&&el('port').value==='Holland') el('port').value='Ludington';
+ const data=D.counts[panel+'|'+el('port').value],a=data[k],b=data[ref],f=data[fixed];
+ const w=D.watches.filter(active),times=D.times.filter(active),ev=D.events.filter(active);
+ const sum=(key,field)=>w.filter(q=>q.rule===key).reduce((n,q)=>n+Number(q[field]),0);
+ const later=key=>times.filter(q=>+q[ref]>0&&+q[key]>0&&+q[key]<+q[ref]).length;
+ const watchLost=key=>times.filter(q=>+q[ref]>0&&!+q[key]).length;
+ const diff=f[0]-a[0];
+ el('description').textContent=panels[panel]+' The regional baseline caught '+b[1]+' of '+b[3]+' qualifying swings over '+fmt(b[4])+' eligible hours.';
+ el('metrics').innerHTML=[[fmt(a[0]),'False hours'],[ratio(a[1],b[1]),'Hourly hits kept'],[ratio(a[2],b[2]),'≥60 min kept'],[fmt(sum(k,'false')),'False watches']].map(([v,t])=>'<div><b>'+v+'</b><small>'+t+'</small></div>').join('');
+ const warned=key=>data[key][1]<b[1]||watchLost(key)||later(key);
+ el('result').className=warned(k)?'bad':'';
+ el('result').textContent=(diff?fmt(Math.abs(diff))+(diff>0?' fewer':' more')+' false hours than v0.5. ':'Same false-hour count as v0.5. ')+
+ 'Compared with regional · '+ntext(b[1]-a[1],'hourly hit')+' lost, '+watchLost(k)+' watches lost and '+later(k)+' delayed.';
+ el('context').textContent='Compared with v0.5, this rule removed '+fmt(a[5])+' false hours and restored '+fmt(a[6])+'. '+sum(k,'censored')+' incomplete watches were excluded. A dash means there were no cases to assess.';
+ const keys=[...new Set([ref,'two_hour',fixed,'center_margin','moving_margin','wave_moving','guard_wave','wave_alone','guard_alone',k])];
+ el('compare').innerHTML=keys.map(key=>row([labels[key],fmt(data[key][0]),data[key][1],data[key][2],fmt(sum(key,'false')),sum(key,'hits'),later(key)],(key===k?'hot ':'')+(warned(key)?'bad':''))).join('');
+ const detail=ev.map(q=>[q,times.find(t=>t.start===q.start&&t.port===q.port)]);
+ const changed=detail.filter(([q,t])=>+q[ref]&&!+q[k]||+t[ref]>+t[k]);
+ el('changes').textContent=changed.length?'Lost or delayed in UTC · '+changed.map(([q,t])=>q.port+' '+q.start+' · '+[+q[ref]&&!+q[k]?'lost '+q.lead+' min hourly lead':'',+t[ref]>+t[k]?'watch '+t[ref]+' → '+(t[k]||'missed')+(t[k]?' min':''):''].filter(Boolean).join(', ')).join(' / '):b[1]?'No regional hourly hit was lost and no original watch was lost or delayed.':'No regional hourly catches to assess.';
+ el('cases').innerHTML=detail.map(([q,t])=>row([q.start,q.port,+q[ref]?q.lead:'—',+q[k]?q.lead:'—',t[ref]||'—',t[k]||'—'],+q[ref]&&!+q[k]||+t[ref]>+t[k]?'bad':'')).join('');
+ const old=el('wave').selectedOptions[0]?.text;
+ waves=D.waves.filter(active).sort((a,b)=>b.removed-a.removed||a.utc.localeCompare(b.utc));
+ el('viewer').hidden=!waves.length;el('empty').hidden=!!waves.length;
+ el('wave').replaceChildren();
+ waves.forEach((q,i)=>{let name=q.utc+' · '+q.port.slice(0,3).toUpperCase()+(q.removed?' · removed':' · '+q.lead+' min');el('wave').add(new Option(name,i,false,old===name))});
+ if(waves.length)plot();
+}
+function plot(){
+ const q=waves[+el('wave').value];
+ const mobile=window.innerWidth<600,W=mobile?360:870,H=mobile?240:306,L=38,R=W-15,T=36,B=H-32,split=20;
+ const x=i=>L+(R-L)*i/30;
+ const bound=Math.max(1,Math.ceil(Math.max(...[...q.measured,...q.fit].map(Math.abs))/2)*2);
+ const y=v=>(T+B)/2-(B-T)*v/(2*bound);
+ let svg='<svg xmlns="http://www.w3.org/2000/svg" font-size="12" fill="#4c6670" role="img" aria-label="Measured and projected water level in centimeters" viewBox="0 0 '+W+' '+H+'"><rect x="'+x(split)+'" y="22" width="'+(R-x(split))+'" height="'+(B-20)+'" fill="#faf0e1"/>';
+ const label=(xx,yy,msg)=>'<text text-anchor="middle" x="'+xx+'" y="'+yy+'">'+msg+'</text>';
+ svg+=label((L+x(split))/2,15,'Two-hour fit')+label((x(split)+R)/2,15,'Final hour');
+ for(const v of [-bound,-bound/2,0,bound/2,bound]){
+   svg+='<path stroke="'+(v?'#dce4e3':'#98aeac')+'" d="M'+L+' '+y(v)+'H'+R+'"/>'+label(16,y(v)+4,v);
+ }
+ for(const i of [0,10,20,30])svg+=label(x(i),B+21,'−'+(186-6*i));
+ const line=(arr,color,dash)=>'<polyline fill="none" stroke-linejoin="round" stroke="'+color+'" stroke-width="2.8" stroke-dasharray="'+dash+'" points="'+arr.map((v,i)=>x(i)+','+y(v)).join(' ')+'"/>';
+ svg+=line(q.measured,'#006c69','none')+line(q.fit,'#b65a16','6 4')+'</svg>';
+ el('plot').innerHTML=svg;
+ el('caption').textContent=q.port+' · Centimeters relative to the fit-window mean · minutes before the check. Estimated period '+q.period+' min. The fit explained '+q.r2+'% of detrended variation. The projection '+(q.skill>=0?'reduced':'increased')+' last-hour squared error by '+Math.abs(q.skill)+'% versus the observed last-hour mean. '+(q.removed?(q.opening?'The standalone screen would remove this flag. Protecting watch starts keeps it.':'The standalone screen would remove this repeat.'):'The standalone screen kept this regional detection.');
+}
+document.querySelector('form').addEventListener('change',show);
+el('wave').addEventListener('change',plot);
+window.addEventListener('resize',()=>{if(waves.length)plot()});
+show();
+</script>
+</html>
