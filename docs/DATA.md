@@ -110,3 +110,22 @@ python -m study.archive_seasons --early
 ```
 
 The last command recreates the archive. To refresh from the providers in a separate checkout use `python -m study.season_inputs --early --download --write` followed by `python -m study.season_radar --early --download`. Provider revisions may change these results. [Full experiment and limitations](RESONANCE.md).
+## Changing periods and continuing oscillations · v0.6.0
+
+[Dynamic-inputs.zip](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.6.0/Dynamic-inputs.zip) contains 170 station responses and 3,107 indexed radar crops from March and November 2010–26. SHA-256 is `8c8c8729fe93cf7a9290a6f5b71c825833a59eee60a69962930db535a4258324`. The ZIP is optional for normal replay.
+
+- The [monthly requests](../data/outer_sources.csv) and `data/inputs/march_november.npz` follow the same grid and quality rules as the April and October records. Each month has its own start and end buffers. We reused the [NOAA CO-OPS](https://api.tidesandcurrents.noaa.gov/api/prod/) gauge and pressure products and [Iowa Environmental Mesonet](https://mesonet.agron.iastate.edu/ASOS/) airport series.
+- [Radar sources](../data/outer_frames.csv) cover [2,277 checks](../data/outer_weather.csv). At Ludington on 24 March 2023 the 15:00 and 16:00 UTC checks encountered late radar metadata. They retain the existing missing-weather handling. Aimed radar headings are measured in degrees counterclockwise from east. The continuation rule does not suppress flags when a weather check is missing.
+- `dynamic_drivers.csv` and `dynamic_models.csv` in `results/` are the committed parameters. `python -m study.dynamic` verifies them using the earlier records. `python -m study.dynamic --fit` rewrites them in a separate research checkout. [The full experiment](DYNAMIC.md) includes a separate 1998–99 replay of existing water and radar records. Absent airport tracks are treated as missing.
+- In the [flag ledger](../results/dynamic_flags.csv), `panel,port,utc` identifies a check. `_margin`, `_all` and `_p95` include the two-hour filter and refer to the same training policies as v0.5. `_bin` expresses frequency in cycles per 12 hours. `wave_moving` adds continuation to the fixed score. `wave_alone` applies only that screen to regional flags. `guard_wave` and `guard_alone` restore original watch starts to those respective decisions. `opening` is determined from previous regional issue hours. The [event ledger](../results/dynamic_events.csv) covers hourly misses and [watch leads](../results/dynamic_watch_leads.csv) use blank fields for undetected swings.
+
+To check the original sources from the repository root, run
+
+```sh
+python -m zipfile -e Dynamic-inputs.zip data
+python -m study.season_inputs --outer
+python -m study.season_radar --outer
+python -m study.archive_seasons --outer
+```
+
+To download current provider responses instead, use a separate checkout with `python -m study.season_inputs --outer --download --write` and `python -m study.season_radar --outer --download`. Archived observations may be revised.

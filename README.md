@@ -4,11 +4,19 @@
 [![Code license MIT](https://img.shields.io/badge/code-MIT-08665c)](LICENSE)
 [![Research CC BY 4.0](https://img.shields.io/badge/research-CC_BY_4.0-175767)](https://creativecommons.org/licenses/by/4.0/)
 
-**Can radar and lake depth help a harbor gauge issue fewer false alarms without giving up advance notice?** This open study replays 101,234 hourly checks at Ludington and 85,288 at Holland, Michigan, using May–September observations. A second test adds 46,690 April and October hours.
+**Can radar and lake depth help a harbor gauge issue fewer false alarms without giving up advance notice?** This open study replays 101,234 hourly checks at Ludington and 85,288 at Holland, Michigan, using May–September observations. Later tests extend coverage to March, April, October and November.
 
 [Original benchmark report](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.1.0/Combined-model.html) · [Methods](docs/METHODS.md) · [Wind analysis](docs/WIND.md) · [Data and earlier experiments](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.1.0)
 
 > **Research only.** We measure rapid gauge swings. Several processes can produce them, including weather-driven waves. The results do not establish the cause of any individual event or the time a hazard reaches a beach. This project does not issue warnings.
+
+## Changing periods and continuing waves · v0.6.0
+
+[Interactive waveforms and comparisons](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.6.0/Dynamic.html) · [Findings and methods](docs/DYNAMIC.md) · [Every watch lead](results/dynamic_watch_leads.csv) · [New data](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.6.0)
+
+**A changing local period offered little advantage.** In 2022–26, adjusting for water level, previous oscillations and radar direction removed five more false hours than the fixed v0.5 score. A constant adjustment made identical decisions. Testing 46,813 new March and November hours exposed an 84-minute detection that both models missed.
+
+A flag counted as false on the hourly clock can open a useful three-hour watch. In a separate exploratory test, preserving all original watch starts and screening only predictable repeats removed 131 of 9,224 false hours and kept all 190 regional detections. All the savings occurred at Ludington. The number of false watches stayed unchanged. [Compare the two clocks](docs/DYNAMIC.md#two-clocks-give-different-answers).
 
 ## Seasonal calibration and local oscillations · v0.5.0
 
@@ -73,7 +81,7 @@ python -m study.replay
 python -m unittest discover -s tests -v
 ```
 
-The replay works offline once dependencies are installed. It reads [versioned inputs](data/), rewrites [result tables](results/) and rebuilds the [benchmark](reports/Combined-model.html), [offshore](reports/Offshore.html), [two-harbor](reports/Propagation.html), [priority](reports/Priority.html) and [seasonal calibration](reports/Resonance.html) reports. Open the files locally to compare thresholds, periods, hourly flags and three-hour watches. GitHub displays HTML as source.
+The replay works offline once dependencies are installed. It reads [versioned inputs](data/), rewrites [result tables](results/) and rebuilds the [benchmark](reports/Combined-model.html), [offshore](reports/Offshore.html), [two-harbor](reports/Propagation.html), [priority](reports/Priority.html), [seasonal calibration](reports/Resonance.html) and [dynamic period](reports/Dynamic.html) reports. Open the files locally to compare thresholds, periods, hourly flags and three-hour watches. GitHub displays HTML as source.
 
 For deeper checks, see [data provenance and input audits](docs/DATA.md). The optional archives let you compare every gauge value against its original NOAA response and recompute the radar classifications. No API keys, paid data or large-file extensions are required.
 
