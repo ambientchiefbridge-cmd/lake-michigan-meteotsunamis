@@ -1,0 +1,6 @@
+rule,events,caught,lead_med,lead60,quiet_caught,active_false,quiet_false_sample,sample,population,quiet_sample_unknown,est_false,lower,upper
+radar_only,84,23,54.0,9,9,419,15,1500,65664,2,1076,787,1499
+gauge_or_radar,84,75,54.0,32,9,6647,15,1500,65664,2,7304,7015,7727
+hybrid17_plus_quiet,84,74,54.0,31,9,4695,15,1500,65664,2,5352,5063,5775
+hybrid19_plus_quiet,84,70,54.0,30,9,3329,15,1500,65664,2,3986,3697,4409
+hybrid19_plus_10cm,84,68,54.0,28,7,3329,5,1500,65664,2,3548,3400,3839

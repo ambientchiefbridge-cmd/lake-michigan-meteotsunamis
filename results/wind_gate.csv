@@ -1,0 +1,9 @@
+period,model,valid_hours,events,hits,false,lead60,median_minutes
+development,hybrid,48975,41,33,2682,18,66.0
+development,hybrid_and_prior_wind,48975,41,0,41,0,
+recent,hybrid,17462,32,24,1485,5,42.0
+recent,hybrid_and_prior_wind,17462,32,0,32,0,
+main,hybrid,66437,73,57,4167,23,48.0
+main,hybrid_and_prior_wind,66437,73,0,73,0,
+archive,hybrid,5538,8,7,376,3,48.0
+archive,hybrid_and_prior_wind,5538,8,2,4,1,54.0

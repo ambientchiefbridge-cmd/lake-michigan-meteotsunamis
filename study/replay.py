@@ -1,0 +1,30 @@
+"""Rebuild the study tables and HTML from the versioned inputs without network calls."""
+
+from .audit import audit
+from .cohort import records, save
+from .context import context
+from .diagnostics import diagnostic
+from .exploratory import estimate
+from .publish import build
+from .score import Set, data, summarize
+from .wind import evaluate_wind
+
+
+def run():
+    if not __debug__:
+        raise RuntimeError("Run with Python assertions enabled")
+    save("hourly.csv", records())
+    save("earlier_hours.csv", records(range(1997, 2006)))
+    sample = Set(data())
+    audit(sample)
+    summarize(sample)
+    diagnostic(sample)
+    estimate(sample)
+    context(sample)
+    evaluate_wind(sample)
+    build()
+    print(f"Scored {len(sample.r):,} hourly checks and {sample.event.sum()} swings.")
+
+
+if __name__ == "__main__":
+    run()
