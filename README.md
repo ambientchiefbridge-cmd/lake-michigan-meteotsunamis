@@ -1,7 +1,59 @@
-# Lake Michigan meteotsunami research
+# Lake Michigan meteotsunamis
 
-An open, retrospective study of rapid water-level swings at Ludington, Michigan. We test how much recorded warning time survives when radar and lake depths are used to reduce false alarms. This project does not issue warnings.
+[![Reproduce historical results](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/actions/workflows/replay.yml/badge.svg)](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/actions/workflows/replay.yml)
+[![Code license MIT](https://img.shields.io/badge/code-MIT-08665c)](LICENSE)
+[![Research CC BY 4.0](https://img.shields.io/badge/research-CC_BY_4.0-175767)](https://creativecommons.org/licenses/by/4.0/)
 
-## Reuse
+**Can radar and lake depth help a harbor gauge issue fewer false alarms without giving up advance notice?** This open study replays 101,234 hourly checks from 29 May–September seasons at Ludington, Michigan.
 
-The [MIT license](LICENSE) covers original software, including the interactive report code. Original writing, charts and any copyrightable compilation of study results are available under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Cite this repository and the version you use. No additional rights are claimed over the public observations from [NOAA](https://www.tidesandcurrents.noaa.gov/disclaimers.html) and the [Iowa Environmental Mesonet](https://mesonet.agron.iastate.edu/disclaimer.php).
+[Download the interactive report](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.1.0/Combined-model.html) · [Methods](docs/METHODS.md) · [Wind analysis](docs/WIND.md) · [Data and earlier experiments](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.1.0)
+
+> **Research only.** We measure rapid gauge swings. Several processes can produce them, including weather-driven waves. The results do not establish the cause of any individual event or the time a hazard reaches a beach. This project does not issue warnings.
+
+## Main result
+
+The combined rule reduced false hourly flags **28.1%** and kept **134 of 140** original detections at their original issue times. It caught **134 of all 169** qualifying swings. Median lead among retained detections was 54 minutes. Only 1.62% of the combined rule’s positive flags were followed by a qualifying start in the designated hour.
+
+| Period | Original flags without a swing | Combined flags without a swing | Original detections retained | All qualifying swings |
+|---|---:|---:|---:|---:|
+| 1998–2005, earlier check | 4,644 | 3,427 | 69 / 74 | 85 |
+| 2006–21, development | 4,575 | 3,199 | 40 / 41 | 51 |
+| 2022–26, recent check | 2,072 | 1,496 | 25 / 25 | 33 |
+| **All seasons** | **11,291** | **8,122** | **134 / 140** | **169** |
+
+The original gauge rule flags a 15 cm movement within any 30 minutes over the preceding three hours. The combined rule uses 17 cm, dropping to 15 cm when the estimated radar motion and lake depth meet the [screening criteria](docs/METHODS.md). Each hourly flag is scored against a qualifying swing beginning 30 to under 90 minutes later. One storm can produce several false flags.
+
+**What did radar contribute?** Merely raising the threshold to 17 cm left 7,986 false flags and 128 detections. Allowing radar to recover weaker signals added six detections at a cost of 136 additional false flags. Requiring all signals on every occasion missed 141 of 169 swings. [See all cutoffs and lead times](results/performance.csv).
+
+The 17 cm choice was informed by the recent cases. The earlier check came after that choice was fixed. These are retrospective comparisons at a single station. The [study log](docs/PROTOCOL.md) records the sequence of decisions.
+
+## Wind and pressure
+
+Of 72 swings with complete local measurements in 2006–26, 21 coincided with a pressure jump, strong wind or both. The radar and depth screen passed for 14 of those 21 and six of the remaining 51. Checking for strong local wind **before** issuing a flag discarded every one of the 57 detections with complete prior wind data. The [wind analysis](docs/WIND.md) explains the different clocks and missing observations.
+
+## Reproduce the study
+
+Clone this repository and use Python 3.12 or newer in a virtual environment. From the repository root, run
+
+```sh
+python -m pip install -r requirements.txt
+python -m study.replay
+python -m unittest discover -s tests -v
+```
+
+The replay works offline once dependencies are installed. It reads [versioned inputs](data/), rewrites [result tables](results/) and rebuilds [the HTML report](reports/Combined-model.html). Open the file locally to compare thresholds, periods, hourly flags and three-hour watches. GitHub displays HTML as source.
+
+For deeper checks, see [data provenance and input audits](docs/DATA.md). The optional archives let you compare every gauge value against its original NOAA response and recompute all 12,960 radar classifications. No API keys, paid data or large-file extensions are required.
+
+## Explore and contribute
+
+- [Event ledger](results/events.csv) gives issue times, observed changes, lead times and individual misses.
+- [Year-by-year scores](results/annual.csv), [season resampling](results/resampling.csv) and [delivery delays](results/delay.csv) expose where performance varies.
+- [Hourly scoring](study/score.py), [storm motion and depth](study/features.py) and [wind analysis](study/wind.py) contain the main calculations.
+- [Contribution guide](CONTRIBUTING.md) describes useful tests, especially independent event attribution, another harbor and genuine delivery timestamps.
+
+## Sources and reuse
+
+The [MIT license](LICENSE) covers original software, including the interactive report code. Original writing, charts and any copyrightable compilation of study results are available under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Cite the repository and version, credit the project contributors, link to the license and indicate changes.
+
+The project claims no rights over the observations. NOAA water levels, pressure, wind and bathymetry and Iowa Environmental Mesonet radar data retain their source status. See [source links and terms](docs/DATA.md). The project is independent of the data providers.

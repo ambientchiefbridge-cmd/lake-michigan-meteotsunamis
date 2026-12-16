@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the version used and acknowledge NOAA and the Iowa Environmental Mesonet."
+title: "Lake Michigan meteotsunamis: Ludington hourly benchmark and weather checks"
+type: software
+authors:
+  - name: "Lake Michigan Meteotsunami Research contributors"
+repository-code: "https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis"
+version: 0.1.0
+date-released: 2026-12-16
+license: MIT
