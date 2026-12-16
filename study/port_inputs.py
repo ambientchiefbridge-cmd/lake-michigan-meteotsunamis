@@ -40,7 +40,7 @@ def jobs():
                 ("p", "air_pressure"),
                 ("asos", ""),
             ):
-                if series != "w" and y < 2010:
+                if series != "w" and y < 2000:
                     continue
                 if series == "asos":
                     base = (
@@ -192,7 +192,7 @@ def rebuild(write=False):
 def holland(year):
     with np.load(PATH) as z:
         w = z[f"w{year}"]
-        return w, z[f"p{year}"] if year >= 2010 else np.full_like(w, np.nan)
+        return w, z[f"p{year}"] if year >= 2000 else np.full_like(w, np.nan)
 
 
 if __name__ == "__main__":

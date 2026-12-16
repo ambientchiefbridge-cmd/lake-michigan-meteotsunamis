@@ -2,12 +2,14 @@
 
 import numpy as np
 
-from .cohort import ludington, save
+from .cohort import ludington, root, save
 from .fronts import detect, history, local_arrival, model
 from .port_inputs import PATH, holland
+from .pressure_uncertainty import summarize
 from .transfer import PERIODS, SITES, metrics, sample, transfer
+from .window_check import check
 
-BLOCKS = ("development", "recent", "pressure_years")
+BLOCKS = ("development", "recent", "pressure_years", "archive", "extended")
 CUTS = range(19, 26)
 
 
@@ -16,9 +18,12 @@ def pressure_flags(s):
     rows = []
     sites = SITES[s.port]
     with np.load(PATH) as z:
-        for year in range(2010, 2027):
+        for year in range(2000, 2027):
             airport = z[f"asos{year}"]
             _, local = (ludington if s.port == "Ludington" else holland)(year)
+            if s.port == "Ludington" and year < 2006:
+                with np.load(root / "inputs" / "earlier_pressure.npz") as stored:
+                    local = stored[str(year)]
             origin = np.datetime64(f"{year}-05-01T00", "h").astype(int)
             for i in np.flatnonzero(s.regional & (s.y == year)):
                 hour = int(s.h[i] - origin)
@@ -47,7 +52,7 @@ def pressure_flags(s):
 
 def arrays(s, rows):
     ix = np.array([r["i"] for r in rows])
-    assert np.array_equal(ix, np.flatnonzero(s.regional & (s.y >= 2010)))
+    assert np.array_equal(ix, np.flatnonzero(s.regional & (s.y >= 2000)))
     out = {}
     for k in (
         "available",
@@ -118,15 +123,43 @@ def timing(s, rows, use, period):
     }
 
 
+def stratify(s, p, use, period):
+    """Exploratory only. Compare each kind of station support on parent flags."""
+    available = use & s.regional & p["available"]
+    for group, sel in {
+        "track": p["track"],
+        "unordered_only": p["unordered"] & ~p["track"],
+        "no_cluster": ~p["unordered"],
+        "both_orders": p["track"] & p["reverse"],
+        "forward_only": p["track"] & ~p["reverse"],
+        "reverse_only": ~p["track"] & p["reverse"],
+        "neither_order": ~p["track"] & ~p["reverse"],
+    }.items():
+        eligible = available & sel
+        n = int(eligible.sum())
+        hits = int((eligible & s.event).sum())
+        yield {
+            "port": s.port,
+            "period": period,
+            "group": group,
+            "flags": n,
+            "hits": hits,
+            "hour_ahead": int((eligible & (s.lead >= 60)).sum()),
+            "precision_pct": round(100 * hits / n, 3) if n else "",
+        }
+
+
 def run():
     samples = [sample(port) for port in SITES]
     transfer(samples)
     comparisons = []
+    strata = []
     sweeps = []
     ledger = []
     annual = []
     timing_rows = []
     selection = []
+    windows = []
     cut = None
     for s in samples:
         rows = pressure_flags(s)
@@ -144,9 +177,12 @@ def run():
                     )
                 )
         flags = policies(s, p, cut)
+        stats, recent = check(s, p)
+        windows.extend(stats)
         for period in BLOCKS:
             use = s.select(PERIODS[period])
             timing_rows.append(timing(s, rows, use, period))
+            strata.extend(stratify(s, p, use, period))
             for rule, values in flags.items():
                 comparisons.append(
                     dict(
@@ -173,7 +209,7 @@ def run():
                             **metrics(s, use, values, s.regional),
                         )
                     )
-        for y in range(2010, 2027):
+        for y in range(2000, 2027):
             for rule, values in flags.items():
                 annual.append(
                     dict(
@@ -188,6 +224,8 @@ def run():
             ledger.append(
                 dict(
                     **r,
+                    range90_cm=recent[90][i] / 10,
+                    range120_cm=recent[120][i] / 10,
                     event=int(s.event[i]),
                     lead=s.r[i]["lead"],
                     **{"keep_" + name: int(flag[i]) for name, flag in flags.items()},
@@ -195,13 +233,16 @@ def run():
             )
     for suffix, table in [
         ("", comparisons),
+        ("_windows", windows),
         ("_sweep", sweeps),
         ("_flags", ledger),
         ("_years", annual),
         ("_timing", timing_rows),
+        ("_strata", strata),
         ("_selection", selection),
     ]:
         save("propagation" + suffix + ".csv", table)
+    summarize()
     print(
         "Verified regional transfer. Pressure cutoff:",
         cut,

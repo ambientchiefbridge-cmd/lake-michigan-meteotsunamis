@@ -16,6 +16,8 @@ PERIODS = {
     "pressure_years": (2010, 2026),
     "development": (2010, 2021),
     "recent": (2022, 2026),
+    "archive": (2000, 2009),
+    "extended": (2000, 2026),
 }
 
 
@@ -50,6 +52,8 @@ def sample(port):
                     "historical": (1998, 2011),
                     "development": (2012, 2021),
                     "recent": (2022, 2026),
+                    "archive": (2000, 2009),
+                    "extended": (2000, 2026),
                     "all": (1998, 2026),
                 }[q["period"]]
                 mask = s.regional & s.select(interval)

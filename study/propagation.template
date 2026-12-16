@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pressure fronts and warning time · Lake Michigan</title>
+<style>
+:root{--ink:#103346;--sea:#006e70;--gold:#99411f;--soft:#e2ebec;--bg:#f3f6f5}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header,footer{background:#0d3447;color:#ebf6f4}.wrap,main{max-width:1040px;margin:auto;padding:clamp(16px,4vw,36px)}
+h1,h2,h3{line-height:1.15;margin:0 0 .6em;letter-spacing:-.027em}h1{font-size:clamp(32px,5vw,53px);max-width:810px}h2{font-size:clamp(23px,3vw,31px)}p{max-width:82ch;margin:10px 0}.kicker{font:700 12px/1.6 system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--sea);margin-bottom:13px}
+header .kicker{color:#91e5cd}header p{font-size:17px;color:#d4e5e9}a{color:inherit}
+section{background:white;border-radius:12px;padding:clamp(15px,3vw,28px);border:1px solid #d8e3e5;margin-bottom:20px}
+label{font-size:14px;font-weight:650;display:block}select,input{display:block;max-width:100%;width:100%;margin-top:6px;accent-color:var(--sea)}
+select{padding:9px 8px;border-radius:6px;border:1px solid #acc2c9;background:white;color:var(--ink);font:inherit}.grid,.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(215px,100%),1fr));gap:16px;margin:18px 0}
+.stats{grid-template-columns:repeat(auto-fit,minmax(min(154px,100%),1fr));gap:10px}.stats>div{padding:12px 14px;background:var(--bg);border-radius:8px;font-size:14px}
+.stats b{display:block;font-size:26px;letter-spacing:-.04em}.note{font-size:14px;color:#426170}.scroll{overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:10px 8px;border-bottom:1px solid var(--soft);text-align:right;white-space:nowrap}th{font-size:13px}td:first-child,th:first-child{text-align:left;white-space:normal;min-width:110px}
+.focus{background:#e6f5f1;font-weight:700}.bar{height:6px;background:#dde9ea;min-width:70px;border-radius:8px}.bar i{display:block;background:var(--sea);height:100%;border-radius:inherit}
+.warn,.good{padding:13px 16px;margin:16px 0;border-left:4px solid currentColor;background:#fcf0e9;color:var(--gold)}.good{background:#e6f5f1;color:#015c56}
+summary{font-weight:650;cursor:pointer}details{margin-top:16px}output{color:var(--sea)}footer{font-size:14px}
+@media(max-width:560px){.stats{grid-template-columns:1fr 1fr}.stats b{font-size:21px}td,th{padding:8px 5px;font-size:13px}.grid{gap:10px}main{padding:12px}.bar{min-width:42px}}
+</style></head><body>
+<header><div class="wrap"><div class="kicker">Lake Michigan &nbsp; / &nbsp; Field study 03 &nbsp; / &nbsp; 2000–2026 pressure record</div>
+<h1>Can a travelling pressure front give us fewer false alarms?</h1>
+<p>The regional model kept all eight earlier detections at Holland. A stricter rule that tracked pressure across Wisconsin lost six of 25 recent detections at Ludington. Two of those had at least an hour of notice.</p>
+</div></header>
+<main><section><div class="kicker">01 &nbsp; / &nbsp; Transfer to a second harbor</div>
+<h2>Same model, different shoreline</h2>
+<p>Each hourly check targets a rapid 30 cm swing followed by a reversal. The start must fall 30 to under 90 minutes after the check. Each positive hour without a qualifying start counts once, so one storm can contribute several false flags.</p>
+<div class="grid"><label>Harbor for all comparisons<select id="port"><option>Holland</option><option>Ludington</option></select></label>
+<label>Gauge comparison period<select id="years"><option value="all">All requested summers · 1998–2026</option><option value="early">Before the Holland pilot · 1998–2015</option><option value="pilot_years">Pilot years · 2016–26</option><option value="recent">Recent · 2022–26</option></select></label></div>
+<div id="transferStats" class="stats"></div><div class="scroll"><table><thead><tr><th>Rule</th><th>False hours</th><th>Caught</th><th>≥60 min</th><th>Median lead</th></tr></thead><tbody id="transfer"></tbody></table></div>
+<p id="transferText"></p><p class="note">May–September only. Holland coverage starts in September 2000. The early period has one qualifying Holland swing. The 17 and 19 cm rules retain the original radar and depth trigger. Regional radar also checks echoes over the lake and farther west.</p></section>
+<section><div class="kicker">02 &nbsp; / &nbsp; Propagation experiment</div><h2 id="title">Tracking pressure changes</h2>
+<p>Three or more Wisconsin airports must see a pressure step of the same sign at times compatible with a moving front. The new cutoff applies only to regional flags at or above 19 cm without the original radar-depth trigger. Poor station coverage preserves the original flag.</p>
+<div class="grid"><label>Period for sections 02–04<select id="period"><option value="recent">Recent · 2022–26</option><option value="development">Development · 2010–21</option><option value="archive">Earlier check · 2000–09</option><option value="pressure_years">Original comparison · 2010–26</option><option value="extended">All pressure years · 2000–26</option></select></label>
+<label>Fallback cutoff &nbsp; <output id="cm"></output><input type="range" id="cut" min="19" max="25" value="22" step="1"></label></div>
+<p class="note">Ludington development selected 22 cm. Moving the slider explores alternatives in this section only. Each retained flag keeps its original issue time.</p>
+<div class="scroll"><table><thead><tr><th>Evidence</th><th>False hours</th><th>Caught</th><th>≥60 min</th><th>Median lead</th></tr></thead><tbody id="compare"></tbody></table></div>
+<div id="decision" aria-live="polite"></div>
+<details><summary id="missCount">Cases lost</summary><div class="scroll"><table><thead><tr><th>Issue time · UTC</th><th>Range</th><th>Lead lost</th></tr></thead><tbody id="missed"></tbody></table></div></details>
+<p class="note">A pass needs fewer false flags and at least 90% retention separately for all previous detections and those at least an hour ahead. The reversed control flips station times within each proposed track. The delayed control withholds the latest 20 minutes of airport readings.</p></section>
+<section><div class="kicker">03 &nbsp; / &nbsp; Arrival timing</div><h2>Did pressure reach the harbor on schedule?</h2>
+<p>Compare the projected arrival to a fixed 60-minute forecast. Verification uses the strongest local pressure change of the same sign, at least 1 hPa in 12 minutes. The arrival forecast concerns air pressure. Gauge swings are scored separately.</p>
+<div class="stats" id="timing"></div><p id="arrival"></p>
+<h3 style="margin-top:24px">Which flags deserve a closer look?</h3>
+<p id="priority"></p><p class="note">Only hours with usable airport coverage are compared. A storm can produce many positive hours and satisfy more than one direction of travel. These are descriptive proportions.</p></section>
+<section><div class="kicker">04 &nbsp; / &nbsp; Gauge persistence</div><h2>What if the water has settled?</h2>
+<p>Keep a flag when a 30-minute movement of at least 10 cm is still visible in the chosen time window, or when the original motion and depth test passes. The pressure variant also keeps flags supported by a track or protected by missing airport data.</p>
+<div class="grid"><label>Recent gauge history<select id="window"><option value="60">60 minutes · planned</option><option value="90">90 minutes · exploratory</option><option value="120">120 minutes · exploratory</option></select></label></div>
+<div class="scroll"><table><thead><tr><th>Rule</th><th>False hours</th><th>Caught</th><th>≥60 min</th><th>Median lead</th></tr></thead><tbody id="windows"></tbody></table></div>
+<p class="note">The coverage control protects the same missing-data hours without using any pressure changes. Longer windows were added after inspecting one missed long-lead case.</p></section></main>
+<footer><div class="wrap"><strong>Retrospective research only · No public warnings</strong>
+<p>Gauge swings have multiple possible causes. Archived observation times do not establish when reports were available in real time. Both ports can experience the same storms. Counts are small and periods overlap.</p>
+<a href="https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/tree/v0.3.0">Open source, data and methods ↗</a></div></footer>
+<script>
+const D=@@DATA@@;
+const el=id=>document.getElementById(id),val=id=>el(id).value,n=x=>Number(x).toLocaleString('en-US'),signed=x=>x===''?'—':n(x)+' min';
+const cards=items=>items.map(([value,label])=>'<div><b>'+value+'</b>'+label+'</div>').join('');
+function rows(id,items){
+ const max=Math.max(1,...items.map(a=>+a[1].false));
+ el(id).innerHTML=items.map(([label,r,focus])=>'<tr class="'+(focus?'focus':'')+'"><td>'+label+'</td><td>'+n(r.false)+'<div class="bar"><i style="width:'+100*r.false/max+'%"></i></div></td><td>'+r.hits+' / '+r.swings+'</td><td>'+r.long+'</td><td>'+signed(r.median_min)+'</td></tr>').join('')
+}
+function show(){
+ const port=val('port'),period=val('period'),cut=+val('cut'),pick=r=>r.port===port&&r.period===period;
+ const t=D.transfer.filter(r=>r.port===port&&r.period===val('years')),base=t.find(r=>r.rule==='regional');
+ const labels={gauge:'Gauge · 15 cm',hybrid17:'Hybrid · 17 cm',hybrid19:'Hybrid · 19 cm',regional:'Regional radar'};
+ rows('transfer',t.map(r=>[labels[r.rule],r,r.rule==='regional']));
+ el('transferStats').innerHTML=cards([[n(base.hours),'eligible hours'],[base.swings,'qualifying swings'],[n(base.saved),'false hours removed'],[Number(base.cut_pct).toFixed(1)+'%','cut vs 17 cm hybrid']]);
+ el('transferText').textContent=port+' retained '+base.hits+' of '+base.ref_hits+' earlier detections. '+(base.swings-base.hits)+' qualifying swings went undetected.';
+ el('title').textContent='Tracking pressure toward '+port;
+ el('cm').textContent=cut+' cm'+(cut===22?' · selected':' · exploratory');
+ const ref=D.scores.find(r=>pick(r)&&r.rule==='regional'),scores=D.sweep.filter(r=>pick(r)&&+r.cut===cut);
+ const names={cut_only:'Cutoff alone',track:'Pressure track',unordered:'Any station order',reverse:'Reversed order',depth:'Track + depth',delay20:'Extra 20 min delay'};
+ rows('compare',[['Regional radar',ref],...scores.map(r=>[names[r.rule],r,r.rule==='track'])]);
+ const a=scores.find(r=>r.rule==='track'),b=scores.find(r=>r.rule==='cut_only');
+ el('decision').className=a.passed==='1'?'good':'warn';
+ el('decision').textContent=(a.passed==='1'?'Meets both retention targets and reduces false flags. ':a.passed===''?'Too few baseline detections to assess both targets. ':'Misses the overall goal. ')+n(a.saved)+' fewer false hours, '+a.lost+' detections lost, '+a.lost_long+' with at least an hour of lead. Against the same cutoff alone, tracks restored '+(a.hits-b.hits)+' detections and added '+n(a.false-b.false)+' false hours.';
+ const [lo,hi]={development:[2010,2021],recent:[2022,2026],pressure_years:[2010,2026],archive:[2000,2009],extended:[2000,2026]}[period];
+ const lost=D.events.filter(q=>q.port===port&&+q.utc.slice(0,4)>=lo&&+q.utc.slice(0,4)<=hi&&q.match==='0'&&q.available==='1'&&q.track==='0'&&+q.range_cm>=19&&+q.range_cm<cut);
+ el('missCount').textContent='Review lost detections ('+lost.length+')';
+ el('missed').innerHTML=lost.map(q=>'<tr><td>'+q.utc+'</td><td>'+q.range_cm+' cm</td><td>'+q.lead+' min</td></tr>').join('');
+ const r=D.timing.find(pick);
+ el('timing').innerHTML=cards([[n(r.covered)+' / '+n(r.flags),'flags with coverage'],[r.tracks,'pressure tracks'],[signed(r.median_error),'track median error'],[signed(r.fixed_median),'fixed median error']]);
+ el('arrival').textContent='Of '+r.complete_local+' tracks with complete local data, '+r.jumps+' had a qualifying pressure change. Of those, '+r.within15+' were within 15 minutes of the projected time, versus '+r.fixed_within15+' for the fixed forecast. Median errors use only qualifying pressure changes.';
+ const strata=D.strata.filter(pick),withTrack=strata.find(q=>q.group==='track'),other=strata.filter(q=>['no_cluster','unordered_only'].includes(q.group)),total=k=>other.reduce((s,q)=>s+Number(q[k]),0);
+ const rate=(h,m)=>m>0?n(h)+' of '+n(m)+' ('+(100*h/m).toFixed(1)+'%)':'no eligible hours';
+ el('priority').textContent='Qualifying swings followed '+rate(+withTrack.hits,+withTrack.flags)+' flags with a track and '+rate(total('hits'),total('flags'))+' flags without one.';
+ const titles={no_airports:'No airport filter',coverage_only:'Coverage control',with_track:'With pressure track'};
+ rows('windows',[['Regional radar',ref],...D.windows.filter(r=>pick(r)&&r.minutes===val('window')).map(r=>[titles[r.rule],r,r.rule==='with_track'])]);
+}
+document.querySelectorAll('select,input').forEach(e=>e.addEventListener('input',show));show();
+</script></body></html>

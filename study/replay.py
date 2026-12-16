@@ -8,6 +8,8 @@ from .diagnostics import diagnostic
 from .exploratory import estimate
 from .offshore import evaluate
 from .offshore_report import build_offshore
+from .propagation import run as propagation
+from .propagation_report import build_propagation
 from .publish import build
 from .score import Set, data, summarize
 from .wind import evaluate_wind
@@ -27,8 +29,10 @@ def run():
     evaluate_wind(sample)
     evaluate(sample)
     compare(sample)
+    propagation()
     build()
     build_offshore()
+    build_propagation()
     print(f"Scored {len(sample.r):,} hourly checks and {sample.event.sum()} swings.")
 
 
