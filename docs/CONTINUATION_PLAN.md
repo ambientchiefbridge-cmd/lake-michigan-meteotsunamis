@@ -1,0 +1,10 @@
+# Additional check for predictable oscillations
+
+The [primary dynamic experiment](DYNAMIC_PLAN.md) found that the moving and recentered models made identical conservative decisions on familiar 2022–26 hours. This motivates a separate, exploratory test. This note precedes calculating continuation errors or scoring the new March and November panels. We are collecting the archive and have seen the number of active hours in some months. No new outcomes have been used to choose these rules.
+
+Can an existing oscillation explain recent activity well enough to remove a false flag? Use the published **fixed conservative** combination as the reference. Examine only remaining flags with prior movement below 30 cm. Preserve the issue time.
+
+- Require an available radar classification with no strong echo, an available airport pressure test with no track and a complete local hour with maximum absolute six-minute pressure change under 0.75 hPa. Missing data never count as calm.
+- Fit an intercept, linear trend and harmonic to the first 21 of the previous 31 six-minute observations. Predict the final ten values. Require the harmonic to explain at least half the detrended variance in the fit and to cut squared error by at least half versus predicting the final ten values by their own mean. This last criterion measures waveform agreement on observed history. Require the largest 30-minute movement in the final hour to be no larger than in the first two.
+- Compare the v0.5 fixed period, the constant recentered period, and a moving period estimated **as of the earlier fitting window**. To avoid borrowing observations from the final hour, compute level and preceding variability at that earlier cutoff and use a neutral radar heading in this extra test. Report a weather-only screen and a non-growing gauge plus weather screen for context.
+- Keep both hourly and three-hour clocks. Any lost detection or shorter notice counts against the screen. Publish all comparisons. There is no cutoff search and no claim that these candidate hours are safe.
