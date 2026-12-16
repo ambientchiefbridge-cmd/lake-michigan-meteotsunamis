@@ -69,3 +69,25 @@ python -m unittest discover -s tests
 - `python -m study.archive_ports` rebuilds the source ZIP after extraction. Acquisition options `python -m study.port_inputs --download --write` and `python -m study.holland_radar --download` refresh inputs and manifests in place. Use a separate checkout for acquisition. Updated archive records can differ from the frozen study.
 
 The [study guide](PROPAGATION.md) distinguishes water-level scoring from the later pressure checks. In the flag ledger, local_min is blank without a track or without complete pressure verification, zero for no qualifying jump, and positive for a matching jump that many minutes after issue. Columns starting with keep_ are the decisions made at the original issue time.
+
+## April and October transfer test · v0.4.0
+
+A regular clone contains the regional weather tables and every numerical input for scoring. To audit the new station and radar records download [Priority-inputs.zip](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.4.0/Priority-inputs.zip), verify [the hashes](PRIORITY-SHA256SUMS) and run the following in a v0.4.0 checkout.
+
+```sh
+python -m zipfile -e Priority-inputs.zip data
+python -m study.season_inputs
+python -m study.season_radar
+python -m study.season_radar --quiet
+python -m study.replay
+python -m unittest discover -s tests
+```
+
+The archive contains 169 compressed responses and 7,351 regional radar windows. Files are relative to `data/`. The three audits require no network. The prior release archives are needed only to audit the underlying summer measurements. `python -m study.archive_seasons` repackages the new inputs after extraction.
+
+- [170 monthly requests](../data/season_sources.csv) cover air pressure and verified gauge levels at both stations plus seven-airport pressure over April and October 2010–26. The April 2025 airport archive returned only a header. The corresponding array is missing. The same [NOAA](https://api.tidesandcurrents.noaa.gov/api/prod/) flags and [airport pressure checks](../study/port_inputs.py) apply as in v0.3.0. Keys in `data/inputs/april_october.npz` use the file stem before the first dot. Each series starts on the first of its month UTC. We retain the original start and end buffers and do not join separate months.
+- [Active hours](../data/season_weather.csv) use 5,435 [radar requests](../data/season_frames.csv) for 3,555 classifications. Ten Ludington requests on 1–2 April 2026 returned no file. One further classification had late metadata. [Quiet-gauge confirmation](../data/quiet_weather.csv) uses 1,928 [requests](../data/quiet_frames.csv) for 800 pressure-track hours across April–October. Two Holland requests were unavailable on 2 April 2026 and five classifications encountered late metadata. Each manifest identifies both the site-specific crop and the full mosaic digest. The same image time can be requested for different ports. Absent weather cannot generate a radar confirmation. When a regional decision needs an unavailable latest image, the original 17 cm fallback remains.
+- [Frozen score parameters](../results/priority_models.csv) are part of the numerical input. Normal replay refits for verification and then applies the committed parameters. [Flag details](../results/priority_flags.csv) give the input values, decision scores, cutoffs applied and lead for each regional flag. Blank airport features indicate inadequate coverage. Blank scores identify the separate group with a preceding 30 cm movement. Use [the event table](../results/priority_events.csv) to include misses. The quiet candidate ledger keeps every qualifying start below 15 cm and every hour with an unordered cluster or delayed track. Its denominators come from the full clock.
+- For an independent refresh use a separate checkout. `python -m study.season_inputs --download --write` and `python -m study.season_radar --download` retrieve the seasonal inputs. Run `python -m study.quiet` before `python -m study.season_radar --quiet --download`. Archive revisions may differ from the frozen results.
+
+Read the [priority experiment](PRIORITY.md) for the scoring design, selection history and limitations.

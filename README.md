@@ -4,11 +4,19 @@
 [![Code license MIT](https://img.shields.io/badge/code-MIT-08665c)](LICENSE)
 [![Research CC BY 4.0](https://img.shields.io/badge/research-CC_BY_4.0-175767)](https://creativecommons.org/licenses/by/4.0/)
 
-**Can radar and lake depth help a harbor gauge issue fewer false alarms without giving up advance notice?** This open study replays 101,234 hourly checks at Ludington and 85,288 at Holland, Michigan, using May–September observations.
+**Can radar and lake depth help a harbor gauge issue fewer false alarms without giving up advance notice?** This open study replays 101,234 hourly checks at Ludington and 85,288 at Holland, Michigan, using May–September observations. A second test adds 46,690 April and October hours.
 
-[Download the interactive report](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.1.0/Combined-model.html) · [Methods](docs/METHODS.md) · [Wind analysis](docs/WIND.md) · [Data and earlier experiments](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.1.0)
+[Original benchmark report](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.1.0/Combined-model.html) · [Methods](docs/METHODS.md) · [Wind analysis](docs/WIND.md) · [Data and earlier experiments](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.1.0)
 
 > **Research only.** We measure rapid gauge swings. Several processes can produce them, including weather-driven waves. The results do not establish the cause of any individual event or the time a hazard reaches a beach. This project does not issue warnings.
+
+## Flag priority and seasonal transfer · v0.4.0
+
+[Interactive comparison](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.4.0/Priority.html) · [Findings and limitations](docs/PRIORITY.md) · [Event ledger](results/priority_events.csv) · [Source archive](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.4.0)
+
+We froze seven models trained on Ludington summers before scoring April and October at both ports. In these new months the full model removed 229 of 2,007 false hourly flags while keeping 38 of 39 regional detections, including all 25 with an hour of notice. The baseline missed 14 of the 53 qualifying swings. The same model missed an 84-minute detection in a recent summer.
+
+A simpler two-hour gauge check kept all 104 regional detections across the 2010–26 April–October replay and removed 96 of 5,476 false hours. Its longer summer record includes one lost hour-ahead case in 1999. [Compare scores and cutoffs](results/priority_cuts.csv) or [inspect the extra pressure and radar checks](results/quiet_confirmation.csv).
 
 ## Pressure fronts and transfer to Holland · v0.3.0
 
@@ -57,7 +65,7 @@ python -m study.replay
 python -m unittest discover -s tests -v
 ```
 
-The replay works offline once dependencies are installed. It reads [versioned inputs](data/), rewrites [result tables](results/) and rebuilds the [benchmark](reports/Combined-model.html), [offshore](reports/Offshore.html) and [two-harbor](reports/Propagation.html) reports. Open the files locally to compare thresholds, periods, hourly flags and three-hour watches. GitHub displays HTML as source.
+The replay works offline once dependencies are installed. It reads [versioned inputs](data/), rewrites [result tables](results/) and rebuilds the [benchmark](reports/Combined-model.html), [offshore](reports/Offshore.html), [two-harbor](reports/Propagation.html) and [priority](reports/Priority.html) reports. Open the files locally to compare thresholds, periods, hourly flags and three-hour watches. GitHub displays HTML as source.
 
 For deeper checks, see [data provenance and input audits](docs/DATA.md). The optional archives let you compare every gauge value against its original NOAA response and recompute all 12,960 radar classifications. No API keys, paid data or large-file extensions are required.
 
