@@ -10,7 +10,15 @@
 
 > **Research only.** We measure rapid gauge swings. Several processes can produce them, including weather-driven waves. The results do not establish the cause of any individual event or the time a hazard reaches a beach. This project does not issue warnings.
 
-## Main result
+## Offshore weather experiment · v0.2.0
+
+[Interactive offshore report](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.2.0/Offshore.html) · [Methods and results](docs/OFFSHORE.md) · [Buoy and radar inputs](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.2.0)
+
+Can offshore observations help the existing 17 cm model keep its advance notice with fewer false flags? The primary buoy-plus-radar rule reduced recent false flags by 43.3% but retained only 19 of 25 earlier catches and three of five with an hour of notice. It missed both retention targets.
+
+A separate open-water radar rule cut false flags by 26.5% while keeping 24 of 25 catches and all five hour-ahead detections in 2022–26. Raising the gauge cutoff accounts for most of this improvement. An equally sized Wisconsin radar region produced the same recent totals, so the physical role of offshore forcing remains unresolved. Across all years, only 11 detections with complete radar coverage were close enough to the cutoff for the choice of region to matter.
+
+## Original gauge and radar benchmark · v0.1.0
 
 The combined rule reduced false hourly flags **28.1%** and kept **134 of 140** original detections at their original issue times. It caught **134 of all 169** qualifying swings. Median lead among retained detections was 54 minutes. Only 1.62% of the combined rule’s positive flags were followed by a qualifying start in the designated hour.
 
@@ -41,7 +49,7 @@ python -m study.replay
 python -m unittest discover -s tests -v
 ```
 
-The replay works offline once dependencies are installed. It reads [versioned inputs](data/), rewrites [result tables](results/) and rebuilds [the HTML report](reports/Combined-model.html). Open the file locally to compare thresholds, periods, hourly flags and three-hour watches. GitHub displays HTML as source.
+The replay works offline once dependencies are installed. It reads [versioned inputs](data/), rewrites [result tables](results/) and rebuilds the [benchmark](reports/Combined-model.html) and [offshore](reports/Offshore.html) reports. Open the files locally to compare thresholds, periods, hourly flags and three-hour watches. GitHub displays HTML as source.
 
 For deeper checks, see [data provenance and input audits](docs/DATA.md). The optional archives let you compare every gauge value against its original NOAA response and recompute all 12,960 radar classifications. No API keys, paid data or large-file extensions are required.
 

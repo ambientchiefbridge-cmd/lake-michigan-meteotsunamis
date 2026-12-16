@@ -240,7 +240,7 @@ def evaluate(s):
                 prior_range_cm=r["range_cm"],
                 old_radar=int(s.match[i]),
                 stations=" ".join(STATIONS[j] for j in ready),
-                dp_hpa=maxima[0],
+                dp_hpa=round(float(maxima[0]), 2) if len(ready) else None,
                 wind_ms=maxima[1],
                 vector_change_ms=round(float(maxima[2]), 4) if len(ready) else None,
                 echo_km2=area[i] if np.isfinite(area[i]) else None,

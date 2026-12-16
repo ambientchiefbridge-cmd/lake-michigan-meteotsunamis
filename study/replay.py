@@ -7,6 +7,7 @@ from .context import context
 from .diagnostics import diagnostic
 from .exploratory import estimate
 from .offshore import evaluate
+from .offshore_report import build_offshore
 from .publish import build
 from .score import Set, data, summarize
 from .wind import evaluate_wind
@@ -27,6 +28,7 @@ def run():
     evaluate(sample)
     compare(sample)
     build()
+    build_offshore()
     print(f"Scored {len(sample.r):,} hourly checks and {sample.event.sum()} swings.")
 
 

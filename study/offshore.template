@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Do offshore observations help? · Lake Michigan</title><style>
+*{box-sizing:border-box}body{margin:0;font:17px/1.54 "Segoe UI",Arial,sans-serif;background:#f7f7f0;color:#14353e}main,header div{width:min(1050px,91%);margin:auto}header{padding:35px 0;background:#0d3740;color:white;border-bottom:5px solid #7dd1bf}h1,h2{font-family:Georgia,serif;line-height:1.09;letter-spacing:-.035em;font-weight:normal;margin:12px 0 17px}h1{font-size:clamp(40px,5.6vw,69px)}h2{font-size:clamp(30px,3vw,43px)}p{margin:0 0 15px}header p{font-size:20px;color:#e0efed;max-width:870px;margin-bottom:0}small,label{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#176962;display:block}header small{color:#97dccd}section{padding:32px 0;border-bottom:1px solid #c2d7d2}.panel{background:white;padding:22px;border:1px solid #d6e2de;border-radius:9px;margin:20px 0}.grid,.filters,.metrics{display:grid;gap:24px;grid-template-columns:1fr 1fr}.filters{grid-template-columns:1fr 1.3fr 1fr;align-items:center}select,input{margin-top:8px;min-height:40px;font:16px "Segoe UI",Arial;width:100%;accent-color:#0a7267;color:#123d43;border:1px solid #96b4b1;border-radius:6px;background:white;padding:5px;cursor:pointer}label b{float:right;font-size:14px;text-transform:none;letter-spacing:0}table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums;margin-bottom:15px}th,td{padding:10px 7px;text-align:right;border-bottom:1px solid #d3e0dc}th:first-child,td:first-child{text-align:left}th{color:#456269;font-size:13px}tr.good{background:#e2f1ec;color:#075852;font-weight:650}.fine,footer{color:#52696c;font-size:14px}.metrics{grid-template-columns:repeat(3,1fr);padding:19px 0}.metrics b{display:block;font:normal clamp(30px,4.3vw,50px) Georgia;color:#076459}.notice{border-left:4px solid #b95128;padding-left:15px}.bar{display:grid;grid-template-columns:108px 1fr 75px;align-items:center;font-size:14px;gap:8px;margin:6px 0}.bar i{height:12px;background:#157469}.bar strong{text-align:right}.bar.alt i{background:#b5552c}.muted{color:#4c686e}.chart{margin:16px 0 24px}footer{padding:25px 0 38px}a{color:#056353}summary{font-weight:650;cursor:pointer;margin-bottom:12px}h3{font-size:18px;margin:0 0 8px}.grid>div{min-width:0}.panel p:last-child{margin-bottom:0}
+@media(max-width:750px){.grid,.filters{grid-template-columns:1fr;gap:15px}.panel{padding:14px}.metrics{gap:10px;font-size:13px;line-height:1.35}.metrics b{font-size:26px}td,th{font-size:12px;padding:8px 3px}.bar{font-size:12px;grid-template-columns:80px 1fr 54px}body{font-size:16px}header p{font-size:17px}.fine{font-size:13px}section{padding:24px 0}}
+</style></head><body><header><div><small>Lake Michigan · Ludington · Experiment 04</small><h1>Do offshore observations help?</h1>
+<p>The combined buoy and radar rule lost too many early detections. A simpler rule that used radar over the lake kept more, but radar over Wisconsin gave a similar result.</p>
+</div></header><main>
+<section><small>01 &nbsp; / &nbsp; Earlier model compared with new rules</small><h2>How much advance notice survived?</h2>
+<p>Each rule starts with the 17 cm gauge and radar model. It can cancel an existing flag, never move it later. We aimed to keep at least 90% of its detections and 90% of those issued an hour or more before a swing.</p>
+<div class="panel"><label for="period">Historical period</label><select id="period"><option value="recent">2022–26 · Later check</option><option value="development">2012–21 · Training</option><option value="pooled">2012–26 · Both periods</option></select>
+<div class="fine" style="margin-top:13px" id="scope"></div>
+<table><thead><tr><th>New evidence</th><th>Cutoff</th><th>False flags</th><th>Caught</th><th>≥60 min</th><th>Median</th></tr></thead><tbody id="overview"></tbody></table>
+<p class="fine">The fallback cutoff applies without additional support. The combined screen accepts evidence from either source. If any required source is missing, the original flag stays in place. Each cutoff was chosen using 2012–21.</p></div>
+<p class="notice">In 2022–26, the combined screen reduced false flags from 1,496 to 848 but kept just three of five hour-ahead catches. Lake radar kept all five. With only five such cases, a single miss changes the retention rate by 20 points.</p></section>
+<section><small>02 &nbsp; / &nbsp; Controlled comparison</small><h2>How many swings did the new evidence recover?</h2><p>Raising a gauge cutoff alone can remove false alarms. The control below uses the same higher cutoff, the same original radar and depth test, and the same treatment of outages. Only the new weather evidence changes.</p>
+<div class="panel"><div class="filters"><div><label for="era">Period</label><select id="era"><option value="recent">2022–26</option><option value="development">2012–21</option><option value="pooled">2012–26</option><option value="historical">1998–2011</option></select></div>
+<div><label for="src">Evidence</label><select id="src"><option value="lake">Open-water radar</option><option value="buoys">Buoy network</option><option value="union">Either source</option></select></div>
+<div><label for="cut">Fallback <b id="t"></b></label><input type="range" id="cut" min="17" max="25" step="1" value="19"></div></div>
+<div class="metrics" aria-live="polite"><div><b id="reduction"></b>fewer false flags</div><div><b id="hits"></b>original catches kept</div><div><b id="long"></b>hour-ahead catches kept</div></div>
+<div class="grid chart"><div><h3>False flags</h3><div id="fp"></div></div><div><h3>Swings detected</h3><div id="tp"></div></div></div>
+<p id="impact" class="notice"></p><p class="fine" id="burden"></p><p class="fine">The original model uses the gauge range during the three hours ending six minutes before the check. It flags ranges of at least 17 cm or ranges of at least 15 cm with compatible storm motion and lake depth. The stricter versions always keep a flag with that original radar support. Earlier years have only the lake screen.</p></div></section>
+<section><small>03 &nbsp; / &nbsp; Location and timing</small><h2>Was the lake special?</h2>
+<p>We shifted the same radar footprint 120 km west over Wisconsin. At the 19 cm cutoff, only 11 of the original detections across 29 summers depended on extra evidence. In the recent period the two locations each rescued two of three disputed cases, but they rescued different pairs.</p>
+<div class="panel"><label for="zone">Period for matched comparison</label><select id="zone"><option value="all">1998–2026 · All summers</option><option value="recent">2022–26 · Later check</option><option value="development">2012–21 · Training</option><option value="historical">1998–2011 · Earlier check</option></select>
+<p class="fine" style="margin-top:16px" id="coverage"></p><table><thead><tr><th>Radar location</th><th>Frame age</th><th>Recovered</th><th>False flags added</th></tr></thead><tbody id="locations"></tbody></table>
+<p class="fine">Only hours with both frames are compared. The 30-minute test delays the extra radar signal alone. The original model’s inputs remain unchanged.</p></div>
+<p>After seeing the differences, we tried keeping a flag when either region showed strong returns. The resulting 1,116 false flags in 2022–26 were 25.4% below the original model. It kept all 25 catches at the same issue times. This exploratory combination needs a new test period.</p></section>
+<section><details><summary>Methods, missing observations and limits</summary>
+<p>Flags are evaluated against 30 cm swings that start 30 to under 90 minutes after a check and reverse by at least 15 cm. Counts are per positive hour, including repeated flags. A large swing at one gauge does not establish a meteotsunami.</p>
+<p>Buoy support means a pressure change of at least 1 hPa in 10 minutes, a wind speed of at least 10 m/s, or a change in the wind vector of at least 5 m/s over 10 minutes. The screen uses the last six 10-minute observation times, with gaps and stale reports excluded. The Muskegon buoy never met all completeness criteria.</p>
+<p>Open-water radar support requires 100 km² at or above 35 dBZ, over water at least 10 m deep, 10–120 km west and within 75 km north or south of Ludington. Radar measures precipitation. These observations alone cannot identify atmospheric forcing or prove wave generation. Historical issue times assume reports arrived on schedule.</p>
+<p><a href="https://www.ndbc.noaa.gov/faq/measdes.shtml">NOAA buoy measurements</a> · <a href="https://mesonet.agron.iastate.edu/docs/nexrad_mosaic/">IEM NEXRAD composites</a> · <a href="https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/v0.2.0/docs/OFFSHORE.md">Full analysis and data</a></p></details></section>
+<footer>Historical research only · No public warnings or live observations · 16 December 2026</footer></main>
+<script>
+const D=@@DATA@@, el=id=>document.getElementById(id), n=x=>Number(x).toLocaleString('en-US');
+const td=(values,ok)=>'<tr class="'+(ok?'good':'')+'">'+values.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+function overview(){
+const era=el('period').value, sourceRows=D.perf.filter(r=>r.period===era), base=sourceRows.find(r=>r.rule==='baseline');
+el('scope').textContent=n(base.hours)+' checks, '+base.swings+' qualifying swings. Shading indicates both 90% targets were met with fewer false flags.';
+el('overview').innerHTML=[['base','Original model'],['union','Buoy or lake'],['buoys','Buoys'],['lake','Lake radar'],['near','Ludington buoy'],['distant','Other buoys'],['two_stations','≥2 buoys available']].map(([key,label])=>{
+const a=key==='base'?base:sourceRows.find(r=>r.source===key&&r.rule==='adaptive');
+return td([label,a.threshold_cm+' cm',n(a.false),a.hits,a.long,Number(a.median_min)+' min'],+a.false<+base.false&&a.hits>=.9*base.hits&&a.long>=.9*base.long)}).join('')}
+function bars(arr){
+let max=Math.max(...arr);
+return arr.map((x,i)=>'<div class="bar '+(i===1?'alt':'')+'"><span>'+['Original','Control','With evidence'][i]+'</span><i style="width:'+100*x/max+'%"></i><strong>'+n(x)+'</strong></div>').join('')}
+function threshold(){
+const era=el('era').value, hist=era==='historical';
+if(hist)el('src').value='lake';el('src').disabled=hist;
+let src=el('src').value,t=el('cut').value;
+el('t').textContent=t+' cm';
+const rows=D.thresholds.filter(r=>r.period===era&&r.source===src&&r.threshold_cm===t);
+const a=rows.find(r=>r.new_signal==='1'),b=rows.find(r=>r.new_signal==='0');
+el('reduction').textContent=(+a.reduction_pct).toFixed(1)+'%';
+el('hits').textContent=a.hits+' / '+a.baseline_hits;el('long').textContent=a.long+' / '+a.baseline_long;
+el('fp').innerHTML=bars([a.baseline_false,b.false,a.false]);el('tp').innerHTML=bars([a.baseline_hits,b.hits,a.hits]);
+const inc=a.hits-b.hits;
+el('impact').textContent='Compared with the same cutoff without new evidence, this rule recovered '+inc+' detection'+(inc===1?'':'s')+' and added '+n(a.false-b.false)+' false flags.';
+el('burden').textContent='The resulting rule produced '+(+a.false_per_30d).toFixed(1)+' false flags per 30 days of observations. Median lead was '+Number(a.median_min)+' minutes. It missed '+(a.swings-a.hits)+' of '+a.swings+' swings overall.'}
+function locationCheck(){
+const rows=D.compare.filter(r=>r.period===el('zone').value);
+const first=rows[0];
+el('coverage').textContent=n(first.paired_hours)+' comparable hours included '+first.paired_starts+' disputed swing starts. Counts below are changes relative to the higher cutoff alone.';
+el('locations').innerHTML=rows.map(r=>td([r.region.startsWith('lake')?'Lake':r.region.startsWith('west')?'Wisconsin':'Either (exploratory)',r.region.slice(-2)+' min',r.recovered+' / '+r.paired_starts,r.false_added],false)).join('')}
+el('period').onchange=overview;el('era').onchange=threshold;el('src').onchange=threshold;el('cut').oninput=threshold;el('zone').onchange=locationCheck;
+overview();threshold();locationCheck();
+</script></body></html>

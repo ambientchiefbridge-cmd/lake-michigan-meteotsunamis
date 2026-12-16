@@ -32,3 +32,20 @@ The first audit rebuilds all 410 station-month responses from archived JSON and 
 ## Earlier work
 
 [The pressure experiment](../reports/Lake-Michigan.html) compared Wisconsin airport and shore gauges. [The depth experiment](../reports/Wave-study.html) added radar, paired controls and a second harbor. Their source scripts, data and historical instructions are in `Lake-Michigan-research.zip` and `Wave-study-evidence.zip` respectively. Extract each into a separate directory. Their samples overlap the present benchmark. Do not pool them as independent studies.
+
+## Additional offshore inputs · v0.2.0
+
+Download [Offshore-inputs.zip](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.2.0/Offshore-inputs.zip) and the [v0.1.0 radar archive](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.1.0/Radar-inputs.zip). Check [the offshore hashes](OFFSHORE-SHA256SUMS) and [the original radar hash](SHA256SUMS). Extract both under data/ in the v0.2.0 checkout. These downloads are optional for the numerical replay.
+
+```sh
+python -m zipfile -e Radar-inputs.zip data
+python -m zipfile -e Offshore-inputs.zip data
+python -m study.replay
+python -m study.buoys
+python -m study.lake_echo
+python -m study.compare_locations
+```
+
+The [buoy manifest](../data/offshore_sources.csv) lists 88 NOAA National Data Buoy Center standard meteorology files and seven unserved monthly requests. We used yearly files for 2012–25 and monthly files for 2026. The archive includes all 88 compressed station files and 1,749 additional regional radar grids. See the [NDBC measurement guide](https://www.ndbc.noaa.gov/faq/measdes.shtml) and [station links](OFFSHORE.md). A missing station, stale record or unusable sample is never treated as observed calm.
+
+The versioned offshore.npz arrays have year, station, ten-minute tick and field axes, starting May 1 UTC of each summer. Divide nonnegative observations by 10 to recover pressure in hPa, wind speed in m/s and direction in degrees. The station axis is stored in the same file. A value of -1 means missing. The standard replay uses the versioned grids and [lake echo](../data/lake_echo.csv) and [location comparison](../data/offshore_pairs.csv) tables. The source audits recompute both from the archived inputs. [Additional radar URLs](../data/extra_frames.csv) include frames already held in the original archive. The separate download scripts contact external servers and are unnecessary for these checks.
