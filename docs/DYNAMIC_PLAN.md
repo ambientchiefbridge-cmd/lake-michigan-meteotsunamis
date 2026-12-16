@@ -1,0 +1,20 @@
+# Can a changing local period preserve more notice?
+
+We are extending [the fixed-period test](RESONANCE.md). Commit this design before fitting or scoring the new models. These are historical research comparisons. No alerts will be issued.
+
+## Primary question
+
+Does replacing the fixed period with a period estimated from current water level, preceding oscillation strength and radar heading reduce false hourly flags **beyond the conservative v0.5 combination** without losing any regional catch at its original time? Use identical eligible hours, labels, observation cutoffs, two-hour check and 30 cm protections. Report losses among all regional detections and those at least an hour ahead, including every lost time. Compare three-hour watches separately and identify delays even when counts match.
+
+- Freeze at the end of 2021 using April–October 2010–21 at both sites. Replay April–October 2022–26. The previous outcomes have been examined.
+- Repeat with expanding training windows, holding out both sites in each year 2016–26. Also transfer the frozen fit backward to the two 2000–09 panels. Do not pool overlapping tests.
+- After locking the model specification and coefficients, score previously untested **March and November 2010–26** at both sites, separately from the earlier panels. Map March to the April calendar offsets and November to October for every method. These months test seasonal transfer, with possible ice, missing data and changes in forcing. Their years overlap the training years. No tuning on these observations. Report all available hours and failures.
+- The primary operating point is the v0.5 conservative training rule paired with the two-hour check. Also report the earlier all-training-catches and 95% rules. A separate additional screen requires both fixed and moving conservative scores. Favor fewer false hours only when every catch is retained. Passing on a sample does not establish safety.
+
+## Period model and controls
+
+1. Use each port’s original training-only spectral peak as the center. On regional flags with prior movement below 30 cm, measure how well 17 harmonic frequencies near the peak explain detrended gauge variation over the prior 31 samples. Use a half-width of the nearest whole number of bins to 15% of the peak frequency. Weight each frequency by the square of the explained fraction to obtain a local frequency estimate. A bin is one cycle per 12 hours.
+2. At each site fit a ridge regression to this frequency using only training data and no swing labels. Use mean level over the same 31 samples, log of one plus the detrended standard deviation in cm over the **preceding** 31 samples and sine and cosine of the radar heading for coherent echoes aimed at the harbor. End all gauge data at least six minutes before the check. Center and scale observed training values. Missing predictors contribute zero after centering. Penalize the slopes with 20 times the sum of squared slopes in the least-squares objective. Clip estimates to the search band.
+3. Keep the v0.5 seasonal logistic model and its fitting procedure. Replace only the harmonic period used for variance explained and amplitude growth. Compare the original fixed peak, a constant recentered on the training mean, level alone, prior motion alone, heading alone, all three and a control reversing the joint frequency shift around the same training mean. Fit the response model separately at each period choice. Keep a separate copy of the exact fixed baseline.
+4. Inspect out-of-sample frequency errors and fit to the short gauge record, separately from alarm outcomes. These diagnostics describe a short record, not a physical eigenfrequency. Neither improved fit nor a single gauge establishes harbor resonance.
+5. Compare paired yearly differences with both ports together. Refit after dropping each training year as a sensitivity check, with no selection of alternate fits. Show results on the same clocks for each comparison, including any calendar cells with no catches. Report false hours as hours. Repeated flags can refer to one storm.
