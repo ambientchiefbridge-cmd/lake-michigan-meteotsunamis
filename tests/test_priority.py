@@ -86,3 +86,40 @@ class PriorityTests(unittest.TestCase):
             tier(fit, values, np.array([0, 0, 0, 1], bool)).tolist(),
             ["high", "medium", "low", "separate"],
         )
+
+
+class QuietTests(unittest.TestCase):
+    def test_batch_matches_individual_reports(self):
+        from study.fronts import detect, history, model
+        from study.quiet import search
+        from study.transfer import SITES
+
+        ticks = np.arange(44, 202, 5)
+        grid = 1000 + np.random.default_rng(42).normal(scale=0.55, size=(7, 211))
+        grid[:3, 60:85] = np.nan
+        for site in SITES.values():
+            for late in [0, 20]:
+                ready, found = search(grid, ticks, site, late)
+                for j, t in enumerate(ticks):
+                    report = detect(history(grid, t, late), model(site, late))
+                    self.assertEqual(bool(ready[j]), bool(report["available"]))
+                    if j in found:
+                        self.assertEqual(found[j], report)
+                    else:
+                        self.assertFalse(
+                            report["track"] or report["unordered"] or report["reverse"]
+                        )
+
+    def test_duplicate_cases_and_clocks(self):
+        from study.cohort import read
+
+        checks = read("quiet_candidates.csv")
+        self.assertEqual(len(checks), len({(q["port"], q["utc"]) for q in checks}))
+        self.assertTrue(all(float(q["range_cm"]) < 15 for q in checks))
+        for r in checks:
+            if r["track"] == "1":
+                self.assertEqual(r["available"], "1")
+                self.assertGreaterEqual(int(r["support"]), 3)
+                self.assertTrue(15 <= int(r["eta"]) <= 105)
+            if r["delay20"] == "1":
+                self.assertEqual(r["delayed_available"], "1")
