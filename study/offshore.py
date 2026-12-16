@@ -151,6 +151,7 @@ def decide(s, base, ev):
 def evaluate(s):
     x, area, channels = weather(s)
     base = s.policy("depth", 17)
+    pressure_group = {r["start"]: r["group"] for r in read("weather_context.csv")}
     pressure_starts = {
         q["start"] for q in read("weather_context.csv") if q["group"] == "step"
     }
@@ -168,9 +169,17 @@ def evaluate(s):
             if name == "historical" and source != "lake":
                 continue
             pop = s.select(period)
-            for group, sel in [("all", pop), ("observed", pop & ev.available)]:
+            for group, sel in [
+                ("all", pop),
+                ("observed_flags", pop & ev.available & base),
+            ]:
                 for rule, t, flags in decisions:
                     assert not np.any(flags & ~base)
+                    measures = describe(s, flags, sel, base, pressure)
+                    # Radar was requested conditionally. Observed-flag counts cannot
+                    # supply a denominator for a per-month rate.
+                    if group == "observed_flags":
+                        measures["false_per_30d"] = None
                     summaries.append(
                         dict(
                             source=source,
@@ -178,7 +187,7 @@ def evaluate(s):
                             sample=group,
                             rule=rule,
                             threshold_cm=t,
-                            **describe(s, flags, sel, base, pressure),
+                            **measures,
                         )
                     )
             if source in ("buoys", "lake", "union"):
@@ -219,7 +228,7 @@ def evaluate(s):
                             **describe(s, flags, pop, base, pressure),
                         )
                     )
-    for i in np.flatnonzero(base & (s.y >= 2012)):
+    for i in np.flatnonzero(base):
         r = s.r[i]
         ready = np.flatnonzero(np.isfinite(x[i, :, 0]))
         maxima = np.max(x[i, ready], axis=0) if len(ready) else [None] * 3
@@ -238,8 +247,9 @@ def evaluate(s):
                 measured=int(channels["union"].available[i]),
                 buoy_support=int(channels["buoys"].support[i]),
                 lake_support=int(channels["lake"].support[i]),
-                kept=int(masks["union"][i]),
-                pressure_context=int(pressure[i]) if s.event[i] else "",
+                kept=int(masks["union"][i]) if s.y[i] >= 2012 else "",
+                lake_kept=int(masks["lake"][i]),
+                pressure_context=pressure_group.get(r["start"], ""),
             )
         )
     for label, rows in [
@@ -250,6 +260,10 @@ def evaluate(s):
         ("flags", records),
     ]:
         save("offshore_" + label + ".csv", rows)
+    from .offshore_stability import omission, resample
+
+    resample()
+    omission(s, base, channels)
     return summaries
 
 

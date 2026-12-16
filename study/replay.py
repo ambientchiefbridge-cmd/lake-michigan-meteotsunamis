@@ -2,6 +2,7 @@
 
 from .audit import audit
 from .cohort import records, save
+from .compare_locations import compare
 from .context import context
 from .diagnostics import diagnostic
 from .exploratory import estimate
@@ -24,6 +25,7 @@ def run():
     context(sample)
     evaluate_wind(sample)
     evaluate(sample)
+    compare(sample)
     build()
     print(f"Scored {len(sample.r):,} hourly checks and {sample.event.sum()} swings.")
 
