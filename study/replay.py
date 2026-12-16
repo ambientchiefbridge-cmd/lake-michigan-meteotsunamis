@@ -8,10 +8,14 @@ from .diagnostics import diagnostic
 from .exploratory import estimate
 from .offshore import evaluate
 from .offshore_report import build_offshore
+from .priority_report import build_priority
 from .propagation import run as propagation
 from .propagation_report import build_propagation
 from .publish import build
+from .quiet import run as quiet
+from .quiet_radar import run as confirm
 from .score import Set, data, summarize
+from .tier_replay import run as priority
 from .wind import evaluate_wind
 
 
@@ -30,6 +34,10 @@ def run():
     evaluate(sample)
     compare(sample)
     propagation()
+    priority()
+    quiet()
+    confirm()
+    build_priority()
     build()
     build_offshore()
     build_propagation()

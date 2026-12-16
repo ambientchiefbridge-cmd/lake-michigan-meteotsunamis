@@ -123,3 +123,68 @@ class QuietTests(unittest.TestCase):
                 self.assertTrue(15 <= int(r["eta"]) <= 105)
             if r["delay20"] == "1":
                 self.assertEqual(r["delayed_available"], "1")
+
+
+class PublishedCounts(unittest.TestCase):
+    def test_all_clocks_match_ledgers(self):
+        from study.cohort import read
+        from study.priority_metrics import PERIODS
+
+        events = read("priority_events.csv")
+        self.assertEqual(len(events), len({(q["port"], q["utc"]) for q in events}))
+        for r in events:
+            r.update(year=int(r["year"]), month=int(r["month"]))
+        table = {
+            (q["port"], q["period"], q["model"]): q for q in read("priority_cuts.csv")
+        }
+        for port in ("Ludington", "Holland"):
+            for period in PERIODS:
+                cases = [q for q in events if q["port"] == port and block(q, period)]
+                for rule, field in [
+                    ("regional", "regional"),
+                    ("two_hour", "two_hour"),
+                    ("full", "full_keep"),
+                ]:
+                    summary = table[port, period, rule]
+                    self.assertEqual(len(cases), int(summary["swings"]))
+                    hits = [r for r in cases if r[field] == "1"]
+                    self.assertEqual(len(hits), int(summary["hits"]))
+                    self.assertEqual(
+                        sum(int(r["lead"]) >= 60 for r in hits), int(summary["long"])
+                    )
+        for port, expected in [
+            ("Ludington", (34, 24, 1552, 33, 24, 1331)),
+            ("Holland", (5, 1, 455, 5, 1, 447)),
+        ]:
+            r = table[port, "new", "full"]
+            self.assertEqual(
+                tuple(
+                    int(r[k])
+                    for k in (
+                        "ref_hits",
+                        "ref_long",
+                        "ref_false",
+                        "hits",
+                        "long",
+                        "false",
+                    )
+                ),
+                expected,
+            )
+
+    def test_confirmations_disjoint(self):
+        from study.cohort import read
+
+        parent = {(q["port"], q["utc"]) for q in read("priority_flags.csv")}
+        extra = {(q["port"], q["utc"]) for q in read("quiet_weather.csv")}
+        self.assertFalse(extra & parent)
+        self.assertEqual(len(extra), 800)
+        for q in read("quiet_confirmation.csv"):
+            self.assertEqual(
+                int(q["hits"]),
+                int(q["ref_hits"]) - int(q["lost"]) + int(q["extra_hits"]),
+            )
+            self.assertEqual(
+                int(q["long"]),
+                int(q["ref_long"]) - int(q["lost_long"]) + int(q["extra_long"]),
+            )

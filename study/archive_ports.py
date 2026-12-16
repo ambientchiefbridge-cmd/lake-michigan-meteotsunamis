@@ -19,6 +19,10 @@ def create(destination):
         for r in read("holland_frames.csv")
         if r["sha256_source"] != "unavailable"
     )
+    bundle(files,destination)
+
+
+def bundle(files,destination):
     assert len(set(files)) == len(files)
     with ZipFile(destination, "w") as z:
         for f in sorted(files):

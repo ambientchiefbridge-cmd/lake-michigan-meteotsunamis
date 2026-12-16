@@ -6,6 +6,7 @@ from .cohort import save
 from .priority import fit, load_models, tier
 from .priority_features import inputs
 from .priority_metrics import evaluate
+from .priority_stability import audit
 
 
 def verify_training(rows, models):
@@ -24,6 +25,7 @@ def run():
     rows, events, coverage = inputs()
     fits = load_models()
     verify_training(rows, fits)
+    audit(rows,fits["full"])
     scores = {k: m.apply(rows) for k, m in fits.items()}
     fits["delay20"] = fits["full"]
     scores["delay20"] = fits["full"].apply(rows, delayed=True)

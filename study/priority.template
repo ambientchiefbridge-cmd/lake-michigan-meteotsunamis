@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which flags should we review first? · Lake Michigan</title>
+<style>
+:root{--dark:#10364a;--ink:#193c4d;--sea:#036d69;--paper:#f2f6f5;--dim:#4a6674;--line:#dae4e4;--rust:#993f25}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.53 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header,footer{background:var(--dark);color:white}.wrap,main{max-width:1080px;margin:auto;padding:clamp(14px,3vw,36px)}
+header .wrap{padding-block:34px}h1,h2,h3{font-weight:720;line-height:1.15;letter-spacing:-.035em;margin:0 0 12px}h1{font-size:clamp(34px,4.7vw,54px);max-width:18em}h2{font-size:clamp(24px,3vw,31px)}h3{font-size:18px;margin-top:20px}
+p{max-width:84ch;margin:10px 0}.k{margin-bottom:12px;letter-spacing:.12em;text-transform:uppercase;font-size:12px;font-weight:730;color:var(--sea)}header .k{color:#83ead1}header p{color:#daecf0;font-size:17px;margin-bottom:0}
+section{border:1px solid var(--line);border-radius:13px;padding:clamp(15px,3vw,28px);background:white;margin-bottom:19px}.grid,.stats,.plots{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+label{font-size:14px;font-weight:650}select{margin-top:7px;display:block;width:100%;max-width:100%;min-width:0;background:white;color:var(--ink);font:inherit;padding:11px 7px;border-radius:7px;border:1px solid #a9bbbf}
+.stats{grid-template-columns:repeat(auto-fit,minmax(min(168px,100%),1fr));margin:18px 0;gap:9px}
+.stats div{background:var(--paper);border-radius:8px;padding:14px;font-size:14px}.stats b{display:block;font-size:26px;line-height:1.3;letter-spacing:-.035em}
+.note,footer,.plot{font-size:14px}.note{color:var(--dim)}.good,.bad,.plain{margin:16px 0;padding:12px 15px;border-left:4px solid currentColor;background:#e6f5f2;color:#00564e}.bad{background:#fdf0e8;color:var(--rust)}.plain{background:#edf4f8;color:#254857}
+.plot{border-top:1px solid var(--line);margin:9px 0;padding:9px 0}.plot b{font-size:15px}.bar{height:22px;display:flex;overflow:hidden;border-radius:5px;gap:1px;margin:12px 0 8px;background:var(--paper)}.bar i{height:100%;display:block}
+.high{background:#00716a}.medium{background:#68b6a7}.low{background:#b8d4d7}.separate{background:#8a99a6}.dot{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px}.scroll{overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th{font-size:13px}td:first-child,th:first-child{text-align:left;white-space:normal;min-width:120px}
+tr.pick{background:#e7f5f1;font-weight:700}details{margin-top:12px}summary{cursor:pointer;font-weight:650}a{color:inherit}#caseScroll{max-height:394px}#caseScroll th{position:sticky;top:0;background:#f3f6f6}
+@media(max-width:600px){main{padding:11px}.stats{grid-template-columns:1fr 1fr}.stats div{padding:10px}.stats b{font-size:21px}.grid,.plots{gap:10px}td,th{padding:8px 6px;font-size:13px}td:first-child,th:first-child{min-width:96px}.wrap{padding:20px}}
+</style></head><body>
+<header><div class="wrap"><div class="k">Lake Michigan &nbsp; / &nbsp; Study 04 &nbsp; / &nbsp; 2010–2026</div>
+<h1>Which flags should we review first?</h1>
+<p>We trained on 12 Ludington summers, froze the scores, then tested both harbors in April and October. Compare how often a swing followed a flag, how much notice survived and what happened when the gauge was quiet.</p></div></header>
+<main><section><div class="grid">
+<label>Harbor<select id="port"><option>Ludington</option><option>Holland</option></select></label>
+<label>Observation period<select id="period">
+<option value="new">April + October · 2010–26</option><option value="without_2018">Same, excluding April 2018</option><option value="april">April · 2010–26</option><option value="october">October · 2010–26</option><option value="recent_new">April + October · 2022–26</option><option value="recent">May–September · 2022–26</option><option value="development">May–September · 2010–21</option><option value="summers">May–September · 2010–26</option>
+</select></label>
+<label>Ranking model<select id="model"></select></label></div>
+<div class="stats" id="overview"></div>
+<p class="note" id="scope"></p>
+<p class="note">The regional model checks for a 30 cm gauge swing starting 30 to under 90 minutes later, followed by a reversal. Each flagged hour counts once. Several can come from the same storm.</p></section>
+<section><div class="k">01 &nbsp; / &nbsp; Ranking</div><h2>Where did the detections fall?</h2>
+<p>All flags remain visible. The same score thresholds divide every sample. The upper tier held 10% of rankable flags in training. Its size can change at another harbor or in another season.</p>
+<div class="plots" id="plots"></div>
+<div class="scroll"><table><thead><tr><th>Review group</th><th>Flags</th><th>Swings</th><th>≥60 min</th><th>Swings / flags</th></tr></thead><tbody id="tiers"></tbody></table></div>
+<p id="meaning" class="plain"></p>
+<p class="note">A previous 30 cm crossing prevents another start under the study definition for several hours. We keep these flags separate and protect them from the score cutoff. This says nothing about physical safety.</p>
+<details><summary>Compare ranking methods</summary><div class="scroll"><table><thead><tr><th>Model</th><th>Average precision</th><th>High flags</th><th>High hits</th><th>≥60 min</th></tr></thead><tbody id="alternatives"></tbody></table></div>
+<p class="note">Average precision measures the quality of the ordering across thresholds. Higher is better. It excludes the separate group. The first two models use only gauge history and gauge plus radar, respectively. Each additional model uses the inputs in its label or changes one aspect of the full model.</p><p id="paired" class="note"></p></details>
+</section>
+<section><div class="k">02 &nbsp; / &nbsp; Actual removal</div><h2>What would filtering cost?</h2>
+<p>For each score we chose a cutoff in training that kept at least 95% of earlier detections and 95% of hour-ahead catches. Here we ask if both retention rates still reach 90% while removing false flags.</p>
+<div class="scroll"><table><thead><tr><th>Filter</th><th>False hours</th><th>Swings caught</th><th>≥60 min</th><th>Median lead</th></tr></thead><tbody id="filters"></tbody></table></div>
+<p id="verdict" aria-live="polite"></p>
+<p id="simple"></p><p class="note">The two-hour alternative keeps a regional flag if there was a 10 cm movement within 30 minutes in the most recent two hours, or if the original radar motion and depth screen passed. Each retained flag keeps its original timestamp.</p></section>
+<section><div class="k">03 &nbsp; / &nbsp; Quiet gauge</div><h2>Can pressure recover a missed swing?</h2>
+<p>We checked every hour below the current 15 cm gauge threshold for a pressure disturbance approaching from Wisconsin. These extra flags can only add detections and false hours.</p>
+<div class="scroll"><table><thead><tr><th>Evidence</th><th>Extra false hours</th><th>Recovered</th><th>≥60 min</th></tr></thead><tbody id="quiet"></tbody></table></div>
+<p class="note" id="quietNote"></p><p class="note">The last two rows are exploratory. They require 10 to under 15 cm of prior gauge movement, a pressure track and radar echoes projected toward the port. The final row also requires compatible water depth along the path.</p></section>
+<section><div class="k">04 &nbsp; / &nbsp; Event ledger</div><h2>Inspect the individual starts</h2>
+<p class="note">All times UTC. Priority and retained status below always refer to the full model. The last column shows whether a pressure track occurred below the gauge threshold. A dash means the hour was outside that comparison.</p>
+<div class="scroll" id="caseScroll"><table><thead><tr><th>Observed start</th><th>Lead</th><th>Gauge range</th><th>Priority</th><th>Kept by filter</th><th>Quiet track</th></tr></thead><tbody id="cases"></tbody></table></div></section>
+</main><footer><div class="wrap"><strong>Research only · No public warnings</strong><p>Observed gauge movements can have several causes. These records do not establish the time of a beach hazard. Real delivery delays are unknown. Years overlap across views and the two ports can experience the same storm.</p><a href="https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/tree/v0.4.0">Open code and data ↗</a> · <a href="https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/v0.4.0/docs/PRIORITY.md">Study methods ↗</a></div></footer>
+<script>
+const D=@@PAYLOAD@@,el=id=>document.getElementById(id),val=id=>el(id).value,n=x=>Number(x).toLocaleString('en-US'),pct=x=>x===''?'—':Number(x).toFixed(1)+'%',minutes=x=>x===''?'—':n(x)+' min';
+const names={gauge:'Gauge',radar:'Gauge + radar',pressure:'Gauge + radar + pressure',full:'Full model with oscillations',no_track:'Full without airport track',reverse:'Full with reversed timing',unordered:'Full with unordered stations',delay20:'Full with 20 min added delay'};
+const label={low:'Low',medium:'Medium',high:'High',separate:'Separate',missed:'Missed'};
+for (const key in names) el('model').add(new Option(names[key],key));el('model').value='full';
+function row(items,sel=false){return '<tr'+(sel?' class="pick"':'')+'>'+items.map(x=>'<td>'+x+'</td>').join('')+'</tr>'}
+function contains(r,period){const y=+r.year,m=+r.month,s=m>=5&&m<=9;return {development:s&&y<=2021,recent:s&&y>=2022,summers:s,new:!s,april:m===4,october:m===10,without_2018:!s&&!(m===4&&y===2018),recent_new:!s&&y>=2022}[period]}
+function show(){
+const period=val('period'),port=val('port'),model=val('model'),match=r=>r.port===port&&r.period===period,sel=r=>match(r)&&r.model===model;
+const r=D.rank.find(sel),g=D.tiers.filter(sel);
+const overview=[[n(r.hours),'eligible hours'],[n(r.swings),'qualifying swings'],[r.ref_hits+' / '+r.swings,'caught by regional rule'],[n(r.ref_false),'regional false hours']];
+el('overview').innerHTML=overview.map(([v,l])=>'<div><b>'+v+'</b>'+l+'</div>').join('');
+el('scope').textContent=port+' · '+el('period').selectedOptions[0].text+' · '+(port==='Ludington'&&['summers','development'].includes(period)?'Includes model training data.': ['recent','summers','development'].includes(period)?'Previously studied summer records.':'Seasonal transfer test. No refitting.');
+el('plots').innerHTML=[['flags','All regional flags'],['hits','Detected starts'],['long','At least an hour early']].map(([k,name])=>{
+const total=g.reduce((s,x)=>s+Number(x[k]),0);
+return '<div class="plot"><b>'+name+'</b><div class="bar">'+g.filter(x=>+x[k]>0).map(x=>'<i class="'+x.tier+'" style="width:'+100*x[k]/total+'%" title="'+label[x.tier]+': '+x[k]+'"></i>').join('')+'</div>'+g[0][k]+' of '+n(total)+' in the high tier</div>'}).join('');
+el('tiers').innerHTML=g.map(x=>row(['<i class="dot '+x.tier+'"></i>'+label[x.tier],n(x.flags),x.hits,x.long,pct(x.precision_pct)])).join('');
+el('meaning').textContent='The top tier contains '+pct(r.high_pct)+' of rankable flags and '+r.high_hits+' of '+r.ref_hits+' regional detections. '+(r.ref_long-r.high_long)+' of '+r.ref_long+' hour-ahead detections remain outside this tier.';
+el('alternatives').innerHTML=D.rank.filter(match).map(x=>row([names[x.model],pct(x.ap_pct),n(x.high_flags),x.high_hits,x.high_long],x.model===model)).join('');
+const pair=D.paired.find(x=>match(x)&&x.score==='full'&&x.reference==='radar');
+el('paired').textContent=pair?'Full model minus gauge + radar in percentage points, '+Number(pair.diff_pp).toFixed(2)+(pair.low_pp!==''?' with a whole-year resampling interval from '+Number(pair.low_pp).toFixed(2)+' to '+Number(pair.high_pp).toFixed(2)+'.':'. Some resamples had no detections, so the interval is omitted.'):'';
+const cut=k=>D.cuts.find(q=>match(q)&&q.model===k),b=cut(model),a=cut('two_hour');
+el('filters').innerHTML=[cut('regional'),a,b].map((x,i)=>row([['Regional baseline','Two-hour check',names[model]][i],n(x.false),x.hits+' / '+x.swings,x.long,minutes(x.median_min)],i===2)).join('');
+el('verdict').className=b.passed==='1'?'good':b.passed===''?'plain':'bad';
+el('verdict').textContent=(b.passed==='1'?'Meets both retention targets with fewer false flags. ':b.passed===''?'Insufficient hour-ahead detections to assess both targets. ':'Does not meet the overall goal. ')+n(b.saved)+' false hours removed ('+pct(b.cut_pct)+'), '+b.lost+' detections lost, '+b.lost_long+' of them at least an hour ahead.';
+el('simple').textContent='The two-hour check removes '+n(a.saved)+' false hours and loses '+a.lost+' detections, including '+a.lost_long+' with an hour of notice.';
+const quiet=k=>D.quiet.find(x=>match(x)&&x.rule===k),t=quiet('track');
+el('quiet').innerHTML=['track','reverse','four','five'].map((k,i)=>{const q=quiet(k);return row([['Pressure track','Reversed order','At least 4 stations','At least 5 stations'][i],n(q.extra_false),q.extra_hits,q.long])}).join('')+['aim','match'].map((k,i)=>{const q=D.extra.find(x=>match(x)&&x.base==='regional'&&x.confirm===k);return row([i?'Radar + depth':'Radar aim',n(q.extra_false),q.extra_hits,q.extra_long],true)}).join('');
+el('quietNote').textContent=n(t.covered)+' of '+n(t.hours)+' quiet hours had enough airport data. Of '+t.starts+' starts missed at this stage, '+t.observable_starts+' had usable coverage.';
+el('cases').innerHTML=D.events.filter(x=>x.port===port&&contains(x,period)).sort((a,b)=>a.utc.localeCompare(b.utc)).map(x=>row([x.start,minutes(x.lead),x.range_cm+' cm',label[x.priority],x.regional==='0'?'—':+x.full_keep?'Yes':'No',x.track===''?'—':+x.track?'Yes':'No'])).join('');
+}
+document.querySelectorAll('select').forEach(x=>x.addEventListener('input',show));show();
+</script></body></html>

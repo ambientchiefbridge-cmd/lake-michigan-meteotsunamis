@@ -15,10 +15,21 @@ CROPS = {
 }
 
 
-def run(download=False):
+def targets(quiet):
+    if quiet:
+        return [
+            (q["port"], q["utc"])
+            for q in read("quiet_candidates.csv")
+            if q["track"] == "1" and 10 <= float(q["range_cm"]) < 15
+        ]
+    return [(port, q["utc"]) for port in SITES for q in clock(port) if q["active"]]
+
+
+def run(download=False, quiet=False):
+    prefix = "quiet" if quiet else "season"
     manifest = {port: {} for port in SITES}
     if not download:
-        for r in read("season_frames.csv"):
+        for r in read(f"{prefix}_frames.csv"):
             manifest[r["port"]][r["frame"]] = r
 
     def job(item):
@@ -26,18 +37,19 @@ def run(download=False):
         status, frames = inspect(t, download, manifest[port], CROPS[port])
         return {"port": port, **status}, [[port, *r] for r in frames]
 
-    issues = [(port, q["utc"]) for port in SITES for q in clock(port) if q["active"]]
-    print(len(issues), "gauge-active issues", flush=True)
+    issues = targets(quiet)
+    assert len(issues) == len(set(issues))
+    print(len(issues), prefix, "issues", flush=True)
     rows = []
     log = []
-    with ThreadPoolExecutor(4) as pool:
+    with ThreadPoolExecutor(2 if quiet and download else 4) as pool:
         for i, (r, frames) in enumerate(pool.map(job, issues)):
             rows.append(r)
             log.extend(frames)
             if i % 100 == 0:
                 print(i, r["port"], r["utc"], flush=True)
     if download:
-        with (root / "season_frames.csv").open("w", newline="") as f:
+        with (root / f"{prefix}_frames.csv").open("w", newline="") as f:
             csv.writer(f, lineterminator="\n").writerows(
                 [
                     [
@@ -53,15 +65,15 @@ def run(download=False):
                     *log,
                 ]
             )
-        with (root / "season_weather.csv").open("w", newline="") as f:
+        with (root / f"{prefix}_weather.csv").open("w", newline="") as f:
             w = csv.DictWriter(f, fieldnames=rows[0], lineterminator="\n")
             w.writeheader()
             w.writerows(rows)
     assert [{k: str(v) for k, v in r.items()} for r in rows] == read(
-        "season_weather.csv"
+        f"{prefix}_weather.csv"
     )
     print("Verified", len(rows), "seasonal radar checks.")
 
 
 if __name__ == "__main__":
-    run("--download" in sys.argv)
+    run("--download" in sys.argv, "--quiet" in sys.argv)
