@@ -5,7 +5,7 @@ import numpy as np
 from .cohort import read, save
 from .harbor import add_modes, history, periods
 from .priority import RECIPES, Fit, load_models, matrix, retention_cut, ridge
-from .priority_features import extract
+from .priority_features import extract, seasonal
 from .transfer import SITES, sample
 
 SEASONS = ("April", "May-Jun", "Jul-Sep", "October")
@@ -20,7 +20,12 @@ MODELS = {
     "swapped": BASE + OFFSETS + ("swap_fraction", "swap_growth"),
 }
 CUTS = ("all", "margin", "p95")
-WINDOWS = {"recent": (2022, 2026), "rolling": (2016, 2026), "archive": (2000, 2009)}
+WINDOWS = {
+    "recent": (2022, 2026),
+    "rolling": (2016, 2026),
+    "archive": (2000, 2009),
+    "extension": (2000, 2009),
+}
 
 
 def season(month):
@@ -48,6 +53,9 @@ def inputs():
     v4 = load_models()["full"]
     for port in SITES:
         a, b, c = extract(sample(port), True, old, first=2000, last=2009)
+        extra = extract(seasonal(port, early=True), False, old, first=2000, last=2009)
+        for out, other in zip((a, b, c), extra, strict=True):
+            out.extend(other)
         for q, score in zip(a, v4.apply(a), strict=True):
             q["keep_full"] = int(q["range_cm"] >= 30 or score >= v4.cut)
             q["two_hour"] = int(bool(q["depth"]) or q["two_hour_cm"] >= 10)
@@ -149,9 +157,42 @@ def score(rows, models, end):
     return ledger
 
 
+def locked(end, models, published):
+    """Verify each fit, then apply exactly the parameters published before extension."""
+    out = {}
+    for name, (fit_now, cuts_now) in models.items():
+        data = [
+            q for q in published if int(q["train_end"]) == end and q["model"] == name
+        ]
+        assert [q["feature"] for q in data] == ["intercept", *fit_now.names]
+
+        def column(key, values):
+            return np.array([float(q[key]) for q in values])
+
+        f = Fit(
+            fit_now.names,
+            column("mean", data[1:]),
+            column("scale", data[1:]),
+            column("beta", data),
+            0.0,
+            0.0,
+            0.0,
+        )
+        for k in ("means", "scales", "beta"):
+            np.testing.assert_allclose(
+                getattr(fit_now, k), getattr(f, k), rtol=0, atol=2e-6
+            )
+        cuts = {k: float(data[0][k]) for k in CUTS}
+        for k in CUTS:
+            assert abs(cuts[k] - cuts_now[k]) <= 2e-6
+        out[name] = f, cuts
+    return out
+
+
 def evaluate(rows):
+    published = read("resonance_models.csv")
     x = np.stack([history(q) for q in rows])
-    ledger, params, spectra, support = [], [], [], []
+    ledger, spectra, support, extension = [], [], [], []
     for end in range(2015, 2026):
         selected, s, t = periods(end)
         spectra.extend(s)
@@ -168,16 +209,19 @@ def evaluate(rows):
             return add_modes([rows[i] for i in ix], x[ix], selected)
 
         models, coefs = train_models(local(train), end)
-        params.extend(coefs)
+        models = locked(end, models, published)
+        assert len(coefs) == sum(int(q["train_end"]) == end for q in published)
         for q in score(local(test), models, end):
             y = q["year"]
             if y == end + 1:
                 ledger.append(dict(panel="rolling", **q))
-            if end == 2021:
+            if end == 2021 and y < 2010 and q["month"] in (4, 10):
+                extension.append(dict(panel="extension", **q))
+            elif end == 2021:
                 ledger.append(dict(panel="recent" if y >= 2022 else "archive", **q))
+    ledger.extend(extension)
     for filename, values in (
         ("flags", ledger),
-        ("models", params),
         ("spectrum", spectra),
         ("support", support),
     ):

@@ -14,6 +14,8 @@ from .propagation_report import build_propagation
 from .publish import build
 from .quiet import run as quiet
 from .quiet_radar import run as confirm
+from .resonance_metrics import run as resonance
+from .resonance_watches import run as watches
 from .score import Set, data, summarize
 from .tier_replay import run as priority
 from .wind import evaluate_wind
@@ -37,6 +39,8 @@ def run():
     priority()
     quiet()
     confirm()
+    resonance()
+    watches()
     build_priority()
     build()
     build_offshore()
