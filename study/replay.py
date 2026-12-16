@@ -15,6 +15,7 @@ from .publish import build
 from .quiet import run as quiet
 from .quiet_radar import run as confirm
 from .resonance_metrics import run as resonance
+from .resonance_report import build_resonance
 from .resonance_watches import run as watches
 from .score import Set, data, summarize
 from .tier_replay import run as priority
@@ -41,6 +42,7 @@ def run():
     confirm()
     resonance()
     watches()
+    build_resonance()
     build_priority()
     build()
     build_offshore()

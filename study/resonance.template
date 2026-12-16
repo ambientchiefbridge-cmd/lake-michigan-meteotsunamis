@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keeping the lead · Lake Michigan</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#f4f6f3;color:#102f36;--deep:#0b353e;--blue:#006b73;--rule:#d7e2de;--soft:#e1f3ed;--alert:#9b370e;--mute:#466369}
+main,header>div,footer{max-width:1070px;padding:0 24px;margin:auto}header{background:var(--deep);padding:37px 0 32px;color:white;border-top:5px solid #7aded0}
+h1,h2,p{margin:0}h1{font:normal clamp(38px,6vw,62px)/1.08 Georgia,serif;margin:15px 0 13px;letter-spacing:-1.3px}
+h2{font-size:23px;line-height:1.23;letter-spacing:-.5px}p{max-width:78ch}header p{color:#d5eae9;max-width:73ch;font-size:17px}
+.kicker,label,th{font-size:12px;text-transform:uppercase;letter-spacing:1.1px;font-weight:700}.kicker{color:#91e3d8;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+form{display:grid;grid-template-columns:1.3fr .8fr 1fr 1fr;gap:14px;align-items:end}label{display:block;color:var(--mute);min-width:0}
+select{display:block;width:100%;font:600 15px system-ui;letter-spacing:0;color:var(--deep);border:1px solid #aec4c2;background:white;border-radius:6px;padding:11px 6px;margin-top:6px}
+select:focus-visible,summary:focus-visible{outline:3px solid #e09043}
+section{background:white;border:1px solid var(--rule);border-radius:12px;margin:18px 0;padding:24px}
+small,.note,footer{font-size:14px;color:var(--mute)}.note{margin-top:10px;max-width:90ch}.key{color:var(--blue);font-weight:bold}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}.tiles div{border-left:3px solid #93c7c0;padding:0 12px}.tiles b{display:block;font-size:clamp(26px,3vw,33px);letter-spacing:-1px;line-height:1.3}
+#summary{padding:12px 16px;background:var(--soft);border-radius:7px;font-weight:600;font-size:15px;max-width:none}.bad{color:var(--alert)}#summary.bad{background:#fff1e4}
+.scroll{overflow:auto;margin-top:14px}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:15px;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid var(--rule);text-align:right;padding:10px 8px}td:first-child,th:first-child{text-align:left}th{color:var(--mute);letter-spacing:.4px;font-size:11px}
+tr.hot{background:var(--soft);font-weight:650}td:first-child{white-space:normal;min-width:120px}table b{font-weight:650}#rules td:nth-child(3){min-width:140px}
+.bar{height:7px;width:100%;background:#e3ebea;border-radius:4px;display:block;margin-top:4px}.bar i{display:block;background:var(--blue);height:100%;border-radius:4px}
+.bad .bar i{background:#cc6e34}summary{margin-top:18px;font-weight:650;cursor:pointer;color:var(--blue)}
+#details{max-height:365px}#details th{position:sticky;top:0;background:white}#details td{white-space:nowrap}
+#charts{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:16px}figure{margin:0;border:1px solid var(--rule);border-radius:8px;padding:15px}
+svg{width:100%;height:auto}figcaption{font-weight:650;display:flex;justify-content:space-between;gap:10px}footer{margin:24px auto 38px}a{color:var(--blue)}
+@media(max-width:800px){form,.tiles{grid-template-columns:repeat(2,1fr)}main,header>div,footer{padding:0 14px}section{padding:16px}#charts{grid-template-columns:1fr}#rules td:nth-child(3){min-width:72px}th,td{padding:9px 6px;font-size:13px}th{font-size:10px}h2{font-size:20px}header{padding:26px 0}select{font-size:14px}.tiles div{padding:0 8px}.kicker{font-size:11px}}
+@media(max-width:510px){form{grid-template-columns:1fr 1fr;gap:10px}label:first-child,label:last-child{grid-column:1/-1}select{font-size:16px}.tiles small{font-size:13px}.tiles{row-gap:18px}figure{padding:9px}.note{font-size:13px}#rules td:first-child{min-width:98px}section{margin:13px 0}}
+</style>
+<header><div>
+<div class="kicker"><span>Lake Michigan &nbsp; / &nbsp; two harbors</span><span>Research only &nbsp; · &nbsp; v0.5.0</span></div>
+<h1>Keeping the lead</h1>
+<p>Can seasonal calibration and the rhythm of each harbor remove false flags without losing a single early detection? Compare the same hourly checks at Ludington and Holland.</p>
+</div></header>
+<main>
+<section>
+<form>
+<label>Test period<select id="panel"><option value="recent">2022–26 · fixed model</option><option value="extension">2000–09 · April &amp; October</option><option value="rolling">2016–26 · annual refits</option><option value="archive">2000–09 · summers</option></select></label>
+<label>Harbor<select id="port"><option value="Both">Both</option><option>Ludington</option><option>Holland</option></select></label>
+<label>Cutoff<select id="cut"><option value="margin">Conservative</option><option value="all">Primary</option><option value="p95">95% rule</option></select></label>
+<label>Added gauge check<select id="stack"><option value="_two">With two-hour check</option><option value="">Score alone</option></select></label>
+</form>
+<p class="note" id="design"></p>
+<div class="tiles" id="tiles"></div>
+<p id="summary" role="status"></p>
+<p id="context" class="note"></p>
+</section>
+<section>
+<h2>What does each ingredient add?</h2>
+<p class="note">The first three benchmarks stay fixed. The other five use your chosen cutoff and gauge check. The two-hour check requires a recent 10 cm movement or a radar motion and depth match. Each bar shows the share of regional false hours removed. Orange rows lost at least one detection.</p>
+<div class="scroll"><table><thead><tr><th>Method</th><th>False hours</th><th>Removed</th><th>Kept</th><th>≥60 min kept</th></tr></thead><tbody id="rules"></tbody></table></div>
+<p class="note">Pooled uses the earlier ten features plus a harbor adjustment. Seasonal adds calendar effects. Local period adds the strength and growth of the oscillation. Swapped uses the other harbor’s period as a control.</p>
+</section>
+<section>
+<h2>When does the joint score help?</h2>
+<div class="scroll"><table><thead><tr><th>Season</th><th>Swings</th><th>Regional false</th><th>Joint false</th><th>Kept</th><th>≥60 min kept</th></tr></thead><tbody id="seasons"></tbody></table></div>
+<p class="note" id="losses"></p>
+<details><summary>Inspect every qualifying swing, including regional misses</summary>
+<div class="scroll" id="details"><table><thead><tr><th>Start · UTC</th><th>Harbor</th><th>Check · UTC</th><th>Joint result</th></tr></thead><tbody id="cases"></tbody></table></div>
+</details></section>
+<section>
+<h2>What changes on a three-hour watch?</h2>
+<p class="note">This separate check compares the two-hour gauge rule with the same rule plus the conservative joint score. Only the harbor and period selectors apply. Each watch blocks repeats for three hours and earns credit for starts 30 to under 210 minutes later.</p>
+<p id="watch" class="note key"></p>
+</section>
+<section>
+<h2>How distinct are the two periods?</h2>
+<p class="note">Fixed training years, 2010–21. The curves show average power relative to nearby frequencies. Only local peaks in the original power spectrum are eligible. Orange marks the eligible peak with the largest ratio. Annual refits estimate their own periods.</p>
+<div id="charts"></div>
+<p class="note">These are empirical oscillations in six-minute water levels. A single gauge cannot separate harbor resonance from lake motion, atmospheric forcing or measurement effects.</p>
+</section>
+</main>
+<footer>Historical replay of rapid water-level swings. A qualifying start requires a 30 cm change within 30 minutes and a reversal. Repeated false hours can belong to one storm. Lead is measured from the archive clock to the gauge start. No public warnings are issued.<br><a href="https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/v0.5.0/docs/RESONANCE.md">Study, methods and data</a> · MIT code · CC BY 4.0 research</footer>
+<script>
+const D=@@DATA@@;
+const el=id=>document.getElementById(id);
+const fmt=n=>n.toLocaleString('en-US'), ratio=(a,b)=>b?fmt(a)+' / '+fmt(b):'—';
+const pc=(a,b)=>b?(100*a/b).toFixed(2)+'%':'—';
+const row=(cells,cls='')=>'<tr class="'+cls+'">'+cells.map(x=>'<td>'+x+'</td>').join('')+'</tr>';
+const design={
+recent:'April–October. Both ports contribute to the 2010–21 fit. These outcomes had been examined in earlier experiments.',
+rolling:'April–October. Each refit uses both ports from 2010 through the prior year. This overlaps the fixed test.',
+archive:'May–September. The 2010–21 model is applied backward. Older weather coverage differs.',
+extension:'April and October. Both sites were scored after freezing the models. These earlier records test transfer backward in time.'};
+const cuts={all:'Keep all training detections.',margin:'Remove only below half the odds at the primary cutoff.',p95:'Keep at least 95% of training catches and 95% of hour-ahead catches.'};
+function show(){
+ const panel=el('panel').value, port=el('port').value, cut=el('cut').value;
+ const suffix='_'+cut+el('stack').value, key='joint'+suffix;
+ const group=name=>D.counts[[panel,port,name].join('|')];
+ const data=group('All'), r=data.regional, a=data[key], b=data.two_hour;
+ const keep=(z,j)=>ratio(z[j],r[j]), saved=r[0]-a[0], extra=b[0]-a[0];
+ const inView=q=>q.panel===panel&&(port==='Both'||q.port===port);
+ el('design').textContent=design[panel]+' '+cuts[cut];
+ el('tiles').innerHTML=[[fmt(a[0]),'Joint false hours'],[pc(saved,r[0]),'Reduction from regional'],[keep(a,1),'Catches retained'],[keep(a,2),'≥60 min retained']].map(([v,h])=>'<div><b>'+v+'</b><small>'+h+'</small></div>').join('');
+ el('summary').className=a[1]<r[1]?'bad':'';
+ el('summary').textContent='Joint score vs. the two-hour check alone · '+(extra===0?'Same number of false hours':fmt(Math.abs(extra))+(extra>0?' fewer':' more')+' false hours')+'. '+(!r[1]?'No regional catch to test retention.':a[1]===r[1]?'Every regional detection kept its original lead.':(r[1]-a[1])+(r[1]-a[1]===1?' regional detection lost.':' regional detections lost.'));
+ el('context').textContent=fmt(r[4])+' eligible hours and '+r[3]+' qualifying swings. The regional rule already missed '+(r[3]-r[1])+'. Each positive hour needs a swing starting 30 to under 90 minutes later. A dash means no cases to assess.';
+ const names=[['Regional','regional'],['Two-hour check','two_hour'],['Earlier full score','keep_full'],['Pooled','pooled'+suffix],['Seasonal','seasonal'+suffix],['Local period','resonance'+suffix],['Joint','joint'+suffix],['Swapped','swapped'+suffix]];
+ el('rules').innerHTML=names.map(([label,k])=>{
+  const z=data[k],d=r[0]-z[0],w=r[0]?100*d/r[0]:0;
+  return row([label,fmt(z[0]),fmt(d)+' · '+pc(d,r[0])+'<span class="bar"><i style="width:'+w+'%"></i></span>',keep(z,1),keep(z,2)],(key===k?'hot ':'')+(z[1]<r[1]?'bad':''));
+ }).join('');
+ el('seasons').innerHTML=['April','May-Jun','Jul-Sep','October'].filter(group).map(name=>{
+  const d=group(name),z=d[key],p=d.regional;
+  return row([name,p[3],fmt(p[0]),fmt(z[0]),ratio(z[1],p[1]),ratio(z[2],p[2])],z[1]<p[1]?'bad':'');
+ }).join('');
+ const events=D.events.filter(inView),lost=events.filter(q=>+q.regional&&!+q[key]);
+ el('losses').textContent=lost.length?'Lost starts in UTC · '+lost.map(q=>q.start+' '+q.port+' ('+q.lead+' min)').join(' / '):events.length?'No additional hourly detections lost in this selection.':'No qualifying starts observed in this selection.';
+ el('cases').innerHTML=events.map(q=>row([q.start,q.port,q.utc,+q[key]?q.lead+' min kept':+q.regional?q.lead+' min lost':'Regional miss'],+q.regional&&!+q[key]?'bad':'')).join('');
+ const watch=k=>D.watches.filter(q=>inView(q)&&q.rule===k);
+ const sum=(k,f)=>watch(k).reduce((n,q)=>n+Number(q[f]),0);
+ const v=f=>sum('joint_margin_two',f);
+ el('watch').textContent='False watches · '+fmt(sum('two_hour','false'))+' → '+fmt(v('false'))+'. Changes to detections · '+v('lost')+' lost, '+v('gained')+' gained, '+v('delayed')+' delayed and '+v('earlier')+' earlier. Incomplete watches excluded · '+sum('two_hour','censored')+' before and '+v('censored')+' after.';
+}
+function plot(site){
+ const s=D.spectrum.filter(q=>q.port===site), peak=s.find(q=>+q.selected);
+ const years=D.support.filter(q=>q.port===site);
+ const x=k=>27+(k-8)*10,y=r=>149-43*r;
+ const points=s.map(q=>x(q.bin)+','+y(q.contrast)).join(' ');
+ const path='<polyline points="'+points+'" fill="none" stroke="#08717a" stroke-width="2.6" stroke-linejoin="round"/>';
+ let axis='';
+ for(let i=0;i<=3;i++){
+  axis+='<path d="M27 '+y(i)+' h320" stroke="'+(i===1?'#82a9a6':'#dce5e5')+'"/><text x="5" y="'+(y(i)+4)+'">'+i+'×</text>';
+ }
+ for(let i=8;i<=40;i+=8)axis+='<text text-anchor="middle" x="'+x(i)+'" y="167">'+i+'</text>';
+ const dots=s.map(q=>'<circle cx="'+x(q.bin)+'" cy="'+y(q.contrast)+'" r="'+(+q.selected?5:2)+'" fill="'+(+q.selected?'#b94917':'#08717a')+'"><title>'+Number(q.minutes).toFixed(1)+' min · '+Number(q.contrast).toFixed(2)+'×</title></circle>').join('');
+ return '<figure><figcaption>'+site+'<span class="key">'+Number(peak.minutes).toFixed(1)+' minutes</span></figcaption><svg viewBox="0 0 368 195" fill="#466369" font-size="11" role="img" aria-label="'+site+' spectral contrast, peak '+Number(peak.contrast).toFixed(2)+' times background">'+axis+path+dots+'<text text-anchor="middle" x="187" y="188">Cycles per 12 hours</text></svg><small>Selected peak · '+Number(peak.contrast).toFixed(2)+'× background. Same peak in '+years.filter(q=>+q.same).length+' of '+years.length+' years.</small></figure>';
+}
+document.querySelector('form').addEventListener('change',show);
+el('charts').innerHTML=['Ludington','Holland'].map(plot).join('');
+show();
+</script>
+</html>
