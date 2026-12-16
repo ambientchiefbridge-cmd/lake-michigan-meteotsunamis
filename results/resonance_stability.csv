@@ -1,0 +1,73 @@
+panel,omitted,cut,threshold,ludington_bin,holland_bin,ref_hits,lost,lost_long,extra_saved,losses
+recent,2010,all,-5.290901,13,28,48,4,0,225,Holland 2026-06-12 10:36 (36 min) | Ludington 2024-08-06 03:42 (42 min) | Ludington 2025-10-18 13:36 (36 min) | Ludington 2026-09-02 11:36 (36 min)
+recent,2010,margin,-5.9840482,13,28,48,0,0,21,
+archive,2010,all,-5.290901,13,28,60,2,1,129,Ludington 2000-05-18 10:42 (42 min) | Ludington 2004-08-27 09:18 (78 min)
+archive,2010,margin,-5.9840482,13,28,60,0,0,3,
+extension,2010,all,-5.290901,13,28,26,0,0,118,
+extension,2010,margin,-5.9840482,13,28,26,0,0,14,
+recent,2011,all,-5.2747918,13,28,48,3,0,255,Holland 2026-06-12 10:36 (36 min) | Ludington 2024-08-06 03:42 (42 min) | Ludington 2025-10-18 13:36 (36 min)
+recent,2011,margin,-5.967939,13,28,48,1,0,37,Ludington 2024-08-06 03:42 (42 min)
+archive,2011,all,-5.2747918,13,28,60,1,0,153,Ludington 2000-07-08 21:36 (36 min)
+archive,2011,margin,-5.967939,13,28,60,0,0,12,
+extension,2011,all,-5.2747918,13,28,26,0,0,98,
+extension,2011,margin,-5.967939,13,28,26,0,0,17,
+recent,2012,all,-5.1580681,13,28,48,2,0,210,Holland 2026-06-12 10:36 (36 min) | Ludington 2024-08-06 03:42 (42 min)
+recent,2012,margin,-5.8512153,13,28,48,0,0,21,
+archive,2012,all,-5.1580681,13,28,60,2,0,141,Ludington 2000-05-18 10:42 (42 min) | Ludington 2000-07-08 21:36 (36 min)
+archive,2012,margin,-5.8512153,13,28,60,0,0,4,
+extension,2012,all,-5.1580681,13,28,26,1,0,102,Ludington 2002-10-05 04:48 (48 min)
+extension,2012,margin,-5.8512153,13,28,26,0,0,12,
+recent,2013,all,-5.3374728,13,28,48,2,0,188,Ludington 2024-08-06 03:42 (42 min) | Ludington 2025-10-18 13:36 (36 min)
+recent,2013,margin,-6.03062,13,28,48,0,0,29,
+archive,2013,all,-5.3374728,13,28,60,0,0,92,
+archive,2013,margin,-6.03062,13,28,60,0,0,3,
+extension,2013,all,-5.3374728,13,28,26,0,0,90,
+extension,2013,margin,-6.03062,13,28,26,0,0,12,
+recent,2014,all,-5.0454865,13,28,48,3,0,303,Holland 2026-06-12 10:36 (36 min) | Ludington 2024-08-06 03:42 (42 min) | Ludington 2025-10-18 13:36 (36 min)
+recent,2014,margin,-5.7386337,13,28,48,0,0,33,
+archive,2014,all,-5.0454865,13,28,60,1,0,167,Ludington 2000-07-08 21:36 (36 min)
+archive,2014,margin,-5.7386337,13,28,60,0,0,9,
+extension,2014,all,-5.0454865,13,28,26,1,0,140,Ludington 2002-10-05 04:48 (48 min)
+extension,2014,margin,-5.7386337,13,28,26,0,0,21,
+recent,2015,all,-5.0617157,13,28,48,4,0,314,Holland 2026-06-12 10:36 (36 min) | Ludington 2024-08-06 03:42 (42 min) | Ludington 2025-10-18 13:36 (36 min) | Ludington 2026-09-02 11:36 (36 min)
+recent,2015,margin,-5.7548629,13,28,48,0,0,29,
+archive,2015,all,-5.0617157,13,28,60,3,1,186,Ludington 2000-05-18 10:42 (42 min) | Ludington 2000-07-08 21:36 (36 min) | Ludington 2004-08-27 09:18 (78 min)
+archive,2015,margin,-5.7548629,13,28,60,0,0,9,
+extension,2015,all,-5.0617157,13,28,26,1,0,153,Ludington 2002-10-05 04:48 (48 min)
+extension,2015,margin,-5.7548629,13,28,26,0,0,20,
+recent,2016,all,-5.1088734,13,28,48,3,0,253,Holland 2026-06-12 10:36 (36 min) | Ludington 2024-08-06 03:42 (42 min) | Ludington 2025-10-18 13:36 (36 min)
+recent,2016,margin,-5.8020206,13,28,48,0,0,24,
+archive,2016,all,-5.1088734,13,28,60,0,0,132,
+archive,2016,margin,-5.8020206,13,28,60,0,0,4,
+extension,2016,all,-5.1088734,13,28,26,1,0,128,Ludington 2002-10-05 04:48 (48 min)
+extension,2016,margin,-5.8020206,13,28,26,0,0,16,
+recent,2017,all,-5.1689194,13,28,48,3,0,247,Holland 2026-06-12 10:36 (36 min) | Ludington 2024-08-06 03:42 (42 min) | Ludington 2025-10-18 13:36 (36 min)
+recent,2017,margin,-5.8620666,13,28,48,0,0,24,
+archive,2017,all,-5.1689194,13,28,60,1,0,143,Ludington 2000-07-08 21:36 (36 min)
+archive,2017,margin,-5.8620666,13,28,60,0,0,4,
+extension,2017,all,-5.1689194,13,28,26,0,0,107,
+extension,2017,margin,-5.8620666,13,28,26,0,0,15,
+recent,2018,all,-5.6493736,13,28,48,2,0,99,Holland 2026-06-12 10:36 (36 min) | Ludington 2024-08-06 03:42 (42 min)
+recent,2018,margin,-6.3425208,13,28,48,0,0,15,
+archive,2018,all,-5.6493736,13,28,60,0,0,49,
+archive,2018,margin,-6.3425208,13,28,60,0,0,0,
+extension,2018,all,-5.6493736,13,28,26,0,0,54,
+extension,2018,margin,-6.3425208,13,28,26,0,0,4,
+recent,2019,all,-4.9575778,13,28,48,5,1,408,Holland 2026-06-12 10:36 (36 min) | Ludington 2024-06-26 15:24 (84 min) | Ludington 2024-08-06 03:42 (42 min) | Ludington 2025-10-18 13:36 (36 min) | Ludington 2026-09-02 11:36 (36 min)
+recent,2019,margin,-5.650725,13,28,48,0,0,37,
+archive,2019,all,-4.9575778,13,28,60,2,1,278,Ludington 2001-07-24 02:48 (48 min) | Ludington 2004-08-27 09:18 (78 min)
+archive,2019,margin,-5.650725,13,28,60,0,0,3,
+extension,2019,all,-4.9575778,13,28,26,2,0,175,Ludington 2002-10-02 14:36 (36 min) | Ludington 2002-10-05 04:48 (48 min)
+extension,2019,margin,-5.650725,13,28,26,0,0,15,
+recent,2020,all,-5.0915747,13,28,48,3,0,251,Holland 2026-06-12 10:36 (36 min) | Ludington 2024-08-06 03:42 (42 min) | Ludington 2025-10-18 13:36 (36 min)
+recent,2020,margin,-5.7847219,13,28,48,0,0,22,
+archive,2020,all,-5.0915747,13,28,60,0,0,138,
+archive,2020,margin,-5.7847219,13,28,60,0,0,4,
+extension,2020,all,-5.0915747,13,28,26,0,0,94,
+extension,2020,margin,-5.7847219,13,28,26,0,0,11,
+recent,2021,all,-5.5272367,13,28,48,3,0,196,Holland 2026-06-12 10:36 (36 min) | Ludington 2024-08-06 03:42 (42 min) | Ludington 2025-10-18 13:36 (36 min)
+recent,2021,margin,-6.2203839,13,28,48,1,0,24,Ludington 2024-08-06 03:42 (42 min)
+archive,2021,all,-5.5272367,13,28,60,1,0,127,Ludington 2000-07-08 21:36 (36 min)
+archive,2021,margin,-6.2203839,13,28,60,0,0,10,
+extension,2021,all,-5.5272367,13,28,26,0,0,53,
+extension,2021,margin,-6.2203839,13,28,26,0,0,9,

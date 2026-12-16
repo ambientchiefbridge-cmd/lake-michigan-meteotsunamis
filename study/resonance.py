@@ -230,8 +230,11 @@ def evaluate(rows):
 
 
 def run():
+    from .resonance_stability import audit
+
     rows, events, coverage = inputs()
     ledger = evaluate(rows)
+    audit(rows)
     print("Evaluated", len(ledger), "regional flags including overlapping replays.")
     return ledger, events, coverage
 

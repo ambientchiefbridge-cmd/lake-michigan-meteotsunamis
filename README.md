@@ -10,6 +10,14 @@
 
 > **Research only.** We measure rapid gauge swings. Several processes can produce them, including weather-driven waves. The results do not establish the cause of any individual event or the time a hazard reaches a beach. This project does not issue warnings.
 
+## Seasonal calibration and local oscillations · v0.5.0
+
+[Interactive report](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.5.0/Resonance.html) · [Study and methods](docs/RESONANCE.md) · [Every detection and miss](results/resonance_events.csv) · [New input archive](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.5.0)
+
+**The conservative combination removed 24 more false hours in 2022–26 while preserving all 48 regional detections.** Across both harbors, the two-hour gauge check lowered false hours from 2,115 to 2,069. Adding season and local oscillation features brought that to 2,045. All 20 hour-ahead detections kept their original lead. The primary cutoff removed 286 false hours in total but lost three detections.
+
+After freezing the models we collected 25,357 additional hours from April and October 2000–09. The conservative combination removed 15 more false hours than the two-hour check and kept 26/26 detections. Seasonal adjustment alone saved twice as many additional hours there. Evidence for a specific harbor resonance effect remains mixed. [Compare all cutoffs](results/resonance_counts.csv) and [training-year sensitivity](results/resonance_stability.csv).
+
 ## Flag priority and seasonal transfer · v0.4.0
 
 [Interactive comparison](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.4.0/Priority.html) · [Findings and limitations](docs/PRIORITY.md) · [Event ledger](results/priority_events.csv) · [Source archive](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.4.0)
@@ -65,9 +73,9 @@ python -m study.replay
 python -m unittest discover -s tests -v
 ```
 
-The replay works offline once dependencies are installed. It reads [versioned inputs](data/), rewrites [result tables](results/) and rebuilds the [benchmark](reports/Combined-model.html), [offshore](reports/Offshore.html), [two-harbor](reports/Propagation.html) and [priority](reports/Priority.html) reports. Open the files locally to compare thresholds, periods, hourly flags and three-hour watches. GitHub displays HTML as source.
+The replay works offline once dependencies are installed. It reads [versioned inputs](data/), rewrites [result tables](results/) and rebuilds the [benchmark](reports/Combined-model.html), [offshore](reports/Offshore.html), [two-harbor](reports/Propagation.html), [priority](reports/Priority.html) and [seasonal calibration](reports/Resonance.html) reports. Open the files locally to compare thresholds, periods, hourly flags and three-hour watches. GitHub displays HTML as source.
 
-For deeper checks, see [data provenance and input audits](docs/DATA.md). The optional archives let you compare every gauge value against its original NOAA response and recompute all 12,960 radar classifications. No API keys, paid data or large-file extensions are required.
+For deeper checks, see [data provenance and input audits](docs/DATA.md). The optional archives let you compare every gauge value against its original NOAA response and recompute the radar classifications. No API keys, paid data or large-file extensions are required.
 
 ## Explore and contribute
 

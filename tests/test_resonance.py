@@ -149,6 +149,24 @@ class ReplayTests(unittest.TestCase):
             self.assertEqual(row["joint_margin_two"], row["two_hour"])
         self.assertTrue(any(q["regional"] != q["two_hour"] for q in watch))
 
+    def test_deletion_audit_and_nonoverlap(self):
+        cases = [q for q in self.events if q["panel"] != "recent"]
+        self.assertEqual(len({(q["port"], q["utc"]) for q in cases}), len(cases))
+        self.assertEqual(sum(int(q["joint_margin_two"]) for q in cases), 164)
+        self.assertEqual(
+            sum(int(q["joint_margin_two"]) for q in cases if int(q["lead"]) >= 60), 71
+        )
+        rows = [
+            q
+            for q in read("resonance_stability.csv")
+            if q["panel"] == "recent" and q["cut"] == "margin"
+        ]
+        self.assertEqual(len(rows), 12)
+        self.assertEqual(
+            {q["omitted"] for q in rows if int(q["lost"])}, {"2011", "2021"}
+        )
+        self.assertEqual(sum(int(q["lost_long"]) for q in rows), 0)
+
     def test_primary_totals_and_matching_detections(self):
         for panel in WINDOWS:
             a = {

@@ -91,3 +91,22 @@ The archive contains 169 compressed responses and 7,351 regional radar windows. 
 - For an independent refresh use a separate checkout. `python -m study.season_inputs --download --write` and `python -m study.season_radar --download` retrieve the seasonal inputs. Run `python -m study.quiet` before `python -m study.season_radar --quiet --download`. Archive revisions may differ from the frozen results.
 
 Read the [priority experiment](PRIORITY.md) for the scoring design, selection history and limitations.
+
+## Seasonal calibration and local spectra · v0.5.0
+
+The [new input archive](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.5.0/Resonance-inputs.zip) covers the first replay of April and October 2000–09 at both harbors. It contains 100 compressed station responses and 2,552 radar crops. Its SHA-256 digest is `91eeb4b3b8f22c550b1cc1cd846c106cb8d1b3b3bc49f878737784d28601459e`. All normal replay inputs are already in the repository.
+
+- The [source manifest](../data/early_sources.csv) gives original [NOAA CO-OPS](https://api.tidesandcurrents.noaa.gov/api/prod/) and [Iowa Environmental Mesonet](https://mesonet.agron.iastate.edu/ASOS/) requests and decompressed hashes. `data/inputs/early_seasons.npz` uses the same grid, data checks and naming convention as the v0.4 April and October file. Successful requests can return no observations. Holland has no usable local pressure in these months, and Ludington has partial coverage. The fixed training mean replaces missing pressure features.
+- The [radar manifest](../data/early_frames.csv) has 2,564 requests. Twelve were unavailable in October 2003. Files under `radar/season/<port>` hold the original indexed crops. The [classifications](../data/early_weather.csv) include 1,898 complete and 12 missing radar checks. Where needed, the existing regional fallback and the score’s training-mean substitution apply.
+- [Frozen parameters](../results/resonance_models.csv) are numerical inputs. Replay refits for comparison and then scores with the published parameters. In [the flag ledger](../results/resonance_flags.csv), `all` is the primary cutoff, `margin` is conservative, `p95` is the 95% comparison and a blank score marks prior movement of at least 30 cm. The [event ledger](../results/resonance_events.csv) includes parent misses. The suffix `_two` means that a flag must also pass the two-hour check. Panels overlap in 2022–26. Use `panel,port,utc` to identify a flag.
+
+To audit the new observations, put the downloaded ZIP at the repository root and run
+
+```sh
+python -m zipfile -e Resonance-inputs.zip data
+python -m study.season_inputs --early
+python -m study.season_radar --early
+python -m study.archive_seasons --early
+```
+
+The last command recreates the archive. To refresh from the providers in a separate checkout use `python -m study.season_inputs --early --download --write` followed by `python -m study.season_radar --early --download`. Provider revisions may change these results. [Full experiment and limitations](RESONANCE.md).
