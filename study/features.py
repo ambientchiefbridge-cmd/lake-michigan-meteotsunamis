@@ -24,11 +24,12 @@ def sample(lon, lat):
     )
 
 
-def profile(angle):
+def profile(angle, lat=LAT, lon=LON):
     # Backward ray from Ludington to the first sustained shoreline.
     d = np.arange(0.125, 210, 0.25)
     a = math.radians(angle)
-    h = sample(LON - d * math.cos(a) / kmLon, LAT - d * math.sin(a) / 111.2)
+    scale = 111.2 * math.cos(math.radians(lat))
+    h = sample(lon - d * math.cos(a) / scale, lat - d * math.sin(a) / 111.2)
     wet = np.flatnonzero(h > 0)
     if not len(wet) or wet[0] > 20:
         return np.array([])
@@ -36,10 +37,10 @@ def profile(angle):
     return h[: wet[stop[0]] + 1] if len(stop) else h[: wet[-1] + 1]
 
 
-def depthmetrics(speed, angle):
+def depthmetrics(speed, angle, lat=LAT, lon=LON):
     if speed <= 0 or abs(angle) > 70:
         return [None] * 6
-    h = profile(angle)
+    h = profile(angle, lat, lon)
     if len(h) == 0:
         return [None] * 6
     ratio = speed / np.sqrt(9.81 * np.where(h > 0, h, np.nan))
@@ -92,11 +93,11 @@ def frames_at(t):
     return items
 
 
-def velocity(a, b):
+def velocity(a, b, bounds=(116, 295, 94, 331), scale=kmLon):
     # Weighted normalized cross-correlation within a fixed west-of-Ludington domain.
     # Index the complete native arrays on the same grid. Use the validity of all
     # candidate shifts across the crop to avoid wraparound.
-    y0, y1, x0, x1 = 116, 295, 94, 331
+    y0, y1, x0, x1 = bounds
     ry, rx = 48, 67
     src = a[y0 - ry : y1 + ry, x0 - rx : x1 + rx]
     dest = b[y0:y1, x0:x1]
@@ -107,7 +108,7 @@ def velocity(a, b):
     norm = corr(src**2, np.ones_like(dest)).clip(min=0) * np.sum(dest**2)
     score = corr(src, dest) / np.sqrt(norm + 1e-6)
     ys, xs = np.indices(score.shape)
-    east = (rx - xs) * 0.01 * kmLon / 1.2
+    east = (rx - xs) * 0.01 * scale / 1.2
     north = (ys - ry) * 1.112 / 1.2
     score[east**2 + north**2 > 45**2] = -1
     i = np.unravel_index(score.argmax(), score.shape)

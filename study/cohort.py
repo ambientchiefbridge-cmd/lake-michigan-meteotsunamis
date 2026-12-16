@@ -28,13 +28,15 @@ def read(f):
         return list(csv.DictReader(inp))
 
 
-def records(years=range(2006, 2027)):
+def ludington(year):
+    with np.load(root / "inputs" / f"{year}.npz") as g:
+        return g["w"], g["p"]
+
+
+def records(years=range(2006, 2027), load=ludington):
     rows = []
     for year in years:
-        dest = root / "inputs" / f"{year}.npz"
-        with np.load(dest) as g:
-            w = g["w"]
-            p = g["p"]
+        w, p = load(year)
         byhour = np.arange(40, len(w) - 30, 10)
         sw = study.candidates(w)
 

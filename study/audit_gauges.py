@@ -10,13 +10,13 @@ import numpy as np
 from .cohort import read, root
 
 
-def grid(raw, series, year, month):
+def grid(raw, series, year, month, station="9087023"):
     doc = json.loads(raw)
     result = np.full(calendar.monthrange(year, month)[1] * 240, np.nan)
     if "data" not in doc:
         assert "No data" in str(doc)
         return result
-    assert str(doc["metadata"]["id"]) == "9087023"
+    assert str(doc["metadata"]["id"]) == station
     entries = doc["data"]
     origin = np.datetime64(f"{year}-{month:02d}-01T00:00")
     minutes = (

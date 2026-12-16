@@ -34,12 +34,12 @@ def url(t):
 thread = threading.local()
 
 
-def retrieve(t):
+def retrieve(t, directory=frames, top=400):
     name = key(t)
     u = url(t)
-    f = frames / (name + ".npz")
+    f = directory / (name + ".npz")
     if not f.exists():
-        frames.mkdir(exist_ok=True)
+        directory.mkdir(exist_ok=True, parents=True)
         if not hasattr(thread, "s"):
             thread.s = requests.Session()
         for j in range(3):
@@ -49,8 +49,8 @@ def retrieve(t):
                 r.raise_for_status()
                 im = Image.open(io.BytesIO(r.content))
                 assert im.size == (6000, 2600) and im.mode == "P", (im.size, im.mode)
-                # Regional grid from -90 to -85 W, 46 to 42 N. Top left center is (-90,46).
-                vals = np.array(im.crop((3600, 400, 4100, 800)))
+                # Default NW center is (-90,46), or (-90,45) for Holland.
+                vals = np.array(im.crop((3600, top, 4100, top + 400)))
                 assert vals.max() <= 21
                 np.savez_compressed(
                     f,
