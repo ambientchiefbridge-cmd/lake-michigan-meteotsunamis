@@ -33,7 +33,7 @@ def ludington(year):
         return g["w"], g["p"]
 
 
-def records(years=range(2006, 2027), load=ludington):
+def records(years=range(2006, 2027), load=ludington, month=5):
     rows = []
     for year in years:
         w, p = load(year)
@@ -52,7 +52,7 @@ def records(years=range(2006, 2027), load=ludington):
             if not valid[j]:
                 continue
             event = next(((k, f, m, r) for k, f, m, r in sw if 5 <= k - i < 15), None)
-            t = study.stamp(year, i)
+            t = study.stamp(year, i, month)
             rows.append(
                 dict(
                     utc=t,
@@ -63,7 +63,7 @@ def records(years=range(2006, 2027), load=ludington):
                     pressure=round(float(press[j]), 2) if np.isfinite(press[j]) else "",
                     active=int(severity[j] >= 0.15 - 1e-8),
                     event=int(bool(event)),
-                    start=study.stamp(year, event[0]) if event else "",
+                    start=study.stamp(year, event[0], month) if event else "",
                     lead=6 * (event[0] - i) if event else "",
                     cross_lead=6 * (event[1] - i) if event else "",
                     move_cm=round(event[2] * 100, 1) if event else "",

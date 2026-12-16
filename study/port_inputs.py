@@ -32,9 +32,9 @@ CACHE = root / "cache" / "ports"
 PATH = root / "inputs" / "ports.npz"
 
 
-def jobs():
-    for y in range(1998, 2027):
-        for m in range(5, 10):
+def jobs(years=range(1998, 2027), months=range(5, 10)):
+    for y in years:
+        for m in months:
             for series, product in (
                 ("w", "water_level"),
                 ("p", "air_pressure"),

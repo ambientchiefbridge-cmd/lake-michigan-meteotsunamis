@@ -5,8 +5,8 @@ from datetime import datetime, timedelta
 import numpy as np
 
 
-def stamp(year, i):
-    start = datetime(2018, 4, 1) if year == "case" else datetime(year, 5, 1)
+def stamp(year, i, month=5):
+    start = datetime(2018, 4, 1) if year == "case" else datetime(year, month, 1)
     return (start + timedelta(minutes=6 * int(i))).strftime("%Y-%m-%d %H:%M")
 
 

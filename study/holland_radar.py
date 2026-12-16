@@ -18,35 +18,46 @@ from .radar import dates, key, retrieve
 
 HOL = (42.7733, -86.2128)
 DIR = root / "radar" / "holland"
-SCALE = 111.2 * math.cos(math.radians(HOL[0]))
-Y, X = np.mgrid[:400, :500]
-LAT, LON = 45 - Y * 0.01, -90 + X * 0.01
-NORTH = (LAT - HOL[0]) * 111.2
-EAST = (LON - HOL[1]) * SCALE
-BOX = (abs(NORTH) <= 100) & (EAST >= -210) & (EAST <= -20)
-LAKE = (
-    (abs(NORTH) <= 75)
-    & (EAST >= -120)
-    & (EAST <= -10)
-    & (features.sample(LON, LAT) >= 10)
-)
-assert not LAKE[:, :150].any()
-WEST = np.roll(LAKE, -150, axis=1)
-iy, ix = np.where(BOX)
-BOUNDS = (iy.min(), iy.max() + 1, ix.min(), ix.max() + 1)
-assert (
-    BOUNDS[0] >= 48
-    and BOUNDS[1] + 48 <= 400
-    and BOUNDS[2] >= 67
-    and BOUNDS[3] + 67 <= 500
-)
 
 
-def area(mask):
-    return round(float(mask.sum()) * 1.112 * 0.01 * SCALE, 2)
+class Footprint:
+    """Native IEM crop coordinates and west-of-port masks for either harbor."""
+
+    def __init__(self, site, top, directory):
+        self.site = site
+        self.top = top
+        self.directory = directory
+        self.scale = 111.2 * math.cos(math.radians(site[0]))
+        y, x = np.mgrid[:400, :500]
+        lat, lon = (50 - top * 0.01) - y * 0.01, -90 + x * 0.01
+        self.north = (lat - site[0]) * 111.2
+        self.east = (lon - site[1]) * self.scale
+        self.box = (abs(self.north) <= 100) & (self.east >= -210) & (self.east <= -20)
+        self.lake = (
+            (abs(self.north) <= 75)
+            & (self.east >= -120)
+            & (self.east <= -10)
+            & (features.sample(lon, lat) >= 10)
+        )
+        assert not self.lake[:, :150].any()
+        self.west = np.roll(self.lake, -150, axis=1)
+        iy, ix = np.where(self.box)
+        self.bounds = (iy.min(), iy.max() + 1, ix.min(), ix.max() + 1)
+        if site == (features.LAT, features.LON):
+            # Preserve the exact original cross-correlation bounds.
+            self.bounds = (116, 295, 94, 331)
+        a, b, c, d = self.bounds
+        assert a >= 48 and b + 48 <= 400 and c >= 67 and d + 67 <= 500
+
+    def area(self, mask):
+        return round(float(mask.sum()) * 1.112 * 0.01 * self.scale, 2)
 
 
-def inspect(t, download=False, manifest=None):
+HOLLAND = Footprint(HOL, 500, DIR)
+LAKE, WEST = HOLLAND.lake, HOLLAND.west
+
+
+def inspect(t, download=False, manifest=None, site=HOLLAND):
     logged = []
     images = []
     status = {
@@ -63,9 +74,9 @@ def inspect(t, download=False, manifest=None):
         "km": "",
     }
     for when in reversed(dates(t)):
-        file = DIR / (key(when) + ".npz")
+        file = site.directory / (key(when) + ".npz")
         if download:
-            r = retrieve(when, DIR, 500)
+            r = retrieve(when, site.directory, site.top)
             logged.append(
                 [*r, sha256(file.read_bytes()).hexdigest() if file.is_file() else ""]
             )
@@ -87,9 +98,9 @@ def inspect(t, download=False, manifest=None):
         if not images:
             strong = grid >= 14
             status.update(
-                area=area(strong & BOX),
-                lake=area(strong & LAKE),
-                west=area(strong & WEST),
+                area=site.area(strong & site.box),
+                lake=site.area(strong & site.lake),
+                west=site.area(strong & site.west),
             )
             if status["area"] < 100:
                 status["status"] = "ok"
@@ -100,7 +111,10 @@ def inspect(t, download=False, manifest=None):
         for g in images[::-1]
     ]
     vels = np.array(
-        [features.velocity(a, b, BOUNDS, SCALE) for a, b in itertools.pairwise(fields)]
+        [
+            features.velocity(a, b, site.bounds, site.scale)
+            for a, b in itertools.pairwise(fields)
+        ]
     )
     u, v = vels[:, :2].mean(axis=0)
     speed = math.hypot(u, v)
@@ -111,10 +125,10 @@ def inspect(t, download=False, manifest=None):
         and u > 0
         and speed >= 5
     )
-    km = features.depthmetrics(speed, head, *HOL)[3] if stable else None
-    x, y = EAST[BOX & strong], NORTH[BOX & strong]
+    km = features.depthmetrics(speed, head, *site.site)[3] if stable else None
+    x, y = site.east[site.box & strong], site.north[site.box & strong]
     sec = np.clip(-1000 * (x * u + y * v) / (u * u + v * v + 1.0e-9), 22 * 60, 130 * 60)
-    projected = area(np.hypot(x + 0.001 * sec * u, y + 0.001 * sec * v) <= 30)
+    projected = site.area(np.hypot(x + 0.001 * sec * u, y + 0.001 * sec * v) <= 30)
     aim = bool(stable and projected >= 100)
     status.update(
         status="ok",
