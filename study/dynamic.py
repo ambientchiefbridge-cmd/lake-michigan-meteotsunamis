@@ -28,6 +28,7 @@ class Sample:
     port: np.ndarray
     year: np.ndarray
     eligible: np.ndarray
+    earlier: np.ndarray | None = None
 
     @classmethod
     def build(cls, rows, outer=False):

@@ -35,7 +35,7 @@ def earlier_drivers(q):
     return [x.mean() / 100, prior, np.nan, np.nan]
 
 
-def agreement(x, freq):
+def agreement(x, freq, *, with_curve=False):
     """Fit observations 0..20, extrapolate 21..30. Zero credit for flat verification."""
     t = np.arange(31)
     phase = 2 * np.pi * freq[:, None] * t / 120
@@ -56,6 +56,12 @@ def agreement(x, freq):
     error = np.sum((y[:, 21:] - pred) ** 2, axis=1)
     skill = 1 - np.divide(error, variance, out=np.ones(len(y)), where=variance > 1e-10)
     r = variable_harmonic(x[:, :21], freq)[0]
+    if with_curve:
+        return (
+            r,
+            skill,
+            (basis @ coeff)[:, :, 0] + x[:, :21].mean(axis=1, keepdims=True),
+        )
     return r, skill
 
 
@@ -63,7 +69,9 @@ def apply(s, flags, parameters):
     find = {(q["port"], q["utc"]): i for i, q in enumerate(s.rows)}
     ix = np.array([find[q["port"], q["utc"]] for q in flags])
     x = s.x[ix]
-    prior = np.array([earlier_drivers(s.rows[i]) for i in ix]).round(8)
+    if s.earlier is None:
+        s.earlier = np.array([earlier_drivers(q) for q in s.rows]).round(8)
+    prior = s.earlier[ix]
     moves = np.ptp(np.lib.stride_tricks.sliding_window_view(x, 6, axis=1), axis=2)
     steady = moves[:, 20:].max(axis=1) <= moves[:, :16].max(axis=1) + 1e-8
     base = np.array([q["fixed_margin"] for q in flags], bool)

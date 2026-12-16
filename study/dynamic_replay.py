@@ -166,6 +166,9 @@ def paired(flags, rules, panel):
     w = np.random.default_rng(2511 + lo).multinomial(n, np.full(n, 1 / n), size=5000)
     for a, b in [
         ("both", "fixed_margin"),
+        ("wave_moving", "fixed_margin"),
+        ("wave_moving", "wave_fixed"),
+        ("wave_moving", "wave_center"),
         *[(f"moving_{c}", f"{m}_{c}") for c in CUTS for m in VARIANTS if m != "moving"],
     ]:
         diff = rules[b].astype(int) - rules[a].astype(int)
@@ -197,7 +200,7 @@ def paired(flags, rules, panel):
 
 def stability(s, samples):
     for omit in range(2010, 2022):
-        variants = ("fixed", "moving")
+        variants = ("fixed", "center", "moving")
         params = train(s, 2021, omit, variants)
         for panel, data in samples.items():
             if panel == "rolling":
@@ -208,7 +211,16 @@ def stability(s, samples):
                 else np.flatnonzero([includes(q, panel) for q in data.rows])
             )
             flags = predict(data, ix, 2021, params, variants)
-            for key in ("fixed_margin", "moving_margin", "both"):
+            apply(data, flags, params[0])
+            for key in (
+                "fixed_margin",
+                "center_margin",
+                "moving_margin",
+                "both",
+                "wave_fixed",
+                "wave_center",
+                "wave_moving",
+            ):
                 missed = [q for q in flags if q["lead"] and not q[key]]
                 yield {
                     "panel": panel,

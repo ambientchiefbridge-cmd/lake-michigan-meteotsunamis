@@ -1,109 +1,337 @@
 panel,omitted,rule,false,lost,lost_long,misses
 recent,2010,fixed_margin,2048,0,0,
+recent,2010,center_margin,2042,0,0,
 recent,2010,moving_margin,2043,0,0,
 recent,2010,both,2043,0,0,
+recent,2010,wave_fixed,2013,0,0,
+recent,2010,wave_center,2012,0,0,
+recent,2010,wave_moving,2012,0,0,
 archive,2010,fixed_margin,2676,0,0,
+archive,2010,center_margin,2674,0,0,
 archive,2010,moving_margin,2674,0,0,
 archive,2010,both,2674,0,0,
+archive,2010,wave_fixed,2660,0,0,
+archive,2010,wave_center,2655,0,0,
+archive,2010,wave_moving,2655,0,0,
 extension,2010,fixed_margin,1018,0,0,
+extension,2010,center_margin,1012,0,0,
 extension,2010,moving_margin,1012,0,0,
 extension,2010,both,1012,0,0,
+extension,2010,wave_fixed,1006,0,0,
+extension,2010,wave_center,1004,0,0,
+extension,2010,wave_moving,1002,0,0,
+outer,2010,fixed_margin,1005,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2010,center_margin,996,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2010,moving_margin,995,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2010,both,995,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2010,wave_fixed,956,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2010,wave_center,959,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2010,wave_moving,956,1,1,Ludington 2013-11-17 22:24 (84 min)
 recent,2011,fixed_margin,2032,1,0,Ludington 2024-08-06 03:42 (42 min)
+recent,2011,center_margin,2030,2,0,Ludington 2024-08-06 03:42 (42 min) | Ludington 2025-10-18 13:36 (36 min)
 recent,2011,moving_margin,2030,2,0,Ludington 2024-08-06 03:42 (42 min) | Ludington 2025-10-18 13:36 (36 min)
 recent,2011,both,2029,2,0,Ludington 2024-08-06 03:42 (42 min) | Ludington 2025-10-18 13:36 (36 min)
+recent,2011,wave_fixed,1997,1,0,Ludington 2024-08-06 03:42 (42 min)
+recent,2011,wave_center,1996,1,0,Ludington 2024-08-06 03:42 (42 min)
+recent,2011,wave_moving,1996,1,0,Ludington 2024-08-06 03:42 (42 min)
 archive,2011,fixed_margin,2667,0,0,
+archive,2011,center_margin,2663,0,0,
 archive,2011,moving_margin,2663,0,0,
 archive,2011,both,2663,0,0,
+archive,2011,wave_fixed,2651,0,0,
+archive,2011,wave_center,2646,0,0,
+archive,2011,wave_moving,2646,0,0,
 extension,2011,fixed_margin,1015,0,0,
+extension,2011,center_margin,1013,0,0,
 extension,2011,moving_margin,1013,0,0,
 extension,2011,both,1013,0,0,
+extension,2011,wave_fixed,1003,0,0,
+extension,2011,wave_center,1001,0,0,
+extension,2011,wave_moving,999,0,0,
+outer,2011,fixed_margin,1005,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2011,center_margin,995,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2011,moving_margin,996,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2011,both,996,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2011,wave_fixed,956,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2011,wave_center,959,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2011,wave_moving,957,1,1,Ludington 2013-11-17 22:24 (84 min)
 recent,2012,fixed_margin,2048,0,0,
+recent,2012,center_margin,2045,0,0,
 recent,2012,moving_margin,2044,0,0,
 recent,2012,both,2044,0,0,
+recent,2012,wave_fixed,2013,0,0,
+recent,2012,wave_center,2011,0,0,
+recent,2012,wave_moving,2012,0,0,
 archive,2012,fixed_margin,2675,0,0,
+archive,2012,center_margin,2673,0,0,
 archive,2012,moving_margin,2673,0,0,
 archive,2012,both,2673,0,0,
+archive,2012,wave_fixed,2659,0,0,
+archive,2012,wave_center,2655,0,0,
+archive,2012,wave_moving,2654,0,0,
 extension,2012,fixed_margin,1020,0,0,
+extension,2012,center_margin,1017,0,0,
 extension,2012,moving_margin,1017,0,0,
 extension,2012,both,1017,0,0,
+extension,2012,wave_fixed,1008,0,0,
+extension,2012,wave_center,1006,0,0,
+extension,2012,wave_moving,1003,0,0,
+outer,2012,fixed_margin,1007,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2012,center_margin,1000,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2012,moving_margin,1000,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2012,both,1000,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2012,wave_fixed,958,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2012,wave_center,961,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2012,wave_moving,957,1,1,Ludington 2013-11-17 22:24 (84 min)
 recent,2013,fixed_margin,2040,0,0,
+recent,2013,center_margin,2034,0,0,
 recent,2013,moving_margin,2035,0,0,
 recent,2013,both,2035,0,0,
+recent,2013,wave_fixed,2005,0,0,
+recent,2013,wave_center,2004,0,0,
+recent,2013,wave_moving,2005,0,0,
 archive,2013,fixed_margin,2676,0,0,
+archive,2013,center_margin,2675,0,0,
 archive,2013,moving_margin,2675,0,0,
 archive,2013,both,2675,0,0,
+archive,2013,wave_fixed,2660,0,0,
+archive,2013,wave_center,2655,0,0,
+archive,2013,wave_moving,2656,0,0,
 extension,2013,fixed_margin,1020,0,0,
+extension,2013,center_margin,1016,0,0,
 extension,2013,moving_margin,1016,0,0,
 extension,2013,both,1016,0,0,
+extension,2013,wave_fixed,1008,0,0,
+extension,2013,wave_center,1006,0,0,
+extension,2013,wave_moving,1002,0,0,
+outer,2013,fixed_margin,1004,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2013,center_margin,997,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2013,moving_margin,996,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2013,both,996,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2013,wave_fixed,955,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2013,wave_center,958,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2013,wave_moving,953,1,1,Ludington 2013-11-17 22:24 (84 min)
 recent,2014,fixed_margin,2036,0,0,
+recent,2014,center_margin,2027,1,0,Ludington 2024-08-06 03:42 (42 min)
 recent,2014,moving_margin,2029,1,0,Ludington 2024-08-06 03:42 (42 min)
 recent,2014,both,2028,1,0,Ludington 2024-08-06 03:42 (42 min)
+recent,2014,wave_fixed,2001,0,0,
+recent,2014,wave_center,2000,0,0,
+recent,2014,wave_moving,2000,0,0,
 archive,2014,fixed_margin,2670,0,0,
+archive,2014,center_margin,2667,0,0,
 archive,2014,moving_margin,2667,0,0,
 archive,2014,both,2667,0,0,
+archive,2014,wave_fixed,2654,0,0,
+archive,2014,wave_center,2649,0,0,
+archive,2014,wave_moving,2649,0,0,
 extension,2014,fixed_margin,1011,0,0,
+extension,2014,center_margin,1009,0,0,
 extension,2014,moving_margin,1010,0,0,
 extension,2014,both,1010,0,0,
+extension,2014,wave_fixed,999,0,0,
+extension,2014,wave_center,997,0,0,
+extension,2014,wave_moving,995,0,0,
+outer,2014,fixed_margin,993,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2014,center_margin,987,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2014,moving_margin,988,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2014,both,987,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2014,wave_fixed,944,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2014,wave_center,947,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2014,wave_moving,944,1,1,Ludington 2013-11-17 22:24 (84 min)
 recent,2015,fixed_margin,2040,0,0,
+recent,2015,center_margin,2034,1,0,Ludington 2024-08-06 03:42 (42 min)
 recent,2015,moving_margin,2034,1,0,Ludington 2024-08-06 03:42 (42 min)
 recent,2015,both,2034,1,0,Ludington 2024-08-06 03:42 (42 min)
+recent,2015,wave_fixed,2005,0,0,
+recent,2015,wave_center,2004,0,0,
+recent,2015,wave_moving,2004,0,0,
 archive,2015,fixed_margin,2670,0,0,
+archive,2015,center_margin,2666,0,0,
 archive,2015,moving_margin,2667,0,0,
 archive,2015,both,2667,0,0,
+archive,2015,wave_fixed,2654,0,0,
+archive,2015,wave_center,2649,0,0,
+archive,2015,wave_moving,2649,0,0,
 extension,2015,fixed_margin,1012,0,0,
+extension,2015,center_margin,1008,0,0,
 extension,2015,moving_margin,1006,0,0,
 extension,2015,both,1006,0,0,
+extension,2015,wave_fixed,1000,0,0,
+extension,2015,wave_center,998,0,0,
+extension,2015,wave_moving,996,0,0,
+outer,2015,fixed_margin,993,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2015,center_margin,979,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2015,moving_margin,981,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2015,both,981,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2015,wave_fixed,944,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2015,wave_center,947,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2015,wave_moving,944,1,1,Ludington 2013-11-17 22:24 (84 min)
 recent,2016,fixed_margin,2045,0,0,
+recent,2016,center_margin,2036,0,0,
 recent,2016,moving_margin,2038,0,0,
 recent,2016,both,2038,0,0,
+recent,2016,wave_fixed,2010,0,0,
+recent,2016,wave_center,2009,0,0,
+recent,2016,wave_moving,2009,0,0,
 archive,2016,fixed_margin,2675,0,0,
+archive,2016,center_margin,2673,0,0,
 archive,2016,moving_margin,2674,0,0,
 archive,2016,both,2674,0,0,
+archive,2016,wave_fixed,2659,0,0,
+archive,2016,wave_center,2654,0,0,
+archive,2016,wave_moving,2654,0,0,
 extension,2016,fixed_margin,1016,0,0,
+extension,2016,center_margin,1012,0,0,
 extension,2016,moving_margin,1012,0,0,
 extension,2016,both,1012,0,0,
+extension,2016,wave_fixed,1004,0,0,
+extension,2016,wave_center,1002,0,0,
+extension,2016,wave_moving,999,0,0,
+outer,2016,fixed_margin,1006,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2016,center_margin,991,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2016,moving_margin,993,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2016,both,993,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2016,wave_fixed,957,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2016,wave_center,961,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2016,wave_moving,957,1,1,Ludington 2013-11-17 22:24 (84 min)
 recent,2017,fixed_margin,2045,0,0,
+recent,2017,center_margin,2041,1,0,Ludington 2024-08-06 03:42 (42 min)
 recent,2017,moving_margin,2042,0,0,
 recent,2017,both,2042,0,0,
+recent,2017,wave_fixed,2010,0,0,
+recent,2017,wave_center,2009,0,0,
+recent,2017,wave_moving,2009,0,0,
 archive,2017,fixed_margin,2675,0,0,
+archive,2017,center_margin,2669,0,0,
 archive,2017,moving_margin,2670,0,0,
 archive,2017,both,2670,0,0,
+archive,2017,wave_fixed,2659,0,0,
+archive,2017,wave_center,2654,0,0,
+archive,2017,wave_moving,2654,0,0,
 extension,2017,fixed_margin,1017,0,0,
+extension,2017,center_margin,1014,0,0,
 extension,2017,moving_margin,1014,0,0,
 extension,2017,both,1014,0,0,
+extension,2017,wave_fixed,1005,0,0,
+extension,2017,wave_center,1003,0,0,
+extension,2017,wave_moving,1001,0,0,
+outer,2017,fixed_margin,1008,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2017,center_margin,1004,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2017,moving_margin,1005,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2017,both,1005,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2017,wave_fixed,959,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2017,wave_center,962,1,1,Ludington 2013-11-17 22:24 (84 min)
+outer,2017,wave_moving,959,1,1,Ludington 2013-11-17 22:24 (84 min)
 recent,2018,fixed_margin,2054,0,0,
+recent,2018,center_margin,2054,0,0,
 recent,2018,moving_margin,2054,0,0,
 recent,2018,both,2054,0,0,
+recent,2018,wave_fixed,2019,0,0,
+recent,2018,wave_center,2018,0,0,
+recent,2018,wave_moving,2018,0,0,
 archive,2018,fixed_margin,2679,0,0,
+archive,2018,center_margin,2679,0,0,
 archive,2018,moving_margin,2679,0,0,
 archive,2018,both,2679,0,0,
+archive,2018,wave_fixed,2663,0,0,
+archive,2018,wave_center,2658,0,0,
+archive,2018,wave_moving,2658,0,0,
 extension,2018,fixed_margin,1028,0,0,
+extension,2018,center_margin,1027,0,0,
 extension,2018,moving_margin,1027,0,0,
 extension,2018,both,1027,0,0,
+extension,2018,wave_fixed,1016,0,0,
+extension,2018,wave_center,1014,0,0,
+extension,2018,wave_moving,1012,0,0,
+outer,2018,fixed_margin,1021,0,0,
+outer,2018,center_margin,1019,0,0,
+outer,2018,moving_margin,1019,0,0,
+outer,2018,both,1019,0,0,
+outer,2018,wave_fixed,972,0,0,
+outer,2018,wave_center,976,0,0,
+outer,2018,wave_moving,973,0,0,
 recent,2019,fixed_margin,2032,0,0,
+recent,2019,center_margin,2030,0,0,
 recent,2019,moving_margin,2030,0,0,
 recent,2019,both,2029,0,0,
+recent,2019,wave_fixed,1997,0,0,
+recent,2019,wave_center,1996,0,0,
+recent,2019,wave_moving,1997,0,0,
 archive,2019,fixed_margin,2676,0,0,
+archive,2019,center_margin,2677,0,0,
 archive,2019,moving_margin,2677,0,0,
 archive,2019,both,2676,0,0,
+archive,2019,wave_fixed,2660,0,0,
+archive,2019,wave_center,2655,0,0,
+archive,2019,wave_moving,2654,0,0,
 extension,2019,fixed_margin,1017,0,0,
+extension,2019,center_margin,1014,0,0,
 extension,2019,moving_margin,1015,0,0,
 extension,2019,both,1015,0,0,
+extension,2019,wave_fixed,1005,0,0,
+extension,2019,wave_center,1003,0,0,
+extension,2019,wave_moving,1003,0,0,
+outer,2019,fixed_margin,991,0,0,
+outer,2019,center_margin,989,0,0,
+outer,2019,moving_margin,989,0,0,
+outer,2019,both,989,0,0,
+outer,2019,wave_fixed,942,0,0,
+outer,2019,wave_center,946,0,0,
+outer,2019,wave_moving,944,0,0,
 recent,2020,fixed_margin,2047,0,0,
+recent,2020,center_margin,2045,0,0,
 recent,2020,moving_margin,2045,0,0,
 recent,2020,both,2045,0,0,
+recent,2020,wave_fixed,2012,0,0,
+recent,2020,wave_center,2011,0,0,
+recent,2020,wave_moving,2011,0,0,
 archive,2020,fixed_margin,2675,0,0,
+archive,2020,center_margin,2671,0,0,
 archive,2020,moving_margin,2671,0,0,
 archive,2020,both,2671,0,0,
+archive,2020,wave_fixed,2659,0,0,
+archive,2020,wave_center,2654,0,0,
+archive,2020,wave_moving,2654,0,0,
 extension,2020,fixed_margin,1021,0,0,
+extension,2020,center_margin,1020,0,0,
 extension,2020,moving_margin,1020,0,0,
 extension,2020,both,1020,0,0,
+extension,2020,wave_fixed,1009,0,0,
+extension,2020,wave_center,1007,0,0,
+extension,2020,wave_moving,1004,0,0,
+outer,2020,fixed_margin,1011,0,0,
+outer,2020,center_margin,1007,0,0,
+outer,2020,moving_margin,1008,0,0,
+outer,2020,both,1008,0,0,
+outer,2020,wave_fixed,962,0,0,
+outer,2020,wave_center,965,0,0,
+outer,2020,wave_moving,962,0,0,
 recent,2021,fixed_margin,2045,1,0,Ludington 2024-08-06 03:42 (42 min)
+recent,2021,center_margin,2045,2,0,Ludington 2024-08-06 03:42 (42 min) | Ludington 2025-10-18 13:36 (36 min)
 recent,2021,moving_margin,2045,2,0,Ludington 2024-08-06 03:42 (42 min) | Ludington 2025-10-18 13:36 (36 min)
 recent,2021,both,2044,2,0,Ludington 2024-08-06 03:42 (42 min) | Ludington 2025-10-18 13:36 (36 min)
+recent,2021,wave_fixed,2010,1,0,Ludington 2024-08-06 03:42 (42 min)
+recent,2021,wave_center,2009,1,0,Ludington 2024-08-06 03:42 (42 min)
+recent,2021,wave_moving,2009,1,0,Ludington 2024-08-06 03:42 (42 min)
 archive,2021,fixed_margin,2669,0,0,
+archive,2021,center_margin,2666,0,0,
 archive,2021,moving_margin,2667,0,0,
 archive,2021,both,2667,0,0,
+archive,2021,wave_fixed,2653,0,0,
+archive,2021,wave_center,2648,0,0,
+archive,2021,wave_moving,2648,0,0,
 extension,2021,fixed_margin,1023,0,0,
+extension,2021,center_margin,1021,0,0,
 extension,2021,moving_margin,1021,0,0,
 extension,2021,both,1021,0,0,
+extension,2021,wave_fixed,1011,0,0,
+extension,2021,wave_center,1009,0,0,
+extension,2021,wave_moving,1006,0,0,
+outer,2021,fixed_margin,1012,0,0,
+outer,2021,center_margin,1011,0,0,
+outer,2021,moving_margin,1011,0,0,
+outer,2021,both,1011,0,0,
+outer,2021,wave_fixed,963,0,0,
+outer,2021,wave_center,966,0,0,
+outer,2021,wave_moving,962,0,0,

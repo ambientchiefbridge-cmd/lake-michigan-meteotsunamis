@@ -18,14 +18,15 @@ RULES = (
 )
 
 
-def watches(s, flags):
+def watches(s, flags, policies=None, rules=RULES):
     """Use the original three-hour refractory interval, censoring and credit window."""
     h = np.array([q["utc"] for q in flags], dtype="datetime64[h]").astype(int)
     ix = np.searchsorted(s.h, h)
     assert np.array_equal(s.h[ix], h) and np.all(s.regional[ix])
-    policies = choices(flags)
+    if policies is None:
+        policies = choices(flags)
     scores = {}
-    for key in RULES:
+    for key in rules:
         selected = np.zeros(len(s.h), bool)
         selected[ix] = policies[key]
         yes, j, no, unknown = s.messages(selected, 3)
