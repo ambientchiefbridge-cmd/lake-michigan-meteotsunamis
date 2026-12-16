@@ -89,7 +89,7 @@ def periods(end):
 def history(row):
     """Only the 31 observations ending six minutes before the issue hour."""
     y, month = int(row["year"]), int(row["month"])
-    origin = month if month in (4, 10) else 5
+    origin = 5 if 5 <= month <= 9 else month
     w = observations(row["port"], y, origin)[0]
     base = np.datetime64(f"{y}-{origin:02}-01T00", "h")
     tick = 10 * int((np.datetime64(row["utc"], "h") - base).astype(int))

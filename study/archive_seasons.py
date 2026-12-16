@@ -5,16 +5,18 @@ import sys
 from .archive_ports import bundle
 from .cohort import read, root
 from .port_inputs import CACHE
+from .season_inputs import group as archive_group
 from .season_radar import CROPS
 
 
-def create(early=False):
+def create(early=False, outer=False):
+    name = archive_group(early, outer)
     files = [
         CACHE / q["file"]
-        for q in read("early_sources.csv" if early else "season_sources.csv")
+        for q in read(name + "_sources.csv")
         if q["sha256"] != "unavailable"
     ]
-    for group in ("early",) if early else ("season", "quiet"):
+    for group in (name,) if name != "season" else ("season", "quiet"):
         files.extend(
             CROPS[r["port"]].directory / (r["frame"] + ".npz")
             for r in read(group + "_frames.csv")
@@ -22,9 +24,16 @@ def create(early=False):
         )
     bundle(
         files,
-        root.parent / ("Resonance-inputs.zip" if early else "Priority-inputs.zip"),
+        root.parent
+        / (
+            "Dynamic-inputs.zip"
+            if outer
+            else "Resonance-inputs.zip"
+            if early
+            else "Priority-inputs.zip"
+        ),
     )
 
 
 if __name__ == "__main__":
-    create("--early" in sys.argv)
+    create("--early" in sys.argv, "--outer" in sys.argv)

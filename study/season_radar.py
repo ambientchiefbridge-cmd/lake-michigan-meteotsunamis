@@ -6,7 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from .cohort import read, root
 from .holland_radar import Footprint, inspect
-from .season_inputs import clock
+from .season_inputs import clock, group
 from .transfer import SITES
 
 CROPS = {
@@ -15,7 +15,7 @@ CROPS = {
 }
 
 
-def targets(quiet, early=False):
+def targets(quiet, early=False, outer=False):
     if quiet:
         return [
             (q["port"], q["utc"])
@@ -23,13 +23,16 @@ def targets(quiet, early=False):
             if q["track"] == "1" and 10 <= float(q["range_cm"]) < 15
         ]
     return [
-        (port, q["utc"]) for port in SITES for q in clock(port, early) if q["active"]
+        (port, q["utc"])
+        for port in SITES
+        for q in clock(port, early, outer)
+        if q["active"]
     ]
 
 
-def run(download=False, quiet=False, early=False):
-    assert not (quiet and early)
-    prefix = "quiet" if quiet else ("early" if early else "season")
+def run(download=False, quiet=False, early=False, outer=False):
+    assert not (quiet and (early or outer))
+    prefix = "quiet" if quiet else group(early, outer)
     manifest = {port: {} for port in SITES}
     if not download:
         for r in read(f"{prefix}_frames.csv"):
@@ -40,7 +43,7 @@ def run(download=False, quiet=False, early=False):
         status, frames = inspect(t, download, manifest[port], CROPS[port])
         return {"port": port, **status}, [[port, *r] for r in frames]
 
-    issues = targets(quiet, early)
+    issues = targets(quiet, early, outer)
     assert len(issues) == len(set(issues))
     print(len(issues), prefix, "issues", flush=True)
     rows = []
@@ -79,4 +82,9 @@ def run(download=False, quiet=False, early=False):
 
 
 if __name__ == "__main__":
-    run("--download" in sys.argv, "--quiet" in sys.argv, "--early" in sys.argv)
+    run(
+        "--download" in sys.argv,
+        "--quiet" in sys.argv,
+        "--early" in sys.argv,
+        "--outer" in sys.argv,
+    )
