@@ -5,6 +5,7 @@ from .cohort import records, save
 from .context import context
 from .diagnostics import diagnostic
 from .exploratory import estimate
+from .offshore import evaluate
 from .publish import build
 from .score import Set, data, summarize
 from .wind import evaluate_wind
@@ -22,6 +23,7 @@ def run():
     estimate(sample)
     context(sample)
     evaluate_wind(sample)
+    evaluate(sample)
     build()
     print(f"Scored {len(sample.r):,} hourly checks and {sample.event.sum()} swings.")
 

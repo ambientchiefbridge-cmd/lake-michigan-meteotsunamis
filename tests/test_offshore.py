@@ -46,4 +46,3 @@ class RawForcingTests(unittest.TestCase):
         self.assertTrue(m[205, 300])
         self.assertFalse(m[205, 355])
         self.assertFalse(m[205, 210])
-
