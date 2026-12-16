@@ -15,18 +15,21 @@ CROPS = {
 }
 
 
-def targets(quiet):
+def targets(quiet, early=False):
     if quiet:
         return [
             (q["port"], q["utc"])
             for q in read("quiet_candidates.csv")
             if q["track"] == "1" and 10 <= float(q["range_cm"]) < 15
         ]
-    return [(port, q["utc"]) for port in SITES for q in clock(port) if q["active"]]
+    return [
+        (port, q["utc"]) for port in SITES for q in clock(port, early) if q["active"]
+    ]
 
 
-def run(download=False, quiet=False):
-    prefix = "quiet" if quiet else "season"
+def run(download=False, quiet=False, early=False):
+    assert not (quiet and early)
+    prefix = "quiet" if quiet else ("early" if early else "season")
     manifest = {port: {} for port in SITES}
     if not download:
         for r in read(f"{prefix}_frames.csv"):
@@ -37,7 +40,7 @@ def run(download=False, quiet=False):
         status, frames = inspect(t, download, manifest[port], CROPS[port])
         return {"port": port, **status}, [[port, *r] for r in frames]
 
-    issues = targets(quiet)
+    issues = targets(quiet, early)
     assert len(issues) == len(set(issues))
     print(len(issues), prefix, "issues", flush=True)
     rows = []
@@ -76,4 +79,4 @@ def run(download=False, quiet=False):
 
 
 if __name__ == "__main__":
-    run("--download" in sys.argv, "--quiet" in sys.argv)
+    run("--download" in sys.argv, "--quiet" in sys.argv, "--early" in sys.argv)

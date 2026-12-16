@@ -8,7 +8,7 @@ from .cohort import ludington, read, root
 from .fronts import detect, history, model
 from .port_inputs import holland
 from .score import Set
-from .season_inputs import INPUT, clock, data
+from .season_inputs import clock, data, source
 from .transfer import SITES, sample
 
 
@@ -42,9 +42,13 @@ def gauge_features(w, p, tick):
     }
 
 
-def seasonal(port):
-    weather = {r["utc"]: r for r in read("season_weather.csv") if r["port"] == port}
-    rows = clock(port)
+def seasonal(port, early=False):
+    weather = {
+        r["utc"]: r
+        for r in read("early_weather.csv" if early else "season_weather.csv")
+        if r["port"] == port
+    }
+    rows = clock(port, early)
     assert sorted(weather) == [q["utc"] for q in rows if q["active"]]
     for q in rows:
         q.update(weather.get(q["utc"], {}))
@@ -70,7 +74,7 @@ def observations(port, y, month):
                 p = stored[str(y)]
         return w, p, None
     w, p = data(port, y, month)
-    with np.load(INPUT) as z:
+    with np.load(source(y)) as z:
         return w, p, z[f"asos_{y}_{month:02}"]
 
 
