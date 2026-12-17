@@ -1,0 +1,10 @@
+file,key,decision,reason
+StormEvents_details-ftp_v1.0_d1998_c20260323.csv.gz,5657675,exclude,Wind and land damage around Hamlin Lake
+StormEvents_details-ftp_v1.0_d2008_c20260323.csv.gz,118102,exclude,Inland drainage flooding
+StormEvents_details-ftp_v1.0_d2009_c20261119.csv.gz,197237,exclude,Regional wind estimate
+StormEvents_details-ftp_v1.0_d2009_c20261119.csv.gz,197238,exclude,Regional wind estimate
+GRR2026.csv,497,exclude,Wind gust at Saugatuck pier
+GRR2026.csv,507,exclude,Wind gust at Saugatuck pier
+GRR2026.csv,642,exclude,Wind gust at Saugatuck pier
+GRR2026.csv,821,exclude,Wind gust at Saugatuck pier
+GRR2026.csv,1294,exclude,Port Sheldon incident and offshore waves without observed flooding or abrupt shoreline change

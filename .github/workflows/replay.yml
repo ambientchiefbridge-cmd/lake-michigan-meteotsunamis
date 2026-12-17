@@ -20,6 +20,7 @@ jobs:
       - run: python -m study.replay
       - run: python -m experiments.altimeter
       - run: python -m experiments.direction
+      - run: python -m experiments.shoreline
       - run: git diff --exit-code -- 'results/altimeter*.csv' 'results/direction_*.csv'
       - run: python -m unittest discover -s tests -v
       - name: Verify published counts
