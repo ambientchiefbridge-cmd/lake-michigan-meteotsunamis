@@ -30,6 +30,7 @@ from .resonance_report import build_resonance
 from .resonance_watches import run as watches
 from .score import Set, data, summarize
 from .tier_replay import run as priority
+from .timing_replay import run as timing
 from .wind import evaluate_wind
 
 
@@ -60,6 +61,7 @@ def run():
     check_crossing()
     recovery()
     network()
+    timing()
     build_network()
     build_recovery()
     build_crossing()

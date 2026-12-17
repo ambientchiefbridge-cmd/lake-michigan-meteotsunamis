@@ -1,0 +1,9 @@
+port,panel,utc,start,active,alternatives,speed_ms,heading,eta,sign,stations,offsets,observed_hpa,predicted,predicted_offsets,held_hpa,available,agree,local_cm,lead_min,cross_min,change_cm,reversal_cm
+Ludington,archive,2000-05-30 15:00,2000-05-30 15:36,1,1,30,30,35,-1,MKE MSN DBQ,-50 -100 -175,-2.2689 -2.2012 -0.8805,GRB,-15,0.9482,1,0,,,,,
+Ludington,archive,2001-04-05 20:00,2001-04-05 20:36,0,12,40,10,30,-1,MSN RFD LSE DBQ,-70 -70 -130 -125,-0.8127 -1.253 -2.0318 -1.8286,MKE GRB,-25 -20,0.0677 0.3725,2,0,15.3,36,66,30.8,49.4
+Ludington,archive,2001-06-05 10:00,,0,1,35,40,60,-1,RFD MLI LSE,-75 -145 -85,-0.8466 -2.0318 -1.9302,MKE,-15,-0.1016,1,0,,,,,
+Ludington,archive,2001-06-12 04:00,,0,1,35,10,35,1,MKE MSN LSE,-30 -80 -145,2.8784 3.1155 2.1334,GRB,-25,0.8127,1,1,,,,,
+Ludington,archive,2004-04-17 08:00,,1,3,30,-10,45,1,MSN MLI DBQ,-75 -105 -125,1.3207 1.7948 4.1991,MKE,-10,-0.5757,1,0,,,,,
+Ludington,recent,2024-05-20 14:00,,1,1,20,-10,60,1,FLD OSH LNR,-70 -80 -175,2.1673 2.4043 0.9821,ENW DPA,-15 -25,-0.1016 -0.4402,2,0,,,,,
+Ludington,outer,2024-11-17 05:00,2024-11-17 06:12,0,2,30,30,55,1,MSN FLD DBQ,-80 -30 -155,1.998 1.49 1.7609,RHI,-10,-0.1524,1,0,,,,,
+Holland,development,2011-06-09 16:00,,0,1,40,60,40,1,RFD MLI DPA,-30 -85 -30,1.8964 1.5239 1.1175,ORD RST LNR,-20 -20 -10,0.9482 0.2032 0.2032,3,1,,,,,
