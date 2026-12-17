@@ -6,6 +6,8 @@
 
 [Hourly plan](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/b5ab415/experiments/forcing-plan.md) · [Six-minute follow-up plan](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/072dc8f/experiments/forcing-ticks-plan.md) · [Individual leads](../results/forcing_tick_leads.csv) · [Pressure messages](../results/forcing_tick_messages.csv)
 
+The [upstream pressure experiment](upstream.md) follows the 23 late signals to see how often airport observations could give earlier notice. It also tests a sixth harbor at Sturgeon Bay Canal.
+
 ## What was knowable when a warning went out?
 
 Use local six-minute air pressure and reported wind speed, excluding gusts. The [Great Lakes study by Bechle and colleagues](https://www.nature.com/articles/srep37832) motivates the magnitude thresholds. A **pulse** here is a pressure change exceeding 0.9 hPa in six minutes, or separately a wind observation over 10 m/s, following ten six-minute endpoints without an exceedance of that variable. Require two complete hours of endpoints and the additional sample for the first pressure change. The hourly version looks for a pulse among the ten latest endpoints strictly before issue. Repeat each test with an extra 12 minutes of source delay. These are simulated delivery assumptions.
