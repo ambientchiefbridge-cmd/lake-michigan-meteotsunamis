@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which swings did we reach? · Lake Michigan research</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:#143139;background:#f7f7f1;margin:0}main,header>div,footer{max-width:1130px;margin:auto;padding:32px clamp(16px,4vw,48px)}
+h1,h2,p{margin:0}h1,h2{font:normal 49px/1.1 Georgia,serif;letter-spacing:-.025em}h2{font-size:32px}p{max-width:77ch;margin:11px 0}header{background:#10333d;color:#faf8ee}header p{color:#d3e9e9}header>div{padding-top:40px;padding-bottom:28px}small,label{display:block;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:#44636a}header small{color:#93e2d1;margin-bottom:18px}small em{font-style:normal;color:#ffcf93}b{color:#0d6862}header b{color:#ffcf93}section{padding:27px 0;border-bottom:1px solid #cfd8d6}section:first-child{padding-top:0}
+.cards,.score,.controls{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+.cards button,.score article{border:1px solid #cedad4;padding:14px;border-radius:9px;font:inherit;background:white;color:inherit;text-align:left}
+.cards button{cursor:pointer;transition:background .1s}.cards button:hover{background:#ecf4f1}.cards button[aria-pressed=true]{background:#0d6862;border-color:#0d6862;color:white}.cards button[aria-pressed=true] small{color:#d3f1ed}
+strong{display:block;font:normal 33px/1.35 Georgia,serif;letter-spacing:-.02em}.cards button span,.score article span{font-size:13px}.row{display:grid;grid-template-columns:1.5fr 1fr;gap:22px;align-items:center;padding:14px 22px;background:#e6eeea;border-radius:10px}.row>*{min-width:0}svg{display:block;width:100%}#story h3{margin:0;font-size:21px}.note,footer{font-size:14px;color:#46636a}.controls{grid-template-columns:1fr 1fr 1.6fr}select{width:100%;max-width:100%;margin-top:7px;background:white;border:1px solid #a7beb9;border-radius:6px;padding:11px 6px;font:500 15px system-ui;color:#17373b}label{min-width:0}
+table{width:100%;border-collapse:collapse;font-size:14px;text-align:right}td,th{padding:10px 7px;border-bottom:1px solid #d6dfdd}th{font-weight:600;color:#49636a}td:first-child,th:first-child{text-align:left}td:first-child{font-weight:500}th{line-height:1.2}tr.selected{background:#dfefe9}tr.selected td{font-weight:700}.scroll{overflow:auto;margin-top:15px}#message{padding:12px 16px;border-left:3px solid #c47736;background:#fff1dc}a{color:#065f5a}#hits{max-height:300px}#hits th{position:sticky;top:0;background:#f7f7f1}summary{cursor:pointer;color:#0d6862;font-weight:650;padding:12px 0}button:focus-visible,select:focus-visible{outline:3px solid #d88842}#story p{font-size:15px}
+@media(max-width:760px){h1{font-size:37px}h2{font-size:28px}.cards,.score{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.row,.controls{grid-template-columns:1fr;gap:10px}.row{padding:12px}.cards button,.score article{padding:10px}strong{font-size:28px}.cards button small,.score small{font-size:10px}td,th{padding:8px 5px;font-size:13px}#hits td{white-space:nowrap}.cards button span{display:block}header>div{padding-top:27px}}
+</style>
+<header><div><small>Lake Michigan &nbsp; / &nbsp; Research replay 08 &nbsp; / &nbsp; <em>Historical data</em></small>
+<h1>Four swings the watches missed</h1>
+<p>Separate pressure readings confirmed a track across at least four other airports. The rule reached <b>four of 55 previously unwarned starts</b> in two Michigan harbors. It also added <b>22 false messages</b> to the previous model. These are retrospective observations, with no operational warnings.</p></div></header>
+<main>
+<section>
+<h2>Read the pressure trace</h2>
+<p class="note">Choose a recovered start. Each chart uses only observations available under the study’s time cutoffs. All times are UTC. The highlighted interval shows the change that qualified.</p>
+<div id="cards" class="cards"></div><div class="row"><svg id="plot" role="img" viewBox="0 0 520 195"></svg><div id="story" aria-live="polite"></div></div>
+<p class="note">Milwaukee airport sits about 6 km from the water gauge. When it confirms a track, the model excludes it from the fit. Kewaunee MET is a separate weather station near its gauge. The track and barometer can still share the same weather. The pressure threshold was 2 hPa.</p>
+</section>
+<section>
+<h2>What did each extra detection cost?</h2>
+<p>Compare the timing tests against the previous watch schedule. These are add-on rules. None can replace, extend or delay an existing watch.</p>
+<div class="controls">
+<label>Period<select id="panel"><option value="tests">Original test periods</option><option value="recent">Apr–Oct 2022–26</option><option value="archive">Apr–Oct 2000–09</option><option value="outer">Mar &amp; Nov 2010–26</option><option value="legacy">May–Sep 1998–99</option><option value="check">Mar &amp; Nov 2000–09</option><option value="development">Calibration 2010–21</option></select></label>
+<label>Harbor<select id="port"><option value="Both">Both harbors</option><option>Ludington</option><option>Holland</option></select></label>
+<label>Additional rule<select id="rule"></select></label></div>
+<p class="note" id="exposure"></p><div class="score" id="stats" aria-live="polite"></div>
+<p id="message"></p>
+<div class="scroll"><table><thead><tr><th>Same test hours</th><th>False<br>hours</th><th>False<br>messages</th><th>Hourly<br>hits</th><th>Starts<br>reached</th></tr></thead><tbody id="table"></tbody></table></div>
+<p class="note">A flag gets credit for a start 30 to under 90 minutes later. A new one-hour message can issue only outside an active watch. The message column adds false supplements to false watches. Those messages can have different durations. Incomplete watches are excluded.</p>
+<details open><summary id="summary">Recovered starts</summary><div id="hits" class="scroll"></div></details>
+</section>
+<section><h2>What the comparison can establish</h2>
+<p>Eight of the original 63 hourly misses already had advance notice from an earlier watch. The main test combined a pressure track with a large water-level change across the lake. That recovered two unwarned starts for 236 false messages. A gauge trace shifted one hour earlier recovered four for 186.</p>
+<p>The four cases above come from a later exploratory comparison. The older regional rule had 2,730 false watches. The previous model brought that to 2,706. Adding the pressure rule gives 2,728 false messages. That narrow margin reversed in recent years. The separate March and November 2000–09 check had no gains.</p>
+<p>Pressure and water levels can respond to the same weather. The archive cannot confirm a meteotsunami at every start, actual receipt times, beach conditions or safety.</p></section>
+</main>
+<footer>Open research · v0.8.0 &nbsp; / &nbsp; <a href="https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/v0.8.0/docs/RECOVERY.md">Methods, thresholds and caveats</a> &nbsp; / &nbsp; <a href="https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.8.0">Data and code</a><p>NOAA CO-OPS and NCEI · Iowa Environmental Mesonet</p></footer>
+<script>
+const {charts,rows,events}=__DATA__;
+const el=id=>document.getElementById(id),num=n=>n.toLocaleString('en-US');
+el('cards').innerHTML=charts.map((q,i)=>'<button onclick="selectCase('+i+')"><small>'+q.port+'</small><strong>'+q.lead+' min</strong><span>'+q.start.slice(0,10)+'</span></button>').join('');
+function selectCase(i){
+ const q=charts[i];[...el('cards').children].forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)));
+ let svg='',v=q.points.filter(a=>a[1]!=null).map(a=>a[1]),lo=Math.min(...v)-.3,hi=Math.max(...v)+.3;
+ const x=t=>59+(120-t)/120*440,y=p=>151-119*(p-lo)/(hi-lo),txt=(a,b,s,align='start')=>'<text x="'+a+'" y="'+b+'" text-anchor="'+align+'" font-size="13" fill="#294952">'+s+'</text>';
+ const path=(d,color,width)=>'<path d="'+d+'" fill="none" stroke="'+color+'" stroke-width="'+width+'" stroke-linecap="round"/>';
+ svg+=txt(57,16,q.source+' · pressure (hPa)');
+ for(let n=0;n<3;n++){let val=lo+n*(hi-lo)/2;svg+=txt(52,y(val)+4,val.toFixed(1),'end')+path('M59 '+y(val)+'H499','#c2d2ce',1)}
+ for(const t of [120,90,60,30,0])svg+=txt(x(t),170,t?'−'+t:'Issue','middle');
+ svg+=txt(275,191,'Minutes before the check','middle');
+ let prev=null;
+ for(const [t,p] of q.points){
+ if(p===null){prev=null;continue}
+ if(prev){let hot=Math.abs(t-q.age)<=q.step&&Math.abs(prev[0]-q.age)<=q.step;
+ svg+=path('M'+x(prev[0])+' '+y(prev[1])+' L'+x(t)+' '+y(p),hot?'#b34d1a':'#126a66',hot?5:2.5)}
+ svg+='<circle cx="'+x(t)+'" cy="'+y(p)+'" r="2.7" fill="'+(Math.abs(t-q.age)<=q.step?'#b34d1a':'#126a66')+'"/>';prev=[t,p]}
+ el('plot').innerHTML=svg;el('plot').setAttribute('aria-label',q.source+' pressure change '+q.delta+' hPa');
+ el('story').innerHTML='<h3>'+q.port+' · '+q.start.slice(0,10)+'</h3><p>'+q.source+' recorded <b>'+(q.delta>0?'+':'')+q.delta.toFixed(2)+' hPa</b> from '+q.from+' to '+q.to+'.</p><p>The '+q.issue.slice(11)+' check gave '+q.lead+' minutes to the '+q.start.slice(11)+' swing.</p><small>Airports supporting the track</small><p>'+q.stations+'</p>';
+}
+const names={independent:'Four airports + separate 2 hPa reading',independent_three:'Three airports + separate 2 hPa reading',independent_old:'Separate pressure one hour older',independent_opposite:'Separate pressure, opposite sign',independent_mke:'Milwaukee alone, excluded from fit',joint:'Pressure track + Wisconsin water',pressure:'Pressure track only',water:'Wisconsin water only',no_floor:'Joint without local minimum',absolute:'Joint with 10 cm remote cutoff',both:'Joint with both remote gauges',four:'Joint with four airports',depth:'Joint with matched depth',radar:'Joint with radar confirmation',aligned:'Joint with arrival agreement',four_aligned:'Arrival agreement + four airports',coupled:'Agreement at both ends',reverse:'Reversed airport order',unordered:'Unordered pressure changes',hour_old:'Hour-old Wisconsin water',late:'Delayed airport and gauge records'};
+const variants={'':'Local pressure + water',same:'Simultaneous changes',strong:'2 hPa + local water',uniform:'1 hPa + 10 cm water',old:'Hour-old changes',track:'Local pair + track',agree:'Same sign as track',opposite:'Opposite sign to track',exact:'Same sign + both timings',air:'Four airports + 1 hPa',air_strong:'Four airports + 2 hPa',no_airport:'Pair outside airport coverage'};
+for(const prefix of ['kwn','pair'])for(const [s,v] of Object.entries(variants))names[prefix+(s?'_'+s:'')]=(prefix==='kwn'?'Kewaunee · ':'Either site · ')+v;
+el('rule').innerHTML=Object.entries(names).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join('');
+function compare(){
+ const p=el('panel').value,r=el('rule').value;
+ el('port').options[2].disabled=p==='legacy';if(p==='legacy'&&el('port').value==='Holland')el('port').value='Both';
+ const h=el('port').value,v=rows.find(q=>q[0]===p&&q[1]===h&&q[2]===r);
+ const match=events.filter(q=>(p==='tests'?!['check','development'].includes(q[0]):q[0]===p)&&(h==='Both'||h===q[1])&&q[6].includes(r));
+ const stat=(k,n,f)=>'<article><small>'+k+'</small><strong>'+num(n)+'</strong><span>'+f+'</span></article>';
+ el('exposure').textContent=num(v[3])+' eligible harbor-hours · '+v[4]+' starts · '+v[5]+' previous hourly misses';
+ el('stats').innerHTML=stat('New hourly hits',v[8],v[9]+' already watched')+stat('Newly reached',v[10],v[11]+' with ≥60 min')+stat('Extra false hours',v[12],'All added flags')+stat('False supplements',v[13],'Outside active watches');
+ const change=n=>!n?'no change in':num(Math.abs(n))+(n>0?' fewer':' more');
+ el('message').textContent='Compared with the regional rule, this combination gives '+change(v[14])+' false hours and '+change(v[15])+' false messages. '+(!v[4]?'This period has no qualifying starts.':!v[10]?'It reaches no additional starts.':'It preserves the previous watch schedule.');
+ const line=(name,a,b,c,d,s=false)=>'<tr'+(s?' class="selected"':'')+'><td>'+name+'</td>'+[a,b,c,d].map(k=>'<td>'+num(k)+'</td>').join('')+'</tr>';
+ const n=v[4]-v[5],fh=v[6]+v[12],fm=v[7]+v[13];
+ el('table').innerHTML=line('Regional',fh+v[14],fm+v[15],n,v[16])+line('Previous v0.7',v[6],v[7],n,v[16])+line('With addition',fh,fm,n+v[8],v[16]+v[10],true);
+ el('summary').textContent='Additional hourly detections ('+match.length+')';
+ el('hits').innerHTML=match.length?'<table><thead><tr><th>Harbor</th><th>Start · UTC</th><th>Hourly lead</th><th>Notice</th></tr></thead><tbody>'+match.map(q=>'<tr><td>'+q[1]+'</td><td>'+q[2]+'</td><td>'+q[3]+' min</td><td>'+(q[4]?'Earlier watch · '+q[4]+' min':q[5]?'Incomplete watch':'New message')+'</td></tr>').join('')+'</tbody></table>':'No additional detected start.';
+}
+for(const id of ['panel','port','rule'])el(id).onchange=compare;
+selectCase(0);compare();
+</script></html>
