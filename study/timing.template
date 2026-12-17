@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which pressure reports matter? · Lake Michigan study</title>
+<style>
+:root{--teal:#016a62;--ink:#123344;--line:#d2dfde;--muted:#435e69;--lite:#edf5f3}
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:var(--ink);font:16px/1.52 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102f40;color:white;border-bottom:5px solid #4fb6a3}header>div,main,footer{max-width:1020px;margin:auto;padding:30px 22px}
+main{padding-top:0;padding-bottom:0}header p{color:#d5e9e7;max-width:790px;margin:10px 0}.label{letter-spacing:.13em;text-transform:uppercase;color:var(--teal);font-size:12px;font-weight:750}header .label{color:#8adccc}
+h1,h2{font:400 clamp(34px,5vw,52px)/1.15 Georgia,serif;letter-spacing:-.025em;margin:10px 0}h2{font-size:30px}
+section{background:white;border:1px solid var(--line);border-radius:12px;padding:23px;margin:20px 0}p{margin:10px 0}
+.note,footer,summary{color:var(--muted);font-size:14px}a{color:var(--teal)}
+.controls,.chips,.metrics{display:grid;gap:12px;grid-template-columns:repeat(3,1fr);margin:16px 0}
+.chips,.metrics{grid-template-columns:repeat(4,1fr);gap:9px}
+label{font-size:13px;font-weight:650;color:var(--muted);min-width:0}
+select,button{cursor:pointer;padding:10px;border:1px solid #afc4c7;background:white;font:600 14px system-ui,sans-serif;color:var(--ink);border-radius:6px;max-width:100%}
+select{display:block;width:100%;margin-top:6px}button[aria-pressed=true]{color:white;background:var(--teal);border-color:var(--teal)}
+button:disabled{opacity:.58;cursor:default}button small{display:block;font-weight:400;font-size:12px}
+.metrics{background:var(--lite);border-radius:8px;padding:15px}.metrics b{display:block;font:35px/1.2 Georgia;color:#005b54}.metrics span{font-size:14px}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:14px}td,th{padding:10px 7px;border-bottom:1px solid var(--line)}
+th{text-align:right;color:var(--muted);font-size:13px}tr>*:first-child{text-align:left;padding-left:0}td:last-child{font-weight:bold}
+.hi{background:var(--lite);color:#07554f}.bad{color:#9c401c;background:#fff3e7}.good{color:var(--teal);background:#e0f4ed}
+summary{font-weight:bold;cursor:pointer}details{margin-top:14px}.scroll{overflow:auto}
+aside{background:#fff3dd;border-left:4px solid #cf9238;padding:12px 16px;font-size:14px;color:#603f15;margin-top:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}input{width:100%;accent-color:var(--teal)}.bar{height:10px;border-radius:4px;background:#e7edee;position:relative;overflow:hidden;margin:3px 0 9px}
+.bar span{height:100%;display:block;background:var(--teal)}.track{font-size:14px;display:flex;justify-content:space-between;gap:8px}
+[hidden]{display:none!important}#choice{font-weight:bold}footer{padding-top:0}
+@media(max-width:710px){main,footer,header>div{padding-left:12px;padding-right:12px}section{padding:14px;margin:13px 0}h2{font-size:26px}header p{font-size:15px}.controls,.chips,.metrics{grid-template-columns:1fr 1fr;gap:7px}.controls label:nth-child(3){grid-column:span 2}.grid{grid-template-columns:1fr;gap:10px}button{padding:8px 4px}td,th{font-size:12px;line-height:1.24;padding:8px 4px}.metrics b{font-size:28px}.metrics span{font-size:13px}.metrics{padding:12px}.hide{display:none}select{font-size:13px;padding:9px 6px}}
+</style></head>
+<body><header><div><div class="label">Lake Michigan &nbsp; / &nbsp; Pressure timing &nbsp; / &nbsp; v0.10</div><h1>Which pressure reports matter?</h1>
+<p>Ten minutes of extra delay cost three historical detections. Green Bay and Kewaunee MET were the only pair of eight pressure feeds that recovered all three on time. At twenty minutes, the model also needed Fond du Lac.</p>
+</div></header>
+<main><section><div class="label">01 &nbsp; / &nbsp; Historical replay</div><h2>Keep up to three feeds on time</h2>
+<div class="controls">
+<label>Extra pressure delay<select id="lag"><option value="5">5 minutes</option><option value="10" selected>10 minutes</option><option value="15">15 minutes</option><option value="20">20 minutes</option></select></label>
+<label>Harbor<select id="port"><option>Both</option><option>Ludington</option><option>Holland</option></select></label>
+<label>Experiment<select id="mode"><option value="feeds">Selected feeds on time</option><option value="early">Earlier readings only</option><option value="group">Groups of sensors</option></select></label></div>
+<div class="chips" id="chips"></div>
+<label id="other" hidden>Rule<select id="rule"></select></label>
+<p id="choice"></p><p class="note" id="help"></p>
+<div id="summary" aria-live="polite"><div class="metrics" id="metrics"></div></div>
+<div class="scroll"><table><thead><tr><th>Pressure data</th><th>Starts reached</th><th>False messages</th><th>Hourly hits</th><th>False hours</th></tr></thead><tbody id="counts"></tbody></table></div>
+<p class="note">There are 223 qualifying starts in 190,542 eligible harbor-hours across both sites. A false message is a false watch or an additional one-hour message. Repeated hourly flags can occur inside an existing watch. The 21 incomplete watches stay unscored.</p>
+<aside>These are simulated observation cutoffs. Actual receipt times are unknown. When 2024 was withheld from the pair selection, the other years chose Green Bay and Fond du Lac, missing the November 2024 swing. The observed pair is a research lead.</aside>
+</section>
+<section><div class="label">02 &nbsp; / &nbsp; Lead by start</div><h2>Who gets advance notice?</h2><p class="note">Each row is a swing affected by at least one pressure experiment in the evaluation periods. The numbers show minutes before the gauge swing, with a dash for no successful message. Dates are UTC. The 96-minute watch in 2000 was already active.</p>
+<div class="scroll"><table><thead><tr><th>Start · UTC</th><th class="hide">Harbor</th><th>On time</th><th>All late</th><th>Selected</th></tr></thead><tbody id="events"></tbody></table></div>
+<p id="diff" class="note"></p></section>
+<section><div class="label">03 &nbsp; / &nbsp; Sampling intervals</div><h2>How much time is left?</h2><div class="grid"><div>
+<p>Keep all other feeds 20 minutes late. Shift the three key sources together or one at a time. These controls always use both harbors.</p>
+<label>Feed to delay<select id="target"><option value="all">All three</option><option value="GRB">Green Bay</option><option value="KWN">Kewaunee MET</option><option value="FLD">Fond du Lac</option></select></label>
+<label>Extra minutes &nbsp; <output id="minutes" for="minute"></output><input type="range" id="minute" min="0" max="20" step="1" value="0"></label></div>
+<div><p id="margin"></p><div id="bars"></div></div></div>
+<p class="note">A single minute can make an entire sample unavailable. The model uses five-minute airport records and six-minute Kewaunee records. The original cutoffs already exclude the final ten minutes at airports and six minutes at Kewaunee.</p></section>
+<section><div class="label">04 &nbsp; / &nbsp; Raw observation audit</div><h2>Did the forecast pressure change arrive?</h2>
+<p>The most permissive gap rule found an April 2001 swing with 36 minutes of notice. It predicted pressure drops at Milwaukee and Green Bay. Both sites recorded small rises. Among eight added issues across all periods, the predicted change appeared in two. Both were false alarms.</p>
+<div class="scroll"><table><thead><tr><th>Issue · UTC</th><th>Prediction</th><th>Observed hPa</th><th>Matched</th><th>Swing</th></tr></thead><tbody id="audit"></tbody></table></div>
+<p class="note">These eight cases compare the two rules labeled “By coverage” at twenty minutes of delay. Checks include one calibration issue. Each station needs a change of at least 0.75 hPa at the projected time in the correct direction. An observed swing does not establish atmospheric causation.</p>
+</section></main><footer>Independent research · No live warnings · NOAA and Iowa Environmental Mesonet observations · <a href="https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/v0.10.0/docs/TIMING.md">Methods, controls and data</a></footer>
+<script>
+const {views,events,audit}=__DATA__;
+const el=k=>document.getElementById(k),fmt=v=>v.toLocaleString('en-US');
+const sites={GRB:'Green Bay',KWN:'Kewaunee MET',FLD:'Fond du Lac',MKE:'Milwaukee',MSN:'Madison',OSH:'Oshkosh',RAC:'Racine',SBM:'Sheboygan'};
+const picks=new Set(['GRB','KWN']);
+const groups={core:'Original eight feeds',airports:'All 20 airports',added:'13 added airports'};
+const earlier={primary:'Expected fourth and 3 hPa',three:'Any three supporters',expected:'Expected fourth only',sum:'Combined 3 hPa only',witness:'Extra airport witness',expand:'Larger fit',strong:'Strong changes in gaps',primary_strong:'Expected fourth plus strength',three_strong:'Any three plus strength',search:'Constrained search',search_strength:'Search plus strength',search_three:'Search with three strong-track supporters',separate:'By coverage',separate_three:'By coverage with unconfirmed tracks',time_control:'Reversed timing control'};
+const all=views.Both,keys=Object.keys(all);
+function row(values,cls=''){return '<tr class="'+cls+'">'+values.map(v=>'<td>'+v+'</td>').join('')+'</tr>'}
+for(const [k,v] of Object.entries(sites)){
+ let b=document.createElement('button');b.dataset.id=k;b.innerHTML=v+'<small>'+k+'</small>';
+ b.onclick=()=>{if(picks.has(k))picks.delete(k);else if(picks.size<3)picks.add(k);compare()};el('chips').append(b);
+}
+function setup(){
+ const mode=el('mode').value,feeds=mode==='feeds';
+ el('chips').hidden=!feeds;el('other').hidden=feeds;
+ el('rule').replaceChildren();
+ for(const [k,v] of Object.entries(mode==='early'?earlier:groups))el('rule').add(new Option(v,k));
+ if(mode==='early')el('rule').value='separate';
+ compare();
+}
+function compare(){
+ const mode=el('mode').value,lag=el('lag').value,port=el('port').value;
+ for(const b of el('chips').children){const sel=picks.has(b.dataset.id);b.setAttribute('aria-pressed',sel);b.disabled=!sel&&picks.size>=3}
+ const rule=mode==='feeds'?([...picks].sort().join('+')||'late'):el('rule').value;
+ const id=lag+'_'+rule,slow=lag+'_late',d=views[port],v=d[id],n=d['0_nominal'],old=d[slow];
+ el('choice').textContent=mode==='feeds'?(picks.size?'On time · '+[...picks].map(k=>sites[k]).join(' + '):'All pressure feeds delayed'):el('rule').selectedOptions[0].textContent;
+ el('help').textContent=mode==='feeds'?'Click a selected feed to release it. All other pressure data get the extra delay. The water and radar schedule stays fixed.':mode==='early'?'Every pressure feed is delayed. Test a supplemental rule using the remaining data. The constrained searches were designed after viewing the three losses.':'Every feed outside the selected group gets the extra delay. The original eight include Kewaunee MET.';
+ el('metrics').innerHTML=[[v[6],'starts restored vs all late'],[v[4],'starts lost vs on time'],[v[5],'new starts vs on time'],[v[1]-old[1],'extra false messages vs all late']].map(([val,title])=>'<span><b>'+val+'</b>'+title+'</span>').join('');
+ el('counts').innerHTML=[['On time',n],['All late',old],['Selected',v]].map(([t,a],j)=>row([t,...a.slice(0,4).map(fmt)],j===2?'hi':'')).join('');
+ const lead=(e,k)=>e[3]||(e[4][keys.indexOf(k)]==='1'?e[2]:0);
+ el('events').innerHTML=events.filter(e=>port==='Both'||port===e[1]).map(e=>{
+ const a=lead(e,'0_nominal'),b=lead(e,slow),c=lead(e,id);
+ return '<tr><td>'+e[0].replace(' ','<br>')+'</td><td class="hide">'+e[1]+'</td><td>'+(a||'—')+'</td><td>'+(b||'—')+'</td><td class="'+(c<a?'bad':c>b?'good':'')+'">'+(c||'—')+'</td></tr>';
+ }).join('');
+ el('diff').textContent=v[7]+' starts received at least an hour of notice in this selection. The watch schedule is fixed, so any retained start keeps its lead.';
+}
+function timing(){
+ const m=+el('minute').value,target=el('target').value;
+ el('minutes').textContent=m;
+ const v=all['20_margin_'+target+'_'+String(m).padStart(2,'0')];
+ el('margin').textContent=v[0]+' starts reached · '+fmt(v[1])+' false messages';
+ el('bars').innerHTML=['GRB','KWN','FLD'].map(k=>{
+ let t=target==='all'||target===k?m:0;
+ let loss=Array.from({length:21},(_,i)=>i).find(i=>all['20_margin_'+k+'_'+String(i).padStart(2,'0')][4]>0);
+ return '<div class="track"><strong>'+sites[k]+'</strong><span>First loss at +'+loss+' min</span></div><div class="bar"><span style="width:'+Math.max(0,(loss-t)/loss*100)+'%"></span></div>';
+ }).join('');
+}
+el('audit').innerHTML=audit.map(r=>row([r.utc.replace(' ','<br>'),(r.sign==='1'?'Rise':'Drop')+'<br>'+r.predicted,r.held_hpa.split(' ').map(v=>Number(v).toFixed(2)).join('<br>'),r.agree+'/'+r.available,r.start?'Yes':'No'],r.lead_min?'bad':'')).join('');
+el('mode').onchange=setup;for(const k of ['lag','port','rule'])el(k).onchange=compare;
+el('minute').oninput=timing;el('target').onchange=timing;setup();timing();
+</script></body></html>
