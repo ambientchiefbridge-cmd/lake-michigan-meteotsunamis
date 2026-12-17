@@ -182,7 +182,7 @@ def total(rows):
         yield out
 
 
-def resample(annual):
+def resample(annual, additional=()):
     rng = np.random.default_rng(802)
     for panel in ("tests", "recent", "check"):
         part = [
@@ -220,6 +220,7 @@ def resample(annual):
                 "false_messages",
                 "net_hours_saved",
                 "net_messages_saved",
+                *additional,
             ):
                 a = np.array([history[y][key] for y in years])
                 lo, hi = np.quantile(a[draws].sum(1), [0.025, 0.975], method="nearest")
