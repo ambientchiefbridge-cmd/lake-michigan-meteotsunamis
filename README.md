@@ -10,6 +10,14 @@
 
 > **Research only.** We measure rapid gauge swings. Several processes can produce them, including weather-driven waves. The results do not establish the cause of any individual event or the time a hazard reaches a beach. This project does not issue warnings.
 
+## Two shores and watch timing · v0.7.0
+
+[Interactive four-harbor replay](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.7.0/Crossing.html) · [Methods and results](docs/CROSSING.md) · [New test by harbor](results/crossing_check_counts.csv) · [Release and source data](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.7.0)
+
+**On 26,189 newly scored Michigan hours, the frozen rule removed 64 of 950 false hourly flags and 9 of 346 false watches.** All 14 hourly detections and 18 watch detections kept their original lead. All 24 qualifying starts were at Ludington. The hourly rule still missed ten, and only one detected start met the fading criteria.
+
+An earlier exploratory replay saved 339 false hours (4.52%) and 24 false watches (0.88%) without shortening notice. The rule uses Milwaukee and Kewaunee to protect flags when local movement fades. It skips some renewals and preserves the original expiration if a watch reopens. A gauge-only transfer to Wisconsin lost two hourly detections. Triggering new flags from the opposite shore recovered 20 Michigan starts but added 3,689 false hours. [Inspect individual changes](results/fading_regional_renewals.csv).
+
 ## Changing periods and continuing waves · v0.6.0
 
 [Interactive waveforms and comparisons](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.6.0/Dynamic.html) · [Findings and methods](docs/DYNAMIC.md) · [Every watch lead](results/dynamic_watch_leads.csv) · [New data](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.6.0)
@@ -81,7 +89,7 @@ python -m study.replay
 python -m unittest discover -s tests -v
 ```
 
-The replay works offline once dependencies are installed. It reads [versioned inputs](data/), rewrites [result tables](results/) and rebuilds the [benchmark](reports/Combined-model.html), [offshore](reports/Offshore.html), [two-harbor](reports/Propagation.html), [priority](reports/Priority.html), [seasonal calibration](reports/Resonance.html) and [dynamic period](reports/Dynamic.html) reports. Open the files locally to compare thresholds, periods, hourly flags and three-hour watches. GitHub displays HTML as source.
+The replay works offline once dependencies are installed. It reads [versioned inputs](data/), rewrites [result tables](results/) and rebuilds the [benchmark](reports/Combined-model.html), [offshore](reports/Offshore.html), [two-harbor](reports/Propagation.html), [priority](reports/Priority.html), [seasonal calibration](reports/Resonance.html), [dynamic period](reports/Dynamic.html) and [cross-lake](reports/Crossing.html) reports. Open the files locally to compare thresholds, periods, hourly flags and three-hour watches. GitHub displays HTML as source.
 
 For deeper checks, see [data provenance and input audits](docs/DATA.md). The optional archives let you compare every gauge value against its original NOAA response and recompute the radar classifications. No API keys, paid data or large-file extensions are required.
 

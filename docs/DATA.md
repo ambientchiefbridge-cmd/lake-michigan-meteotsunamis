@@ -129,3 +129,23 @@ python -m study.archive_seasons --outer
 ```
 
 To download current provider responses instead, use a separate checkout with `python -m study.season_inputs --outer --download --write` and `python -m study.season_radar --outer --download`. Archived observations may be revised.
+
+## Cross-lake observations · v0.7.0
+
+[Crossing-inputs.zip](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.7.0/Crossing-inputs.zip) contains 546 monthly NOAA responses and 2,370 available indexed IEM radar windows. Its SHA-256 is `f62145f031f5f3d721fd5ce6543454df4bf81de5e12f64534ee644da409e53bd`. The [interactive report](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.7.0/Crossing.html) has SHA-256 `f3f225381b468fc59c3d53348f493aaf868e58e2663d532a37e902fd748636a4`. Neither download is required for the numerical replay.
+
+- The first [466 station-months](../data/crossing_sources.csv) cover [Milwaukee 9087057](https://tidesandcurrents.noaa.gov/waterlevels.html?id=9087057) and [Kewaunee 9087068](https://tidesandcurrents.noaa.gov/waterlevels.html?id=9087068). The compiled arrays in `data/inputs/wisconsin.npz` follow the original six-minute IGLD rules. Data gaps and no-data responses stay missing. The seasonal periods match the Michigan archive. Each May–September period is processed as a unit. Other months use their own clock buffers.
+- The [additional 80 station-months](../data/crossing_check_sources.csv) include the same Wisconsin gauges plus [Ludington 9087023](https://tidesandcurrents.noaa.gov/waterlevels.html?id=9087023) and [Holland 9087031](https://tidesandcurrents.noaa.gov/waterlevels.html?id=9087031) in March and November 2000–09. Only these months enter `data/inputs/crossing_check.npz`. The [radar manifest](../data/crossing_check_frames.csv) records 2,408 requests including 38 unavailable. The [weather table](../data/crossing_check_weather.csv) covers all 1,854 active Michigan hours. A blank strong-echo field is distinct from a measured zero. The western targets use a gauge-only reference.
+- See [all methods and limitations](CROSSING.md) and the [NOAA station list](https://tidesandcurrents.noaa.gov/stations.html?type=Water+Levels). The model uses nominal measurement times. No arrival times or interpolation are inferred.
+
+To verify the source archive from the repository root, run
+
+```sh
+python -m zipfile -e Crossing-inputs.zip data
+python -m study.crossing_inputs
+python -m study.crossing_inputs --check
+python -m study.crossing_check --radar
+python -m study.crossing_check --bundle
+```
+
+The last command rebuilds the ZIP. To refresh against providers in a clean research checkout, run `python -m study.crossing_inputs --download --write`, `python -m study.crossing_inputs --check --download --write` and `python -m study.crossing_check --radar --download`. Provider updates can alter the archived results.
