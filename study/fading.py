@@ -8,6 +8,7 @@ from .cohort import records, save
 from .crossing import ORIGIN, TAGS, levels, offsets, route, scan, setup, tick
 from .crossing_clocks import SITES, assemble, clock, openings, outcomes, stamp
 from .crossing_replay import comparisons, counts, paired, total
+from .renewals import compare
 
 TIMES = ("direct", "hour_old", "day_old")
 
@@ -115,6 +116,7 @@ def run():
         ("west", TAGS, "gauge"),
     ):
         annual, evidence, rows = [], [], []
+        schedule, renewal = [], []
         for port in ports:
             w = levels(port)
             c = clock(port) if port in SITES else western(port, w)
@@ -125,6 +127,9 @@ def run():
             rules = screens(c, last, two, hit, complete, parent)
             results = {k: outcomes(c, v) for k, v in rules.items()}
             annual.extend(counts(c, results, parent))
+            renew, log = compare(c, results[parent], rules, hit, complete, parent)
+            schedule.extend(counts(c, renew, parent))
+            renewal.extend(log)
             rows.extend(
                 ledger(c, last, two, hit, complete, peaks, results, rules, parent)
             )
@@ -135,6 +140,9 @@ def run():
         save(prefix + "_annual.csv", annual)
         save(prefix + "_bootstrap.csv", list(paired(annual, parent)))
         save(prefix + "_audit.csv", rows)
+        save(prefix + "_schedule.csv", list(total(schedule, ["rule"])))
+        save(prefix + "_renewals.csv", renewal)
+        save(prefix + "_resampled.csv", list(paired(schedule, parent)))
 
 
 if __name__ == "__main__":
