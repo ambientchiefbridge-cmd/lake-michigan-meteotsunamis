@@ -1,0 +1,9 @@
+port,month,hours,swings,both,both_swings,radar_hours,radar_ok,radar_missing,radar_late
+Ludington,3,6963,11,5755,8,1097,1060,37,0
+Ludington,11,6876,13,4860,10,746,745,1,0
+Holland,3,6416,0,5878,0,3,3,0,0
+Holland,11,5934,0,4425,0,8,8,0,0
+Milwaukee,3,7129,4,6158,4,0,0,0,0
+Milwaukee,11,7128,2,6433,2,0,0,0,0
+Kewaunee,3,6068,15,5848,15,0,0,0,0
+Kewaunee,11,4838,7,4478,7,0,0,0,0

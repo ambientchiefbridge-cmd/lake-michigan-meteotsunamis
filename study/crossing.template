@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Across Lake Michigan · Historical watch replay</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#f4f5ef;color:#122f38;font-variant-numeric:tabular-nums}main,header>div,footer{max-width:1140px;padding:30px clamp(16px,4vw,48px);margin:auto}
+header{background:#0c333d;color:#f9f8ef}header>div,.grid{display:grid;grid-template-columns:1fr 290px;gap:40px;align-items:center}
+h1,h2,p{margin:0}h1,h2{font:normal 54px/1.08 Georgia,serif;letter-spacing:-.03em}h2{font-size:32px;margin-bottom:9px}p{max-width:75ch}header p{max-width:58ch;color:#daebe7;font-size:17px;margin:18px 0}small,legend,.eyebrow,label{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}header small{color:#84dfca}header h1{margin-top:20px}header .note{color:#a3c3c6}.note{font-size:14px;color:#45626a;line-height:1.55}
+#map{width:100%;display:block;background:#173e46;border-radius:12px}figure{margin:0}figcaption{font-size:12px;color:#c1d8d7;margin-top:8px}
+.filters{display:flex;flex-wrap:wrap;gap:14px}label{flex:1;min-width:183px;color:#42616a}select{padding:11px;border:1px solid #b7c7c4;border-radius:7px;background:white;color:#12333d;width:100%;font:500 15px system-ui;margin-top:5px}select:focus-visible,a:focus-visible{outline:3px solid #e39422}
+section{padding:26px 0;border-bottom:1px solid #c9d4ce}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}.stats div{background:#fff;border:1px solid #dae2df;padding:16px;border-radius:9px}.stats strong{display:block;font:normal 38px/1.4 Georgia,serif}.stats span{font-size:13px;color:#47616a}.stats strong.good{color:#006854}.bad{color:#a43a17}
+.scroll{overflow:auto;margin:16px 0}table{border-collapse:collapse;width:100%;font-size:14px;text-align:right}th,td{padding:11px 10px;border-bottom:1px solid #cedcd8}th{font-weight:600;color:#416068;line-height:1.3}td:first-child,th:first-child{text-align:left;white-space:nowrap;position:sticky;left:0;background:#f4f5ef}tr.hot,tr.hot td{background:#d4eee5;color:#0d4138;font-weight:650}
+.grid{grid-template-columns:1fr 1.3fr;gap:30px;align-items:start}.key{margin-top:15px;font-size:14px}.key b{color:#006854}#lead{background:white;padding:18px;border:1px solid #dae2df;border-radius:10px}#lead div{margin:8px 0 13px;font-size:14px}#lead strong{float:right}#lead i{display:block;height:9px;border-radius:4px;margin:6px 0;background:#0e8373}#lead i.base{background:#536e7c}#lead i.full{background:#b46026}#selector{margin-top:18px;display:block}a{color:#006854}footer{font-size:14px}.eyebrow{color:#007664;margin:0 0 10px}#note{margin:14px 0 0}#legend{margin-top:12px}.grid>*{min-width:0}
+@media(max-width:800px){header>div,.grid{grid-template-columns:1fr;gap:20px}figure{max-width:300px;margin:auto;width:100%}.stats{grid-template-columns:1fr 1fr}h1{font-size:41px}h2{font-size:29px}.stats strong{font-size:31px}.stats div{padding:12px}.stats small{font-size:10px}.filters label{min-width:100%}td,th{padding:9px 8px}td:first-child,th:first-child{max-width:134px;white-space:normal;min-width:123px}header p{font-size:16px}#map{max-height:310px}}
+</style>
+<header><div><article>
+<small>Lake Michigan &nbsp; / &nbsp; Research replay &nbsp; 07</small>
+<h1>What does the other<br>shore tell us?</h1>
+<p>Rapid changes in Wisconsin often accompanied swings in Michigan. Using them to trigger new flags produced thousands of false alarms. A more promising use was to keep a flag when local motion appeared to be fading.</p>
+<p class="note">Four gauges · Six-minute observations · All times UTC<br>Historical gauge swings only. This study issues no warnings.</p>
+</article><figure><svg id="map" role="img" aria-label="Four direct routes across Lake Michigan. Milwaukee to Ludington 106 minutes, Milwaukee to Holland 95, Kewaunee to Ludington 67, Kewaunee to Holland 130." viewBox="0 0 420 592"></svg>
+<figcaption>Approximate travel in minutes over NOAA lake depths. Darker blue indicates deeper water.</figcaption></figure></div></header>
+<main>
+<div class="filters">
+<label>Comparison<select id="dataset"><option value="regional">Michigan · gauge and radar</option><option value="east">Michigan · gauge only</option><option value="west">Wisconsin · gauge only</option></select></label>
+<label>Period<select id="panel"><option value="tests">Original test periods</option><option value="check">New · Mar &amp; Nov 2000–09</option><option value="recent">Apr–Oct 2022–26</option><option value="outer">Mar &amp; Nov 2010–26</option><option value="archive">Apr–Oct 2000–09</option><option value="legacy">May–Sep 1998–99</option><option value="development">Calibration · Apr–Oct 2010–21</option></select></label>
+<label>Target<select id="port"></select></label>
+</div>
+<section aria-live="polite"><p class="eyebrow" id="exposure"></p><h2>Keep the original expiration</h2>
+<p class="note">When movement fades and the opposite shore is quiet, skip some repeated flags and watch renewals. If activity returns, reopen for the time left on the original watch.</p>
+<div id="stats" class="stats"></div><p id="note"></p></section>
+<section><h2>Where the savings come from</h2><p class="note">The hourly rule looks for a swing starting 30 to under 90 minutes ahead. An ordinary watch covers three such hours. Each row uses the same starting model and available observation times.</p>
+<div class="scroll" role="region" aria-label="Results across rules" tabindex="0"><table><thead><tr><th>Rule</th><th>False<br>hours</th><th>Hourly<br>hits</th><th>≥60<br>min</th><th>False<br>watches</th><th>Watch<br>hits</th><th>Lost<br>watches</th><th>Later<br>watches</th><th>Incomplete<br>watches</th></tr></thead><tbody id="body"></tbody></table></div>
+<p class="note" id="legend"></p></section>
+<section class="grid"><article><h2>Check the notice</h2><p class="note">Select a start to see the lead in minutes. Cases with different outcomes appear first. A fresh three-hour restart can change the timing of several later watches.</p><label id="selector">Swing start · UTC<select id="event"></select></label>
+<p class="key" id="change"></p></article><article id="lead" aria-live="polite"></article></section>
+<section><h2>How to read this test</h2>
+<p>The original Michigan comparison includes 190,542 harbor-hours outside the calibration months. The new check adds March and November 2000–09 after the rule was frozen. In the new months the Michigan rule removed 64 false hours and nine false watches. All 24 starts were at Ludington. Only one original hourly hit met the local fading criteria. The gauge-only comparisons use a 19 cm starting threshold at all four ports. These comparisons overlap and should be read separately.</p>
+<p class="key">The regional rule missed 63 of 223 starts on the original test periods. In the Wisconsin gauge-only check, the combined rule lost two hourly detections. Earlier readings can reflect the same storm without showing that a wave crossed the lake. Retrospective lead times cannot establish operational warning time.</p></section>
+</main><footer>Open research · v0.7.0 &nbsp; / &nbsp; <a href="https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/v0.7.0/docs/CROSSING.md">Methods and results</a> &nbsp; / &nbsp; <a href="https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/tree/v0.7.0">Source and data</a> · NOAA CO-OPS, NOAA NCEI and Iowa Environmental Mesonet</footer>
+<script>
+const {data,routes,depth}=__PAYLOAD__;
+const el=id=>document.getElementById(id),num=n=>n.toLocaleString('en-US');
+const names={regional:['Ludington','Holland'],east:['Ludington','Holland'],west:['Milwaukee','Kewaunee']};
+const labels={baseline:'Original',add_direct:'Add remote flags',confirm:'Require confirmation',local_guard:'Local fade, repeats',hour_old_guard:'Hour-old protection',direct_guard:'Protected repeats',direct:'Fade at all flags',renew_slot:'Renewals only',combined_full:'Fresh three hours',combined_slot:'Original expiration'};
+let chosen=[];
+function drawMap(){
+ const canvas=document.createElement('canvas');canvas.width=240;canvas.height=245;
+ const ctx=canvas.getContext('2d'),img=ctx.createImageData(240,245),val=atob(depth);
+ for(let i=0;i<val.length;i++){let d=val.charCodeAt(i),r=Math.sqrt(d/255);img.data.set(d?[58-48*r,160-114*r,173-101*r,255]:[34,73,76,255],4*i)}
+ ctx.putImageData(img,0,0);
+ let base='<image width="420" height="592" preserveAspectRatio="none" href="'+canvas.toDataURL()+'"/>',text='',ports={};
+ for(const q of routes){
+ const get=k=>[(+q[k+'_lon']+88)*175,(44.85-q[k+'_lat'])*592/2.45];
+ const [x,y]=ports[q.source]=get('source'),[a,b]=ports[q.target]=get('target');
+ let mid=q.source==='Kewaunee' ? .32 : (q.target==='Holland' ? .61 : .43);
+ base+='<path d="M'+x+' '+y+'L'+a+' '+b+'" stroke="#ffedc0" stroke-width="2.4" stroke-dasharray="6 4"/>';
+ text+='<text text-anchor="middle" x="'+(x+(a-x)*mid)+'" y="'+(y+(b-y)*mid+6)+'">'+Math.round(q.minutes)+'</text>';
+ }
+ for(const [label,[x,y]] of Object.entries(ports)){
+ const right=label==='Holland'||label==='Ludington';
+ text+='<circle cx="'+x+'" cy="'+y+'" r="7" fill="#ffca66" stroke-width="3"/><text x="'+(right?405:14)+'" y="'+(y+(label==='Kewaunee'?-19:label==='Ludington'?-16:32))+'" text-anchor="'+(right?'end':'start')+'">'+label+'</text>';
+ }
+ el('map').innerHTML=base+'<g fill="white" font-size="22" font-weight="600" stroke="#102f39" stroke-linejoin="round" stroke-width="6" paint-order="stroke">'+text+'</g>';
+}
+function update(){
+ const set=el('dataset').value,p=el('panel').value,port=el('port').value;
+ const use=r=>(r[0]===p||(p==='tests'&&!['check','development'].includes(r[0])))&&(port==='Both'||port===r[1]);
+ const rows=data[set].scores.filter(r=>r[0]===p&&(port==='Both'?r[1]==='Both':r[1]===port));
+ const base=rows.find(r=>r[2]==='baseline'),v=rows.find(r=>r[2]==='combined_slot');
+ if(!base){el('port').value='Both';return update()}
+ el('exposure').textContent=num(v[3])+' eligible hours  /  '+num(v[4])+' qualifying swings';
+ const stat=(label,n,foot,good)=>'<div><small>'+label+'</small><strong class="'+(good?'good':'')+'">'+n+'</strong><span>'+foot+'</span></div>';
+ const saved=(label,i)=>stat(label,num(+base[i]-v[i]),base[i]?((base[i]-v[i])*100/base[i]).toFixed(2)+'% of '+num(base[i]):'None to remove',base[i]>v[i]);
+ el('stats').innerHTML=saved('False hours saved',7)+saved('False watches saved',9)+stat('Hourly hits kept',v[5]+' / '+base[5],v[6]+' with ≥60 min',false)+stat('Watch hits kept',v[8]+' / '+base[8],v[14]+' delayed',false);
+ el('note').className=v[10]+v[12]+v[14]?'bad':'';
+ el('note').textContent=!v[4]?'No qualifying swings in this selection. Retention cannot be assessed.':v[10]+v[12]+v[14]?'This rule lost '+v[10]+' hourly detections and '+v[12]+' watch detections. It delayed '+v[14]+' watches.':'Every detected start kept its original lead. The original model missed '+(v[4]-v[5])+' starts on the hourly clock.';
+ el('body').innerHTML=Object.keys(labels).map(k=>{const r=rows.find(x=>x[2]===k);if(!r)return '';
+ return '<tr class="'+(k==='combined_slot'?'hot':'')+'"><td>'+labels[k]+'</td>'+[7,5,6,9,8,12,14,16].map(i=>'<td>'+num(r[i])+'</td>').join('')+'</tr>'}).join('');
+ el('legend').textContent=(p==='check'?'These additional months were scored after freezing the schedule. ':'Local fade tests recent motion. Protection keeps flags when either remote gauge moves or records are incomplete. ')+
+ 'Protected repeats keep every original opening. The renewals rule skips some consecutive openings. The final two scheduling rules combine both changes. Incomplete watches are excluded from counts of false watches.';
+ const rank=q=>Number(q[5]!==q[7])*8+Number(q[3]!==q[4])*4+Number(q[5]!==q[6])*2+Number(q[5]>0);
+ chosen=data[set].events.filter(use).sort((a,b)=>rank(b)-rank(a)||a[2].localeCompare(b[2]));
+ el('event').innerHTML=chosen.map((q,i)=>'<option value="'+i+'">'+q[2]+' · '+q[1]+(rank(q)>1?' *':'')+'</option>').join('');
+ el('event').disabled=!chosen.length;
+ eventView();
+}
+function eventView(){
+ const q=chosen[Number(el('event').value)];
+ el('change').textContent=!q?'No starts to display.':q[5]!==q[7]?'The original-expiration rule changed watch notice.':q[3]!==q[4]?'An hourly detection was lost even though watch timing stayed the same.':q[5]!==q[6]?'A fresh restart changed notice. Keeping the original expiration preserved it.':'Both schedules agree for this start.';
+ el('lead').innerHTML=q?['Original hourly','Revised hourly','Original watch','Fresh three hours','Original expiration'].map((label,i)=>'<div>'+label+'<strong>'+(q[i+3]?q[i+3]+' min':'Miss')+'</strong><i class="'+(i===0||i===2?'base':i===3?'full':'')+'" style="width:'+q[i+3]/210*100+'%"></i></div>').join('')+'<p class="note">Scale from 0 to 210 minutes before the observed start. An asterisk marks a change in detection or timing.</p>':'No observations in this selection.';
+}
+function ports(){
+ const prev=el('port').value,sites=names[el('dataset').value];
+ el('port').innerHTML='<option value="Both">Both harbors</option>'+sites.filter(k=>data[el('dataset').value].scores.some(r=>r[0]===el('panel').value&&r[1]===k)).map(k=>'<option>'+k+'</option>').join('');
+ if([...el('port').options].some(o=>o.value===prev))el('port').value=prev;update();
+}
+el('dataset').onchange=el('panel').onchange=ports;
+el('port').onchange=update;el('event').onchange=eventView;
+drawMap();ports();
+</script></html>

@@ -4,11 +4,15 @@ from .audit import audit
 from .cohort import records, save
 from .compare_locations import compare
 from .context import context
+from .crossing_check import run as check_crossing
+from .crossing_replay import run as crossing
+from .crossing_report import build_crossing
 from .diagnostics import diagnostic
 from .dynamic_replay import run as dynamic
 from .dynamic_report import build_dynamic
 from .dynamic_watches import run as dynamic_watches
 from .exploratory import estimate
+from .fading import run as fading
 from .offshore import evaluate
 from .offshore_report import build_offshore
 from .priority_report import build_priority
@@ -47,6 +51,10 @@ def run():
     watches()
     dynamic()
     dynamic_watches()
+    crossing()
+    fading()
+    check_crossing()
+    build_crossing()
     build_dynamic()
     build_resonance()
     build_priority()

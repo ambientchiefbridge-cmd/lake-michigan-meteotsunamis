@@ -30,9 +30,13 @@ def targets(quiet, early=False, outer=False):
     ]
 
 
-def run(download=False, quiet=False, early=False, outer=False):
+def run(download=False, quiet=False, early=False, outer=False, extra=None):
     assert not (quiet and (early or outer))
-    prefix = "quiet" if quiet else group(early, outer)
+    prefix = (
+        "crossing_check"
+        if extra is not None
+        else ("quiet" if quiet else group(early, outer))
+    )
     manifest = {port: {} for port in SITES}
     if not download:
         for r in read(f"{prefix}_frames.csv"):
@@ -43,7 +47,7 @@ def run(download=False, quiet=False, early=False, outer=False):
         status, frames = inspect(t, download, manifest[port], CROPS[port])
         return {"port": port, **status}, [[port, *r] for r in frames]
 
-    issues = targets(quiet, early, outer)
+    issues = targets(quiet, early, outer) if extra is None else extra
     assert len(issues) == len(set(issues))
     print(len(issues), prefix, "issues", flush=True)
     rows = []
