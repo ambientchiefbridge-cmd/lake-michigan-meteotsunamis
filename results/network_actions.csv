@@ -1,0 +1,483 @@
+port,panel,utc,start,last_cm,two_cm,local_cm,original_ready,all_ready,original_active,all_active,opening,remove,add
+Ludington,archive,2000-10-04 05:00,,9.0,14.5,15.5,3,8,2,6,0,,gap water target half gap_half strict_gap
+Ludington,archive,2001-04-09 05:00,,16.6,16.6,16.6,3,9,2,6,0,,gap half gap_half strict_gap
+Ludington,archive,2001-09-07 10:00,,9.6,17.2,17.2,3,8,0,0,1,control,
+Ludington,archive,2002-04-02 12:00,,14.2,15.4,15.4,2,8,1,7,0,,gap target half gap_half strict_gap
+Ludington,archive,2002-06-02 23:00,,3.3,18.6,18.6,3,8,1,5,1,control,
+Ludington,archive,2002-06-21 22:00,,5.1,5.8,17.0,3,8,0,2,1,control,
+Ludington,archive,2003-04-03 18:00,2003-04-03 19:24,11.6,11.6,15.3,3,9,3,8,0,,gap target half gap_half strict_gap
+Ludington,archive,2004-05-13 19:00,,9.8,17.0,17.0,3,7,1,1,1,control,
+Ludington,archive,2006-07-20 09:00,,15.9,15.9,15.9,7,20,6,10,0,,water
+Ludington,archive,2006-08-24 11:00,,11.3,12.9,12.9,7,19,3,9,0,,water
+Ludington,archive,2006-08-24 22:00,,16.4,16.4,18.1,7,20,6,11,0,,water target
+Ludington,archive,2006-10-04 12:00,,11.1,11.3,11.3,7,20,7,16,0,,original gap water target six half gap_half six_half
+Ludington,archive,2007-04-01 05:00,2007-04-01 05:48,10.2,11.4,11.4,7,20,7,16,0,,six half six_half
+Ludington,archive,2007-04-04 11:00,,7.6,15.3,20.7,7,18,0,0,1,fade fade_still,
+Ludington,archive,2007-08-23 00:00,,6.6,10.5,11.3,7,19,7,11,0,,water target
+Ludington,archive,2008-04-08 20:00,,8.8,8.8,10.6,6,19,2,7,0,,target
+Ludington,archive,2008-04-09 23:00,,10.8,10.8,14.5,7,20,5,10,0,,target
+Ludington,archive,2008-04-10 17:00,,8.6,13.4,13.4,6,19,3,9,0,,target
+Ludington,archive,2008-04-11 12:00,,9.4,9.6,17.6,7,19,7,8,0,control,
+Ludington,archive,2008-04-25 17:00,,8.5,14.1,14.1,6,18,6,16,0,,target six
+Ludington,archive,2008-04-25 18:00,,12.3,12.3,14.1,6,19,6,14,0,,original gap water target six half gap_half six_half strict strict_gap
+Ludington,archive,2008-05-26 04:00,,6.1,12.8,12.8,7,20,7,14,0,,half
+Ludington,archive,2008-05-26 06:00,,15.2,15.2,15.2,7,20,6,16,0,,target
+Ludington,archive,2008-05-26 08:00,,9.6,15.3,15.3,7,20,2,10,0,,water
+Ludington,archive,2008-05-26 09:00,,8.5,9.6,15.3,7,20,2,8,0,,water target
+Ludington,archive,2008-05-30 15:00,,17.6,17.6,17.6,7,20,5,11,0,,water
+Ludington,archive,2008-05-31 08:00,,9.2,17.1,17.1,5,17,0,0,0,weak weak_still seven control,
+Ludington,archive,2008-06-05 14:00,,14.9,14.9,14.9,7,20,7,15,0,,water target six half six_half
+Ludington,archive,2008-06-06 14:00,,9.0,11.9,11.9,7,20,7,16,0,,target six half six_half
+Ludington,archive,2008-06-08 10:00,,9.1,13.8,16.6,7,20,6,12,0,,water
+Ludington,archive,2008-06-10 09:00,,5.5,14.1,14.1,7,20,2,7,0,,target
+Ludington,archive,2008-06-13 11:00,,12.2,12.2,17.5,4,14,3,8,0,,gap water target
+Ludington,archive,2008-07-12 12:00,,9.6,9.7,10.0,7,19,6,13,0,,target half
+Ludington,archive,2008-08-04 00:00,,10.1,10.1,10.1,7,20,4,6,0,,target
+Ludington,archive,2008-08-04 01:00,,4.7,10.1,10.1,7,20,4,6,0,,target
+Ludington,archive,2008-09-05 00:00,,7.9,16.1,20.0,7,20,0,0,1,fade fade_still,
+Ludington,archive,2008-09-14 15:00,,11.7,16.3,16.3,7,20,5,11,0,,water target
+Ludington,archive,2008-10-24 17:00,,7.7,14.0,17.4,4,12,0,0,1,control,
+Ludington,archive,2009-05-15 09:00,,8.7,17.0,27.1,7,19,0,0,1,fade fade_still,
+Ludington,archive,2009-06-08 04:00,,8.6,18.1,18.1,6,19,0,0,1,fade fade_still weak weak_still seven control,
+Ludington,archive,2009-07-11 10:00,,9.4,12.6,13.9,7,20,6,11,0,,water target
+Ludington,archive,2009-08-08 10:00,,6.5,10.1,10.1,7,20,4,10,0,,target
+Ludington,archive,2009-08-08 14:00,,13.8,13.8,13.8,7,20,5,12,0,,target half
+Ludington,archive,2009-08-08 15:00,,10.4,14.9,14.9,7,20,7,12,0,,original gap water target six half gap_half six_half
+Ludington,archive,2009-08-09 22:00,2009-08-09 23:18,11.5,11.5,11.5,7,19,6,12,0,,original gap water target six half gap_half six_half
+Ludington,archive,2009-08-09 23:00,,14.3,14.3,14.3,7,20,6,11,0,,original gap water target six half gap_half six_half
+Ludington,archive,2009-09-28 10:00,,4.7,20.4,26.8,7,20,0,0,1,fade fade_still,
+Ludington,archive,2009-10-06 16:00,,12.6,12.6,12.6,7,20,7,13,0,,target
+Ludington,archive,2009-10-06 17:00,,4.7,12.6,12.6,7,20,7,12,0,,target
+Ludington,development,2010-04-24 17:00,,4.0,18.3,20.0,7,19,0,1,1,fade,
+Ludington,development,2010-05-07 03:00,,14.1,14.1,14.1,7,20,2,5,0,,target
+Ludington,development,2010-06-19 06:00,,5.9,11.2,11.2,7,19,3,10,0,,water target six
+Ludington,development,2011-07-24 12:00,,10.0,14.2,17.6,7,20,7,15,0,,water target
+Ludington,development,2011-07-27 21:00,,5.4,10.3,10.3,7,19,4,5,0,,target
+Ludington,development,2011-08-03 15:00,,7.0,22.8,26.4,7,20,0,0,1,fade fade_still,
+Ludington,development,2011-09-03 11:00,,13.4,14.4,14.4,7,18,7,11,0,,target
+Ludington,development,2011-10-24 15:00,,9.7,18.6,21.9,6,19,0,0,1,fade fade_still,
+Ludington,outer,2011-11-08 09:00,2011-11-08 09:42,8.9,14.9,14.9,7,20,2,6,0,,target
+Ludington,outer,2011-11-09 16:00,,16.9,16.9,16.9,7,20,5,10,0,,water target
+Ludington,outer,2011-11-15 14:00,,6.1,14.8,17.6,6,17,0,2,1,seven control,
+Ludington,outer,2012-03-30 11:00,,9.0,14.9,14.9,7,18,7,12,0,,target six half six_half
+Ludington,outer,2012-03-30 12:00,,8.6,9.0,14.9,7,18,4,10,0,,target
+Ludington,development,2012-04-28 12:00,,15.9,15.9,15.9,5,18,3,9,0,,target half
+Ludington,development,2012-05-04 16:00,,8.9,18.2,22.5,7,20,0,0,1,fade fade_still,
+Ludington,development,2012-05-07 19:00,,5.7,21.6,23.7,7,20,0,0,1,fade fade_still,
+Ludington,development,2012-06-18 12:00,,10.8,10.8,10.8,7,20,4,5,0,,water target
+Ludington,development,2012-07-19 19:00,,9.1,15.1,22.8,7,19,0,0,1,fade fade_still,
+Ludington,development,2012-07-24 12:00,,12.6,12.6,12.6,7,20,5,14,0,,target six
+Ludington,development,2012-07-24 17:00,,8.4,10.8,11.7,7,20,3,7,0,,half
+Ludington,development,2012-07-24 22:00,,8.6,20.7,21.8,6,17,1,1,1,fade,
+Ludington,development,2012-07-25 12:00,,9.9,15.4,18.9,0,0,0,0,0,control,
+Ludington,development,2012-07-27 13:00,,9.2,15.5,22.0,7,19,0,0,1,fade fade_still,
+Ludington,development,2012-08-16 13:00,,14.5,14.5,14.5,7,20,7,15,0,,target
+Ludington,development,2012-08-16 14:00,,14.6,14.6,14.6,7,20,7,15,0,,six
+Ludington,development,2012-10-23 17:00,,7.5,16.7,20.8,7,20,0,0,1,fade fade_still,
+Ludington,development,2012-10-26 01:00,,10.7,10.7,10.7,7,19,7,14,0,,half
+Ludington,outer,2012-11-12 00:00,,1.7,10.0,10.0,6,17,7,15,0,,target six half six_half
+Ludington,outer,2012-11-30 17:00,,8.5,16.4,19.3,7,20,0,0,1,fade fade_still,
+Ludington,development,2013-04-17 15:00,,7.8,7.8,10.8,7,20,6,16,0,,target six
+Ludington,development,2013-05-15 03:00,,9.8,10.8,12.6,7,20,3,8,0,,water
+Ludington,development,2013-05-21 07:00,,7.9,14.8,14.8,6,19,4,13,0,,water half
+Ludington,development,2013-05-22 13:00,,6.5,17.1,17.1,7,20,0,0,1,fade fade_still weak weak_still seven control,
+Ludington,development,2013-05-30 02:00,,9.8,13.4,17.2,7,19,0,5,1,seven control,
+Ludington,development,2013-05-30 19:00,,2.7,12.2,17.4,7,19,0,0,1,two two_still fade fade_still weak weak_still seven control,
+Ludington,development,2013-05-31 03:00,,11.5,16.0,16.0,7,19,5,13,0,,water target
+Ludington,development,2013-06-12 13:00,,5.7,14.3,14.3,7,19,6,15,0,,water target
+Ludington,development,2013-06-12 14:00,,13.1,13.1,14.3,7,19,6,13,0,,water target
+Ludington,development,2013-06-12 16:00,,17.2,17.2,17.2,7,20,6,15,0,,water
+Ludington,development,2013-06-21 20:00,,11.7,13.5,13.5,7,20,6,15,0,,water six
+Ludington,development,2013-06-22 18:00,,8.5,10.4,11.4,7,19,7,15,0,,water six half six_half
+Ludington,development,2013-10-04 20:00,,9.1,15.8,17.5,7,19,4,7,0,control,
+Ludington,outer,2013-11-17 20:00,,10.3,10.3,11.3,7,20,7,14,0,,water six
+Ludington,development,2014-04-04 10:00,,10.9,14.9,14.9,7,20,7,16,0,,water six half six_half
+Ludington,development,2014-04-13 10:00,2014-04-13 10:42,9.1,9.1,14.3,7,20,7,13,0,,water six
+Ludington,development,2014-05-13 04:00,,11.1,11.1,11.1,7,20,4,11,0,,water target
+Ludington,development,2014-05-13 06:00,,13.4,14.1,14.1,7,20,5,11,0,,water target
+Ludington,development,2014-06-17 07:00,,6.6,6.6,12.6,7,20,4,12,0,,target
+Ludington,development,2014-06-20 03:00,,2.7,8.1,11.8,7,20,4,10,0,,water target
+Ludington,development,2014-07-01 01:00,,11.2,11.2,11.2,7,20,7,17,0,,target six half six_half
+Ludington,development,2014-08-25 19:00,,13.3,14.1,14.1,7,19,5,11,0,,target
+Ludington,development,2014-09-05 01:00,,10.9,14.1,14.1,7,20,2,5,0,,water
+Ludington,development,2014-10-14 17:00,,10.2,10.2,10.2,7,20,4,11,0,,water target
+Ludington,outer,2014-11-11 15:00,,10.7,14.2,14.2,7,20,6,12,0,,target
+Ludington,outer,2015-03-03 15:00,,10.2,10.2,10.2,7,20,6,14,0,,water
+Ludington,development,2015-04-08 04:00,,11.4,11.5,11.5,7,20,6,11,0,,target
+Ludington,development,2015-04-09 10:00,,9.7,12.6,12.6,7,20,7,11,0,,water target half
+Ludington,development,2015-04-09 11:00,,8.4,9.7,12.6,7,20,7,12,0,,original gap water target six half gap_half six_half
+Ludington,development,2015-04-09 21:00,,11.2,11.2,11.2,7,20,7,10,0,,original gap water target six half gap_half six_half
+Ludington,development,2015-04-10 00:00,,9.0,12.9,12.9,7,20,4,13,0,,water target six
+Ludington,development,2015-05-04 08:00,,10.4,10.4,10.4,7,18,4,11,0,,water target
+Ludington,development,2015-07-13 11:00,,10.7,11.2,11.2,6,18,6,12,0,,original gap water target six half gap_half six_half
+Ludington,development,2015-07-13 12:00,,11.8,11.8,11.8,6,18,6,14,0,,water target six half six_half
+Ludington,development,2015-07-18 13:00,,16.2,16.2,16.2,7,20,7,14,0,,target
+Ludington,development,2015-07-18 21:00,,15.8,15.8,15.8,6,19,5,9,0,,water target
+Ludington,development,2015-09-18 08:00,,12.1,12.1,12.1,6,19,6,12,0,,target
+Ludington,outer,2015-11-06 08:00,,10.4,10.4,10.4,7,20,6,13,0,,water
+Ludington,outer,2015-11-06 09:00,,14.1,14.1,14.1,7,20,5,10,0,,target
+Ludington,outer,2015-11-18 14:00,,10.4,10.4,10.4,7,20,7,15,0,,half
+Ludington,outer,2016-03-31 19:00,,13.3,13.3,13.3,7,20,6,11,0,,water
+Ludington,development,2016-06-11 03:00,,9.6,9.6,10.9,7,20,7,11,0,,water
+Ludington,development,2016-07-06 06:00,,10.5,10.5,10.5,7,20,5,11,0,,half
+Ludington,development,2016-07-06 08:00,,8.2,8.2,10.5,7,20,7,17,0,,original gap water target six half gap_half six_half
+Ludington,development,2016-07-06 11:00,,8.7,13.9,13.9,7,20,5,14,0,,target
+Ludington,development,2016-07-21 17:00,,14.1,14.1,14.1,7,17,7,7,0,,water
+Ludington,development,2016-07-24 05:00,,8.3,16.8,17.6,6,18,0,2,1,seven control,
+Ludington,development,2016-09-21 12:00,,9.3,12.1,12.5,7,20,7,13,0,,original gap water target six half gap_half six_half
+Ludington,development,2016-09-21 13:00,,7.5,9.3,12.1,7,20,7,14,0,,water target
+Ludington,development,2016-09-22 08:00,,12.6,12.6,12.6,7,20,6,13,0,,target
+Ludington,development,2017-04-20 09:00,,12.4,12.4,12.4,7,20,7,17,0,,original gap water target six half gap_half six_half
+Ludington,outer,2018-03-29 11:00,,9.7,11.0,11.0,7,19,6,14,0,,six
+Ludington,development,2018-04-04 02:00,,16.8,16.8,16.8,7,19,4,4,0,,water target
+Ludington,development,2018-04-18 18:00,,7.6,11.1,11.1,6,19,3,8,0,,water target six half six_half
+Ludington,development,2018-04-19 02:00,,3.1,16.0,21.7,6,19,0,0,1,fade fade_still,
+Ludington,development,2018-05-02 05:00,,11.8,11.8,11.8,7,19,5,7,0,,target half
+Ludington,development,2018-05-14 12:00,,10.0,14.4,16.2,7,20,3,10,0,,water target six
+Ludington,development,2018-05-14 13:00,,8.0,10.0,14.4,7,20,2,9,0,,water
+Ludington,development,2018-05-14 16:00,,18.5,18.5,18.5,7,20,4,13,0,,water six
+Ludington,development,2018-06-06 18:00,,7.0,7.1,12.7,7,19,7,16,0,,six half six_half
+Ludington,development,2018-06-15 17:00,,4.2,10.6,10.9,7,19,5,9,0,,target
+Ludington,development,2018-06-15 18:00,,12.8,12.8,12.8,7,19,5,9,0,,target
+Ludington,development,2018-06-16 04:00,,9.1,9.6,12.3,7,20,6,8,0,,target
+Ludington,development,2018-06-16 17:00,,9.0,18.3,18.3,7,20,0,1,1,fade weak seven control,
+Ludington,development,2018-08-27 00:00,,9.2,10.3,10.3,7,20,5,5,0,,target
+Ludington,development,2018-08-28 22:00,2018-08-28 22:36,11.4,11.4,13.2,7,20,5,15,0,,original gap water target six half gap_half six_half strict strict_gap
+Ludington,development,2018-09-01 20:00,,6.8,17.0,17.0,7,19,1,4,1,seven control,
+Ludington,development,2019-04-11 19:00,,6.3,14.6,17.4,7,19,6,14,0,,water
+Ludington,development,2019-04-14 13:00,2019-04-14 14:12,9.4,9.4,15.9,7,19,4,9,0,,six
+Ludington,development,2019-05-08 22:00,,11.7,11.7,11.7,7,19,5,7,0,,target
+Ludington,development,2019-05-09 03:00,,16.3,16.3,16.3,7,19,6,13,0,,target six
+Ludington,development,2019-05-17 06:00,,9.2,12.8,12.8,7,19,4,8,0,,target
+Ludington,development,2019-05-24 14:00,,13.8,13.8,13.8,7,19,6,13,0,,water six
+Ludington,development,2019-05-24 20:00,,16.3,16.3,16.3,7,19,7,17,0,,water target six half six_half
+Ludington,development,2019-06-01 06:00,,9.2,15.3,17.4,7,19,2,3,0,control,
+Ludington,development,2019-06-01 14:00,2019-06-01 14:48,13.1,13.1,13.1,6,18,6,12,0,,water target half
+Ludington,development,2019-06-23 15:00,,10.2,10.2,10.2,7,19,7,11,0,,target half
+Ludington,development,2019-07-18 17:00,,14.8,14.8,14.8,7,19,6,15,0,,target six
+Ludington,development,2019-07-18 18:00,,7.5,14.8,14.8,7,19,6,13,0,,water
+Ludington,development,2019-07-20 02:00,,12.0,12.0,12.1,7,19,2,6,0,,target
+Ludington,development,2019-07-20 04:00,,4.0,6.3,12.0,7,19,4,7,0,,target half
+Ludington,development,2019-07-20 18:00,2019-07-20 18:30,11.2,14.5,14.5,7,19,4,8,0,,water target
+Ludington,development,2019-09-03 09:00,,13.6,13.6,13.6,7,20,4,11,0,,target six half six_half
+Ludington,development,2019-09-03 11:00,,5.2,13.7,13.7,7,20,6,13,0,,water target
+Ludington,development,2019-09-03 14:00,,12.5,13.1,13.1,7,20,6,12,0,,target
+Ludington,development,2019-09-10 06:00,,4.8,11.4,11.4,7,20,5,7,0,,original gap water target six half gap_half six_half
+Ludington,development,2019-09-13 06:00,,10.3,12.9,12.9,7,20,5,10,0,,target
+Ludington,development,2019-10-01 20:00,,14.1,15.1,15.4,7,18,7,10,0,,target
+Ludington,development,2019-10-21 15:00,,8.0,10.1,10.1,7,20,5,12,0,,water target six half six_half
+Ludington,development,2019-10-24 00:00,,5.6,9.5,12.3,7,20,2,7,0,,target
+Ludington,outer,2019-11-27 06:00,,18.0,18.5,18.6,7,20,6,14,0,,target
+Ludington,outer,2019-11-27 10:00,,15.1,15.1,15.1,7,20,7,16,0,,original gap water target six half gap_half six_half
+Ludington,development,2020-07-19 11:00,,12.4,12.4,12.4,7,20,5,8,0,,target
+Ludington,development,2020-08-11 00:00,2020-08-11 01:24,9.6,13.6,13.6,7,19,4,12,0,,water six half six_half
+Ludington,development,2020-08-25 11:00,,14.0,14.0,14.0,7,19,5,8,0,,original gap water target six half gap_half six_half
+Ludington,development,2020-08-25 12:00,,8.7,14.0,14.0,7,19,5,8,0,,water
+Ludington,development,2020-08-28 22:00,,5.7,19.7,20.4,7,20,0,0,1,fade fade_still,
+Ludington,development,2020-09-06 14:00,,3.2,11.7,13.7,7,20,4,12,0,,target
+Ludington,development,2020-10-22 02:00,,8.8,13.0,13.0,7,20,3,9,0,,water
+Ludington,outer,2020-11-15 06:00,,9.1,9.1,17.4,7,20,0,5,1,seven control,
+Ludington,outer,2021-03-15 19:00,,18.1,18.2,18.2,7,20,4,11,0,,water target six half six_half
+Ludington,development,2021-06-19 13:00,,5.3,8.6,11.7,7,20,7,8,0,,water
+Ludington,development,2021-06-20 19:00,,7.4,10.4,17.3,7,20,3,6,0,,target
+Ludington,development,2021-07-14 22:00,,12.6,12.6,13.5,7,20,7,11,0,,target
+Ludington,development,2021-07-27 12:00,,5.3,11.3,12.7,7,20,4,7,0,,water target
+Ludington,development,2021-07-27 17:00,,11.1,16.1,16.1,7,19,6,14,0,,target six half six_half
+Ludington,development,2021-07-29 03:00,,10.4,11.2,11.6,5,14,3,8,0,,target half
+Ludington,development,2021-07-29 06:00,,11.0,15.7,16.6,2,7,4,7,0,,gap target
+Ludington,development,2021-07-29 08:00,,15.6,15.6,15.6,6,19,6,13,0,,water target half
+Ludington,development,2021-08-12 21:00,,9.2,24.0,24.0,6,18,0,0,1,fade fade_still,
+Ludington,outer,2022-03-06 02:00,,6.3,8.8,12.1,7,20,7,18,0,,water six
+Ludington,outer,2022-03-07 05:00,,15.2,18.0,18.0,7,20,3,10,0,,target
+Ludington,outer,2022-03-07 06:00,,15.3,17.4,18.0,7,19,3,10,0,,water target
+Ludington,outer,2022-03-30 13:00,,18.9,18.9,18.9,7,20,7,17,0,,water target
+Ludington,recent,2022-04-13 00:00,,8.9,15.4,17.0,6,18,4,8,0,control,
+Ludington,recent,2022-05-06 00:00,,11.3,11.3,11.3,7,20,3,10,0,,target six
+Ludington,recent,2022-05-10 09:00,,15.5,15.5,15.5,7,20,5,7,0,,target
+Ludington,recent,2022-05-20 06:00,,7.9,11.6,13.3,7,19,5,7,0,,target
+Ludington,recent,2022-05-20 07:00,,14.6,14.6,14.6,7,19,6,7,0,,target
+Ludington,recent,2022-06-08 20:00,,8.3,8.3,10.7,7,20,2,7,0,,target
+Ludington,recent,2022-06-13 18:00,,10.5,10.5,10.5,6,18,6,15,0,,target
+Ludington,recent,2022-06-16 02:00,,6.1,10.4,10.4,7,20,5,8,0,,original gap water target six half gap_half six_half
+Ludington,recent,2022-07-11 01:00,,7.8,14.6,14.9,6,19,6,11,0,,original gap water target six half gap_half six_half
+Ludington,recent,2022-07-11 02:00,,10.3,10.3,14.6,6,19,6,14,0,,water six
+Ludington,recent,2022-07-11 03:00,,16.9,16.9,16.9,5,18,5,12,0,,water target
+Ludington,recent,2022-08-18 17:00,,2.4,5.2,28.9,6,18,0,0,1,two two_still fade fade_still,
+Ludington,recent,2022-09-26 00:00,,11.2,11.2,12.1,7,19,6,7,0,,target
+Ludington,recent,2022-10-12 18:00,,9.0,11.2,12.3,7,20,6,8,0,,target
+Ludington,outer,2023-03-03 22:00,,9.8,11.7,12.7,7,20,3,7,0,,target
+Ludington,outer,2023-03-06 04:00,,18.0,18.0,18.0,7,20,7,14,0,,six
+Ludington,recent,2023-07-26 18:00,,11.5,11.5,11.5,7,19,4,11,0,,target
+Ludington,recent,2023-10-23 13:00,,7.5,17.7,17.7,7,17,0,3,1,seven control,
+Ludington,recent,2023-10-24 04:00,,7.5,26.2,26.2,7,18,0,0,1,fade fade_still,
+Ludington,recent,2023-10-24 13:00,,16.7,16.7,16.7,6,18,4,8,0,,half
+Ludington,outer,2024-03-05 05:00,,5.9,7.6,10.2,7,19,7,10,0,,target
+Ludington,outer,2024-03-14 23:00,,9.8,10.5,17.7,7,20,0,3,0,seven control,
+Ludington,outer,2024-03-26 18:00,,8.1,18.8,18.8,7,19,0,3,1,seven control,
+Ludington,recent,2024-04-17 04:00,,11.7,12.0,16.6,7,19,7,11,0,,original gap water target six half gap_half six_half
+Ludington,recent,2024-04-17 05:00,,16.0,16.0,16.0,7,19,7,12,0,,original gap water target six half gap_half six_half
+Ludington,recent,2024-05-20 14:00,,3.9,16.0,16.0,3,8,7,9,0,,gap water
+Ludington,recent,2024-05-22 03:00,,11.0,14.3,14.3,7,19,5,12,0,,original gap water target six half gap_half six_half
+Ludington,recent,2024-05-22 04:00,,9.1,11.0,14.3,7,19,5,10,0,,target six
+Ludington,recent,2024-05-22 06:00,,5.2,12.4,12.4,7,19,5,9,0,,water target
+Ludington,recent,2024-05-24 18:00,,13.3,13.3,13.3,7,20,7,19,0,,six
+Ludington,recent,2024-05-24 19:00,,9.5,13.3,13.3,7,20,7,18,0,,six half six_half
+Ludington,recent,2024-05-24 21:00,,4.0,8.3,11.0,7,20,6,16,0,,water six half six_half
+Ludington,recent,2024-05-26 17:00,,8.9,15.5,16.7,7,19,3,8,0,,target
+Ludington,recent,2024-06-23 03:00,,9.2,11.7,11.7,7,19,6,10,0,,target
+Ludington,recent,2024-06-25 05:00,,14.2,14.2,14.2,7,19,3,12,0,,target
+Ludington,recent,2024-06-25 07:00,,16.5,16.5,16.5,7,20,3,10,0,,target
+Ludington,recent,2024-07-14 08:00,,12.1,12.1,12.1,7,20,3,9,0,,target
+Ludington,recent,2024-08-28 23:00,,7.8,16.6,21.2,7,20,0,0,1,fade fade_still,
+Ludington,recent,2024-10-25 05:00,,13.2,15.5,15.5,6,19,6,18,0,,original gap water target six half gap_half six_half strict strict_gap
+Ludington,recent,2024-10-31 13:00,,11.1,11.1,11.1,6,19,5,13,0,,target six half six_half
+Ludington,outer,2024-11-14 06:00,,9.1,15.5,17.6,5,16,0,2,0,seven control,
+Ludington,outer,2024-11-17 05:00,2024-11-17 06:12,16.6,16.6,16.6,4,16,2,8,0,,gap target
+Ludington,outer,2025-03-15 07:00,2025-03-15 07:48,7.4,7.4,10.3,6,19,6,17,0,,original gap water target six half gap_half six_half
+Ludington,recent,2025-05-21 02:00,,9.5,18.0,18.0,0,0,0,0,0,control,
+Ludington,outer,2026-03-13 06:00,,5.1,10.1,10.1,5,16,5,12,0,,six
+Ludington,outer,2026-03-13 07:00,,18.8,18.8,18.8,5,16,6,14,0,,target half
+Ludington,outer,2026-03-13 08:00,,6.1,18.8,18.8,6,17,6,15,0,,original gap water target six half gap_half six_half
+Ludington,outer,2026-03-13 09:00,,3.9,7.7,18.8,6,16,6,14,0,,six half six_half
+Ludington,outer,2026-03-20 09:00,,5.8,15.8,24.1,5,15,0,0,1,fade fade_still,
+Ludington,recent,2026-04-02 15:00,,11.9,11.9,15.7,7,17,7,12,0,,water target
+Ludington,recent,2026-04-03 23:00,,6.5,7.1,11.9,7,17,4,11,0,,water target
+Ludington,recent,2026-04-12 12:00,,4.7,18.0,18.5,7,16,1,3,1,seven control,
+Ludington,recent,2026-04-17 23:00,,9.4,15.5,17.3,7,17,6,13,0,control,
+Ludington,recent,2026-04-22 06:00,,4.6,15.2,20.4,6,16,0,0,1,fade fade_still,
+Ludington,recent,2026-04-27 20:00,,15.4,17.8,17.8,7,18,7,13,0,,original gap water target six half gap_half six_half strict strict_gap
+Ludington,recent,2026-05-12 14:00,,7.1,8.8,11.0,6,18,4,10,0,,target half
+Ludington,recent,2026-05-12 15:00,,14.7,14.7,14.7,6,18,4,7,0,,original gap water target six half gap_half six_half
+Ludington,recent,2026-05-16 13:00,,12.9,13.9,18.2,6,18,4,12,0,,water target six half six_half
+Ludington,recent,2026-05-18 13:00,,13.3,13.3,13.3,6,17,6,13,0,,original gap water target six half gap_half six_half
+Ludington,recent,2026-05-19 10:00,,11.7,13.8,13.8,7,19,4,10,0,,water target
+Ludington,recent,2026-06-10 22:00,,14.6,14.6,14.6,7,19,7,17,0,,water six half six_half
+Ludington,recent,2026-06-17 12:00,,11.7,11.7,11.7,7,18,7,16,0,,six
+Ludington,recent,2026-06-17 16:00,,6.1,10.2,10.2,7,18,6,14,0,,target six half six_half
+Ludington,recent,2026-06-17 17:00,,11.7,11.7,11.7,7,18,7,15,0,,target six half six_half
+Ludington,recent,2026-06-17 21:00,,5.4,13.8,16.9,7,18,5,13,0,,water target
+Ludington,recent,2026-06-28 21:00,,9.3,9.3,13.7,6,18,6,12,0,,target six
+Ludington,recent,2026-07-04 19:00,,9.8,14.4,18.2,6,15,0,1,1,weak seven control,
+Ludington,recent,2026-07-04 22:00,,9.9,21.4,21.4,6,16,0,0,1,fade fade_still,
+Ludington,recent,2026-09-14 22:00,,13.5,15.9,15.9,6,18,5,15,0,,water target
+Ludington,recent,2026-09-19 09:00,,11.1,11.1,11.1,6,17,4,10,0,,target
+Ludington,recent,2026-10-14 01:00,,5.2,11.1,11.1,6,16,5,8,0,,target
+Holland,archive,2000-10-04 05:00,,12.9,12.9,12.9,3,8,2,6,0,,gap water target half gap_half strict_gap
+Holland,archive,2001-04-07 08:00,,10.0,12.6,12.6,3,8,3,9,0,,gap water target half gap_half strict_gap
+Holland,archive,2001-04-09 11:00,,6.6,10.3,10.3,3,9,3,8,0,,gap water target half gap_half strict_gap
+Holland,archive,2001-04-09 12:00,,9.1,9.1,10.3,3,9,2,7,0,,gap water target half gap_half strict_gap
+Holland,archive,2003-05-01 04:00,,11.0,11.0,11.0,3,8,3,7,0,,gap half gap_half strict_gap
+Holland,archive,2003-05-01 05:00,,7.1,11.0,11.0,3,8,3,7,0,,gap water target half gap_half strict_gap
+Holland,archive,2005-09-22 15:00,,10.4,14.4,14.4,7,17,5,8,0,,water target
+Holland,archive,2006-10-04 14:00,,14.6,14.6,14.6,7,20,7,16,0,,original gap water target six half gap_half six_half strict strict_gap
+Holland,archive,2007-05-01 04:00,,9.3,9.3,11.3,6,18,6,13,0,,original gap water target six half gap_half six_half
+Holland,archive,2008-05-30 08:00,,7.8,8.0,11.7,7,20,6,11,0,,water target six half six_half
+Holland,archive,2009-06-19 17:00,,10.1,10.1,10.1,7,20,3,9,0,,water target
+Holland,archive,2009-06-20 01:00,,11.5,11.5,11.5,7,20,5,12,0,,water six half six_half
+Holland,archive,2009-08-08 16:00,,12.7,12.7,12.7,7,20,7,10,0,,target
+Holland,development,2010-05-13 04:00,,10.9,13.7,13.7,7,20,6,17,0,,target six
+Holland,development,2010-05-13 05:00,,12.8,12.8,13.7,7,20,6,17,0,,target six
+Holland,development,2010-05-13 06:00,,7.1,12.8,12.8,7,20,7,18,0,,water target six half six_half
+Holland,development,2010-05-13 11:00,,14.6,14.6,14.6,7,20,5,16,0,,original gap water target six half gap_half six_half
+Holland,development,2010-05-13 14:00,,5.1,12.3,12.3,7,20,2,11,0,,water target six half six_half
+Holland,development,2010-06-19 05:00,,10.1,10.6,10.6,7,19,3,9,0,,water
+Holland,development,2010-06-19 06:00,,5.3,10.1,10.6,7,19,3,10,0,,water target six half six_half
+Holland,development,2010-06-23 14:00,,6.3,11.3,11.3,7,20,6,14,0,,water target
+Holland,development,2010-09-18 16:00,,4.6,6.8,13.5,7,20,5,14,0,,water target six half six_half
+Holland,outer,2011-03-20 22:00,,7.8,10.8,10.8,6,18,5,13,0,,water six half six_half
+Holland,outer,2011-03-22 08:00,,10.0,11.0,11.0,6,19,3,10,0,,target
+Holland,outer,2011-03-22 12:00,,11.9,11.9,12.7,7,20,5,12,0,,water
+Holland,outer,2011-03-22 20:00,,8.3,12.1,12.1,7,20,7,15,0,,water target six half six_half
+Holland,outer,2011-03-23 09:00,,11.7,11.7,11.7,6,19,6,12,0,,water target six half six_half
+Holland,outer,2011-03-23 10:00,,9.1,13.2,13.2,6,19,6,13,0,,water target six half six_half
+Holland,outer,2011-03-23 12:00,,11.4,12.8,12.8,7,20,4,10,0,,water
+Holland,development,2011-04-04 06:00,,4.1,7.9,10.5,7,20,7,18,0,,water target six half six_half
+Holland,development,2011-04-04 08:00,,11.6,14.6,14.6,7,20,7,17,0,,water target six
+Holland,development,2011-04-04 09:00,,14.0,14.0,14.6,7,20,6,15,0,,water target
+Holland,development,2011-04-20 00:00,,6.3,6.8,12.5,6,17,6,9,0,,water target
+Holland,development,2011-06-15 14:00,,7.8,8.6,11.0,6,16,2,6,0,,water half
+Holland,development,2011-06-20 18:00,,8.7,14.2,14.2,7,18,5,13,0,,target six
+Holland,development,2011-07-23 22:00,,8.3,10.2,10.2,7,20,6,9,0,,water target
+Holland,development,2011-07-24 12:00,,12.6,12.6,12.6,7,20,7,15,0,,target
+Holland,development,2011-07-24 14:00,,3.8,6.5,12.6,7,19,6,11,0,,water target
+Holland,development,2012-04-03 12:00,,10.4,10.4,10.4,7,19,6,9,0,,target
+Holland,development,2012-04-20 01:00,,5.6,5.6,10.1,6,19,7,11,0,,target six
+Holland,development,2012-05-02 16:00,,17.1,17.1,17.1,7,19,7,13,0,,water
+Holland,development,2012-05-06 05:00,,10.1,12.8,12.8,7,20,6,10,0,,target
+Holland,development,2012-05-06 19:00,,10.9,10.9,10.9,7,18,7,14,0,,water target six half six_half
+Holland,development,2012-05-26 16:00,,10.5,10.5,10.5,7,19,5,14,0,,original gap water target six half gap_half six_half
+Holland,development,2012-05-26 23:00,,5.4,9.2,12.6,7,20,4,9,0,,water target
+Holland,development,2012-05-27 04:00,,9.7,15.9,15.9,7,19,5,8,0,,water target
+Holland,development,2012-05-27 05:00,,5.4,9.7,15.9,7,19,5,8,0,,water target
+Holland,development,2012-05-27 07:00,,10.3,15.5,15.5,7,19,4,6,0,,water target
+Holland,development,2012-05-27 08:00,,4.5,10.3,15.5,7,19,4,6,0,,target
+Holland,development,2012-05-27 09:00,,10.4,10.4,10.4,7,19,4,6,0,,target
+Holland,development,2012-05-27 11:00,,13.6,13.6,13.6,7,19,4,6,0,,water target
+Holland,development,2013-04-06 22:00,,12.9,12.9,12.9,7,20,3,6,0,,target
+Holland,development,2013-04-10 09:00,,6.4,14.4,14.4,7,20,6,14,0,,water target six
+Holland,development,2013-04-10 11:00,,14.6,14.6,14.6,7,20,7,17,0,,original gap water target six half gap_half six_half strict strict_gap
+Holland,development,2013-04-17 15:00,,14.1,14.1,14.1,7,20,6,16,0,,water target six
+Holland,development,2013-04-17 16:00,,9.6,14.1,14.1,7,20,7,19,0,,water target six half six_half
+Holland,development,2013-04-30 11:00,,12.6,13.8,13.8,7,20,4,6,0,,target
+Holland,development,2013-06-21 18:00,,6.5,7.7,10.2,7,20,7,16,0,,original gap water target six half gap_half six_half
+Holland,outer,2013-11-17 20:00,,12.3,12.3,12.3,7,20,7,14,0,,water target six half six_half
+Holland,outer,2013-11-17 21:00,,15.5,15.5,15.5,6,18,5,12,0,,water six
+Holland,outer,2013-11-17 23:00,,16.4,16.4,16.4,6,18,3,9,0,,water target six half six_half
+Holland,development,2014-04-12 20:00,,10.3,10.3,10.3,7,20,7,12,0,,water half
+Holland,development,2014-04-13 06:00,,11.6,11.6,14.2,7,20,6,10,0,,water target
+Holland,development,2014-04-13 09:00,,5.1,13.5,13.5,7,20,7,14,0,,target six
+Holland,development,2014-04-14 01:00,,7.6,12.3,12.3,7,19,4,7,0,,water target
+Holland,development,2014-05-07 19:00,,9.2,9.2,14.4,7,20,7,15,0,,original gap water target six half gap_half six_half
+Holland,development,2014-05-07 20:00,,16.2,16.2,16.2,7,20,7,15,0,,original gap water target six half gap_half six_half
+Holland,development,2014-05-13 04:00,,9.3,10.1,11.1,7,20,4,11,0,,water target six
+Holland,development,2014-05-13 05:00,,8.4,9.3,10.1,7,20,4,11,0,,water target
+Holland,development,2014-05-13 08:00,,3.9,9.1,10.5,7,20,6,9,0,,water target
+Holland,development,2014-05-20 02:00,,9.9,13.7,13.7,7,20,7,14,0,,water
+Holland,development,2014-06-18 12:00,,12.2,12.2,12.2,7,20,6,10,0,,water
+Holland,development,2014-06-18 13:00,,10.0,12.2,12.2,7,20,7,12,0,,water target
+Holland,development,2014-06-18 14:00,,6.7,10.0,12.2,7,20,7,11,0,,water target six
+Holland,development,2014-06-18 15:00,,6.4,6.7,10.0,7,20,7,12,0,,original gap water target six half gap_half six_half
+Holland,development,2014-06-18 18:00,,5.6,11.5,11.5,7,20,7,16,0,,water six half six_half
+Holland,development,2014-07-01 06:00,,11.8,11.8,11.8,7,20,5,13,0,,water six half six_half
+Holland,development,2014-08-25 19:00,,5.5,11.1,11.1,7,19,5,11,0,,water
+Holland,development,2014-09-04 14:00,,12.7,12.7,12.7,7,20,3,8,0,,target
+Holland,development,2014-09-04 19:00,,9.2,9.2,15.8,7,20,4,11,0,,water target half
+Holland,development,2014-09-05 02:00,,14.3,14.3,17.8,7,20,4,7,0,,water target
+Holland,development,2014-10-14 17:00,,12.6,12.6,12.6,7,20,4,11,0,,water
+Holland,development,2015-04-09 06:00,,7.5,10.7,10.7,7,20,4,12,0,,target
+Holland,development,2015-04-09 08:00,,9.1,13.0,13.0,7,20,7,15,0,,water six
+Holland,development,2015-04-09 10:00,,11.1,11.4,11.4,7,20,7,11,0,,water
+Holland,development,2015-04-09 11:00,,11.1,12.6,12.6,7,20,7,12,0,,water target six
+Holland,development,2015-04-09 12:00,,11.7,11.7,12.6,7,20,7,12,0,,original gap water target six half gap_half six_half
+Holland,development,2015-04-10 02:00,,11.7,11.9,11.9,7,19,7,18,0,,original gap water target six half gap_half six_half
+Holland,development,2015-04-10 03:00,,12.7,12.7,12.7,7,19,7,16,0,,water six half six_half
+Holland,development,2015-09-18 08:00,,15.9,15.9,15.9,6,19,6,12,0,,target
+Holland,outer,2015-11-12 05:00,,12.8,12.8,12.8,7,19,7,17,0,,water target six half six_half
+Holland,outer,2016-03-16 06:00,,10.2,10.2,10.2,7,20,7,15,0,,target six
+Holland,outer,2016-03-16 08:00,,8.4,14.9,14.9,7,20,6,9,0,,water
+Holland,outer,2016-03-24 09:00,,13.3,13.3,13.3,7,20,6,16,0,,six half six_half
+Holland,outer,2016-03-24 10:00,,8.7,13.3,13.3,7,20,7,17,0,,six
+Holland,outer,2016-03-24 11:00,,7.3,8.7,13.3,7,20,7,17,0,,water half
+Holland,outer,2016-03-31 20:00,,8.2,11.1,11.1,7,20,7,10,0,,water target
+Holland,development,2016-04-03 18:00,,6.4,12.1,12.1,7,20,3,6,0,,target half
+Holland,development,2016-05-02 08:00,,9.4,15.0,19.6,7,20,0,0,1,fade fade_still,
+Holland,development,2016-09-21 18:00,,10.2,10.2,12.3,7,20,6,13,0,,target
+Holland,outer,2017-03-01 04:00,,10.6,10.6,10.6,7,20,3,11,0,,target half
+Holland,outer,2017-03-07 09:00,,14.8,14.8,14.8,7,20,7,19,0,,six half six_half
+Holland,development,2017-04-20 03:00,,14.6,14.6,14.6,7,20,5,11,0,,water target
+Holland,development,2017-05-01 06:00,,10.0,10.0,10.0,7,20,6,17,0,,target six
+Holland,development,2017-05-01 07:00,,10.7,10.7,10.7,7,20,7,17,0,,target six half six_half
+Holland,development,2017-05-01 09:00,,11.5,16.5,16.5,7,20,7,16,0,,original gap water target six half gap_half six_half
+Holland,development,2017-05-16 13:00,,8.5,11.8,15.8,7,20,4,8,0,,water target
+Holland,development,2017-05-18 05:00,,7.1,8.7,11.2,6,19,6,12,0,,original gap water target six half gap_half six_half
+Holland,development,2018-04-14 15:00,,15.9,15.9,15.9,7,20,6,18,0,,water target six half six_half
+Holland,development,2018-04-14 16:00,,17.3,17.3,17.3,7,20,6,16,0,,water target six half six_half
+Holland,development,2018-04-14 17:00,,14.8,17.3,17.3,7,20,6,12,0,,water
+Holland,development,2018-04-14 19:00,,13.9,13.9,14.8,7,20,5,10,0,,water
+Holland,development,2018-04-15 03:00,,7.9,13.0,13.0,7,19,7,15,0,,water target
+Holland,development,2018-04-15 04:00,,9.2,9.2,13.0,7,19,7,16,0,,water target
+Holland,development,2018-05-04 13:00,,8.1,13.4,13.9,7,19,6,10,0,,water target
+Holland,development,2018-05-11 18:00,,12.8,15.4,15.4,7,20,3,10,0,,water target six
+Holland,development,2018-06-06 18:00,,11.2,11.2,11.2,7,19,7,16,0,,original gap water target six half gap_half six_half
+Holland,development,2018-06-06 19:00,,11.4,11.4,11.4,7,19,7,15,0,,target six half six_half
+Holland,development,2018-06-15 19:00,,10.3,10.3,10.3,7,19,5,8,0,,water target
+Holland,development,2018-06-16 03:00,,7.1,11.5,11.5,7,19,4,6,0,,water target
+Holland,development,2018-06-16 16:00,,9.7,9.7,18.2,7,20,0,1,1,weak seven control,
+Holland,development,2018-08-28 05:00,,10.2,10.2,10.2,7,20,4,8,0,,original gap water target six half gap_half six_half
+Holland,development,2018-08-28 12:00,,6.3,10.3,10.3,7,20,4,5,0,,original gap water target six half gap_half six_half
+Holland,development,2018-09-30 01:00,,6.4,6.4,13.5,7,20,3,10,0,,target
+Holland,development,2018-10-05 13:00,,5.6,10.8,10.8,7,20,7,13,0,,water target six
+Holland,development,2018-10-06 04:00,,12.2,12.2,12.2,7,20,4,12,0,,target
+Holland,development,2019-04-11 16:00,,10.7,11.5,11.5,7,19,7,17,0,,water target
+Holland,development,2019-04-11 18:00,,11.0,14.0,14.0,7,19,7,17,0,,original gap water target six half gap_half six_half
+Holland,development,2019-04-11 20:00,,17.3,17.3,17.3,7,19,4,10,0,,water target
+Holland,development,2019-04-12 02:00,,9.6,10.6,14.3,7,19,5,17,0,,water six
+Holland,development,2019-04-12 03:00,,7.3,9.6,10.6,7,19,5,16,0,,original gap water target six half gap_half six_half
+Holland,development,2019-05-24 20:00,,9.6,13.6,13.6,7,19,7,17,0,,water target six
+Holland,development,2019-09-03 20:00,,9.9,9.9,15.9,7,20,3,8,0,,water
+Holland,outer,2020-03-28 03:00,,4.0,8.5,10.1,7,20,4,11,0,,half
+Holland,outer,2020-03-28 11:00,,10.5,10.5,10.5,7,20,4,13,0,,water target six
+Holland,outer,2020-03-29 01:00,,12.1,12.5,12.5,7,20,7,16,0,,water target
+Holland,outer,2020-03-29 03:00,,11.6,11.6,12.1,7,20,6,15,0,,water
+Holland,development,2020-04-21 03:00,,13.2,13.2,13.2,7,19,7,12,0,,original gap water target six half gap_half six_half
+Holland,development,2020-09-08 07:00,,14.0,14.0,14.0,6,18,4,10,0,,six
+Holland,development,2020-09-08 18:00,,14.2,14.2,14.2,7,20,7,17,0,,water target six half six_half
+Holland,development,2020-10-14 19:00,,9.8,12.5,12.5,7,20,6,16,0,,water
+Holland,development,2020-10-22 02:00,,10.0,10.6,10.6,7,20,3,9,0,,water six
+Holland,development,2020-10-22 21:00,,10.3,12.8,14.2,7,20,5,9,0,,target
+Holland,development,2020-10-22 22:00,,13.9,13.9,13.9,7,20,4,7,0,,original gap water target six half gap_half six_half
+Holland,development,2020-10-23 05:00,,6.3,12.2,12.2,7,20,5,9,0,,water target
+Holland,development,2021-06-18 05:00,,11.1,11.1,11.1,7,20,7,12,0,,target
+Holland,development,2021-06-18 07:00,,12.8,12.8,12.8,7,20,7,10,0,,original gap water target six half gap_half six_half
+Holland,development,2021-06-21 04:00,,9.7,9.7,14.4,7,20,6,14,0,,water target six half six_half
+Holland,development,2021-07-29 06:00,,6.4,11.0,11.0,2,7,4,7,0,,gap target half gap_half strict_gap
+Holland,development,2021-08-11 02:00,,12.5,12.5,12.5,4,14,5,10,0,,gap six half gap_half six_half strict_gap
+Holland,development,2021-09-12 20:00,,12.1,12.1,12.1,7,20,6,12,0,,water target
+Holland,outer,2022-03-06 03:00,,12.7,12.7,12.7,7,20,7,19,0,,water target
+Holland,outer,2022-03-07 05:00,,10.8,10.8,11.1,7,20,3,10,0,,water
+Holland,outer,2022-03-30 13:00,,10.7,10.7,10.7,7,20,7,17,0,,water six half six_half
+Holland,recent,2022-06-13 21:00,,10.0,10.0,10.0,6,18,6,15,0,,water target six half six_half
+Holland,recent,2022-07-11 02:00,,11.3,11.3,11.3,6,19,6,14,0,,water target six half six_half
+Holland,recent,2022-07-24 01:00,,9.5,9.5,10.4,6,18,6,11,0,,water target
+Holland,recent,2022-07-24 10:00,,7.2,8.4,13.6,6,16,6,13,0,,water target
+Holland,recent,2022-09-20 15:00,2022-09-20 15:54,10.2,10.2,10.2,6,16,6,6,0,,original gap water target six half gap_half six_half strict strict_gap
+Holland,outer,2023-03-06 04:00,,15.5,15.5,15.5,7,20,7,14,0,,target six half six_half
+Holland,recent,2023-04-04 17:00,,9.0,13.8,13.8,7,20,3,12,0,,water
+Holland,recent,2023-04-04 18:00,,8.3,9.0,13.8,7,20,7,19,0,,original gap water target six half gap_half six_half
+Holland,recent,2023-04-04 19:00,,10.9,10.9,10.9,7,20,7,16,0,,original gap water target six half gap_half six_half
+Holland,recent,2023-04-05 04:00,,12.3,12.3,12.3,7,20,4,13,0,,water target
+Holland,recent,2023-04-05 09:00,,11.2,14.4,16.8,3,10,6,10,0,,gap water target
+Holland,recent,2023-04-05 10:00,,7.7,11.2,14.4,5,16,6,11,0,,water target
+Holland,recent,2023-04-20 11:00,,10.3,12.5,13.6,7,20,5,16,0,,water six
+Holland,recent,2023-04-20 13:00,,12.1,15.9,15.9,6,19,5,15,0,,water six
+Holland,recent,2023-04-20 19:00,,8.3,10.5,13.5,7,20,7,19,0,,water six half six_half
+Holland,outer,2024-03-05 05:00,,6.3,10.9,10.9,7,19,7,10,0,,water target
+Holland,recent,2024-04-17 04:00,,8.2,9.3,14.0,7,19,7,11,0,,original gap water target six half gap_half six_half
+Holland,recent,2024-04-17 08:00,,11.6,11.6,11.6,7,19,3,7,0,,water target
+Holland,recent,2024-05-20 19:00,,6.7,10.0,10.0,7,19,6,8,0,,target
+Holland,recent,2024-05-22 01:00,,11.7,11.7,11.7,7,20,4,10,0,,water target half
+Holland,recent,2024-05-24 20:00,,10.1,10.1,10.1,7,20,6,15,0,,water target six half six_half
+Holland,recent,2024-05-24 21:00,,10.4,10.4,10.4,7,20,6,16,0,,water half
+Holland,recent,2024-05-24 22:00,,6.8,10.4,10.4,7,20,5,13,0,,target
+Holland,recent,2024-06-25 11:00,,10.6,10.6,10.6,7,20,7,12,0,,original gap water target six half gap_half six_half strict strict_gap
+Holland,outer,2025-03-19 21:00,,14.0,14.0,14.0,7,18,7,18,0,,water six half six_half
+Holland,outer,2025-03-20 00:00,,10.1,12.2,12.2,7,18,7,13,0,,water six half six_half
+Holland,outer,2026-03-11 01:00,,10.6,10.6,10.6,5,15,5,9,0,,six
+Holland,outer,2026-03-11 02:00,,8.7,10.6,10.6,5,15,5,10,0,,water target
+Holland,outer,2026-03-11 06:00,,12.5,14.8,14.8,5,15,3,11,0,,water target
+Holland,outer,2026-03-15 19:00,,15.7,15.7,15.7,5,14,4,9,0,,water target
+Holland,outer,2026-03-31 10:00,,13.1,13.1,13.1,6,15,2,8,0,,water target
+Holland,outer,2026-03-31 16:00,,8.7,13.1,13.1,6,16,4,7,0,,water
+Holland,recent,2026-04-04 04:00,,6.2,8.0,11.8,6,16,7,13,0,,water six half six_half
+Holland,recent,2026-04-04 05:00,,12.0,12.0,12.0,7,17,7,14,0,,original gap water target six half gap_half six_half
+Holland,recent,2026-04-04 06:00,,13.1,13.1,13.1,7,17,7,15,0,,water half
+Holland,recent,2026-04-04 07:00,,12.9,13.1,13.1,7,17,7,16,0,,water target
+Holland,recent,2026-04-16 02:00,,8.2,14.9,14.9,6,15,7,10,0,,water
+Holland,recent,2026-04-16 03:00,,6.2,8.2,14.9,6,15,7,12,0,,water target
+Holland,recent,2026-04-16 06:00,,14.0,14.0,14.0,7,17,5,10,0,,water
+Holland,recent,2026-04-18 02:00,,10.1,14.0,14.0,7,17,7,14,0,,target six half six_half
+Holland,recent,2026-04-27 19:00,2026-04-27 19:30,11.4,11.4,11.4,7,19,7,15,0,,original gap water target six half gap_half six_half strict strict_gap
+Holland,recent,2026-05-12 16:00,,8.0,12.4,12.4,6,16,4,9,0,,original gap water target six half gap_half six_half
+Holland,recent,2026-05-16 13:00,,8.5,11.2,11.2,6,18,4,12,0,,water target six
+Holland,recent,2026-05-19 13:00,,11.0,15.0,15.0,6,18,5,10,0,,water target
+Holland,recent,2026-07-27 17:00,,12.9,12.9,12.9,5,17,5,11,0,,target six half six_half
+Holland,recent,2026-07-27 18:00,,12.3,12.9,12.9,5,17,5,10,0,,water target
+Holland,recent,2026-07-27 19:00,,12.3,12.3,12.9,5,17,5,9,0,,water
+Holland,recent,2026-09-15 07:00,,10.3,11.2,13.0,5,17,3,6,0,,water
+Ludington,check,2002-03-08 05:00,,9.6,17.3,17.3,3,9,0,1,1,control,
+Ludington,check,2003-11-12 21:00,,9.1,10.2,17.9,3,8,0,0,1,control,
+Ludington,check,2006-03-13 08:00,,10.2,10.2,10.2,6,19,7,19,0,,original gap water target six half gap_half six_half strict strict_gap
+Ludington,check,2006-03-13 09:00,,8.1,10.8,10.8,6,19,6,18,0,,water target six half six_half
+Ludington,check,2006-11-30 00:00,,13.2,13.2,13.2,7,20,3,8,0,,water target
+Ludington,check,2008-03-03 04:00,,8.8,11.4,11.4,7,20,5,12,0,,target
+Ludington,check,2008-03-04 04:00,,9.5,20.2,23.3,7,19,0,1,1,fade,
+Ludington,check,2008-03-18 12:00,,18.9,18.9,18.9,7,20,6,9,0,,target
+Ludington,check,2008-03-31 20:00,,15.3,16.5,18.2,7,20,7,16,0,,six
+Holland,check,2006-03-13 05:00,,10.0,10.0,10.0,7,20,7,19,0,,water six
+Holland,check,2006-03-13 10:00,,12.5,15.7,15.7,6,19,6,18,0,,water target six
+Holland,check,2006-03-13 12:00,,9.2,9.7,12.5,6,19,6,14,0,,water
+Holland,check,2006-03-13 13:00,,10.5,10.5,10.5,6,19,5,12,0,,water target
+Holland,check,2006-03-13 15:00,,9.9,9.9,10.5,6,19,5,12,0,,water target
+Holland,check,2006-11-10 23:00,,6.6,10.5,10.5,7,20,5,13,0,,water six half six_half
+Holland,check,2006-11-11 00:00,,8.5,8.5,10.5,6,19,4,12,0,,water target six
+Holland,check,2009-03-08 22:00,,11.0,11.0,11.3,7,19,6,9,0,,water half

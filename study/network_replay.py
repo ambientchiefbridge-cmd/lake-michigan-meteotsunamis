@@ -6,6 +6,7 @@ from .cohort import read, save
 from .crossing_clocks import PANELS, stamp
 from .network import LOCATIONS, NAMES, OLD, decisions, estimate
 from .network_inputs import PATH
+from .network_joint import joint, publish
 from .recovery import increments, resample, total
 from .recovery_features import contexts
 
@@ -134,6 +135,7 @@ def ledger(x, branches, ready, rules):
                 k = name + "_" + key
                 row[k + "_ready"] = int(f.ready[i])
                 if i in f.reports:
+                    row[k + "_observable"] = f.observable[i]
                     speed, heading, stations, times = f.reports[i]
                     row[k + "_direction"] = f.sign[i]
                     row[k + "_speed"] = speed
@@ -188,12 +190,14 @@ def verify(records, summary):
 
 def run():
     records, years, stations = [], [], []
+    rows, changes, audit = [], [], []
     with np.load(PATH) as z:
         for x in contexts():
             c = x.c
-            branches, ready = estimate(c, x.extra, z)
+            branches, ready, excursions = estimate(c, x.extra, z)
             coverage = completeness(x, branches, ready)
             rules = decisions(c, branches)
+            joint(x, branches, rules, ready, excursions, rows, changes, audit)
             years.extend(annual(x, rules, coverage))
             records.extend(ledger(x, branches, ready, rules))
             for p in ("check",) if x.extra else ("tests", *PANELS):
@@ -226,6 +230,7 @@ def run():
             print(c.port, "check" if x.extra else "main", len(c.h), flush=True)
     summary = list(total(years))
     verify(records, summary)
+    publish(rows, changes, audit)
     save("network_counts.csv", summary)
     save("network_annual.csv", years)
     save("network_stations.csv", stations)

@@ -113,9 +113,7 @@ def rebuild(write=False, follow=False):
 
 def package():
     files = [
-        CACHE / q["file"]
-        for f in (MANIFEST, "network_legacy.csv")
-        for q in read(f)
+        CACHE / q["file"] for f in (MANIFEST, "network_legacy.csv") for q in read(f)
     ]
     bundle(files, root.parent / "Network-inputs.zip")
 

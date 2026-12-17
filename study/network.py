@@ -74,12 +74,17 @@ class Fit:
     support: np.ndarray
     sign: np.ndarray
     eta: np.ndarray
+    observable: np.ndarray
     reports: dict = field(default_factory=dict)
 
     @classmethod
     def blank(cls, n):
         return cls(
-            np.zeros(n, bool), np.zeros(n, int), np.zeros(n, int), np.zeros(n, int)
+            np.zeros(n, bool),
+            np.zeros(n, int),
+            np.zeros(n, int),
+            np.zeros(n, int),
+            np.zeros(n, int),
         )
 
 
@@ -104,6 +109,11 @@ def fit(target, delta, ix, needed, template, omit):
         stations = tuple(NAMES[k] for k in np.flatnonzero(mask))
         assert not omit or "MKE" not in stations
         times = template.offsets[row, mask]
+        use = template.offsets[row] != 0
+        target.observable[i] = np.isfinite(
+            z[j, use, template.offsets[row, use] // 5 + 36]
+        ).sum()
+        assert count <= target.observable[i]
         target.sign[i] = sign
         target.support[i] = count
         target.eta[i] = eta
@@ -193,6 +203,7 @@ def estimate(c, extra, store):
         }
     periods = c.year * 100 + np.where((c.month >= 5) & (c.month <= 9), 5, c.month)
     ready = np.zeros((n, ALL), bool)
+    excursions = np.zeros_like(ready)
     for period in np.unique(periods):
         y, m = divmod(int(period), 100)
         if y < 2000:
@@ -203,6 +214,7 @@ def estimate(c, extra, store):
         grid = np.concatenate((airport_grid(y, m, extra), extra_grid(store, y, m)))
         delta = differences(grid, ticks)
         ready[ix] = available(delta)
+        excursions[ix] = (np.abs(delta) >= THRESHOLD).any(axis=2)
         for branch in sites:
             for key, template in templates.items():
                 d = delta[:, :, :-4] if key == "late" else delta
@@ -220,7 +232,7 @@ def estimate(c, extra, store):
                 branch.witnesses[i] = corroboration(
                     delta[j, OLD:], SITES[c.port], f.reports[i][:2], f.eta[i], f.sign[i]
                 )
-    return sites, ready
+    return sites, ready, excursions
 
 
 def decisions(c, sites):
