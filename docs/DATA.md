@@ -149,3 +149,24 @@ python -m study.crossing_check --bundle
 ```
 
 The last command rebuilds the ZIP. To refresh against providers in a clean research checkout, run `python -m study.crossing_inputs --download --write`, `python -m study.crossing_inputs --check --download --write` and `python -m study.crossing_check --radar --download`. Provider updates can alter the archived results.
+
+## Pressure and gauge recovery · v0.8.0
+
+[Recovery-inputs.zip](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.8.0/Recovery-inputs.zip) contains 1,469 files. The SHA-256 is `6812dbe22e147e3576e314c0e3d2733ece323b5b69a854eb8e60bc09330ffa34`. The [interactive report](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.8.0/Recovery.html) has SHA-256 `c70749a166ce9584c447bc23bae896ae9b3e7325b09d995ab537ecb7a635b9e3`. Both downloads are optional for the standard replay.
+
+- The [IEM airport manifest](../data/recovery_sources.csv) adds 20 March and November files from 2000–09. `data/inputs/recovery.npz` contains the seven five-minute pressure series on the prior grid. The archive also carries five earlier IEM monthly source files for the [example audit](../study/recovery_evidence.py), with checksums in the original summer, season and outer manifests.
+- The [NOAA pressure manifest](../data/shore_pressure_sources.csv) records 253 monthly responses at [Kewaunee MET 9087069](https://www.ndbc.noaa.gov/station_page.php?station=KWNW3), near the water gauge 9087068. Of those months, 193 contain usable pressure beginning in August 2005. `data/inputs/shore_pressure.npz` holds these six-minute readings. Blank histories stay missing. Milwaukee water station 9087057 has no paired pressure stream in this test. The MKE airport is a spatial proxy for Milwaukee. The NOAA meteorological station [inventory](https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations.json?type=met) and [IEM airport archive](https://mesonet.agron.iastate.edu/request/asos/1min.phtml) describe the different networks.
+- The [IEM frame manifest](../data/recovery_frames.csv) covers 1,193 requests with 1,191 regional grids. Of [481 radar checks](../data/recovery_weather.csv), two were late and two unavailable. The archived windows overlap some earlier quiet-water checks. Individual measurements and geographic information remain under the original source terms.
+
+From a clean checkout with the ZIP at the root, verify the additional inputs, the five successful examples including calibration, and the radar checks with
+
+```sh
+python -m zipfile -e Recovery-inputs.zip data
+python -m study.recovery_inputs
+python -m study.shore_inputs
+python -m study.recovery_evidence
+python -m study.recovery_inputs --radar
+python -m study.recovery_inputs --bundle
+```
+
+The last command rebuilds the archive. To request current provider data instead, use a separate research checkout and run `python -m study.recovery_inputs --download --write`, `python -m study.shore_inputs --download --write` and `python -m study.recovery_inputs --radar --download`. Earlier airport records are documented under the v0.3–0.6 input audits. Provider revisions can change outcomes. [Comparison and limitations](RECOVERY.md).

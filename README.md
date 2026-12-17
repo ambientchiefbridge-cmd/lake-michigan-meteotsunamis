@@ -10,6 +10,14 @@
 
 > **Research only.** We measure rapid gauge swings. Several processes can produce them, including weather-driven waves. The results do not establish the cause of any individual event or the time a hazard reaches a beach. This project does not issue warnings.
 
+## Recovering missed swings · v0.8.0
+
+[Interactive pressure traces and 45 comparisons](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.8.0/Recovery.html) · [Methods and limitations](docs/RECOVERY.md) · [Every start](results/shore_events.csv) · [Release and source archive](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.8.0)
+
+**A separate pressure reading recovered four of 55 previously unwarned starts, at a cost of 22 false supplemental messages.** The exploratory comparison required a track supported by at least four other airports. Two Ludington and two Holland starts received 30–78 minutes of nominal notice. No prior watch changed. The original pressure-plus-water comparison recovered two for 236 false messages.
+
+The proposed addition leaves 2,728 false messages across the test periods, two below the older regional count but 22 above v0.7. The small advantage over the older model reversed at Holland and in 2022–26. The [frozen v0.7 schedule](docs/CROSSING.md) remains the reference. No tested rule reached a new start while retaining all of its false-alarm savings.
+
 ## Two shores and watch timing · v0.7.0
 
 [Interactive four-harbor replay](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.7.0/Crossing.html) · [Methods and results](docs/CROSSING.md) · [New test by harbor](results/crossing_check_counts.csv) · [Release and source data](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.7.0)
@@ -89,7 +97,7 @@ python -m study.replay
 python -m unittest discover -s tests -v
 ```
 
-The replay works offline once dependencies are installed. It reads [versioned inputs](data/), rewrites [result tables](results/) and rebuilds the [benchmark](reports/Combined-model.html), [offshore](reports/Offshore.html), [two-harbor](reports/Propagation.html), [priority](reports/Priority.html), [seasonal calibration](reports/Resonance.html), [dynamic period](reports/Dynamic.html) and [cross-lake](reports/Crossing.html) reports. Open the files locally to compare thresholds, periods, hourly flags and three-hour watches. GitHub displays HTML as source.
+The replay works offline once dependencies are installed. It reads [versioned inputs](data/), rewrites [result tables](results/) and rebuilds the [benchmark](reports/Combined-model.html), [offshore](reports/Offshore.html), [two-harbor](reports/Propagation.html), [priority](reports/Priority.html), [seasonal calibration](reports/Resonance.html), [dynamic period](reports/Dynamic.html), [cross-lake](reports/Crossing.html) and [pressure recovery](reports/Recovery.html) reports. Open the files locally to compare thresholds, periods, hourly flags and three-hour watches. GitHub displays HTML as source.
 
 For deeper checks, see [data provenance and input audits](docs/DATA.md). The optional archives let you compare every gauge value against its original NOAA response and recompute the radar classifications. No API keys, paid data or large-file extensions are required.
 
