@@ -1,0 +1,10 @@
+# Does a repeat actually follow the earlier oscillation?
+
+`status: unvalidated-hypothesis`
+
+This is a follow-up after seeing episode counts and large swings inside updates. Use one fixed continuation forecast on the original message clock. Keep every message at its original time, including the hypothetical cancellations. No release or selection of a new threshold.
+
+* Use the 31 six-minute levels strictly before issue. Fit a line, sine and cosine jointly for each of 2 through 10 whole cycles in the three-hour history (periods from 90 to 18 minutes). Choose the smallest squared error on that history, with longer period first on ties. Extrapolate just the oscillation without decay, drift or refitting. The question is whether simple continuation explains later motion.
+* Forecast the whole path before accessing outcomes. Count predictions reaching a 30 cm range over any half hour starting within the message window. Score against distinct starts and report quiet and intermediate outcomes too. This check does not attempt to predict the first crossing of a long group.
+* Within a repeat-only message use its first repeat. Within a fresh message use its first fresh start, including short reversals. Compare the predicted signed change between the actual onset and threshold crossing with the observed change. Those times are revealed only for scoring. Report correct direction (half for ties), correct direction with at least half the observed size and squared-error skill against predicting zero change. Use a uniform random phase of the same fitted oscillation for the direction and half-size expectations. Observations from a single storm can be dependent.
+* Evaluate the plain, v0.7 and v0.9 messages at Ludington and Holland in 2022–26 and transfer the plain version to Port Inland and Calumet Harbor in the original two periods. Report year omissions and updates separately. Retain the [existing leads, misses and message burden](episodes.md). A failed continuation forecast cannot establish a new disturbance. A successful forecast alone cannot distinguish a freely oscillating harbor from continuing forcing.
