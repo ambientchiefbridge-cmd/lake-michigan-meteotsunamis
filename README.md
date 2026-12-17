@@ -10,6 +10,14 @@
 
 > **Research only.** We measure rapid gauge swings. Several processes can produce them, including weather-driven waves. The results do not establish the cause of any individual event or the time a hazard reaches a beach. This project does not issue warnings.
 
+## Which pressure reports matter most? · v0.10.0
+
+[Interactive feed and delay comparison](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.10.0/Timing.html) · [Study and limitations](docs/TIMING.md) · [Hidden observations](results/timing_audit.csv) · [Release and source files](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.10.0)
+
+**Keeping Green Bay airport and Kewaunee MET on time recovered all three detections lost when every pressure feed was ten minutes late.** This was the only successful pair among 28. The simulation preserved all 174 nominal notices with 2,703 false messages, two more than delaying all feeds and three fewer than v0.9 on time. A twenty-minute delay also required Fond du Lac. With 2024 withheld, the other years selected a pair that missed the November 2024 swing.
+
+An exploratory rule using only delayed readings matched nominal totals at ten and fifteen extra minutes in the evaluation panels but lost a calibration detection. A further rule found another start in 2001 with 36 minutes of notice. Its pressure predictions failed the withheld observation check. No actual delivery times are available, and [v0.7](docs/CROSSING.md) remains the research reference.
+
 ## Twenty airport barometers · v0.9.0
 
 [Interactive coverage and delay report](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.9.0/Network.html) · [Methods, results and limitations](docs/NETWORK.md) · [Underlying pressure intervals](results/network_evidence.csv) · [Release and source data](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.9.0)
@@ -105,7 +113,7 @@ python -m study.replay
 python -m unittest discover -s tests -v
 ```
 
-The replay works offline once dependencies are installed. It reads [versioned inputs](data/), rewrites [result tables](results/) and rebuilds the [benchmark](reports/Combined-model.html), [offshore](reports/Offshore.html), [two-harbor](reports/Propagation.html), [priority](reports/Priority.html), [seasonal calibration](reports/Resonance.html), [dynamic period](reports/Dynamic.html), [cross-lake](reports/Crossing.html), [pressure recovery](reports/Recovery.html) and [airport coverage](reports/Network.html) reports. Open the files locally to compare thresholds, periods, hourly flags and three-hour watches. GitHub displays HTML as source.
+The replay works offline once dependencies are installed. It reads [versioned inputs](data/), rewrites [result tables](results/) and rebuilds the [benchmark](reports/Combined-model.html), [offshore](reports/Offshore.html), [two-harbor](reports/Propagation.html), [priority](reports/Priority.html), [seasonal calibration](reports/Resonance.html), [dynamic period](reports/Dynamic.html), [cross-lake](reports/Crossing.html), [pressure recovery](reports/Recovery.html), [airport coverage](reports/Network.html) and [pressure timing](reports/Timing.html) reports. Open the files locally to compare thresholds, periods, hourly flags and three-hour watches. GitHub displays HTML as source.
 
 For deeper checks, see [data provenance and input audits](docs/DATA.md). The optional archives let you compare every gauge value against its original NOAA response and recompute the radar classifications. No API keys, paid data or large-file extensions are required.
 

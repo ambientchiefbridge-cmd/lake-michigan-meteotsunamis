@@ -188,3 +188,16 @@ python -m study.network_inputs --bundle
 ```
 
 For a separate download of current provider responses, use a fresh research checkout and run `python -m study.network_legacy --download` and `python -m study.network_inputs --download --write`. This replaces the local manifest and grid. Provider revisions can change the results. Earlier source archives are needed for the original stations in a fresh acquisition. The ordinary offline replay uses only the checked-in grids. [Results, timing and limitations](NETWORK.md).
+
+## Pressure reporting times · v0.10.0
+
+The [timing study](TIMING.md) reuses the existing v0.9 inputs and requires no new observations for normal replay. It simulates observation cutoffs and does not measure transmission times. The optional [Timing-inputs.zip](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.10.0/Timing-inputs.zip) contains 14 [Iowa Environmental Mesonet airport](https://mesonet.agron.iastate.edu/request/asos/1min.phtml) responses for seven months and the [Ludington NOAA gauge](https://tidesandcurrents.noaa.gov/stationhome.html?id=9087023) water-level response for April 2001. Its SHA-256 is `2a155118ce91ccff3074525260bc1918ef545ce973aea066ff82fabc5206f3a9`.
+
+The [audit](../study/timing_audit.py) checks decompressed responses against the [original airport](../data/port_sources.csv), [early](../data/early_sources.csv), [outer](../data/outer_sources.csv) and [expanded](../data/network_sources.csv) manifests. It rebuilds pressure changes from individual readings and verifies the [predictions](../results/timing_audit.csv) after withholding the latest interval. With the archive at the root of a clean checkout, run
+
+```sh
+python -m zipfile -e Timing-inputs.zip data
+python -m study.timing_audit --bundle
+```
+
+The second command compares all eight issues and rebuilds the archive. To reproduce only this release's experiments and interactive report from the repository grids, run `python -m study.timing_replay` followed by `python -m study.timing_report`. The full offline replay also includes both steps.
