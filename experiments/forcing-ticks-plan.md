@@ -1,0 +1,9 @@
+# Would the first six-minute check recover additional notice?
+
+`status: unvalidated-hypothesis`
+
+In the first two-site replay, waiting for the hour after a new pressure pulse recovered no additional starts on v0.9 and added 75 false messages. We have not examined the six-minute results or the three transfer sites' weather outcomes. Test one pressure-only follow-up on the same [sites and periods](forcing-plan.md). Keep both prespecified delivery assumptions. Do not combine these supplements with the hourly experiment.
+
+* Issue at the first six-minute tick strictly after a new pressure pulse is available, i.e. six or 18 minutes after its timestamp. Use the identical complete pressure history at that tick, a 10 cm floor measured from the preceding 31 six-minute levels, and no active original message. Keep all original messages. A pulse already disqualified at its first opportunity cannot be reused. Two new pulses must be at least 66 minutes apart.
+* Only consider ticks in the parent benchmark's eligible hours. The forecast covers possible starts from 30 to under 90 minutes after the actual issue. If it straddles the next hourly target and that target lacks a score, censor the supplemental message. Preserve the original eligibility and censoring of earlier messages. Count duplicate messages where the original schedule independently gives later notice, and give credit for the exact minutes gained separately from recovered misses.
+* List each previously missed start with its possible pulse times, including failures of the gauge floor, eligibility, coverage or active-message test. Compare all clocks and harbors, counts per 720 original eligible hours, original leads, year omissions and matched random expectations for recovered misses using the same site, year and prior water range strata as the hourly test plus minute within hour. No search over floor, pressure cutoff or prediction horizon.
