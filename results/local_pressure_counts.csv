@@ -1,0 +1,13 @@
+port,group,starts,reached,no_airports,matched,pre_onset,controls,control_steps,matched_steps,control_equivalents,two_controls,two_control_steps,two_control_equivalents
+Ludington,step,31,23,22,30,17,45,0,30,0.0,15,15,0.0
+Ludington,below_or_equal,68,55,53,65,0,95,1,0,0.5,30,0,0.5
+Ludington,unknown,111,87,86,0,0,0,0,0,0,0,0,0
+Ludington,complete,99,78,75,95,17,140,1,30,0.5,45,15,0.5
+Holland,step,9,5,3,9,3,16,0,9,0.0,7,7,0.0
+Holland,below_or_equal,4,4,4,4,0,8,0,0,0.0,4,0,0.0
+Holland,unknown,0,0,0,0,0,0,0,0,0,0,0,0
+Holland,complete,13,9,7,13,3,24,0,9,0.0,11,7,0.0
+Both,step,40,28,25,39,20,61,0,39,0.0,22,22,0.0
+Both,below_or_equal,72,59,57,69,0,103,1,0,0.5,34,0,0.5
+Both,unknown,111,87,86,0,0,0,0,0,0,0,0,0
+Both,complete,112,87,82,108,20,164,1,39,0.5,56,22,0.5

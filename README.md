@@ -10,6 +10,12 @@
 
 > **Research only.** We measure rapid gauge swings. Several processes can produce them, including weather-driven waves. The results do not establish the cause of any individual event or the time a hazard reaches a beach. This project does not issue warnings.
 
+## What if airport pressure arrives too late?
+
+[Source outages, NOAA receipt times and local pressure](docs/AVAILABILITY.md) · [Individual leads](results/availability_leads.csv) · [NOAA comparison](results/madis_audit.csv)
+
+Without airport pressure, the historical model reached 168 of 223 swings, down from 174, and produced 25 fewer false messages. A separate NOAA reporting channel reproduced three of four later detections in a limited comparison. It remains untested on hours the original detector skipped. Of 112 swings with complete local pressure, only 20 showed a six-minute step above 0.9 hPa in the half hour before onset.
+
 ## Which pressure reports matter most? · v0.10.0
 
 [Interactive feed and delay comparison](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.10.0/Timing.html) · [Study and limitations](docs/TIMING.md) · [Hidden observations](results/timing_audit.csv) · [Release and source files](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/tag/v0.10.0)

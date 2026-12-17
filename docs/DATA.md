@@ -201,3 +201,13 @@ python -m study.timing_audit --bundle
 ```
 
 The second command compares all eight issues and rebuilds the archive. To reproduce only this release's experiments and interactive report from the repository grids, run `python -m study.timing_replay` followed by `python -m study.timing_report`. The full offline replay also includes both steps.
+
+## MADIS receipt audit
+
+The [NOAA MADIS one-minute ASOS product](https://madis.ncep.noaa.gov/madis_OMO.shtml) describes public, unrestricted access, five-minute storage intervals and reprocessing. The [historical archive](https://madis.ncep.noaa.gov/faq_historicaldata.shtml) supplies the HF-METAR files. This project includes a subset of US airport observations. Source observations retain their original terms.
+
+The [manifest](../data/madis_sources.csv) lists 140 distinct hourly paths for 39 pressure flags, including shared hours. SHA-256 covers each uncompressed NetCDF file. Nine requested hours were absent in the [5 April 2023](https://madis-data.ncep.noaa.gov/madisPublic/data/archive/2023/04/05/LDAD/hfmetar/netCDF/) and [17 April 2024](https://madis-data.ncep.noaa.gov/madisPublic/data/archive/2024/04/17/LDAD/hfmetar/netCDF/) directories. Those gaps remain explicit and affect four flags.
+
+The [extractor](../study/madis_inputs.py) checks airport identifiers, coordinates, valid times and units. Each available UTC hour in [madis.npz](../data/inputs/madis.npz) has three layers for 20 stations in the [network order](../study/network.py), with 12 five-minute slots each. They store altimeter settings converted from Pa to hPa, seconds from observationTime to receivedTime, and an indicator for the V code in altimeterDD. Missing fields remain NaN. The published early cutoffs in [the audit](AVAILABILITY.md) are simulations using those fields. These records contain no first-publication or local download log.
+
+Run `python -m study.madis_inputs --download` to retrieve the 131 available public files and verify every hash and grid against the committed snapshot. Rerun without arguments to verify the cache offline. The full replay uses the small tracked grid and needs no network connection. The local pressure analysis reuses the original NOAA CO-OPS inputs.

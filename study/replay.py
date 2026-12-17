@@ -1,6 +1,7 @@
 """Rebuild the study tables and HTML from the versioned inputs without network calls."""
 
 from .audit import audit
+from .availability import run as availability
 from .cohort import records, save
 from .compare_locations import compare
 from .context import context
@@ -63,6 +64,7 @@ def run():
     recovery()
     network()
     timing()
+    availability()
     build_timing()
     build_network()
     build_recovery()

@@ -1,0 +1,13 @@
+panel,subset,issues,hits,reached,false_hours,false_messages
+tests,missing,4,0,0,4,4
+tests,comparable,18,4,4,14,13
+tests,received,12,3,3,9,8
+tests,plus5,12,3,3,9,8
+tests,plus10,12,3,3,9,8
+tests,verified,7,0,0,7,6
+development,missing,0,0,0,0,0
+development,comparable,17,1,1,16,15
+development,received,5,0,0,5,5
+development,plus5,5,0,0,5,5
+development,plus10,5,0,0,5,5
+development,verified,2,0,0,2,2
