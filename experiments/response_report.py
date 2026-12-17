@@ -138,7 +138,7 @@ def decisions(rows, proposals):
         }
 
 
-def evaluate_year(base, leads, messages, ledger):
+def evaluate_year(base, leads, messages, ledger, policies=POLICIES):
     p, rule, d, y = clock(base)
     head = {"port": p, "rule": rule, "delay": d, "year": y}
     hits = {m["start"]: m for m in messages if m["start"]}
@@ -157,12 +157,12 @@ def evaluate_year(base, leads, messages, ledger):
             "start": e["start"],
             "parent": parent,
             "previous": earlier,
-            **{mode: earlier if m and m[mode] else parent for mode in POLICIES},
+            **{mode: earlier if m and m[mode] else parent for mode in policies},
         }
         events.append(record)
     assert not hits
     ledger.extend(events)
-    for mode in ("parent", "previous", *POLICIES):
+    for mode in ("parent", "previous", *policies):
         if mode == "parent":
             keep = []
             expected, chance = 0.0, 1.0
@@ -215,10 +215,10 @@ def targets(r):
         yield "all", "plain"
 
 
-def summary(annual):
+def summary(annual, policies=POLICIES, group_by=targets):
     groups = defaultdict(list)
     for r in annual:
-        for scope, rule in targets(r):
+        for scope, rule in group_by(r):
             groups[scope, rule, period(r["year"]), r["delay"], r["mode"]].append(r)
     for (scope, rule, era, d, mode), records in sorted(groups.items()):
         for sample, year, use in subsets(records, annual=True):
@@ -237,7 +237,7 @@ def summary(annual):
                 )
             }
             total = fields["reached"] + fields["false"] + fields["earlier"]
-            test = mode in POLICIES
+            test = mode in policies
             yield {
                 "scope": scope,
                 "rule": rule,

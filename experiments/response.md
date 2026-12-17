@@ -6,6 +6,8 @@
 
 [Original design](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/9dd7857/experiments/response-plan.md) · [Original results](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/tree/3204fb1/results) · [Follow-up design](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/024732d/experiments/response-stability-plan.md) · [Every lead](../results/response_leads.csv) · [Alert scores and omissions](../results/response_scores.csv)
 
+The [two-shore pressure study](coherence.md) tests whether an upstream disturbance stays strong as it crosses the lake, with an additional barometer test at Muskegon.
+
 ## When the forecast is useful
 
 A large response means that at least one 30-minute range reaches 30 cm among the ten six-minute windows starting 30 to under 90 minutes after issue. The original warning benchmark additionally requires a distinct new onset, six-hour separation and a reversal of at least 15 cm. Large ranges may occur in an ongoing oscillation. We retained both outcomes. A large range alone establishes neither meteotsunami attribution nor beach impact.
