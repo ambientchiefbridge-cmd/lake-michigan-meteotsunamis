@@ -24,7 +24,7 @@ def owners(issues, starts):
     return np.where(np.r_[starts, 10**10][i] < issues + 90, i, -1)
 
 
-def annual_grid(c, y, coverage):
+def annual_grid(c, y, coverage, load=None):
     ix = np.flatnonzero(c.year == y)
     issues = (c.h[ix, None] * 60 + np.arange(0, 60, 5)).ravel()
     scored = (issues % 60 == 0) | np.isin(issues // 60 + 1, c.h[ix])
@@ -38,7 +38,10 @@ def annual_grid(c, y, coverage):
         if not sel.any():
             continue
         offsets = issues[sel] - origin(y, m)
-        water = levels(c.port, y, m) if c.port == CANAL else series(c.port, y, m)[0]
+        if load is None:
+            water = levels(c.port, y, m) if c.port == CANAL else series(c.port, y, m)[0]
+        else:
+            water = load(c.port, y, m)
         # A reading at 00:00 is too new at 00:05. At 00:10 it is usable.
         mag[sel] = recent_range(water)[offsets // 6]
         for d in DELAYS:

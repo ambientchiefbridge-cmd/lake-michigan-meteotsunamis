@@ -24,8 +24,8 @@ FEATURES = (
 )
 
 
-def features(row, track):
-    lat, lon = SITES[row["port"]]
+def features(row, track, coords=None):
+    lat, lon = SITES[row["port"]] if coords is None else coords
     angle = np.radians(track["north_deg"])
     coords = np.array([LOCATIONS[NAMES.index(k)] for k in track["stations"].split()])
     dx = (coords[:, 1] - lon) * 111.2 * np.cos(np.radians(lat))

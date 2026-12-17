@@ -29,11 +29,11 @@ def utc(minute):
     return str(np.datetime64(int(minute), "m")).replace("T", " ")
 
 
-@lru_cache(maxsize=10)
-def geometry(site, delay):
+@lru_cache(maxsize=20)
+def geometry(site, delay, coords=None):
     """Only rows that can have a new reporting station at the cutoff are eligible."""
     assert delay in DELAYS
-    lat, lon = SITES[site]
+    lat, lon = SITES[site] if coords is None else coords
     xy = (np.asarray(LOCATIONS)[:, ::-1] - [lon, lat]) * [
         111.2 * np.cos(np.radians(lat)),
         111.2,
@@ -126,8 +126,8 @@ def match(delta, tick, delay, sign, spec):
     }
 
 
-def forecast(delta, possible, site, delay):
-    spec = geometry(site, delay)
+def forecast(delta, possible, site, delay, coords=None):
+    spec = geometry(site, delay, coords)
     next_tick = 0
     indices = {s: set(ix) for s, ix in possible.items()}
     for t in np.union1d(possible[1], possible[-1]):
@@ -156,7 +156,7 @@ def verify(p, center, sign):
     return int((change > 0.9).any())
 
 
-def prepare():
+def prepare(sites=SITES):
     records = []
     coverage = {}
     with np.load(PATH) as store:
@@ -168,14 +168,18 @@ def prepare():
                 for delay in DELAYS:
                     delta, ready, possible = history(grid, delay)
                     coverage[y, m, delay] = ready
-                    for site in SITES:
+                    for site, coords in sites.items():
                         if site in LAKE and y < 2022:
                             continue
                         # The forecast is fully resolved before loading the target instrument.
-                        forecasts = list(forecast(delta, possible, site, delay))
+                        forecasts = list(forecast(delta, possible, site, delay, coords))
                         if not forecasts:
                             continue
-                        p = None if site == CANAL else series(site, y, m)[1]
+                        p = (
+                            series(site, y, m)[1]
+                            if site in SITES and site != CANAL
+                            else None
+                        )
                         for tick, r in forecasts:
                             issue = origin(y, m) + tick * 5
                             center = tick * 5 + r["eta"]

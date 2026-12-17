@@ -1,0 +1,103 @@
+port,rule,year,delay,hours,parent_false
+Milwaukee,gauge17,2010,10,6165,26
+Milwaukee,gauge17,2010,20,6165,26
+Milwaukee,gauge17,2011,10,6539,128
+Milwaukee,gauge17,2011,20,6539,128
+Milwaukee,gauge17,2012,10,5359,21
+Milwaukee,gauge17,2012,20,5359,21
+Milwaukee,gauge17,2013,10,6524,170
+Milwaukee,gauge17,2013,20,6524,170
+Milwaukee,gauge17,2014,10,6468,158
+Milwaukee,gauge17,2014,20,6468,158
+Milwaukee,gauge17,2015,10,6414,100
+Milwaukee,gauge17,2015,20,6414,100
+Milwaukee,gauge17,2016,10,6522,113
+Milwaukee,gauge17,2016,20,6522,113
+Milwaukee,gauge17,2017,10,6539,203
+Milwaukee,gauge17,2017,20,6539,203
+Milwaukee,gauge17,2018,10,6402,173
+Milwaukee,gauge17,2018,20,6402,173
+Milwaukee,gauge17,2019,10,6345,221
+Milwaukee,gauge17,2019,20,6345,221
+Milwaukee,gauge17,2020,10,6445,141
+Milwaukee,gauge17,2020,20,6445,141
+Milwaukee,gauge17,2021,10,6449,114
+Milwaukee,gauge17,2021,20,6449,114
+Milwaukee,gauge17,2022,10,6251,123
+Milwaukee,gauge17,2022,20,6251,123
+Milwaukee,gauge17,2023,10,6412,128
+Milwaukee,gauge17,2023,20,6412,128
+Milwaukee,gauge17,2024,10,6423,150
+Milwaukee,gauge17,2024,20,6423,150
+Milwaukee,gauge17,2025,10,6357,106
+Milwaukee,gauge17,2025,20,6357,106
+Milwaukee,gauge17,2026,10,6339,262
+Milwaukee,gauge17,2026,20,6339,262
+Kewaunee,gauge17,2010,10,6443,221
+Kewaunee,gauge17,2010,20,6443,221
+Kewaunee,gauge17,2011,10,6479,316
+Kewaunee,gauge17,2011,20,6479,316
+Kewaunee,gauge17,2012,10,6525,200
+Kewaunee,gauge17,2012,20,6525,200
+Kewaunee,gauge17,2013,10,6494,240
+Kewaunee,gauge17,2013,20,6494,240
+Kewaunee,gauge17,2014,10,5742,164
+Kewaunee,gauge17,2014,20,5742,164
+Kewaunee,gauge17,2015,10,6412,110
+Kewaunee,gauge17,2015,20,6412,110
+Kewaunee,gauge17,2016,10,6496,110
+Kewaunee,gauge17,2016,20,6496,110
+Kewaunee,gauge17,2017,10,5863,207
+Kewaunee,gauge17,2017,20,5863,207
+Kewaunee,gauge17,2018,10,6352,167
+Kewaunee,gauge17,2018,20,6352,167
+Kewaunee,gauge17,2019,10,4922,146
+Kewaunee,gauge17,2019,20,4922,146
+Kewaunee,gauge17,2020,10,6028,139
+Kewaunee,gauge17,2020,20,6028,139
+Kewaunee,gauge17,2021,10,6374,130
+Kewaunee,gauge17,2021,20,6374,130
+Kewaunee,gauge17,2022,10,6180,141
+Kewaunee,gauge17,2022,20,6180,141
+Kewaunee,gauge17,2023,10,6480,137
+Kewaunee,gauge17,2023,20,6480,137
+Kewaunee,gauge17,2024,10,6427,155
+Kewaunee,gauge17,2024,20,6427,155
+Kewaunee,gauge17,2025,10,6390,110
+Kewaunee,gauge17,2025,20,6390,110
+Kewaunee,gauge17,2026,10,5669,194
+Kewaunee,gauge17,2026,20,5669,194
+Green Bay East,gauge17,2010,10,0,0
+Green Bay East,gauge17,2010,20,0,0
+Green Bay East,gauge17,2011,10,0,0
+Green Bay East,gauge17,2011,20,0,0
+Green Bay East,gauge17,2012,10,0,0
+Green Bay East,gauge17,2012,20,0,0
+Green Bay East,gauge17,2013,10,0,0
+Green Bay East,gauge17,2013,20,0,0
+Green Bay East,gauge17,2014,10,0,0
+Green Bay East,gauge17,2014,20,0,0
+Green Bay East,gauge17,2015,10,0,0
+Green Bay East,gauge17,2015,20,0,0
+Green Bay East,gauge17,2016,10,0,0
+Green Bay East,gauge17,2016,20,0,0
+Green Bay East,gauge17,2017,10,0,0
+Green Bay East,gauge17,2017,20,0,0
+Green Bay East,gauge17,2018,10,0,0
+Green Bay East,gauge17,2018,20,0,0
+Green Bay East,gauge17,2019,10,0,0
+Green Bay East,gauge17,2019,20,0,0
+Green Bay East,gauge17,2020,10,3307,0
+Green Bay East,gauge17,2020,20,3307,0
+Green Bay East,gauge17,2021,10,5996,13
+Green Bay East,gauge17,2021,20,5996,13
+Green Bay East,gauge17,2022,10,6543,7
+Green Bay East,gauge17,2022,20,6543,7
+Green Bay East,gauge17,2023,10,6565,10
+Green Bay East,gauge17,2023,20,6565,10
+Green Bay East,gauge17,2024,10,6539,17
+Green Bay East,gauge17,2024,20,6539,17
+Green Bay East,gauge17,2025,10,6448,8
+Green Bay East,gauge17,2025,20,6448,8
+Green Bay East,gauge17,2026,10,6442,8
+Green Bay East,gauge17,2026,20,6442,8
