@@ -13,6 +13,7 @@ from .dynamic_report import build_dynamic
 from .dynamic_watches import run as dynamic_watches
 from .exploratory import estimate
 from .fading import run as fading
+from .network_replay import run as network
 from .offshore import evaluate
 from .offshore_report import build_offshore
 from .priority_report import build_priority
@@ -57,6 +58,7 @@ def run():
     fading()
     check_crossing()
     recovery()
+    network()
     build_recovery()
     build_crossing()
     build_dynamic()

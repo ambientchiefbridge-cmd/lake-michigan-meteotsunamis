@@ -115,6 +115,9 @@ def package():
     files = [
         CACHE / q["file"] for f in (MANIFEST, "network_legacy.csv") for q in read(f)
     ]
+    from .network_evidence import previous
+
+    files.extend(CACHE / k for k in previous())
     bundle(files, root.parent / "Network-inputs.zip")
 
 

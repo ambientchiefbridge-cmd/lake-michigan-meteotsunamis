@@ -166,7 +166,14 @@ def branches(c, extra):
                 reading(*args, latency=20),
                 {
                     k: Fit.blank(len(c.h))
-                    for k in ("original", "expanded", "early", "late")
+                    for k in (
+                        "original",
+                        "expanded",
+                        "early",
+                        "late",
+                        "mask9",
+                        "mask16",
+                    )
                 },
             )
         )
@@ -184,6 +191,8 @@ def estimate(c, extra, store):
             ("expanded", ALL, 0),
             ("early", OLD + 6, 0),
             ("late", ALL, 20),
+            ("mask9", OLD + 6, 0),
+            ("mask16", ALL, 0),
         )
     }
     eligible = {}
@@ -192,12 +201,14 @@ def estimate(c, extra, store):
         eligible[branch.name] = {
             "original": local & viable,
             "early": local & viable,
-            "late": local & (branch.late.strongest() >= 2),
+            "late": local & (branch.late.strongest() >= 1),
+            "mask9": local & (branch.current.strongest() >= 1),
+            "mask16": local & (branch.current.strongest() >= 1),
             "expanded": (
                 local
                 if branch.name == "Kewaunee"
                 else local
-                & ((branch.current.strongest() >= 1) | (branch.old.strongest() >= 2))
+                & ((branch.current.strongest() >= 1) | (branch.old.strongest() >= 1))
             )
             | (~c.regional & viable),
         }
@@ -215,12 +226,14 @@ def estimate(c, extra, store):
         delta = differences(grid, ticks)
         ready[ix] = available(delta)
         excursions[ix] = (np.abs(delta) >= THRESHOLD).any(axis=2)
+        masked = delta.copy()
+        masked[:, [AIR.index(k) for k in ("SBM", "FLD", "RAC", "OSH")], :] = np.nan
         for branch in sites:
             for key, template in templates.items():
                 d = delta[:, :, :-4] if key == "late" else delta
                 fit(
                     branch.fits[key],
-                    d,
+                    masked if key.startswith("mask") else d,
                     ix,
                     eligible[branch.name][key],
                     template,

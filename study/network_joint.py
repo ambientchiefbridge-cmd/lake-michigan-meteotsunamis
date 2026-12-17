@@ -8,6 +8,7 @@ from .cohort import save
 from .crossing_clocks import PANELS, stamp
 from .fading import history
 from .network import OLD
+from .network_sensitivity import additions
 from .recovery_features import activity, levels_for
 from .renewals import slots
 
@@ -51,7 +52,7 @@ def supplements(x, sites, rules, gap):
     }
 
 
-def removals(x, ready, excursions):
+def removals(x, ready, excursions, sensitivity=False):
     c = x.c
     last, two = history(levels_for(c.port, x.extra), c)
     observed = ready[:, :OLD].sum(1) >= 5
@@ -77,6 +78,14 @@ def removals(x, ready, excursions):
         drops[name + "_still"] = mask & still
     drops["seven"] = weak & old
     drops["control"] = weak
+    if sensitivity:
+        drops = {
+            "fixed": drops["fixed"],
+            "fade": drops["fade"],
+            "fade7": fading & old,
+            "coverage": fading & both,
+            "water": fading,
+        }
     return drops, last, two
 
 
@@ -87,11 +96,11 @@ def leads(c, base, active, flag):
     return (base.hourly + c.lead * flag, base.watch + c.lead * msg, msg)
 
 
-def joint(x, sites, rules, ready, excursions, rows, changes, audit):
+def joint(x, sites, rules, ready, excursions, rows, changes, audit, sensitivity=False):
     c = x.c
     gap = ready[:, :OLD].sum(1) < 5
-    add = supplements(x, sites, rules, gap)
-    drops, last, two = removals(x, ready, excursions)
+    add = (additions if sensitivity else supplements)(x, sites, rules, gap)
+    drops, last, two = removals(x, ready, excursions, sensitivity)
     original = (x.base.hourly > 0) | x.base.false
     ref_h, ref_w, ref_m = leads(c, x.base, x.active, rules["original"])
     codes, idx = np.unique(
@@ -207,7 +216,7 @@ def joint(x, sites, rules, ready, excursions, rows, changes, audit):
                 )
 
 
-def publish(rows, changes, audit):
+def publish(rows, changes, audit, prefix="network_"):
     groups = defaultdict(Counter)
     metrics = [
         k for k in rows[0] if k not in ("panel", "year", "port", "screen", "supplement")
@@ -230,7 +239,7 @@ def publish(rows, changes, audit):
                 **counts,
             }
         )
-    save("network_joint.csv", summary)
-    save("network_joint_annual.csv", rows)
-    save("network_changes.csv", changes)
-    save("network_actions.csv", audit)
+    save(prefix + "joint.csv", summary)
+    save(prefix + "joint_annual.csv", rows)
+    save(prefix + "changes.csv", changes)
+    save(prefix + "actions.csv", audit)
