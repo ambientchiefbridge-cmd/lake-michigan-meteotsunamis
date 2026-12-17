@@ -86,7 +86,7 @@ def jobs(years=range(1998, 2027), months=range(5, 10)):
                 )
 
 
-def fetch(job):
+def fetch(job, client=requests):
     series, y, m, file, url = job
     path = CACHE / file
     for i in range(4):
@@ -95,7 +95,7 @@ def fetch(job):
                 raw = gzip.decompress(path.read_bytes())
             else:
                 time.sleep(0.35)
-                res = requests.get(url, timeout=65)
+                res = client.get(url, timeout=65)
                 res.raise_for_status()
                 raw = res.content
             if series == "asos":

@@ -1,0 +1,99 @@
+"""Collect and verify the two Wisconsin water-level series for the crossing test."""
+
+import calendar
+import csv
+import gzip
+import sys
+import threading
+from concurrent.futures import ThreadPoolExecutor
+from hashlib import sha256
+
+import numpy as np
+import requests
+
+from .archive_ports import bundle
+from .audit_gauges import grid
+from .cohort import read, root
+from .port_inputs import CACHE, fetch, jobs
+
+WEST = {
+    "Milwaukee": ("MKE", "9087057", 43.00200, -87.88760),
+    "Kewaunee": ("KEW", "9087068", 44.46397, -87.50103),
+}
+INPUT = root / "inputs" / "wisconsin.npz"
+SOURCES = "crossing_sources.csv"
+workers = threading.local()
+
+
+def queries():
+    for y in range(1998, 2027):
+        months = (
+            range(5, 10) if y < 2000 else range(4, 11) if y < 2010 else range(3, 12)
+        )
+        for series, year, m, file, url in jobs([y], months):
+            if series != "w":
+                continue
+            for tag, station, _, _ in WEST.values():
+                yield (
+                    series,
+                    year,
+                    m,
+                    file.replace("HOL", tag),
+                    url.replace("station=9087031", "station=" + station),
+                )
+
+
+def request(job):
+    if not hasattr(workers, "client"):
+        workers.client = requests.Session()
+    return fetch(job, workers.client)
+
+
+def download():
+    CACHE.mkdir(exist_ok=True, parents=True)
+    with ThreadPoolExecutor(3) as pool, (root / SOURCES).open("w", newline="") as f:
+        writer = csv.writer(f, lineterminator="\n")
+        writer.writerow(["series", "year", "month", "file", "sha256", "url"])
+        for i, row in enumerate(pool.map(request, queries()), 1):
+            writer.writerow(row)
+            f.flush()
+            if i % 25 == 0:
+                print(i, row[3], flush=True)
+
+
+def rebuild(write=False):
+    ids = {v[0]: v[1] for v in WEST.values()}
+    arrays = {}
+    for r, job in zip(read(SOURCES), queries(), strict=True):
+        series, y, m, file, url = job
+        assert (r["file"], r["url"], int(r["year"]), int(r["month"])) == (
+            file,
+            url,
+            y,
+            m,
+        )
+        if r["sha256"] == "unavailable":
+            w = np.full(240 * calendar.monthrange(y, m)[1], np.nan)
+        else:
+            raw = gzip.decompress((CACHE / file).read_bytes())
+            assert sha256(raw).hexdigest() == r["sha256"]
+            w = grid(raw, series, y, m, ids[file[:3]])
+        arrays[file.split(".")[0]] = w
+    if write:
+        np.savez_compressed(INPUT, **arrays)
+    with np.load(INPUT) as z:
+        assert set(z.files) == set(arrays)
+        for k, v in arrays.items():
+            np.testing.assert_array_equal(z[k], v, err_msg=k)
+    print("Verified", len(arrays), "monthly Wisconsin grids.")
+
+
+if __name__ == "__main__":
+    if "--download" in sys.argv:
+        download()
+    rebuild("--write" in sys.argv)
+    if "--bundle" in sys.argv:
+        bundle(
+            [CACHE / r["file"] for r in read(SOURCES) if r["sha256"] != "unavailable"],
+            root.parent / "Crossing-inputs.zip",
+        )

@@ -29,6 +29,37 @@ def data():
     return out
 
 
+def on_clock(h, event, policy, span):
+    """Score hourly flags or three-hour watches against a sorted eligible clock."""
+    k = np.flatnonzero(policy)
+    if span == 1:
+        caught = k[event[k]]
+        return caught, caught, k[~event[k]], np.array([], int)
+    assert span == 3
+
+    ok = np.r_[h[2:] - h[:-2] == 2, False, False]
+    yes = []
+    starts = []
+    no = []
+    unknown = []
+    ready = -1
+    for i in k:
+        if h[i] < ready:
+            continue
+        ready = h[i] + span
+        if not ok[i]:
+            unknown.append(i)
+            continue
+        hit = np.flatnonzero(event[i : i + span])
+        assert len(hit) <= 1
+        if hit.size:
+            yes.append(i)
+            starts.append(i + hit[0])
+        else:
+            no.append(i)
+    return tuple(np.array(x, int) for x in (yes, starts, no, unknown))
+
+
 class Set:
     def __init__(self, r):
         self.r = r
@@ -74,33 +105,7 @@ class Set:
         return self.active & passed
 
     def messages(self, policy, span):
-        k = np.flatnonzero(policy)
-        if span == 1:
-            caught = k[self.event[k]]
-            return caught, caught, k[~self.event[k]], np.array([], int)
-        assert span == 3
-
-        ok = np.r_[self.h[2:] - self.h[:-2] == 2, False, False]
-        yes = []
-        starts = []
-        no = []
-        unknown = []
-        ready = -1
-        for i in k:
-            if self.h[i] < ready:
-                continue
-            ready = self.h[i] + span
-            if not ok[i]:
-                unknown.append(i)
-                continue
-            hit = np.flatnonzero(self.event[i : i + span])
-            assert len(hit) <= 1
-            if hit.size:
-                yes.append(i)
-                starts.append(i + hit[0])
-            else:
-                no.append(i)
-        return tuple(np.array(x, int) for x in (yes, starts, no, unknown))
+        return on_clock(self.h, self.event, policy, span)
 
     def score(self, messages, name):
         yes, j, no, u = messages
