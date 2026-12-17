@@ -1,0 +1,7 @@
+# Legacy files > 5,000,000 bytes committed prior to guardrails.
+# Do not add new binaries here; use Git LFS, Release assets, or external manifests.
+data/inputs/april_october.npz
+data/inputs/march_november.npz
+data/inputs/network.npz
+data/inputs/ports.npz
+data/inputs/wisconsin.npz
