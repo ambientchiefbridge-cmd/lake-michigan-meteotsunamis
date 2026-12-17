@@ -1,6 +1,5 @@
 """Added airport barometers from five-minute IEM samples, with source verification."""
 
-import calendar
 import csv
 import gzip
 import sys
@@ -9,6 +8,7 @@ from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 
 import numpy as np
+import requests
 
 from .archive_ports import bundle
 from .cohort import read, root
@@ -47,12 +47,30 @@ def queries():
             )
 
 
+def capture(job):
+    row = request(job)
+    if row[4] == "unavailable":
+        # Keep verified empty responses distinct from a failed transfer.
+        path = CACHE / row[3]
+        if path.exists():
+            raw = gzip.decompress(path.read_bytes())
+        else:
+            res = requests.get(row[-1], timeout=65)
+            res.raise_for_status()
+            raw = res.content
+        if raw.strip() != b"station,station_name,lat,lon,valid(UTC),pres1,pres2,pres3":
+            raise ValueError("Unresolved download", row[3])
+        path.write_bytes(gzip.compress(raw, mtime=0))
+        row[4] = sha256(raw).hexdigest()
+    return row
+
+
 def download():
     CACHE.mkdir(exist_ok=True, parents=True)
     with ThreadPoolExecutor(3) as pool, (root / MANIFEST).open("w", newline="") as f:
         writer = csv.writer(f, lineterminator="\n")
         writer.writerow(["series", "year", "month", "file", "sha256", "url"])
-        for i, row in enumerate(pool.map(request, queries()), 1):
+        for i, row in enumerate(pool.map(capture, queries()), 1):
             writer.writerow(row)
             f.flush()
             if i % 10 == 0:
@@ -77,12 +95,9 @@ def rebuild(write=False, follow=False):
             file,
             url,
         )
-        if q["sha256"] == "unavailable":
-            values = np.full((len(NEW), 288 * calendar.monthrange(y, m)[1]), np.nan)
-        else:
-            raw = gzip.decompress((CACHE / file).read_bytes())
-            assert sha256(raw).hexdigest() == q["sha256"]
-            values = pressure(raw, y, m, tuple(NEW), np.asarray(list(NEW.values())))
+        raw = gzip.decompress((CACHE / file).read_bytes())
+        assert sha256(raw).hexdigest() == q["sha256"]
+        values = pressure(raw, y, m, tuple(NEW), np.asarray(list(NEW.values())))
         arrays[f"{y}_{m:02}"] = values
         if (i + 1) % 20 == 0:
             print("verified", i + 1, flush=True)
@@ -101,7 +116,6 @@ def package():
         CACHE / q["file"]
         for f in (MANIFEST, "network_legacy.csv")
         for q in read(f)
-        if q["sha256"] != "unavailable"
     ]
     bundle(files, root.parent / "Network-inputs.zip")
 
