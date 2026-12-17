@@ -170,3 +170,21 @@ python -m study.recovery_inputs --bundle
 ```
 
 The last command rebuilds the archive. To request current provider data instead, use a separate research checkout and run `python -m study.recovery_inputs --download --write`, `python -m study.shore_inputs --download --write` and `python -m study.recovery_inputs --radar --download`. Earlier airport records are documented under the v0.3–0.6 input audits. Provider revisions can change outcomes. [Comparison and limitations](RECOVERY.md).
+
+## Expanded pressure network · v0.9.0
+
+The [new pressure grid](../data/inputs/network.npz) is included in the ordinary checkout. The [monthly manifest](../data/network_sources.csv) records 243 [Iowa Environmental Mesonet ASOS](https://mesonet.agron.iastate.edu/request/asos/1min.phtml) responses, March–November 2000–26. Five-minute samples include three pressure fields. Require two valid readings agreeing within 0.04 inHg, take the median of valid fields and convert to hPa without reducing numerical precision. Each monthly array uses the order in [NEW](../study/network_inputs.py). The [tracker](../study/network.py) explicitly reorders columns into the six early additions followed by the rest. Times are UTC and missing data remain missing. May 2025 and [ten earlier months](../data/network_legacy.csv) returned only headers.
+
+[Network-inputs.zip](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/releases/download/v0.9.0/Network-inputs.zip) has SHA-256 `1c39f7dd325e68bba2c6cf3374117e33a87eb58f6d77837a15fd23d816c910a1`. Its 258 files include the 243 monthly responses, ten empty legacy responses and five source files from earlier studies to check both additional starts. These five cover the original airports and Ludington gauge in April 2003 and November 2024 and Kewaunee MET in November 2024. Manifests hash decompressed responses. The archive also preserves gzip encoding for byte-identical repackaging.
+
+For a full audit, download the ZIP to the repository root and run the following commands in a clean checkout.
+
+```sh
+python -m zipfile -e Network-inputs.zip data
+python -m study.network_legacy
+python -m study.network_inputs --verify
+python -m study.network_evidence
+python -m study.network_inputs --bundle
+```
+
+For a separate download of current provider responses, use a fresh research checkout and run `python -m study.network_legacy --download` and `python -m study.network_inputs --download --write`. This replaces the local manifest and grid. Provider revisions can change the results. Earlier source archives are needed for the original stations in a fresh acquisition. The ordinary offline replay uses only the checked-in grids. [Results, timing and limitations](NETWORK.md).
