@@ -14,6 +14,8 @@ from .response import MODELS, POLICIES, TRAIN, key, main_schedule
 
 
 def period(year):
+    if year < 2010:
+        return "2000-09"
     return "2010-18" if year < 2019 else "2019-21" if year < 2022 else "2022-26"
 
 
@@ -258,6 +260,49 @@ def summary(annual):
             }
 
 
+def paired(rows, draws=10000):
+    """Re-sample whole month-year blocks jointly across all harbors, preserving season."""
+    rng = np.random.default_rng(9087077)
+    # Index by month (March to November), then year (2022 to 2026).
+    pick = (
+        np.arange(9)[None, :, None] * 5 + rng.integers(5, size=(draws, 9, 5))
+    ).reshape(draws, 45)
+    for delay in (10, 20):
+        all_rows = [r for r in rows if r["year"] >= 2022 and r["delay"] == delay]
+        for name, part in [
+            ("all", all_rows),
+            ("proposed", [r for r in all_rows if r["proposed"]]),
+            ("supplement", [r for r in all_rows if r["supplement"]]),
+            ("verified", [r for r in all_rows if r["verified"] == "1"]),
+            ("no_match", [r for r in all_rows if r["verified"] == "0"]),
+        ]:
+            n, gain, positives = np.zeros((3, 45))
+            for r in part:
+                j = 5 * (int(r["issue"][5:7]) - 3) + r["year"] - 2022
+                n[j] += 1
+                positives[j] += r["large"]
+                gain[j] += (r["water_score"] - r["large"]) ** 2 - (
+                    r["combined_score"] - r["large"]
+                ) ** 2
+            denom = n[pick].sum(axis=1)
+            ok = denom > 0
+            if not ok.any():
+                continue
+            slopes = gain[pick].sum(axis=1)[ok] / denom[ok]
+            lo, hi = np.quantile(slopes, [0.025, 0.975])
+            yield {
+                "delay": delay,
+                "set": name,
+                "n": int(n.sum()),
+                "large": int(positives.sum()),
+                "blocks": int((n > 0).sum()),
+                "draws": int(ok.sum()),
+                "brier_improvement": round(float(gain.sum() / n.sum()), 8),
+                "low": round(float(lo), 8),
+                "high": round(float(hi), 8),
+            }
+
+
 def evaluate(rows, messages):
     selected = list(decisions(rows, messages))
     save("response_messages.csv", selected)
@@ -275,3 +320,4 @@ def evaluate(rows, messages):
     save("response_leads.csv", ledger)
     save("response_scores.csv", list(summary(annual)))
     save("response_skill.csv", list(skill(rows.values())))
+    save("response_paired.csv", list(paired(rows.values())))

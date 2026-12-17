@@ -5,7 +5,7 @@ permissions:
 jobs:
   replay:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     env:
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
@@ -26,6 +26,9 @@ jobs:
       - run: python -m experiments.forcing
       - run: python -m experiments.upstream
       - run: python -m experiments.upstream_audit
+      - run: python -m experiments.response_data
+      - run: python -m experiments.response
+      - run: git diff --exit-code -- 'results/response_*.csv'
       - run: git diff --exit-code -- 'results/upstream_*.csv'
       - run: git diff --exit-code -- 'results/forcing_*.csv'
       - run: git diff --exit-code -- 'results/altimeter*.csv' 'results/direction_*.csv' 'results/episode_*.csv'

@@ -17,7 +17,7 @@ TRAIN = (rank.CAL, rank.PORT, rank.MEN)
 AIR = (*rank.FEATURES[1:], "sign", "north_deg", "sd_hpa")
 WATER = ("peak_3h", "range_30m", "range_3h", "rms_1h", "rms_prev_2h", "drift_1h")
 MODELS = {"air": AIR, "water": WATER, "combined": AIR + WATER}
-POLICIES = (*MODELS, "consensus")
+POLICIES = (*MODELS, "consensus", "stable")
 
 
 def key(r):
@@ -25,7 +25,7 @@ def key(r):
 
 
 def main_schedule(row):
-    return row["port"] not in LAKE or row["rule"] == "v09"
+    return row["port"] not in LAKE or int(row["year"]) < 2022 or row["rule"] == "v09"
 
 
 def history(w, t):
@@ -135,7 +135,7 @@ def prepare(rows, messages):
         r = rows[k]
         assert r["prior_cm"] == float(m["prior_cm"])
         assert int(m["floor"]) == (r["prior_cm"] >= 10)
-        if r["port"] in TRAIN and r["year"] <= 2021 and r["delay"] == 10:
+        if r["port"] in TRAIN and 2010 <= r["year"] <= 2021 and r["delay"] == 10:
             train.add(k)
             useful = int(m["outcome"] in ("recovered", "earlier"))
             r["useful"] = useful
@@ -149,20 +149,26 @@ def fit_models(rows, train, protected):
     old = np.array([k in train for k in keys])
     mask = np.array(
         [
-            v["port"] in TRAIN and v["year"] <= 2018 and v["delay"] == 10
+            v["port"] in TRAIN and 2010 <= v["year"] <= 2018 and v["delay"] == 10
             for v in rows.values()
         ]
     )
     cal = np.array([k in protected for k in keys])
     assert cal.any() and (old[cal]).all()
     coefficients = []
-    for name, columns in {"previous": rank.FEATURES, **MODELS}.items():
+    omitted = {f"omit_{v}": ("year", v) for v in range(2010, 2019)}
+    omitted.update({f"omit_{p}": ("port", p) for p in TRAIN})
+    variants = {k: MODELS["combined"] for k in omitted}
+    for name, columns in {"previous": rank.FEATURES, **MODELS, **variants}.items():
         x = np.array([[r[c] for c in columns] for r in rows.values()])
         legacy = name == "previous"
         y = np.array(
             [r.get("useful", 0) if legacy else r["large"] for r in rows.values()], bool
         )
         fit = old if legacy else mask
+        if name in omitted:
+            field, omit = omitted[name]
+            fit = mask & np.array([r[field] != omit for r in rows.values()])
         mu, sd, b, scores, cutoff = rank.fit(x, fit, y)
         if not legacy:
             cutoff = scores[cal].min()
@@ -187,6 +193,8 @@ def fit_models(rows, train, protected):
             r[name] = int(s >= cutoff)
     for r in rows.values():
         r["consensus"] = max(r[m] for m in MODELS)
+        r["refit_keeps"] = sum(r[m] for m in omitted)
+        r["stable"] = int(r["combined"] or r["refit_keeps"] > 0)
     return coefficients
 
 
@@ -223,7 +231,7 @@ def predictions(rows, messages):
                 )
             },
             **{j + "_score": round(r[j + "_score"], 8) for j in ("previous", *MODELS)},
-            **{j: r[j] for j in ("previous", *POLICIES)},
+            **{j: r[j] for j in ("previous", *POLICIES, "refit_keeps")},
         }
 
 

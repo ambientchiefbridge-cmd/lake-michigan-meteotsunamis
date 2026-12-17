@@ -1,5 +1,6 @@
 """Extend the frozen upstream forecast and the plain gauge schedule to three targets."""
 
+from calendar import monthrange
 from collections import defaultdict
 from functools import lru_cache
 
@@ -7,10 +8,12 @@ import numpy as np
 
 from study.cohort import read, save
 from study.crossing_inputs import INPUT, WEST
+from study.priority_features import observations
 
 from . import canal, upstream, upstream_watches
 from .direction import watch
 from .forcing import assign
+from .forcing_data import LAKE
 from .upstream_audit import water
 
 NEW = {
@@ -22,6 +25,8 @@ SITES = {**upstream.SITES, **NEW}
 
 @lru_cache(maxsize=20)
 def levels(port, year, month):
+    if port in LAKE:
+        return observations(port, year, month)[0]
     if port == canal.GREEN:
         return canal.levels(port, year, month)
     if port not in WEST:
@@ -33,21 +38,41 @@ def levels(port, year, month):
         )
 
 
-def transfer():
-    tracks, coverage = upstream.prepare(NEW)
-    save("response_transfer_tracks.csv", tracks)
+def readiness(coverage):
+    """All airport ticks before applying gauge eligibility or considering a fitted track."""
+    for (y, m, delay), ready in sorted(coverage.items()):
+        if y < 2022:
+            continue
+        start = 0
+        for month in range(5, 10) if m == 5 else [m]:
+            ticks = 288 * monthrange(y, month)[1]
+            yield {
+                "year": y,
+                "month": month,
+                "delay": delay,
+                "ticks": ticks,
+                "ready": int(ready[start : start + ticks].sum()),
+            }
+            start += ticks
+        assert start == len(ready)
+
+
+def transfer(sites, years, months=upstream.MONTHS):
+    tracks, coverage = upstream.prepare(sites, years, months)
+    if 2022 in years:
+        save("response_readiness.csv", list(readiness(coverage)))
     grouped = defaultdict(list)
     for row in tracks:
         grouped[row["port"], row["year"], row["delay"]].append(
             {**row, "at": upstream_watches.minute(row["issue"])}
         )
     base, messages, leads = [], [], []
-    for site in NEW:
-        c, result, _, _ = watch(site, range(2010, 2027), load=levels)
+    for site in sites:
+        c, result, _, _ = watch(site, years, load=levels, months=months)
         _, _, opened, original, _, _, busy = assign(
             c, (result, None, None), {}, np.ones(len(c.h), bool)
         )
-        for year in range(2010, 2027):
+        for year in years:
             grid = upstream_watches.annual_grid(c, year, coverage, levels)
             ix, _, _, _, _, targets, starts, _ = grid
             parent = original[targets]
@@ -73,9 +98,23 @@ def transfer():
                     messages,
                     head,
                 )
-    save("response_transfer_base.csv", base)
-    save("response_transfer_messages.csv", messages)
-    save("response_transfer_leads.csv", leads)
+    return tracks, base, messages, leads
+
+
+def main():
+    pair = {p: SITES[p] for p in LAKE}
+    four = {p: SITES[p] for p in (*LAKE, *WEST)}
+    parts = [
+        transfer(NEW, range(2010, 2027)),
+        transfer(pair, range(2010, 2022)),
+        transfer(four, range(2000, 2010), (4, 5, 10)),
+    ]
+    for field, groups in zip(
+        ("tracks", "base", "messages", "leads"), zip(*parts, strict=True), strict=True
+    ):
+        save(
+            f"response_transfer_{field}.csv", [row for group in groups for row in group]
+        )
 
 
 def records(name):
@@ -90,4 +129,4 @@ def clocks():
 
 
 if __name__ == "__main__":
-    transfer()
+    main()

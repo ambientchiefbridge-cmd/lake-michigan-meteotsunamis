@@ -6,6 +6,8 @@
 
 [Forecast plan](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/040e016/experiments/upstream-plan.md) · [Transfer and ranking plan](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/34f95fb/experiments/upstream-transfer-plan.md) · [Every lead and miss](../results/upstream_leads.csv) · [Score table with year omissions](../results/upstream_scores.csv)
 
+The [nine-site response study](response.md) tests which forecast fronts precede 30 cm water motion and whether filtering those forecasts preserves advance notice.
+
 ## A new test at Sturgeon Bay Canal, Wisconsin
 
 We fixed the rules before retrieving 153 months of [NOAA station 9087072](https://tidesandcurrents.noaa.gov/stationhome.html?id=9087072) water levels. The site is geographically new to scoring. Storms can affect multiple harbors. The [previous harbor gauge definition](../docs/METHODS.md) still requires 30 cm of motion within 30 minutes, a reversal of at least 15 cm and six-hour separation. All times below are UTC. A gauge swing alone cannot establish its cause or confirm a beach impact.

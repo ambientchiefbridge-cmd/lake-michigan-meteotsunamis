@@ -8,6 +8,7 @@ from study.cohort import save
 from study.fronts import THRESHOLD
 from study.network import LOCATIONS, NAMES, extra_grid
 from study.network_inputs import PATH
+from study.priority_features import observations
 from study.recovery_features import airport_grid
 from study.shore_inputs import PATH as SHORE
 
@@ -156,12 +157,15 @@ def verify(p, center, sign):
     return int((change > 0.9).any())
 
 
-def prepare(sites=SITES):
+def prepare(sites=None, years=range(2010, 2027), months=MONTHS):
+    original = sites is None
+    if original:
+        sites = SITES
     records = []
     coverage = {}
     with np.load(PATH) as store:
-        for y in range(2010, 2027):
-            for m in MONTHS:
+        for y in years:
+            for m in months:
                 grid = np.concatenate(
                     [airport_grid(y, m, False), extra_grid(store, y, m)]
                 )
@@ -169,17 +173,17 @@ def prepare(sites=SITES):
                     delta, ready, possible = history(grid, delay)
                     coverage[y, m, delay] = ready
                     for site, coords in sites.items():
-                        if site in LAKE and y < 2022:
+                        if original and site in LAKE and y < 2022:
                             continue
                         # The forecast is fully resolved before loading the target instrument.
                         forecasts = list(forecast(delta, possible, site, delay, coords))
                         if not forecasts:
                             continue
-                        p = (
-                            series(site, y, m)[1]
-                            if site in SITES and site != CANAL
-                            else None
-                        )
+                        p = None
+                        if site in LAKE:
+                            p = observations(site, y, m)[1]
+                        elif site in SITES and site != CANAL:
+                            p = series(site, y, m)[1]
                         for tick, r in forecasts:
                             issue = origin(y, m) + tick * 5
                             center = tick * 5 + r["eta"]
