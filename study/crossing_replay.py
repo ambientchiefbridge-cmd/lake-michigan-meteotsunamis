@@ -48,12 +48,12 @@ def metrics(c, r, b):
     }
 
 
-def counts(c, results):
+def counts(c, results, parent="regional"):
     labels, ix = np.unique(
         c.year * 10 + np.searchsorted(sorted(PANELS), c.panel), return_inverse=True
     )
     for rule, r in results.items():
-        m = metrics(c, r, results["regional"])
+        m = metrics(c, r, results[parent])
         cols = {k: np.bincount(ix[v], minlength=len(labels)) for k, v in m.items()}
         cols["hours"] = np.bincount(ix)
         for i, n in enumerate(labels):
@@ -66,10 +66,10 @@ def counts(c, results):
             }
 
 
-def comparisons(c, hit, complete):
+def comparisons(c, hit, complete, controls=SOURCES):
     # Restrict to exactly the same usable hours for both sides of each comparison.
     eligible = ~c.regional & (c.mag >= 100)
-    for control in SOURCES:
+    for control in controls:
         a, b = hit["direct"], hit[control]
         ok = complete["direct"] & complete[control]
         for p in PANELS:
@@ -120,7 +120,7 @@ def total(rows, keys):
         yield row
 
 
-def paired(years):
+def paired(years, parent="regional"):
     """Bootstrap matching calendar years as units. Both shores and seasons travel together."""
     fields = [
         "removed",
@@ -145,7 +145,7 @@ def paired(years):
         ]
         ids = sorted({q["year"] for q in rows})
         draws = rng.integers(0, len(ids), (5000, len(ids)))
-        for name in sorted({q["rule"] for q in rows} - {"regional"}):
+        for name in sorted({q["rule"] for q in rows} - {parent}):
             values = defaultdict(Counter)
             for q in rows:
                 if q["rule"] == name:

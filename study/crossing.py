@@ -73,7 +73,7 @@ def changes(w):
     return out
 
 
-def series(name):
+def levels(name):
     w = np.full(SIZE, np.nan)
     if name in WEST:
         with np.load(INPUT) as z:
@@ -90,7 +90,7 @@ def series(name):
                 values = observations(name, y, m)[0]
                 start = tick(y, m)
                 w[start : start + len(values)] = values
-    return changes(w)
+    return w
 
 
 def calibration(values, name):
@@ -139,7 +139,7 @@ def setup():
     data, limits = {}, {}
     stats = []
     for name in (*TAGS, *SITES):
-        data[name] = series(name)
+        data[name] = changes(levels(name))
         r = calibration(data[name], name)
         stats.append(r)
         limits[name] = round(10 * r["threshold_cm"])

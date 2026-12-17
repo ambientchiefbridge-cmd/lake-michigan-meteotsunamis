@@ -44,6 +44,10 @@ def clock(port):
             part(seasonal(port, outer=True)),
         ]
     )
+    return assemble(port, values)
+
+
+def assemble(port, values):
     values = values[values[:, 1] >= 1998]
     h, year, mag, match, regional, lead = values[values[:, 0].argsort()].T
     assert np.all(np.diff(h) > 0)

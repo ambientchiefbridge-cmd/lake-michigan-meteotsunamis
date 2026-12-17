@@ -1,0 +1,9 @@
+# Can fading activity avoid a false watch renewal?
+
+Exploratory scheduling test following the [two-shore results](FADING_PLAN.md). The ordinary fading rule lost a 102-minute watch in 2002. The stricter two-hour variant kept every Michigan hourly detection and every watch catch, but it shortened two watch leads. Some timing changes occurred many hours after the original suppression. We have inspected these errors and the Wisconsin outcomes. There are no untouched periods here.
+
+Keep the parent three-hour schedule running internally. Keep all first watches after a break. Consider skipping a renewal only when the previous parent opening was exactly three hours ago, the current flag would fail the stricter two-hour fading test and the preceding hour's Wisconsin timing window is also fully observed and below its threshold. This uses only current and previous observations. Leave hourly flags between openings alone so a new indication can reopen a watch immediately. Also show a combination with the previously tested direct fading filter between openings.
+
+Test both a full three-hour restart and a restart that expires at the original scheduled time. In the latter case issue on the first remaining flag in the slot, score only the remaining one to three hours from that issue, and respect the original endpoint. Censor any incomplete parent slot that issues a watch. No backdating, borrowing lead or skipping available flags based on later data. Count short watches separately. Report suppressed slots and any delays or losses. Compare both to the original clock, including the change in incomplete watches.
+
+Use the regional parent in Michigan, with the same 19 cm gauge-only parent on each shore as a transfer check. Keep all panels and development separate. No claims of validated safety or fresh holdout performance.
