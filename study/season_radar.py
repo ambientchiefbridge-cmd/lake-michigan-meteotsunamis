@@ -30,12 +30,17 @@ def targets(quiet, early=False, outer=False):
     ]
 
 
-def run(download=False, quiet=False, early=False, outer=False, extra=None):
+def run(
+    download=False,
+    quiet=False,
+    early=False,
+    outer=False,
+    extra=None,
+    archive="crossing_check",
+):
     assert not (quiet and (early or outer))
     prefix = (
-        "crossing_check"
-        if extra is not None
-        else ("quiet" if quiet else group(early, outer))
+        archive if extra is not None else ("quiet" if quiet else group(early, outer))
     )
     manifest = {port: {} for port in SITES}
     if not download:
