@@ -1,0 +1,20 @@
+# Can an upstream pressure front buy time before the local signals arrive?
+
+`status: unvalidated-hypothesis`
+
+Freeze this replay before joining the new forecasts to pressure or water outcomes. The [local experiment](forcing.md) found late pressure or wind pulses in 23 of 93 remaining misses with complete local observations. Those cases are known, and the airport records have been used in other experiments. This is a diagnostic study, with no release selection.
+
+## Forecast
+
+Use all [20 airport barometers](../docs/NETWORK.md), sampled every five minutes, over the same seasons and sites as the local test. The primary schedule uses reports at least 10 minutes old. Repeat once with reports at least 20 minutes old. No station subsets, water-based training or threshold optimization.
+
+* Reuse the eastward planar grid of 15–45 m/s by 5 and headings −60° to +60° by 10. For each issue every five minutes, project airport reporting times to a target arrival 30 through 85 minutes ahead by five. Round offsets to the nearest five minutes. Use only the past three hours through the stated cutoff. Require a new supporter at the cutoff, at least four airports with the same sign changing by at least 0.75 hPa in ten minutes, and at least ten minutes between first and last support. Keep the original requirement of five stations with at least 80% coverage. Missing endpoints cannot support a front.
+* Choose most supporters, then greatest summed magnitude, then rising before falling and the first speed, heading and arrival in grid order. Retain the first forecast for a harbor for 60 minutes. No subsequent decision can change it. Generate this forecast stream without access to target water, target pressure or warnings.
+* Check the predicted sign at the target on a separate six-minute instrument within 15 minutes either side of predicted arrival. Use a change exceeding 0.9 hPa in six minutes. Require complete data. Compare with the same sign in both windows shifted 60 minutes earlier and later, restricting paired results to complete triplets. These are retrospective verification windows.
+
+## Decision tests
+
+1. **Earlier notice.** Test one extra message at each retained forecast if the parent has no active watch and the floor hour is eligible. Separately require a 10 cm prior gauge range within 30 minutes using the last 31 readings at least six minutes old. Retain the original 30 to under 90 minute target from actual issue. Censor any partial interval lacking either hourly target. Never suppress existing messages. Include additional messages reaching the same start earlier in the denominator, with only one detection credit. Publish individual leads, including misses, and count cases in the known set of 23 with a forecast, with warning, and with a correctly anticipated local pressure jump.
+2. **Lower cost.** On the [immediate local pressure supplements](forcing-ticks-plan.md), retain an extra only if the upstream forecast has already been issued, predicts arrival within 15 minutes of the local pulse and has the same sign. Pair 10-minute airport availability with nominal local data and 20 minutes with a 12-minute local delay. No earlier parent is changed. Report false supplements saved and every recovered or earlier warning lost. One lost or reduced lead fails the preservation test.
+
+Keep the original v0.7, v0.9 and plain 17 cm schedules at Ludington and Holland in March–November 2022–26, and the plain comparator at Port Inland, Calumet Harbor and Menominee in 2010–21 and 2022–26. Use all years, year omissions and random expectations conditional on harbor, year and prior magnitude (<10, 10–<17, 17–<30, 30–<50, ≥50 cm). For early warnings condition also on minute of hour and network readiness. For confirmation redistribute accepted decisions among the original scored local additions. Count false messages, precision and false burden per 720 eligible hours. No combining outcomes from the two tests. A hit on a water-level proxy cannot establish an atmospheric cause or a shoreline impact.
