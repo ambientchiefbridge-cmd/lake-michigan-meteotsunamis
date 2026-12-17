@@ -135,18 +135,18 @@ def download():
                 print(i, r[3], flush=True)
 
 
-def pressure(raw, y, m):
+def pressure(raw, y, m, stations=AIR, coordinates=COORD):
     """Five-minute median if at least two valid sensors agree."""
-    out = np.full((len(AIR), calendar.monthrange(y, m)[1] * 288), np.nan)
+    out = np.full((len(stations), calendar.monthrange(y, m)[1] * 288), np.nan)
     rows = csv.reader(raw.decode().splitlines())
     assert next(rows)[4:] == ["valid(UTC)", "pres1", "pres2", "pres3"]
     for key, _, lat, lon, t, *v in rows:
         if not t.startswith(f"{y}-{m:02}-"):
             continue
-        j = AIR.index(key)
+        j = stations.index(key)
         if (
-            abs(float(lat) - COORD[j, 0]) > 0.001
-            or abs(float(lon) - COORD[j, 1]) > 0.001
+            abs(float(lat) - coordinates[j, 0]) > 0.001
+            or abs(float(lon) - coordinates[j, 1]) > 0.001
         ):
             raise ValueError("Station moved")
         assert int(t[14:16]) % 5 == 0

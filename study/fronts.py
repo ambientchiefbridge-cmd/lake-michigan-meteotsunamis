@@ -21,11 +21,12 @@ class Model:
 
 
 @lru_cache(maxsize=4)
-def model(site, late=0):
+def model(site, late=0, locations=None):
     """Each row gives predicted station crossing minutes relative to issue."""
     assert late in (0, 20)
     lat, lon = site
-    xy = (COORD[:, ::-1] - [lon, lat]) * [111.2 * math.cos(math.radians(lat)), 111.2]
+    coords = COORD if locations is None else np.asarray(locations)
+    xy = (coords[:, ::-1] - [lon, lat]) * [111.2 * math.cos(math.radians(lat)), 111.2]
     specs = []
     offsets = []
     reversed_offsets = []
@@ -67,7 +68,7 @@ def best(delta, offsets):
     # Zero means a station outside the allowed reporting window.
     values = np.where(
         offsets != 0,
-        delta[np.arange(len(AIR)), (offsets // 5 + 36).clip(max=delta.shape[1] - 1)],
+        delta[np.arange(len(delta)), (offsets // 5 + 36).clip(max=delta.shape[1] - 1)],
         np.nan,
     )
     winner = None
@@ -90,8 +91,9 @@ def best(delta, offsets):
     return winner
 
 
-def detect(delta, templates):
-    """Use only the seven station histories. No outcome, gauge or local pressure."""
+def detect(delta, templates, names=AIR):
+    """Use only the station histories. No outcome, gauge or local pressure."""
+    assert len(names) == len(delta)
     n = int((np.isfinite(delta).sum(axis=1) * 5 >= 4 * delta.shape[1]).sum())
     available = n >= 5
     active = any((sign * delta >= THRESHOLD).any(axis=1).sum() >= 3 for sign in (1, -1))
@@ -129,7 +131,7 @@ def detect(delta, templates):
             sign=sign,
             n_support=count,
             sum_hpa=round(total, 4),
-            stations=" ".join(np.array(AIR)[stations]),
+            stations=" ".join(np.array(names)[stations]),
             times_min=" ".join(map(str, templates.offsets[i, stations])),
         )
     return out
