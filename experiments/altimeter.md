@@ -51,6 +51,8 @@ For March 2025 the Milwaukee rise was 2.7092 hPa in the direct NOAA archive. Res
 
 At the previously untested Port Inland gauge, **all 12 individual outcomes were identical** over 31,796 hours. The supplements added 11 and four false messages respectively. Neither gained a start in any year. A historical pressure flag at 10:00 UTC on 25 June 2024 preceded the 12:06 swing by 126 minutes. This was outside its single-hour target. The three-hour gauge watch rule cannot be applied retroactively to this flag.
 
+All five Port Inland misses were rises. A [separate test on 12 earlier seasons](direction.md) found a much smaller difference between directions.
+
 We tested one alternative feed against the historical sensor product, with zero tuned cutoffs or station subsets. The [chance calculation](../results/altimeter_chance.csv) places the same number of supplemental messages without replacement in otherwise eligible, unwatched hours in the same year, month, harbor and local motion band. The table includes all ten product and parent combinations. The exact hypergeometric expectation for new Port Inland detections was 0.02076 for the sensors and zero for the alternative. There were only five missed events. None fell in the strata receiving the four alternative messages. This transfer offers little power to distinguish poor targeting from sparse opportunities. The calculation treats hours as exchangeable within strata and ignores storm dependence and earlier model selection.
 
 ## How the comparison works
