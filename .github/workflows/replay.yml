@@ -22,6 +22,7 @@ jobs:
       - run: python -m experiments.direction
       - run: python -m experiments.shoreline
       - run: python -m experiments.episodes
+      - run: python -m experiments.phase
       - run: git diff --exit-code -- 'results/altimeter*.csv' 'results/direction_*.csv' 'results/episode_*.csv'
       - run: python -m unittest discover -s tests -v
       - name: Verify published counts

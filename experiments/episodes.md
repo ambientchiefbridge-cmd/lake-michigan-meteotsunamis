@@ -8,6 +8,8 @@
 
 The [Calumet Harbor transfer test](calumet.md) found 477 of 632 repeat windows. A separate audit there and at Port Inland identified 17 later swings hidden by the six-hour grouping.
 
+The [oscillation forecast](phase.md) checked whether recent motion actually predicted the next swing. A single continuing wave got the direction right in only 22 of 61 repeat windows at Ludington and Holland.
+
 ## Two separate decisions
 
 A message covers possible starts from 30 minutes after issue through the remainder of its original one-, two- or three-hour slot, excluding its end. The latest crossing of a 30 cm range can come 30 minutes after the last eligible start.
