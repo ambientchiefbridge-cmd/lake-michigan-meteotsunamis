@@ -21,6 +21,7 @@ from .propagation_report import build_propagation
 from .publish import build
 from .quiet import run as quiet
 from .quiet_radar import run as confirm
+from .recovery import run as recovery
 from .resonance_metrics import run as resonance
 from .resonance_report import build_resonance
 from .resonance_watches import run as watches
@@ -54,6 +55,7 @@ def run():
     crossing()
     fading()
     check_crossing()
+    recovery()
     build_crossing()
     build_dynamic()
     build_resonance()

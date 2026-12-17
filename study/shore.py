@@ -7,7 +7,7 @@ import numpy as np
 from .cohort import read
 from .crossing import ORIGIN, SIZE, TAGS, changes, offsets, route, tick
 from .port_inputs import AIR
-from .recovery_features import airport_grid, levels_for
+from .recovery_features import airport_grid, levels_for, tracks
 from .shore_inputs import PATH, jobs
 
 
@@ -166,4 +166,77 @@ def evaluate(x):
             & kwn["old_complete"]
             & (mke["old_complete"] if name == "pair" else True)
         )
-    return flags, coverage, data
+    flags2, info = independent(x, local)
+    assert np.array_equal(flags["pair_air_strong"], flags2.pop("reference"))
+    flags.update(flags2)
+    return flags, coverage, data, info
+
+
+def strongest(p, step, hours, travel, sign, delay=0):
+    """Largest change in the fitted direction within the nominal propagation window."""
+    mid = pressure_times(offsets(travel), step, travel)
+    mid = mid[(mid + travel >= 30) & (mid + travel < 90)] - delay
+    d = p[hours[:, None] * (60 // step) + mid // step]
+    valid = np.isfinite(d) & (sign[:, None] != 0)
+    k = np.where(valid, d * sign[:, None], -np.inf).argmax(axis=1)
+    peak = np.where(valid.any(axis=1), d[np.arange(len(k)), k], np.nan)
+    return peak, -mid[k]
+
+
+def independent(x, local):
+    c = x.c
+    p, obs = tracks(c, x.extra, needed=local, exclude="MKE")
+    assert all("MKE" not in q["stations"].split() for q in obs.values())
+    flags = {
+        k: np.zeros(len(local), bool)
+        for k in (
+            "reference",
+            "independent",
+            "independent_three",
+            "independent_old",
+            "independent_opposite",
+            "independent_mke",
+        )
+    }
+    ix = np.flatnonzero(local)
+    info = {
+        i: {
+            "other_ready": int(p["ready"][i]),
+            "other_stations": obs.get(i, {}).get("stations", ""),
+            "other_times": obs.get(i, {}).get("times_min", ""),
+            "other_sign": int(p["sign"][i]) or "",
+        }
+        for i in ix
+    }
+    for site in TAGS:
+        _, pressure, step = series(site, x.extra)
+        args = (pressure, step, c.h[ix] - ORIGIN, route(site, c.port)["minutes"])
+        orig = x.pressure
+        fit = p if site == "Milwaukee" else orig
+        sign = fit["sign"][ix]
+        four = fit["n_support"][ix] >= 4
+        peak, age = strongest(*args, sign)
+        ref, ref_age = strongest(*args, orig["sign"][ix])
+        old, _ = strongest(*args, sign, 60)
+        opp, _ = strongest(*args, -sign)
+        accepted = four & (peak * sign >= 2)
+        flags["reference"][ix] |= (orig["n_support"][ix] >= 4) & (
+            ref * orig["sign"][ix] >= 2
+        )
+        flags["independent"][ix] |= accepted
+        flags["independent_three"][ix] |= (fit["n_support"][ix] >= 3) & (
+            peak * sign >= 2
+        )
+        flags["independent_old"][ix] |= four & (old * sign >= 2)
+        flags["independent_opposite"][ix] |= four & (opp * sign <= -2)
+        if site == "Milwaukee":
+            flags["independent_mke"][ix] = accepted
+        for j in np.flatnonzero(np.isfinite(peak) | np.isfinite(ref)):
+            row = info[ix[j]]
+            if np.isfinite(peak[j]):
+                row[site + "_independent_hpa"] = peak[j]
+                row[site + "_independent_age"] = age[j]
+            if np.isfinite(ref[j]):
+                row[site + "_track_hpa"] = ref[j]
+                row[site + "_track_age"] = ref_age[j]
+    return flags, info

@@ -10,7 +10,7 @@ from .crossing_check import extra_clock, months
 from .crossing_clocks import SITES, Clock, Result, clock, outcomes, stamp
 from .crossing_inputs import WEST
 from .fading import history, screens, stations
-from .port_inputs import PATH
+from .port_inputs import AIR, PATH
 from .quiet import search
 from .recovery_inputs import PATH as CHECK
 from .renewals import candidates, slots
@@ -27,8 +27,8 @@ def airport_grid(y, m, extra):
         return z[f"asos_{y}_{m:02}"]
 
 
-def tracks(c, extra, needed=None):
-    """needed limits expensive matching during radar acquisition only."""
+def tracks(c, extra, needed=None, exclude=None):
+    """Restrict optional matching to candidate hours. Mask any held-out airport before fitting."""
     empty = np.zeros(len(c.h), bool)
     flags = {
         k: empty.copy()
@@ -58,6 +58,9 @@ def tracks(c, extra, needed=None):
         grid = airport_grid(y, m, extra)
         if grid is None:
             continue
+        if exclude is not None:
+            grid = grid.copy()
+            grid[AIR.index(exclude)] = np.nan
         start = np.datetime64(f"{y}-{m:02}-01T00", "h").astype(int)
         ticks = 12 * (c.h[ix] - start)
         flags["ready"][ix], found = search(grid, ticks, SITES[c.port])

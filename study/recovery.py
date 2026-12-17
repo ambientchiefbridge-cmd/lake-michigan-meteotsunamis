@@ -234,7 +234,7 @@ def resample(annual):
                 }
 
 
-def ledger(x, rules, needed, known, match, gauges=None):
+def ledger(x, rules, needed, known, match, gauges=None, info=None):
     c = x.c
     for i in np.flatnonzero(c.truth | np.logical_or.reduce(list(rules.values()))):
         q = x.reports.get(i, {})
@@ -279,6 +279,8 @@ def ledger(x, rules, needed, known, match, gauges=None):
                 r[name + "_complete"] = int(d["complete"][i])
                 for k in ("departure", "pressure_age", "pressure_delta"):
                     r[name + "_" + k] = d[k][i] if d["paired"][i] else ""
+        if info is not None:
+            r.update(info.get(i, {}))
         for k, v in rules.items():
             r["add_" + k] = int(v[i])
         yield r
@@ -329,7 +331,7 @@ def run():
         annual.extend(counts(x, rules, needed, known))
         controls.extend(common(x, rules))
         records.extend(ledger(x, rules, needed, known, match))
-        flags, coverage, gauges = shore.evaluate(x)
+        flags, coverage, gauges, info = shore.evaluate(x)
         more.extend(counts(x, flags, needed, known, coverage))
         for prefix in ("kwn", "pair"):
             subset = {k: v for k, v in flags.items() if k.startswith(prefix)}
@@ -339,7 +341,7 @@ def run():
                 for r in common(x, subset, coverage[prefix + "_windows"])
                 if r["rule"] != "joint"
             )
-        log.extend(ledger(x, flags, needed, known, match, gauges))
+        log.extend(ledger(x, flags, needed, known, match, gauges, info))
     assert not weather
     events = [q for q in records if q["start"]]
     rows = list(total(annual))

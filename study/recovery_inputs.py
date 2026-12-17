@@ -13,6 +13,7 @@ from .archive_ports import bundle
 from .cohort import read, root
 from .crossing_inputs import request
 from .port_inputs import AIR, CACHE, jobs, pressure
+from .recovery_evidence import cases, filename
 from .season_radar import CROPS
 from .season_radar import run as radar
 from .shore_inputs import MANIFEST as SHORE
@@ -73,6 +74,7 @@ def package():
         for r in read("recovery_frames.csv")
         if r["sha256_source"] != "unavailable"
     )
+    files = sorted(set(files) | {CACHE / filename(q) for q in cases()})
     bundle(files, root.parent / "Recovery-inputs.zip")
 
 
