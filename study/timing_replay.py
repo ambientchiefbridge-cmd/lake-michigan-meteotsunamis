@@ -187,7 +187,9 @@ def summary(groups):
                 "port": port,
                 "delay": lag,
                 "rule": rule,
-                "feeds": len(SOURCES.get(rule, ())),
+                "feeds": len(SOURCES.get(rule, ()))
+                if not rule.startswith("margin_")
+                else "",
                 **values,
             }
 

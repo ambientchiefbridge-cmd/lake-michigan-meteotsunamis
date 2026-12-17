@@ -23,6 +23,7 @@ from .network import (
 from .port_inputs import AIR
 from .recovery_features import airport_grid
 from .shore import series
+from .timing_search import MARGINS, SEARCH, constrained, margins
 
 DELAYS = (5, 10, 15, 20)
 PRIORITY = tuple(sorted((*AIR, "KWN")))
@@ -40,11 +41,12 @@ EARLY = (
     "three_strong",
 )
 PROFILES = ("late", *SOURCES)
-RULES = (*PROFILES, *EARLY)
+RULES = (*PROFILES, *EARLY, *SEARCH)
 ON_TIME = np.array(
     [[name in SOURCES.get(rule, ()) for name in (*NAMES, "KWN")] for rule in PROFILES]
 )
 LABELS = [(0, "nominal")] + [(lag, name) for lag in DELAYS for name in RULES]
+LABELS.extend((20, k) for k in MARGINS)
 ENDS = np.arange(-180, -9, 5)
 
 
@@ -234,7 +236,17 @@ def evaluate(delta, site, templates, peaks, lag, high, trace=False):
                 )
     if not lag:
         return flags, log
-    return np.r_[flags, [flags[0] or variants[k] for k in EARLY]], log
+    extra = constrained(
+        delta,
+        site,
+        peaks[:, 1],
+        lag,
+        high,
+        flags[0],
+        variants["witness"],
+        variants["strong"],
+    )
+    return np.r_[flags, [flags[0] or variants[k] for k in EARLY], extra], log
 
 
 def confirmation(c, extra):
@@ -297,4 +309,8 @@ def records(x, store):
                 )
                 flags.extend(bits)
                 log.extend(info)
+            margin = margins(changes[j], templates, peaks[i], c.mag[i] >= 150)
+            assert margin[0] == flags[LABELS.index((20, "FLD+GRB+KWN"))]
+            assert margin[20] == flags[LABELS.index((20, "late"))]
+            flags.extend(margin)
             yield i, np.array(flags), log
