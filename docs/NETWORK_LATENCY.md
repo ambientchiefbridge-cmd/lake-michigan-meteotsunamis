@@ -1,0 +1,5 @@
+# Pressure availability check
+
+After seeing the [sensitivity results](NETWORK_SENSITIVITY.md), we selected the illustrative combination with the water-only fading screen, the v0.8 supplement and the 15 cm gap fallback with a fitted arrival in the target window. We know the two additional starts disappear in the existing 20-minute fallback delay check. This extension will test the full pressure component at 0, 5, 10, 15 and 20 extra minutes, including the original v0.8 detections.
+
+For each delay shorten all airport histories at the right edge. Recompute the 80% coverage threshold over the remaining intervals, reassess the gap and refit both track sizes. Withhold all later confirming endpoints including Kewaunee. Keep the original water and radar schedule, the issue times and the deadlines fixed. Never move issue times to compensate for late data. Match the zero-delay result exactly to the selected example. Count every difference in notice across the delay curve. No new rules will be selected on this curve.
