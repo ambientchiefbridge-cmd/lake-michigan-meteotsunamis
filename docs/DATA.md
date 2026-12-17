@@ -202,6 +202,16 @@ python -m study.timing_audit --bundle
 
 The second command compares all eight issues and rebuilds the archive. To reproduce only this release's experiments and interactive report from the repository grids, run `python -m study.timing_replay` followed by `python -m study.timing_report`. The full offline replay also includes both steps.
 
+## Continuous airport comparison and Port Inland
+
+[Frozen plan](../experiments/altimeter-plan.md) · [Experiment](../experiments/altimeter.md) · [Download manifest](../data/altimeter_sources.csv)
+
+The 2022–26 comparison uses [Iowa Environmental Mesonet, Iowa State University](https://mesonet.agron.iastate.edu/request/download.phtml?network=WI_ASOS) airport data. Select just MADIS HFMETAR (report type 1) and altimeter setting. Use [NOAA CO-OPS station 9087096](https://tidesandcurrents.noaa.gov/stationhome.html?id=9087096) for the Port Inland transfer. The manifest records SHA-256 over the uncompressed public responses, 45 per service. See the [IEM usage notice](https://mesonet.agron.iastate.edu/disclaimer.php) and [NOAA reuse guidance](https://www.noaa.gov/office-education/outreach-communication/faq). The project licenses cover original work.
+
+The five annual `data/inputs/altimeter_YYYY.npz` grids store water levels in metres IGLD and five-minute airport settings as integer hundredths of an inch of mercury in [station order](../study/network.py). Zero denotes unavailable pressure. Use the original gauge quality flags. For airports reject duplicate or off-grid timestamps, retain reported settings between 800 and 1,100 hPa and multiply inches by 33.86388667. Neither missing nor suppressed reports are reconstructed. The source product has no per-observation download times. The [receipt audit](#madis-receipt-audit) uses different files.
+
+Run `python -m experiments.altimeter` after the main replay to regenerate the experiment offline. Run `python -m experiments.altimeter_data --download` to check public sources against all hashes and grids or omit `--download` to verify an existing local cache. Historical providers can revise or reorder records.
+
 ## MADIS receipt audit
 
 The [NOAA MADIS one-minute ASOS product](https://madis.ncep.noaa.gov/madis_OMO.shtml) describes public, unrestricted access, five-minute storage intervals and reprocessing. The [historical archive](https://madis.ncep.noaa.gov/faq_historicaldata.shtml) supplies the HF-METAR files. This project includes a subset of US airport observations. Source observations retain their original terms.

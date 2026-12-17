@@ -1,0 +1,11 @@
+port,rule,pool,pool_events,draws,new_detections,expected,tail
+Ludington,gauge17_sensors,7439,18,10,2,0.148016,0.00433201
+Ludington,gauge17_hf,7439,18,3,1,0.143369,0.13978495
+Ludington,water_sensors,8175,17,11,2,0.081544,0.00201616
+Ludington,water_hf,8175,17,3,0,0.053455,1.0
+Holland,gauge17_sensors,1673,3,10,2,0.099902,0.00287645
+Holland,gauge17_hf,1673,3,7,1,0.077729,0.07638728
+Holland,water_sensors,1722,3,9,2,0.101076,0.00295938
+Holland,water_hf,1722,3,7,1,0.078316,0.07693705
+Port Inland,gauge17_sensors,2623,5,11,0,0.02076,1.0
+Port Inland,gauge17_hf,2623,5,4,0,0.0,1.0

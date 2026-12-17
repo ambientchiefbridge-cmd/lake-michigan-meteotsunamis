@@ -163,12 +163,12 @@ def activity(hours, duration):
     return np.maximum.accumulate(hours + duration) > hours
 
 
-def contexts(for_radar=False):
+def contexts(for_radar=False, *, include_check=True):
     limits = {
         q["source"]: round(10 * float(q["threshold_cm"]))
         for q in read("crossing_thresholds.csv")
     }
-    for extra in (False, True):
+    for extra in (False, True) if include_check else (False,):
         data = {k: changes(levels_for(k, extra)) for k in TAGS}
         for port in SITES:
             if extra:

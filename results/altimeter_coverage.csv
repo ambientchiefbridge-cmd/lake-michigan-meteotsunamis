@@ -1,0 +1,31 @@
+port,year,product,eligible,old_ready,any_five,triggered
+Ludington,2022,sensors,1615,1483,1536,2
+Ludington,2022,hf,1615,1590,1590,0
+Ludington,2023,sensors,1317,1148,1168,0
+Ludington,2023,hf,1317,1275,1277,0
+Ludington,2024,sensors,1884,1595,1674,5
+Ludington,2024,hf,1884,1861,1862,2
+Ludington,2025,sensors,1861,1037,1223,1
+Ludington,2025,hf,1861,1840,1847,0
+Ludington,2026,sensors,1818,1503,1806,4
+Ludington,2026,hf,1818,1812,1812,3
+Holland,2022,sensors,348,331,335,1
+Holland,2022,hf,348,337,337,1
+Holland,2023,sensors,297,268,272,4
+Holland,2023,hf,297,262,263,1
+Holland,2024,sensors,222,192,196,2
+Holland,2024,hf,222,196,199,0
+Holland,2025,sensors,326,102,120,0
+Holland,2025,hf,326,326,326,0
+Holland,2026,sensors,605,561,605,3
+Holland,2026,hf,605,595,598,5
+Port Inland,2022,sensors,614,553,571,1
+Port Inland,2022,hf,614,587,587,0
+Port Inland,2023,sensors,358,328,334,1
+Port Inland,2023,hf,358,342,342,1
+Port Inland,2024,sensors,587,517,537,3
+Port Inland,2024,hf,587,560,562,0
+Port Inland,2025,sensors,428,247,270,1
+Port Inland,2025,hf,428,425,427,2
+Port Inland,2026,sensors,728,657,728,5
+Port Inland,2026,hf,728,719,720,1

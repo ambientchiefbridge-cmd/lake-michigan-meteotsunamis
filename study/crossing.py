@@ -21,10 +21,10 @@ def tick(year, month):
     return 10 * (np.datetime64(f"{year}-{month:02}-01T00", "h").astype(int) - ORIGIN)
 
 
-def route(source, target, floor=5):
+def route(source, target, floor=5, *, site=None):
     """Use equally spaced midpoint depths. Report cells affected by the depth floor."""
     a, b = WEST[source][2:]
-    x, y = SITES[target]
+    x, y = SITES[target] if site is None else site
     distance = 111.2 * np.hypot(x - a, (y - b) * np.cos((a + x) * np.pi / 360))
     n = int(distance * 4)
     u = (np.arange(n) + 0.5) / n
