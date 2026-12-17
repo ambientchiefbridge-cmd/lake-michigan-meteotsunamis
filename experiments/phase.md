@@ -37,6 +37,8 @@ For random phase, keep the fitted amplitude and frequency and the realized inter
 
 Use a message label that says what the gauge has already recorded. Keep the full warning. Forecast failure gives no basis for attributing a new storm or ruling out shoreline impact.
 
+The [weather follow-up](forcing.md) tests fresh pressure jumps and wind increases during and outside these warnings, including a new site on Green Bay.
+
 ## Reproduce
 
 Run `python -m experiments.episodes`, then `python -m experiments.phase` and `python -m unittest discover -s tests -v`. The [message forecasts](../results/episode_phase.csv) include fitted cycle counts, projected ranges and signed changes. The [score table](../results/episode_phase_scores.csv) separates outcome, update status and year omissions. All inputs are local.

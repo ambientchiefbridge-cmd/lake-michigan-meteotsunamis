@@ -89,9 +89,9 @@ def local_levels(port, y, m):
 
 
 @lru_cache(maxsize=20)
-def series(port, y, m):
+def series(port, y, m, load=local_levels):
     """Return the same physically disjoint blocks as the parent clock."""
-    water = local_levels(port, y, m)
+    water = load(port, y, m)
     zero = datetime(y, m, 1)
     events = defaultdict(list)
     for k, i, _, _ in candidates(water):
@@ -109,10 +109,10 @@ def series(port, y, m):
     return water, events
 
 
-def observation(port, h, hours, pressure):
+def observation(port, h, hours, pressure, load=local_levels):
     dt = datetime.fromisoformat(stamp(h))
     m = 5 if 5 <= dt.month <= 9 else dt.month
-    water, events = series(port, dt.year, m)
+    water, events = series(port, dt.year, m, load)
     i = int((dt - datetime(dt.year, m, 1)).total_seconds() // 360)
     cont, age, features = past(water[i - 31 : i], hours, pressure)
     begin, end = i + 5, i + 5 + 10 * hours

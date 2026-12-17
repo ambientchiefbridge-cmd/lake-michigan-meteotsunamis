@@ -1,0 +1,1695 @@
+port,rule,issue,source,start,minutes,first_min,timing,prior_week,next_week,three_hours_before,three_hours_after
+Ludington,gauge17,2022-03-06 12:00,pressure,2022-03-06 13:24,84,none,none,outside,none,none,none
+Ludington,gauge17,2022-03-06 12:00,wind,2022-03-06 13:24,84,none,none,outside,none,0,none
+Ludington,gauge17,2022-03-06 18:00,pressure,2022-03-06 19:24,84,none,none,outside,none,none,none
+Ludington,gauge17,2022-03-06 18:00,wind,2022-03-06 19:24,84,none,none,outside,none,none,none
+Ludington,gauge17,2022-03-06 21:00,pressure,2022-03-06 22:00,60,none,none,outside,none,none,none
+Ludington,gauge17,2022-03-06 21:00,wind,2022-03-06 22:00,60,none,none,outside,none,none,none
+Ludington,gauge17,2022-04-14 02:00,pressure,2022-04-14 02:54,54,none,none,none,none,none,none
+Ludington,gauge17,2022-04-14 02:00,wind,2022-04-14 02:54,54,none,none,none,none,none,none
+Ludington,gauge17,2022-05-21 21:00,pressure,2022-05-21 21:48,48,none,none,none,none,none,none
+Ludington,gauge17,2022-05-21 21:00,wind,2022-05-21 21:48,48,none,none,none,none,none,none
+Ludington,gauge17,2022-06-13 22:00,pressure,2022-06-13 23:00,60,-30,before_start,none,none,-12,42
+Ludington,gauge17,2022-06-13 22:00,wind,2022-06-13 23:00,60,none,none,none,none,none,none
+Ludington,gauge17,2022-06-14 04:00,pressure,2022-06-14 04:54,54,none,none,none,none,48,none
+Ludington,gauge17,2022-06-14 04:00,wind,2022-06-14 04:54,54,none,none,none,none,none,none
+Ludington,gauge17,2022-06-14 07:00,pressure,2022-06-14 07:30,30,none,none,none,none,none,none
+Ludington,gauge17,2022-06-14 07:00,wind,2022-06-14 07:30,30,none,none,none,none,none,none
+Ludington,gauge17,2022-08-30 03:00,pressure,2022-08-30 05:30,150,none,none,none,outside,none,none
+Ludington,gauge17,2022-08-30 03:00,wind,2022-08-30 05:30,150,none,none,none,outside,none,none
+Ludington,gauge17,2022-08-30 06:00,pressure,2022-08-30 07:12,72,none,none,none,outside,none,none
+Ludington,gauge17,2022-08-30 06:00,wind,2022-08-30 07:12,72,none,none,none,outside,none,none
+Ludington,gauge17,2023-03-23 20:00,pressure,2023-03-23 20:30,30,none,none,none,none,none,none
+Ludington,gauge17,2023-03-23 20:00,wind,2023-03-23 20:30,30,none,none,none,none,none,none
+Ludington,gauge17,2023-04-01 04:00,pressure,2023-04-01 04:48,48,-18,before_start,outside,none,none,none
+Ludington,gauge17,2023-04-01 04:00,wind,2023-04-01 04:48,48,none,none,outside,none,none,none
+Ludington,gauge17,2023-04-19 17:00,pressure,2023-04-19 19:12,132,none,none,none,none,18,none
+Ludington,gauge17,2023-04-19 17:00,wind,2023-04-19 19:12,132,none,none,none,none,none,none
+Ludington,gauge17,2023-07-29 19:00,pressure,2023-07-29 19:54,54,none,none,none,outside,none,none
+Ludington,gauge17,2023-07-29 19:00,wind,2023-07-29 19:54,54,none,none,none,outside,none,none
+Ludington,gauge17,2024-04-02 22:00,pressure,2024-04-02 22:30,30,none,none,outside,none,none,none
+Ludington,gauge17,2024-04-02 22:00,wind,2024-04-02 22:30,30,none,none,outside,none,none,none
+Ludington,gauge17,2024-05-03 09:00,pressure,2024-05-03 09:48,48,none,none,outside,none,none,none
+Ludington,gauge17,2024-05-03 09:00,wind,2024-05-03 09:48,48,none,none,outside,none,none,none
+Ludington,gauge17,2024-06-25 16:00,pressure,2024-06-25 18:12,132,none,none,none,outside,none,none
+Ludington,gauge17,2024-06-25 16:00,wind,2024-06-25 18:12,132,none,none,none,outside,none,none
+Ludington,gauge17,2024-06-25 19:00,pressure,2024-06-25 19:36,36,none,none,none,outside,none,none
+Ludington,gauge17,2024-06-25 19:00,wind,2024-06-25 19:36,36,none,none,none,outside,none,none
+Ludington,gauge17,2024-07-16 13:00,pressure,2024-07-16 13:42,42,none,none,none,none,none,none
+Ludington,gauge17,2024-07-16 13:00,wind,2024-07-16 13:42,42,none,none,none,none,none,none
+Ludington,gauge17,2024-10-25 06:00,pressure,2024-10-25 06:42,42,48,at_or_after,none,outside,none,none
+Ludington,gauge17,2024-10-25 06:00,wind,2024-10-25 06:42,42,none,none,none,outside,none,none
+Ludington,gauge17,2025-03-15 08:00,pressure,2025-03-15 09:24,84,-12,before_start,none,none,none,none
+Ludington,gauge17,2025-03-15 08:00,wind,2025-03-15 09:24,84,none,none,none,none,none,none
+Ludington,gauge17,2025-03-16 13:00,pressure,2025-03-16 13:30,30,none,none,none,none,none,none
+Ludington,gauge17,2025-03-16 13:00,wind,2025-03-16 13:30,30,none,none,none,none,none,none
+Ludington,gauge17,2025-04-02 17:00,pressure,2025-04-02 19:42,162,none,none,outside,none,none,none
+Ludington,gauge17,2025-04-02 17:00,wind,2025-04-02 19:42,162,none,none,outside,none,none,none
+Ludington,gauge17,2025-04-02 20:00,pressure,2025-04-02 20:42,42,none,none,outside,none,none,none
+Ludington,gauge17,2025-04-02 20:00,wind,2025-04-02 20:42,42,none,none,outside,none,none,none
+Ludington,gauge17,2025-04-02 23:00,pressure,2025-04-02 23:54,54,none,none,outside,none,none,none
+Ludington,gauge17,2025-04-02 23:00,wind,2025-04-02 23:54,54,none,none,outside,none,none,18
+Ludington,gauge17,2025-04-18 13:00,pressure,2025-04-18 14:36,96,12,at_or_after,none,none,none,none
+Ludington,gauge17,2025-04-18 13:00,wind,2025-04-18 14:36,96,none,none,none,none,none,none
+Ludington,gauge17,2025-04-18 16:00,pressure,2025-04-18 17:18,78,none,none,none,none,30,none
+Ludington,gauge17,2025-04-18 16:00,wind,2025-04-18 17:18,78,none,none,none,none,none,none
+Ludington,gauge17,2025-04-18 19:00,pressure,2025-04-18 22:24,204,none,none,none,none,none,none
+Ludington,gauge17,2025-04-18 19:00,wind,2025-04-18 22:24,204,none,none,none,none,none,none
+Ludington,gauge17,2025-04-18 22:00,pressure,2025-04-18 23:00,60,none,none,none,none,none,none
+Ludington,gauge17,2025-04-18 22:00,wind,2025-04-18 23:00,60,none,none,none,none,none,none
+Ludington,gauge17,2025-04-19 01:00,pressure,2025-04-19 01:42,42,none,none,none,none,none,none
+Ludington,gauge17,2025-04-19 01:00,wind,2025-04-19 01:42,42,none,none,none,none,none,none
+Ludington,gauge17,2025-04-19 04:00,pressure,2025-04-19 04:42,42,none,none,none,none,none,none
+Ludington,gauge17,2025-04-19 04:00,wind,2025-04-19 04:42,42,none,none,none,none,none,none
+Ludington,gauge17,2025-04-19 07:00,pressure,2025-04-19 07:42,42,none,none,none,none,none,none
+Ludington,gauge17,2025-04-19 07:00,wind,2025-04-19 07:42,42,none,none,none,none,none,none
+Ludington,gauge17,2025-04-19 10:00,pressure,2025-04-19 11:18,78,none,none,none,none,none,none
+Ludington,gauge17,2025-04-19 10:00,wind,2025-04-19 11:18,78,none,none,none,none,none,none
+Ludington,gauge17,2025-04-20 23:00,pressure,2025-04-21 00:48,108,none,none,none,none,none,none
+Ludington,gauge17,2025-04-20 23:00,wind,2025-04-21 00:48,108,none,none,none,none,none,none
+Ludington,gauge17,2025-05-16 02:00,pressure,2025-05-16 02:42,42,none,none,none,none,none,none
+Ludington,gauge17,2025-05-16 02:00,wind,2025-05-16 02:42,42,-30,before_start,none,none,none,none
+Ludington,gauge17,2025-05-16 05:00,pressure,2025-05-16 06:12,72,none,none,none,none,none,none
+Ludington,gauge17,2025-05-16 05:00,wind,2025-05-16 06:12,72,none,none,none,none,none,none
+Ludington,gauge17,2025-05-17 01:00,pressure,2025-05-17 01:42,42,54,at_or_after,none,none,none,none
+Ludington,gauge17,2025-05-17 01:00,wind,2025-05-17 01:42,42,none,none,none,none,none,none
+Ludington,gauge17,2025-08-17 06:00,pressure,2025-08-17 08:36,156,none,none,none,none,none,none
+Ludington,gauge17,2025-08-17 06:00,wind,2025-08-17 08:36,156,none,none,none,none,none,none
+Ludington,gauge17,2026-03-11 02:00,pressure,2026-03-11 03:54,114,0,at_or_after,none,none,60,none
+Ludington,gauge17,2026-03-11 02:00,wind,2026-03-11 03:54,114,none,none,none,none,none,none
+Ludington,gauge17,2026-03-11 05:00,pressure,2026-03-11 07:48,168,none,none,none,none,none,none
+Ludington,gauge17,2026-03-11 05:00,wind,2026-03-11 07:48,168,none,none,none,none,none,none
+Ludington,gauge17,2026-03-15 21:00,pressure,2026-03-15 23:00,120,42,at_or_after,none,none,none,none
+Ludington,gauge17,2026-03-15 21:00,wind,2026-03-15 23:00,120,none,none,none,none,none,none
+Ludington,gauge17,2026-03-16 00:00,pressure,2026-03-16 02:42,162,none,none,none,none,0,none
+Ludington,gauge17,2026-03-16 00:00,wind,2026-03-16 02:42,162,none,none,none,none,none,none
+Ludington,gauge17,2026-03-16 03:00,pressure,2026-03-16 03:42,42,24,at_or_after,none,none,none,none
+Ludington,gauge17,2026-03-16 03:00,wind,2026-03-16 03:42,42,none,none,6,none,none,none
+Ludington,gauge17,2026-03-16 06:00,pressure,2026-03-16 08:00,120,none,none,none,none,none,none
+Ludington,gauge17,2026-03-16 06:00,wind,2026-03-16 08:00,120,none,none,none,none,none,none
+Ludington,gauge17,2026-03-22 18:00,pressure,2026-03-22 19:48,108,none,none,none,none,none,none
+Ludington,gauge17,2026-03-22 18:00,wind,2026-03-22 19:48,108,none,none,none,none,none,none
+Ludington,gauge17,2026-03-26 22:00,pressure,2026-03-26 23:00,60,none,none,none,outside,none,none
+Ludington,gauge17,2026-03-26 22:00,wind,2026-03-26 23:00,60,none,none,none,outside,none,none
+Ludington,gauge17,2026-04-04 04:00,pressure,2026-04-04 05:06,66,-12,before_start,outside,none,none,none
+Ludington,gauge17,2026-04-04 04:00,wind,2026-04-04 05:06,66,none,none,outside,none,none,none
+Ludington,gauge17,2026-04-04 07:00,pressure,2026-04-04 09:06,126,none,none,outside,none,none,none
+Ludington,gauge17,2026-04-04 07:00,wind,2026-04-04 09:06,126,none,none,outside,none,none,none
+Ludington,gauge17,2026-04-14 11:00,pressure,2026-04-14 12:18,78,none,none,none,none,42,none
+Ludington,gauge17,2026-04-14 11:00,wind,2026-04-14 12:18,78,none,none,none,none,none,none
+Ludington,gauge17,2026-04-14 14:00,pressure,2026-04-14 15:48,108,none,none,none,none,none,none
+Ludington,gauge17,2026-04-14 14:00,wind,2026-04-14 15:48,108,none,none,none,none,none,none
+Ludington,gauge17,2026-04-15 05:00,pressure,2026-04-15 06:12,72,none,none,none,none,none,none
+Ludington,gauge17,2026-04-15 05:00,wind,2026-04-15 06:12,72,none,none,none,none,none,none
+Ludington,gauge17,2026-04-15 08:00,pressure,2026-04-15 11:00,180,none,none,none,none,none,none
+Ludington,gauge17,2026-04-15 08:00,wind,2026-04-15 11:00,180,none,none,none,none,none,none
+Ludington,gauge17,2026-04-15 11:00,pressure,2026-04-15 11:30,30,none,none,none,none,none,none
+Ludington,gauge17,2026-04-15 11:00,wind,2026-04-15 11:30,30,none,none,none,none,none,none
+Ludington,gauge17,2026-04-15 14:00,pressure,2026-04-15 14:48,48,none,none,none,none,none,none
+Ludington,gauge17,2026-04-15 14:00,wind,2026-04-15 14:48,48,none,none,none,none,none,none
+Ludington,gauge17,2026-04-27 22:00,pressure,2026-04-28 00:00,120,none,none,none,outside,none,none
+Ludington,gauge17,2026-04-27 22:00,wind,2026-04-28 00:00,120,none,none,none,outside,12,none
+Ludington,gauge17,2026-04-28 04:00,pressure,2026-04-28 05:00,60,none,none,none,outside,none,none
+Ludington,gauge17,2026-04-28 04:00,wind,2026-04-28 05:00,60,42,at_or_after,none,outside,none,none
+Ludington,gauge17,2026-05-17 18:00,pressure,2026-05-17 18:54,54,none,none,none,none,none,none
+Ludington,gauge17,2026-05-17 18:00,wind,2026-05-17 18:54,54,none,none,none,none,none,none
+Ludington,gauge17,2026-06-12 01:00,pressure,2026-06-12 02:48,108,none,none,none,none,none,none
+Ludington,gauge17,2026-06-12 01:00,wind,2026-06-12 02:48,108,none,none,none,none,none,none
+Ludington,gauge17,2026-06-12 04:00,pressure,2026-06-12 06:00,120,none,none,none,none,none,none
+Ludington,gauge17,2026-06-12 04:00,wind,2026-06-12 06:00,120,none,none,none,none,none,none
+Ludington,gauge17,2026-06-12 10:00,pressure,2026-06-12 13:06,186,none,none,none,none,none,none
+Ludington,gauge17,2026-06-12 10:00,wind,2026-06-12 13:06,186,none,none,none,none,none,none
+Ludington,v07,2022-03-06 10:00,pressure,2022-03-06 10:42,42,none,none,outside,none,-24,none
+Ludington,v07,2022-03-06 10:00,wind,2022-03-06 10:42,42,-18,before_start,outside,none,none,none
+Ludington,v07,2022-03-06 13:00,pressure,2022-03-06 13:54,54,none,none,outside,none,none,none
+Ludington,v07,2022-03-06 13:00,wind,2022-03-06 13:54,54,none,none,outside,none,-30,none
+Ludington,v07,2022-03-06 16:00,pressure,2022-03-06 19:24,204,none,none,outside,none,none,none
+Ludington,v07,2022-03-06 16:00,wind,2022-03-06 19:24,204,none,none,outside,none,none,none
+Ludington,v07,2022-03-06 20:00,pressure,2022-03-06 22:00,120,none,none,outside,none,none,none
+Ludington,v07,2022-03-06 20:00,wind,2022-03-06 22:00,120,none,none,outside,none,none,none
+Ludington,v07,2022-05-21 21:00,pressure,2022-05-21 21:48,48,none,none,none,none,none,none
+Ludington,v07,2022-05-21 21:00,wind,2022-05-21 21:48,48,none,none,none,none,none,none
+Ludington,v07,2022-06-13 22:00,pressure,2022-06-13 23:00,60,-30,before_start,none,none,-12,42
+Ludington,v07,2022-06-13 22:00,wind,2022-06-13 23:00,60,none,none,none,none,none,none
+Ludington,v07,2022-06-14 04:00,pressure,2022-06-14 04:54,54,none,none,none,none,48,none
+Ludington,v07,2022-06-14 04:00,wind,2022-06-14 04:54,54,none,none,none,none,none,none
+Ludington,v07,2022-06-14 07:00,pressure,2022-06-14 07:30,30,none,none,none,none,none,none
+Ludington,v07,2022-06-14 07:00,wind,2022-06-14 07:30,30,none,none,none,none,none,none
+Ludington,v07,2022-08-30 03:00,pressure,2022-08-30 05:30,150,none,none,none,outside,none,none
+Ludington,v07,2022-08-30 03:00,wind,2022-08-30 05:30,150,none,none,none,outside,none,none
+Ludington,v07,2022-08-30 06:00,pressure,2022-08-30 07:12,72,none,none,none,outside,none,none
+Ludington,v07,2022-08-30 06:00,wind,2022-08-30 07:12,72,none,none,none,outside,none,none
+Ludington,v07,2023-03-23 20:00,pressure,2023-03-23 20:30,30,none,none,none,none,none,none
+Ludington,v07,2023-03-23 20:00,wind,2023-03-23 20:30,30,none,none,none,none,none,none
+Ludington,v07,2023-04-01 04:00,pressure,2023-04-01 04:48,48,-18,before_start,outside,none,none,none
+Ludington,v07,2023-04-01 04:00,wind,2023-04-01 04:48,48,none,none,outside,none,none,none
+Ludington,v07,2023-04-19 17:00,pressure,2023-04-19 19:12,132,none,none,none,none,18,none
+Ludington,v07,2023-04-19 17:00,wind,2023-04-19 19:12,132,none,none,none,none,none,none
+Ludington,v07,2023-07-29 18:00,pressure,2023-07-29 19:54,114,none,none,none,outside,none,none
+Ludington,v07,2023-07-29 18:00,wind,2023-07-29 19:54,114,none,none,none,outside,none,none
+Ludington,v07,2024-04-02 22:00,pressure,2024-04-02 22:30,30,none,none,outside,none,none,none
+Ludington,v07,2024-04-02 22:00,wind,2024-04-02 22:30,30,none,none,outside,none,none,none
+Ludington,v07,2024-05-03 09:00,pressure,2024-05-03 09:48,48,none,none,outside,none,none,none
+Ludington,v07,2024-05-03 09:00,wind,2024-05-03 09:48,48,none,none,outside,none,none,none
+Ludington,v07,2024-06-25 17:00,pressure,2024-06-25 18:12,72,none,none,none,outside,none,none
+Ludington,v07,2024-06-25 17:00,wind,2024-06-25 18:12,72,none,none,none,outside,none,none
+Ludington,v07,2024-06-25 20:00,pressure,2024-06-25 20:54,54,none,none,none,outside,none,none
+Ludington,v07,2024-06-25 20:00,wind,2024-06-25 20:54,54,none,none,none,outside,none,none
+Ludington,v07,2024-07-16 13:00,pressure,2024-07-16 13:42,42,none,none,none,none,none,none
+Ludington,v07,2024-07-16 13:00,wind,2024-07-16 13:42,42,none,none,none,none,none,none
+Ludington,v07,2024-10-25 06:00,pressure,2024-10-25 06:42,42,48,at_or_after,none,outside,none,none
+Ludington,v07,2024-10-25 06:00,wind,2024-10-25 06:42,42,none,none,none,outside,none,none
+Ludington,v07,2025-03-15 08:00,pressure,2025-03-15 09:24,84,-12,before_start,none,none,none,none
+Ludington,v07,2025-03-15 08:00,wind,2025-03-15 09:24,84,none,none,none,none,none,none
+Ludington,v07,2025-04-02 17:00,pressure,2025-04-02 19:42,162,none,none,outside,none,none,none
+Ludington,v07,2025-04-02 17:00,wind,2025-04-02 19:42,162,none,none,outside,none,none,none
+Ludington,v07,2025-04-02 20:00,pressure,2025-04-02 20:42,42,none,none,outside,none,none,none
+Ludington,v07,2025-04-02 20:00,wind,2025-04-02 20:42,42,none,none,outside,none,none,none
+Ludington,v07,2025-04-02 23:00,pressure,2025-04-02 23:54,54,none,none,outside,none,none,none
+Ludington,v07,2025-04-02 23:00,wind,2025-04-02 23:54,54,none,none,outside,none,none,18
+Ludington,v07,2025-04-18 13:00,pressure,2025-04-18 14:36,96,12,at_or_after,none,none,none,none
+Ludington,v07,2025-04-18 13:00,wind,2025-04-18 14:36,96,none,none,none,none,none,none
+Ludington,v07,2025-04-18 16:00,pressure,2025-04-18 17:18,78,none,none,none,none,30,none
+Ludington,v07,2025-04-18 16:00,wind,2025-04-18 17:18,78,none,none,none,none,none,none
+Ludington,v07,2025-04-18 19:00,pressure,2025-04-18 22:24,204,none,none,none,none,none,none
+Ludington,v07,2025-04-18 19:00,wind,2025-04-18 22:24,204,none,none,none,none,none,none
+Ludington,v07,2025-04-18 22:00,pressure,2025-04-18 23:00,60,none,none,none,none,none,none
+Ludington,v07,2025-04-18 22:00,wind,2025-04-18 23:00,60,none,none,none,none,none,none
+Ludington,v07,2025-04-19 01:00,pressure,2025-04-19 01:42,42,none,none,none,none,none,none
+Ludington,v07,2025-04-19 01:00,wind,2025-04-19 01:42,42,none,none,none,none,none,none
+Ludington,v07,2025-04-19 04:00,pressure,2025-04-19 04:42,42,none,none,none,none,none,none
+Ludington,v07,2025-04-19 04:00,wind,2025-04-19 04:42,42,none,none,none,none,none,none
+Ludington,v07,2025-04-19 07:00,pressure,2025-04-19 07:42,42,none,none,none,none,none,none
+Ludington,v07,2025-04-19 07:00,wind,2025-04-19 07:42,42,none,none,none,none,none,none
+Ludington,v07,2025-04-19 10:00,pressure,2025-04-19 11:18,78,none,none,none,none,none,none
+Ludington,v07,2025-04-19 10:00,wind,2025-04-19 11:18,78,none,none,none,none,none,none
+Ludington,v07,2025-04-20 23:00,pressure,2025-04-21 00:48,108,none,none,none,none,none,none
+Ludington,v07,2025-04-20 23:00,wind,2025-04-21 00:48,108,none,none,none,none,none,none
+Ludington,v07,2025-05-16 02:00,pressure,2025-05-16 02:42,42,none,none,none,none,none,none
+Ludington,v07,2025-05-16 02:00,wind,2025-05-16 02:42,42,-30,before_start,none,none,none,none
+Ludington,v07,2025-05-16 05:00,pressure,2025-05-16 06:12,72,none,none,none,none,none,none
+Ludington,v07,2025-05-16 05:00,wind,2025-05-16 06:12,72,none,none,none,none,none,none
+Ludington,v07,2025-05-17 01:00,pressure,2025-05-17 01:42,42,54,at_or_after,none,none,none,none
+Ludington,v07,2025-05-17 01:00,wind,2025-05-17 01:42,42,none,none,none,none,none,none
+Ludington,v07,2025-08-17 06:00,pressure,2025-08-17 08:36,156,none,none,none,none,none,none
+Ludington,v07,2025-08-17 06:00,wind,2025-08-17 08:36,156,none,none,none,none,none,none
+Ludington,v07,2026-03-11 03:00,pressure,2026-03-11 03:54,54,0,at_or_after,none,none,60,none
+Ludington,v07,2026-03-11 03:00,wind,2026-03-11 03:54,54,none,none,none,none,none,none
+Ludington,v07,2026-03-11 06:00,pressure,2026-03-11 07:48,108,none,none,none,none,none,none
+Ludington,v07,2026-03-11 06:00,wind,2026-03-11 07:48,108,none,none,none,none,none,none
+Ludington,v07,2026-03-15 21:00,pressure,2026-03-15 23:00,120,42,at_or_after,none,none,none,none
+Ludington,v07,2026-03-15 21:00,wind,2026-03-15 23:00,120,none,none,none,none,none,none
+Ludington,v07,2026-03-16 00:00,pressure,2026-03-16 02:42,162,none,none,none,none,0,none
+Ludington,v07,2026-03-16 00:00,wind,2026-03-16 02:42,162,none,none,none,none,none,none
+Ludington,v07,2026-03-16 03:00,pressure,2026-03-16 03:42,42,24,at_or_after,none,none,none,none
+Ludington,v07,2026-03-16 03:00,wind,2026-03-16 03:42,42,none,none,6,none,none,none
+Ludington,v07,2026-03-16 06:00,pressure,2026-03-16 08:00,120,none,none,none,none,none,none
+Ludington,v07,2026-03-16 06:00,wind,2026-03-16 08:00,120,none,none,none,none,none,none
+Ludington,v07,2026-03-22 18:00,pressure,2026-03-22 19:48,108,none,none,none,none,none,none
+Ludington,v07,2026-03-22 18:00,wind,2026-03-22 19:48,108,none,none,none,none,none,none
+Ludington,v07,2026-04-04 04:00,pressure,2026-04-04 05:06,66,-12,before_start,outside,none,none,none
+Ludington,v07,2026-04-04 04:00,wind,2026-04-04 05:06,66,none,none,outside,none,none,none
+Ludington,v07,2026-04-04 07:00,pressure,2026-04-04 09:06,126,none,none,outside,none,none,none
+Ludington,v07,2026-04-04 07:00,wind,2026-04-04 09:06,126,none,none,outside,none,none,none
+Ludington,v07,2026-04-14 11:00,pressure,2026-04-14 12:18,78,none,none,none,none,42,none
+Ludington,v07,2026-04-14 11:00,wind,2026-04-14 12:18,78,none,none,none,none,none,none
+Ludington,v07,2026-04-14 14:00,pressure,2026-04-14 15:48,108,none,none,none,none,none,none
+Ludington,v07,2026-04-14 14:00,wind,2026-04-14 15:48,108,none,none,none,none,none,none
+Ludington,v07,2026-04-15 05:00,pressure,2026-04-15 06:12,72,none,none,none,none,none,none
+Ludington,v07,2026-04-15 05:00,wind,2026-04-15 06:12,72,none,none,none,none,none,none
+Ludington,v07,2026-04-15 08:00,pressure,2026-04-15 11:00,180,none,none,none,none,none,none
+Ludington,v07,2026-04-15 08:00,wind,2026-04-15 11:00,180,none,none,none,none,none,none
+Ludington,v07,2026-04-15 11:00,pressure,2026-04-15 11:30,30,none,none,none,none,none,none
+Ludington,v07,2026-04-15 11:00,wind,2026-04-15 11:30,30,none,none,none,none,none,none
+Ludington,v07,2026-04-15 14:00,pressure,2026-04-15 14:48,48,none,none,none,none,none,none
+Ludington,v07,2026-04-15 14:00,wind,2026-04-15 14:48,48,none,none,none,none,none,none
+Ludington,v07,2026-04-27 22:00,pressure,2026-04-28 00:00,120,none,none,none,outside,none,none
+Ludington,v07,2026-04-27 22:00,wind,2026-04-28 00:00,120,none,none,none,outside,12,none
+Ludington,v07,2026-04-28 04:00,pressure,2026-04-28 05:00,60,none,none,none,outside,none,none
+Ludington,v07,2026-04-28 04:00,wind,2026-04-28 05:00,60,42,at_or_after,none,outside,none,none
+Ludington,v07,2026-05-17 18:00,pressure,2026-05-17 18:54,54,none,none,none,none,none,none
+Ludington,v07,2026-05-17 18:00,wind,2026-05-17 18:54,54,none,none,none,none,none,none
+Ludington,v07,2026-06-12 02:00,pressure,2026-06-12 02:48,48,none,none,none,none,none,none
+Ludington,v07,2026-06-12 02:00,wind,2026-06-12 02:48,48,none,none,none,none,none,none
+Ludington,v07,2026-06-12 05:00,pressure,2026-06-12 06:00,60,none,none,none,none,none,none
+Ludington,v07,2026-06-12 05:00,wind,2026-06-12 06:00,60,none,none,none,none,none,none
+Ludington,v09,2022-03-06 10:00,pressure,2022-03-06 10:42,42,none,none,outside,none,-24,none
+Ludington,v09,2022-03-06 10:00,wind,2022-03-06 10:42,42,-18,before_start,outside,none,none,none
+Ludington,v09,2022-03-06 13:00,pressure,2022-03-06 13:54,54,none,none,outside,none,none,none
+Ludington,v09,2022-03-06 13:00,wind,2022-03-06 13:54,54,none,none,outside,none,-30,none
+Ludington,v09,2022-03-06 16:00,pressure,2022-03-06 19:24,204,none,none,outside,none,none,none
+Ludington,v09,2022-03-06 16:00,wind,2022-03-06 19:24,204,none,none,outside,none,none,none
+Ludington,v09,2022-03-06 20:00,pressure,2022-03-06 22:00,120,none,none,outside,none,none,none
+Ludington,v09,2022-03-06 20:00,wind,2022-03-06 22:00,120,none,none,outside,none,none,none
+Ludington,v09,2022-05-21 21:00,pressure,2022-05-21 21:48,48,none,none,none,none,none,none
+Ludington,v09,2022-05-21 21:00,wind,2022-05-21 21:48,48,none,none,none,none,none,none
+Ludington,v09,2022-06-13 22:00,pressure,2022-06-13 23:00,60,-30,before_start,none,none,-12,42
+Ludington,v09,2022-06-13 22:00,wind,2022-06-13 23:00,60,none,none,none,none,none,none
+Ludington,v09,2022-06-14 04:00,pressure,2022-06-14 04:54,54,none,none,none,none,48,none
+Ludington,v09,2022-06-14 04:00,wind,2022-06-14 04:54,54,none,none,none,none,none,none
+Ludington,v09,2022-06-14 07:00,pressure,2022-06-14 07:30,30,none,none,none,none,none,none
+Ludington,v09,2022-06-14 07:00,wind,2022-06-14 07:30,30,none,none,none,none,none,none
+Ludington,v09,2022-06-16 02:00,pressure,2022-06-16 02:42,42,none,none,none,none,none,none
+Ludington,v09,2022-06-16 02:00,wind,2022-06-16 02:42,42,none,none,none,none,0,none
+Ludington,v09,2022-08-30 03:00,pressure,2022-08-30 05:30,150,none,none,none,outside,none,none
+Ludington,v09,2022-08-30 03:00,wind,2022-08-30 05:30,150,none,none,none,outside,none,none
+Ludington,v09,2022-08-30 06:00,pressure,2022-08-30 07:12,72,none,none,none,outside,none,none
+Ludington,v09,2022-08-30 06:00,wind,2022-08-30 07:12,72,none,none,none,outside,none,none
+Ludington,v09,2023-03-23 20:00,pressure,2023-03-23 20:30,30,none,none,none,none,none,none
+Ludington,v09,2023-03-23 20:00,wind,2023-03-23 20:30,30,none,none,none,none,none,none
+Ludington,v09,2023-04-01 04:00,pressure,2023-04-01 04:48,48,-18,before_start,outside,none,none,none
+Ludington,v09,2023-04-01 04:00,wind,2023-04-01 04:48,48,none,none,outside,none,none,none
+Ludington,v09,2023-04-19 17:00,pressure,2023-04-19 19:12,132,none,none,none,none,18,none
+Ludington,v09,2023-04-19 17:00,wind,2023-04-19 19:12,132,none,none,none,none,none,none
+Ludington,v09,2023-07-29 18:00,pressure,2023-07-29 19:54,114,none,none,none,outside,none,none
+Ludington,v09,2023-07-29 18:00,wind,2023-07-29 19:54,114,none,none,none,outside,none,none
+Ludington,v09,2024-04-02 22:00,pressure,2024-04-02 22:30,30,none,none,outside,none,none,none
+Ludington,v09,2024-04-02 22:00,wind,2024-04-02 22:30,30,none,none,outside,none,none,none
+Ludington,v09,2024-05-03 09:00,pressure,2024-05-03 09:48,48,none,none,outside,none,none,none
+Ludington,v09,2024-05-03 09:00,wind,2024-05-03 09:48,48,none,none,outside,none,none,none
+Ludington,v09,2024-06-25 17:00,pressure,2024-06-25 18:12,72,none,none,none,outside,none,none
+Ludington,v09,2024-06-25 17:00,wind,2024-06-25 18:12,72,none,none,none,outside,none,none
+Ludington,v09,2024-06-25 20:00,pressure,2024-06-25 20:54,54,none,none,none,outside,none,none
+Ludington,v09,2024-06-25 20:00,wind,2024-06-25 20:54,54,none,none,none,outside,none,none
+Ludington,v09,2024-07-16 13:00,pressure,2024-07-16 13:42,42,none,none,none,none,none,none
+Ludington,v09,2024-07-16 13:00,wind,2024-07-16 13:42,42,none,none,none,none,none,none
+Ludington,v09,2024-10-25 05:00,pressure,2024-10-25 05:42,42,-6,before_start,none,outside,none,none
+Ludington,v09,2024-10-25 05:00,wind,2024-10-25 05:42,42,none,none,none,outside,none,none
+Ludington,v09,2024-10-25 06:00,pressure,2024-10-25 06:42,42,48,at_or_after,none,outside,none,none
+Ludington,v09,2024-10-25 06:00,wind,2024-10-25 06:42,42,none,none,none,outside,none,none
+Ludington,v09,2025-03-15 08:00,pressure,2025-03-15 09:24,84,-12,before_start,none,none,none,none
+Ludington,v09,2025-03-15 08:00,wind,2025-03-15 09:24,84,none,none,none,none,none,none
+Ludington,v09,2025-04-02 17:00,pressure,2025-04-02 19:42,162,none,none,outside,none,none,none
+Ludington,v09,2025-04-02 17:00,wind,2025-04-02 19:42,162,none,none,outside,none,none,none
+Ludington,v09,2025-04-02 20:00,pressure,2025-04-02 20:42,42,none,none,outside,none,none,none
+Ludington,v09,2025-04-02 20:00,wind,2025-04-02 20:42,42,none,none,outside,none,none,none
+Ludington,v09,2025-04-02 23:00,pressure,2025-04-02 23:54,54,none,none,outside,none,none,none
+Ludington,v09,2025-04-02 23:00,wind,2025-04-02 23:54,54,none,none,outside,none,none,18
+Ludington,v09,2025-04-18 13:00,pressure,2025-04-18 14:36,96,12,at_or_after,none,none,none,none
+Ludington,v09,2025-04-18 13:00,wind,2025-04-18 14:36,96,none,none,none,none,none,none
+Ludington,v09,2025-04-18 16:00,pressure,2025-04-18 17:18,78,none,none,none,none,30,none
+Ludington,v09,2025-04-18 16:00,wind,2025-04-18 17:18,78,none,none,none,none,none,none
+Ludington,v09,2025-04-18 19:00,pressure,2025-04-18 22:24,204,none,none,none,none,none,none
+Ludington,v09,2025-04-18 19:00,wind,2025-04-18 22:24,204,none,none,none,none,none,none
+Ludington,v09,2025-04-18 22:00,pressure,2025-04-18 23:00,60,none,none,none,none,none,none
+Ludington,v09,2025-04-18 22:00,wind,2025-04-18 23:00,60,none,none,none,none,none,none
+Ludington,v09,2025-04-19 01:00,pressure,2025-04-19 01:42,42,none,none,none,none,none,none
+Ludington,v09,2025-04-19 01:00,wind,2025-04-19 01:42,42,none,none,none,none,none,none
+Ludington,v09,2025-04-19 04:00,pressure,2025-04-19 04:42,42,none,none,none,none,none,none
+Ludington,v09,2025-04-19 04:00,wind,2025-04-19 04:42,42,none,none,none,none,none,none
+Ludington,v09,2025-04-19 07:00,pressure,2025-04-19 07:42,42,none,none,none,none,none,none
+Ludington,v09,2025-04-19 07:00,wind,2025-04-19 07:42,42,none,none,none,none,none,none
+Ludington,v09,2025-04-19 10:00,pressure,2025-04-19 11:18,78,none,none,none,none,none,none
+Ludington,v09,2025-04-19 10:00,wind,2025-04-19 11:18,78,none,none,none,none,none,none
+Ludington,v09,2025-04-20 23:00,pressure,2025-04-21 00:48,108,none,none,none,none,none,none
+Ludington,v09,2025-04-20 23:00,wind,2025-04-21 00:48,108,none,none,none,none,none,none
+Ludington,v09,2025-05-16 02:00,pressure,2025-05-16 02:42,42,none,none,none,none,none,none
+Ludington,v09,2025-05-16 02:00,wind,2025-05-16 02:42,42,-30,before_start,none,none,none,none
+Ludington,v09,2025-05-16 05:00,pressure,2025-05-16 06:12,72,none,none,none,none,none,none
+Ludington,v09,2025-05-16 05:00,wind,2025-05-16 06:12,72,none,none,none,none,none,none
+Ludington,v09,2025-05-17 01:00,pressure,2025-05-17 01:42,42,54,at_or_after,none,none,none,none
+Ludington,v09,2025-05-17 01:00,wind,2025-05-17 01:42,42,none,none,none,none,none,none
+Ludington,v09,2025-08-17 06:00,pressure,2025-08-17 08:36,156,none,none,none,none,none,none
+Ludington,v09,2025-08-17 06:00,wind,2025-08-17 08:36,156,none,none,none,none,none,none
+Ludington,v09,2026-03-11 03:00,pressure,2026-03-11 03:54,54,0,at_or_after,none,none,60,none
+Ludington,v09,2026-03-11 03:00,wind,2026-03-11 03:54,54,none,none,none,none,none,none
+Ludington,v09,2026-03-11 06:00,pressure,2026-03-11 07:48,108,none,none,none,none,none,none
+Ludington,v09,2026-03-11 06:00,wind,2026-03-11 07:48,108,none,none,none,none,none,none
+Ludington,v09,2026-03-15 21:00,pressure,2026-03-15 23:00,120,42,at_or_after,none,none,none,none
+Ludington,v09,2026-03-15 21:00,wind,2026-03-15 23:00,120,none,none,none,none,none,none
+Ludington,v09,2026-03-16 00:00,pressure,2026-03-16 02:42,162,none,none,none,none,0,none
+Ludington,v09,2026-03-16 00:00,wind,2026-03-16 02:42,162,none,none,none,none,none,none
+Ludington,v09,2026-03-16 03:00,pressure,2026-03-16 03:42,42,24,at_or_after,none,none,none,none
+Ludington,v09,2026-03-16 03:00,wind,2026-03-16 03:42,42,none,none,6,none,none,none
+Ludington,v09,2026-03-16 06:00,pressure,2026-03-16 08:00,120,none,none,none,none,none,none
+Ludington,v09,2026-03-16 06:00,wind,2026-03-16 08:00,120,none,none,none,none,none,none
+Ludington,v09,2026-03-22 18:00,pressure,2026-03-22 19:48,108,none,none,none,none,none,none
+Ludington,v09,2026-03-22 18:00,wind,2026-03-22 19:48,108,none,none,none,none,none,none
+Ludington,v09,2026-04-04 04:00,pressure,2026-04-04 05:06,66,-12,before_start,outside,none,none,none
+Ludington,v09,2026-04-04 04:00,wind,2026-04-04 05:06,66,none,none,outside,none,none,none
+Ludington,v09,2026-04-04 07:00,pressure,2026-04-04 09:06,126,none,none,outside,none,none,none
+Ludington,v09,2026-04-04 07:00,wind,2026-04-04 09:06,126,none,none,outside,none,none,none
+Ludington,v09,2026-04-14 11:00,pressure,2026-04-14 12:18,78,none,none,none,none,42,none
+Ludington,v09,2026-04-14 11:00,wind,2026-04-14 12:18,78,none,none,none,none,none,none
+Ludington,v09,2026-04-14 14:00,pressure,2026-04-14 15:48,108,none,none,none,none,none,none
+Ludington,v09,2026-04-14 14:00,wind,2026-04-14 15:48,108,none,none,none,none,none,none
+Ludington,v09,2026-04-15 05:00,pressure,2026-04-15 06:12,72,none,none,none,none,none,none
+Ludington,v09,2026-04-15 05:00,wind,2026-04-15 06:12,72,none,none,none,none,none,none
+Ludington,v09,2026-04-15 08:00,pressure,2026-04-15 11:00,180,none,none,none,none,none,none
+Ludington,v09,2026-04-15 08:00,wind,2026-04-15 11:00,180,none,none,none,none,none,none
+Ludington,v09,2026-04-15 11:00,pressure,2026-04-15 11:30,30,none,none,none,none,none,none
+Ludington,v09,2026-04-15 11:00,wind,2026-04-15 11:30,30,none,none,none,none,none,none
+Ludington,v09,2026-04-15 14:00,pressure,2026-04-15 14:48,48,none,none,none,none,none,none
+Ludington,v09,2026-04-15 14:00,wind,2026-04-15 14:48,48,none,none,none,none,none,none
+Ludington,v09,2026-04-27 22:00,pressure,2026-04-28 00:00,120,none,none,none,outside,none,none
+Ludington,v09,2026-04-27 22:00,wind,2026-04-28 00:00,120,none,none,none,outside,12,none
+Ludington,v09,2026-04-28 04:00,pressure,2026-04-28 05:00,60,none,none,none,outside,none,none
+Ludington,v09,2026-04-28 04:00,wind,2026-04-28 05:00,60,42,at_or_after,none,outside,none,none
+Ludington,v09,2026-05-17 18:00,pressure,2026-05-17 18:54,54,none,none,none,none,none,none
+Ludington,v09,2026-05-17 18:00,wind,2026-05-17 18:54,54,none,none,none,none,none,none
+Ludington,v09,2026-06-12 02:00,pressure,2026-06-12 02:48,48,none,none,none,none,none,none
+Ludington,v09,2026-06-12 02:00,wind,2026-06-12 02:48,48,none,none,none,none,none,none
+Ludington,v09,2026-06-12 05:00,pressure,2026-06-12 06:00,60,none,none,none,none,none,none
+Ludington,v09,2026-06-12 05:00,wind,2026-06-12 06:00,60,none,none,none,none,none,none
+Holland,gauge17,2025-04-18 18:00,pressure,2025-04-18 20:00,120,none,none,none,none,none,36
+Holland,gauge17,2025-04-18 18:00,wind,2025-04-18 20:00,120,none,none,none,none,none,42
+Holland,gauge17,2025-04-19 00:00,pressure,2025-04-19 01:06,66,none,none,none,none,none,none
+Holland,gauge17,2025-04-19 00:00,wind,2025-04-19 01:06,66,30,at_or_after,none,none,none,none
+Holland,v07,2025-04-18 18:00,pressure,2025-04-18 20:00,120,none,none,none,none,none,36
+Holland,v07,2025-04-18 18:00,wind,2025-04-18 20:00,120,none,none,none,none,none,42
+Holland,v07,2025-04-19 00:00,pressure,2025-04-19 01:06,66,none,none,none,none,none,none
+Holland,v07,2025-04-19 00:00,wind,2025-04-19 01:06,66,30,at_or_after,none,none,none,none
+Holland,v09,2025-04-18 18:00,pressure,2025-04-18 20:00,120,none,none,none,none,none,36
+Holland,v09,2025-04-18 18:00,wind,2025-04-18 20:00,120,none,none,none,none,none,42
+Holland,v09,2025-04-19 00:00,pressure,2025-04-19 01:06,66,none,none,none,none,none,none
+Holland,v09,2025-04-19 00:00,wind,2025-04-19 01:06,66,30,at_or_after,none,none,none,none
+Port Inland,gauge17,2011-04-10 10:00,pressure,2011-04-10 11:30,90,0,at_or_after,none,none,none,0
+Port Inland,gauge17,2011-04-10 10:00,wind,2011-04-10 11:30,90,none,none,none,none,none,none
+Port Inland,gauge17,2011-04-10 13:00,pressure,2011-04-10 14:12,72,18,at_or_after,none,none,18,none
+Port Inland,gauge17,2011-04-10 13:00,wind,2011-04-10 14:12,72,none,none,none,-30,none,none
+Port Inland,gauge17,2012-06-19 17:00,pressure,2012-06-19 17:36,36,none,none,none,none,none,none
+Port Inland,gauge17,2012-06-19 17:00,wind,2012-06-19 17:36,36,none,none,none,none,none,none
+Port Inland,gauge17,2014-09-04 22:00,pressure,2014-09-04 23:18,78,none,none,outside,none,none,-24
+Port Inland,gauge17,2014-09-04 22:00,wind,2014-09-04 23:18,78,none,none,outside,none,missing,none
+Port Inland,gauge17,2014-09-05 01:00,pressure,2014-09-05 02:48,108,none,none,outside,none,none,none
+Port Inland,gauge17,2014-09-05 01:00,wind,2014-09-05 02:48,108,none,none,outside,none,none,none
+Port Inland,gauge17,2014-09-05 04:00,pressure,2014-09-05 06:06,126,none,none,outside,none,none,-24
+Port Inland,gauge17,2014-09-05 04:00,wind,2014-09-05 06:06,126,none,none,outside,none,none,none
+Port Inland,gauge17,2014-09-05 13:00,pressure,2014-09-05 15:12,132,none,none,outside,none,none,none
+Port Inland,gauge17,2014-09-05 13:00,wind,2014-09-05 15:12,132,none,none,outside,none,none,none
+Port Inland,gauge17,2015-08-02 21:00,pressure,2015-08-02 23:12,132,none,none,outside,none,none,none
+Port Inland,gauge17,2015-08-02 21:00,wind,2015-08-02 23:12,132,none,none,outside,none,none,none
+Port Inland,gauge17,2016-06-11 05:00,pressure,2016-06-11 06:18,78,none,none,none,none,none,none
+Port Inland,gauge17,2016-06-11 05:00,wind,2016-06-11 06:18,78,none,none,none,none,none,none
+Port Inland,gauge17,2017-05-01 12:00,pressure,2017-05-01 13:36,96,none,none,outside,none,12,none
+Port Inland,gauge17,2017-05-01 12:00,wind,2017-05-01 13:36,96,none,none,outside,none,none,none
+Port Inland,gauge17,2017-05-16 18:00,pressure,2017-05-16 18:36,36,none,none,missing,none,60,none
+Port Inland,gauge17,2017-05-16 18:00,wind,2017-05-16 18:36,36,none,none,missing,none,none,none
+Port Inland,gauge17,2017-05-17 00:00,pressure,2017-05-17 01:12,72,none,none,none,none,30,none
+Port Inland,gauge17,2017-05-17 00:00,wind,2017-05-17 01:12,72,none,none,none,none,none,none
+Port Inland,gauge17,2017-05-17 03:00,pressure,2017-05-17 05:06,126,none,none,none,none,none,none
+Port Inland,gauge17,2017-05-17 03:00,wind,2017-05-17 05:06,126,none,none,none,none,54,none
+Port Inland,gauge17,2017-06-11 21:00,pressure,2017-06-11 22:48,108,none,none,none,missing,-12,none
+Port Inland,gauge17,2017-06-11 21:00,wind,2017-06-11 22:48,108,none,none,none,missing,6,none
+Port Inland,gauge17,2017-06-12 00:00,pressure,2017-06-12 00:42,42,none,none,none,missing,none,6
+Port Inland,gauge17,2017-06-12 00:00,wind,2017-06-12 00:42,42,none,none,none,missing,none,none
+Port Inland,gauge17,2018-04-14 03:00,pressure,2018-04-14 04:24,84,none,none,none,none,none,none
+Port Inland,gauge17,2018-04-14 03:00,wind,2018-04-14 04:24,84,none,none,none,none,none,none
+Port Inland,gauge17,2019-07-20 23:00,pressure,2019-07-20 23:48,48,none,none,none,none,missing,none
+Port Inland,gauge17,2019-07-20 23:00,wind,2019-07-20 23:48,48,none,none,none,none,missing,none
+Port Inland,gauge17,2020-10-23 01:00,pressure,2020-10-23 02:18,78,54,at_or_after,none,none,-24,-18
+Port Inland,gauge17,2020-10-23 01:00,wind,2020-10-23 02:18,78,none,none,none,none,none,none
+Port Inland,gauge17,2020-10-23 04:00,pressure,2020-10-23 04:54,54,6,at_or_after,missing,none,none,none
+Port Inland,gauge17,2020-10-23 04:00,wind,2020-10-23 04:54,54,none,none,none,none,none,none
+Port Inland,gauge17,2020-10-23 07:00,pressure,2020-10-23 08:42,102,none,none,none,none,none,none
+Port Inland,gauge17,2020-10-23 07:00,wind,2020-10-23 08:42,102,none,none,none,none,none,none
+Port Inland,gauge17,2020-11-11 05:00,pressure,2020-11-11 06:36,96,none,none,none,missing,none,missing
+Port Inland,gauge17,2020-11-11 05:00,wind,2020-11-11 06:36,96,missing,missing,missing,missing,missing,missing
+Port Inland,gauge17,2022-05-20 16:00,pressure,2022-05-20 19:24,204,missing,missing,missing,none,missing,missing
+Port Inland,gauge17,2022-05-20 16:00,wind,2022-05-20 19:24,204,missing,missing,missing,missing,missing,missing
+Port Inland,gauge17,2022-05-20 19:00,pressure,2022-05-20 21:00,120,missing,missing,missing,none,missing,missing
+Port Inland,gauge17,2022-05-20 19:00,wind,2022-05-20 21:00,120,missing,missing,missing,none,missing,missing
+Port Inland,gauge17,2023-04-05 14:00,pressure,2023-04-05 15:30,90,missing,missing,outside,missing,missing,missing
+Port Inland,gauge17,2023-04-05 14:00,wind,2023-04-05 15:30,90,none,none,outside,none,none,none
+Port Inland,gauge17,2023-04-20 14:00,pressure,2023-04-20 15:12,72,missing,missing,missing,missing,missing,missing
+Port Inland,gauge17,2023-04-20 14:00,wind,2023-04-20 15:12,72,none,none,none,none,none,none
+Port Inland,gauge17,2024-05-22 05:00,pressure,2024-05-22 07:30,150,24,at_or_after,none,none,24,none
+Port Inland,gauge17,2024-05-22 05:00,wind,2024-05-22 07:30,150,18,at_or_after,none,none,none,-6
+Port Inland,gauge17,2024-05-22 08:00,pressure,2024-05-22 08:42,42,none,none,none,none,none,none
+Port Inland,gauge17,2024-05-22 08:00,wind,2024-05-22 08:42,42,none,none,none,none,none,none
+Port Inland,gauge17,2024-06-25 12:00,pressure,2024-06-25 12:30,30,none,none,none,outside,none,none
+Port Inland,gauge17,2024-06-25 12:00,wind,2024-06-25 12:30,30,none,none,none,outside,none,none
+Port Inland,gauge17,2024-06-25 15:00,pressure,2024-06-25 16:06,66,none,none,none,outside,none,none
+Port Inland,gauge17,2024-06-25 15:00,wind,2024-06-25 16:06,66,none,none,none,outside,none,none
+Port Inland,gauge17,2025-03-29 04:00,pressure,2025-03-29 05:36,96,none,none,none,outside,none,none
+Port Inland,gauge17,2025-03-29 04:00,wind,2025-03-29 05:36,96,none,none,none,outside,none,none
+Port Inland,gauge17,2025-03-29 07:00,pressure,2025-03-29 09:06,126,none,none,none,outside,none,none
+Port Inland,gauge17,2025-03-29 07:00,wind,2025-03-29 09:06,126,none,none,none,outside,none,none
+Port Inland,gauge17,2026-05-18 15:00,pressure,2026-05-18 16:24,84,none,none,none,none,0,none
+Port Inland,gauge17,2026-05-18 15:00,wind,2026-05-18 16:24,84,none,none,none,none,none,none
+Port Inland,gauge17,2026-05-18 18:00,pressure,2026-05-18 18:48,48,none,none,none,none,none,none
+Port Inland,gauge17,2026-05-18 18:00,wind,2026-05-18 18:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-04-06 12:00,pressure,2010-04-06 12:48,48,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2010-04-06 12:00,wind,2010-04-06 12:48,48,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2010-04-07 00:00,pressure,2010-04-07 01:06,66,missing,missing,outside,none,none,none
+Calumet Harbor,gauge17,2010-04-07 00:00,wind,2010-04-07 01:06,66,missing,missing,outside,none,none,54
+Calumet Harbor,gauge17,2010-04-07 03:00,pressure,2010-04-07 06:12,192,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2010-04-07 03:00,wind,2010-04-07 06:12,192,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2010-04-07 06:00,pressure,2010-04-07 06:42,42,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2010-04-07 06:00,wind,2010-04-07 06:42,42,missing,missing,outside,none,none,missing
+Calumet Harbor,gauge17,2010-04-07 09:00,pressure,2010-04-07 09:54,54,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2010-04-07 09:00,wind,2010-04-07 09:54,54,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2010-04-07 12:00,pressure,2010-04-07 12:48,48,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2010-04-07 12:00,wind,2010-04-07 12:48,48,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2010-04-07 15:00,pressure,2010-04-07 15:36,36,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2010-04-07 15:00,wind,2010-04-07 15:36,36,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2010-04-07 18:00,pressure,2010-04-07 18:48,48,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2010-04-07 18:00,wind,2010-04-07 18:48,48,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2010-04-07 21:00,pressure,2010-04-07 21:48,48,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2010-04-07 21:00,wind,2010-04-07 21:48,48,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2010-04-08 00:00,pressure,2010-04-08 01:12,72,missing,missing,missing,none,none,missing
+Calumet Harbor,gauge17,2010-04-08 00:00,wind,2010-04-08 01:12,72,missing,missing,missing,none,none,none
+Calumet Harbor,gauge17,2010-05-02 19:00,pressure,2010-05-02 20:06,66,none,none,outside,missing,none,none
+Calumet Harbor,gauge17,2010-05-02 19:00,wind,2010-05-02 20:06,66,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2010-05-07 15:00,pressure,2010-05-07 16:54,114,none,none,outside,none,-6,none
+Calumet Harbor,gauge17,2010-05-07 15:00,wind,2010-05-07 16:54,114,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2010-05-07 18:00,pressure,2010-05-07 18:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2010-05-07 18:00,wind,2010-05-07 18:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2010-05-07 21:00,pressure,2010-05-07 21:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2010-05-07 21:00,wind,2010-05-07 21:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2010-05-08 03:00,pressure,2010-05-08 03:30,30,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2010-05-08 03:00,wind,2010-05-08 03:30,30,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2010-05-08 06:00,pressure,2010-05-08 07:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-05-08 06:00,wind,2010-05-08 07:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-05-13 05:00,pressure,2010-05-13 06:42,102,none,none,none,none,none,60
+Calumet Harbor,gauge17,2010-05-13 05:00,wind,2010-05-13 06:42,102,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2010-05-13 08:00,pressure,2010-05-13 08:42,42,none,none,none,none,-12,none
+Calumet Harbor,gauge17,2010-05-13 08:00,wind,2010-05-13 08:42,42,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2010-05-13 11:00,pressure,2010-05-13 12:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-05-13 11:00,wind,2010-05-13 12:06,66,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2010-05-13 14:00,pressure,2010-05-13 14:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-05-13 14:00,wind,2010-05-13 14:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-05-13 17:00,pressure,2010-05-13 18:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-05-13 17:00,wind,2010-05-13 18:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-05-13 20:00,pressure,2010-05-13 21:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-05-13 20:00,wind,2010-05-13 21:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-05-13 23:00,pressure,2010-05-14 00:30,90,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-05-13 23:00,wind,2010-05-14 00:30,90,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-05-14 02:00,pressure,2010-05-14 03:30,90,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-05-14 02:00,wind,2010-05-14 03:30,90,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-05-14 05:00,pressure,2010-05-14 05:36,36,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2010-05-14 05:00,wind,2010-05-14 05:36,36,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2010-06-06 09:00,pressure,2010-06-06 09:30,30,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2010-06-06 09:00,wind,2010-06-06 09:30,30,none,none,outside,missing,none,none
+Calumet Harbor,gauge17,2010-06-19 04:00,pressure,2010-06-19 04:30,30,none,none,none,none,none,24
+Calumet Harbor,gauge17,2010-06-19 04:00,wind,2010-06-19 04:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-06-19 07:00,pressure,2010-06-19 08:18,78,-24,before_start,missing,none,30,none
+Calumet Harbor,gauge17,2010-06-19 07:00,wind,2010-06-19 08:18,78,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2010-06-19 10:00,pressure,2010-06-19 10:48,48,none,none,none,none,6,none
+Calumet Harbor,gauge17,2010-06-19 10:00,wind,2010-06-19 10:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-06-19 13:00,pressure,2010-06-19 14:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-06-19 13:00,wind,2010-06-19 14:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-06-19 16:00,pressure,2010-06-19 17:00,60,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2010-06-19 16:00,wind,2010-06-19 17:00,60,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2010-06-19 19:00,pressure,2010-06-19 19:30,30,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2010-06-19 19:00,wind,2010-06-19 19:30,30,missing,missing,missing,none,none,none
+Calumet Harbor,gauge17,2010-06-22 06:00,pressure,2010-06-22 08:24,144,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-06-22 06:00,wind,2010-06-22 08:24,144,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-06-22 09:00,pressure,2010-06-22 11:00,120,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2010-06-22 09:00,wind,2010-06-22 11:00,120,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2010-06-23 13:00,pressure,2010-06-23 15:00,120,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-06-23 13:00,wind,2010-06-23 15:00,120,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-06-23 16:00,pressure,2010-06-23 17:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-06-23 16:00,wind,2010-06-23 17:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-06-23 19:00,pressure,2010-06-23 21:06,126,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-06-23 19:00,wind,2010-06-23 21:06,126,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2010-06-23 22:00,pressure,2010-06-24 00:18,138,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2010-06-23 22:00,wind,2010-06-24 00:18,138,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2010-06-24 01:00,pressure,2010-06-24 02:42,102,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2010-06-24 01:00,wind,2010-06-24 02:42,102,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2010-06-24 04:00,pressure,2010-06-24 05:00,60,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2010-06-24 04:00,wind,2010-06-24 05:00,60,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2010-07-15 10:00,pressure,2010-07-15 10:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-07-15 10:00,wind,2010-07-15 10:48,48,none,none,missing,missing,none,none
+Calumet Harbor,gauge17,2010-07-15 13:00,pressure,2010-07-15 15:48,168,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-07-15 13:00,wind,2010-07-15 15:48,168,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-07-24 13:00,pressure,2010-07-24 14:06,66,none,none,missing,none,48,none
+Calumet Harbor,gauge17,2010-07-24 13:00,wind,2010-07-24 14:06,66,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2010-07-24 16:00,pressure,2010-07-24 16:48,48,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2010-07-24 16:00,wind,2010-07-24 16:48,48,none,none,missing,none,missing,none
+Calumet Harbor,gauge17,2010-07-24 19:00,pressure,2010-07-24 19:42,42,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2010-07-24 19:00,wind,2010-07-24 19:42,42,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2010-08-08 17:00,pressure,2010-08-08 18:48,108,none,none,none,none,none,none
+Calumet Harbor,gauge17,2010-08-08 17:00,wind,2010-08-08 18:48,108,-12,before_start,none,missing,none,none
+Calumet Harbor,gauge17,2010-09-06 17:00,pressure,2010-09-06 17:30,30,none,none,outside,none,missing,none
+Calumet Harbor,gauge17,2010-09-06 17:00,wind,2010-09-06 17:30,30,none,none,outside,none,missing,none
+Calumet Harbor,gauge17,2010-09-18 17:00,pressure,2010-09-18 20:12,192,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2010-09-18 17:00,wind,2010-09-18 20:12,192,missing,missing,none,missing,none,none
+Calumet Harbor,gauge17,2010-09-18 20:00,pressure,2010-09-18 20:42,42,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2010-09-18 20:00,wind,2010-09-18 20:42,42,missing,missing,none,missing,none,none
+Calumet Harbor,gauge17,2010-09-18 23:00,pressure,2010-09-18 23:30,30,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2010-09-18 23:00,wind,2010-09-18 23:30,30,none,none,none,missing,missing,missing
+Calumet Harbor,gauge17,2010-09-19 02:00,pressure,2010-09-19 05:00,180,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2010-09-19 02:00,wind,2010-09-19 05:00,180,none,none,none,missing,missing,none
+Calumet Harbor,gauge17,2010-09-19 05:00,pressure,2010-09-19 05:30,30,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2010-09-19 05:00,wind,2010-09-19 05:30,30,none,none,none,missing,missing,none
+Calumet Harbor,gauge17,2011-03-21 01:00,pressure,2011-03-21 01:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-03-21 01:00,wind,2011-03-21 01:36,36,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2011-03-21 04:00,pressure,2011-03-21 05:36,96,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-03-21 04:00,wind,2011-03-21 05:36,96,none,none,missing,missing,none,none
+Calumet Harbor,gauge17,2011-03-21 07:00,pressure,2011-03-21 09:06,126,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-03-21 07:00,wind,2011-03-21 09:06,126,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-03-21 10:00,pressure,2011-03-21 11:54,114,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-03-21 10:00,wind,2011-03-21 11:54,114,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2011-03-21 13:00,pressure,2011-03-21 13:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-03-21 13:00,wind,2011-03-21 13:42,42,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2011-03-22 20:00,pressure,2011-03-22 21:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-03-22 20:00,wind,2011-03-22 21:24,84,12,at_or_after,none,none,none,none
+Calumet Harbor,gauge17,2011-03-23 08:00,pressure,2011-03-23 09:48,108,42,at_or_after,none,none,30,none
+Calumet Harbor,gauge17,2011-03-23 08:00,wind,2011-03-23 09:48,108,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-03-23 11:00,pressure,2011-03-23 12:42,102,none,none,none,none,48,none
+Calumet Harbor,gauge17,2011-03-23 11:00,wind,2011-03-23 12:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-03-23 14:00,pressure,2011-03-23 16:42,162,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-03-23 14:00,wind,2011-03-23 16:42,162,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-03-23 17:00,pressure,2011-03-23 17:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-03-23 17:00,wind,2011-03-23 17:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-03-23 20:00,pressure,2011-03-23 20:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-03-23 20:00,wind,2011-03-23 20:54,54,none,none,none,none,none,-12
+Calumet Harbor,gauge17,2011-03-23 23:00,pressure,2011-03-24 01:54,174,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-03-23 23:00,wind,2011-03-24 01:54,174,missing,missing,none,missing,48,missing
+Calumet Harbor,gauge17,2011-04-03 19:00,pressure,2011-04-03 20:00,60,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2011-04-03 19:00,wind,2011-04-03 20:00,60,none,none,outside,-18,none,none
+Calumet Harbor,gauge17,2011-04-03 22:00,pressure,2011-04-03 22:42,42,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2011-04-03 22:00,wind,2011-04-03 22:42,42,none,none,outside,-24,none,none
+Calumet Harbor,gauge17,2011-04-04 01:00,pressure,2011-04-04 01:42,42,none,none,outside,none,none,missing
+Calumet Harbor,gauge17,2011-04-04 01:00,wind,2011-04-04 01:42,42,none,none,outside,36,none,missing
+Calumet Harbor,gauge17,2011-04-04 04:00,pressure,2011-04-04 05:48,108,missing,missing,outside,none,none,none
+Calumet Harbor,gauge17,2011-04-04 04:00,wind,2011-04-04 05:48,108,missing,missing,outside,none,none,none
+Calumet Harbor,gauge17,2011-04-04 07:00,pressure,2011-04-04 07:48,48,none,none,outside,none,missing,none
+Calumet Harbor,gauge17,2011-04-04 07:00,wind,2011-04-04 07:48,48,none,none,outside,none,missing,none
+Calumet Harbor,gauge17,2011-04-04 10:00,pressure,2011-04-04 11:36,96,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2011-04-04 10:00,wind,2011-04-04 11:36,96,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2011-04-04 13:00,pressure,2011-04-04 13:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2011-04-04 13:00,wind,2011-04-04 13:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2011-04-04 19:00,pressure,2011-04-04 19:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2011-04-04 19:00,wind,2011-04-04 19:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2011-04-10 19:00,pressure,2011-04-10 20:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-04-10 19:00,wind,2011-04-10 20:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-04-11 10:00,pressure,2011-04-11 11:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-04-11 10:00,wind,2011-04-11 11:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-04-19 23:00,pressure,2011-04-20 00:42,102,18,at_or_after,none,none,none,none
+Calumet Harbor,gauge17,2011-04-19 23:00,wind,2011-04-20 00:42,102,12,at_or_after,none,none,none,none
+Calumet Harbor,gauge17,2011-04-20 02:00,pressure,2011-04-20 03:18,78,none,none,none,none,42,none
+Calumet Harbor,gauge17,2011-04-20 02:00,wind,2011-04-20 03:18,78,none,none,none,none,36,none
+Calumet Harbor,gauge17,2011-04-20 05:00,pressure,2011-04-20 06:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-04-20 05:00,wind,2011-04-20 06:18,78,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2011-04-20 08:00,pressure,2011-04-20 09:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-04-20 08:00,wind,2011-04-20 09:42,102,none,none,missing,missing,none,none
+Calumet Harbor,gauge17,2011-04-20 11:00,pressure,2011-04-20 13:36,156,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-04-20 11:00,wind,2011-04-20 13:36,156,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2011-04-22 23:00,pressure,2011-04-23 00:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-04-22 23:00,wind,2011-04-23 00:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-04-23 02:00,pressure,2011-04-23 04:00,120,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-04-23 02:00,wind,2011-04-23 04:00,120,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-04-23 08:00,pressure,2011-04-23 08:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-04-23 08:00,wind,2011-04-23 08:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-05-10 01:00,pressure,2011-05-10 01:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-05-10 01:00,wind,2011-05-10 01:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-05-28 15:00,pressure,2011-05-28 15:42,42,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-28 15:00,wind,2011-05-28 15:42,42,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-28 18:00,pressure,2011-05-28 18:42,42,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-28 18:00,wind,2011-05-28 18:42,42,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-28 21:00,pressure,2011-05-28 23:18,138,none,none,none,outside,30,none
+Calumet Harbor,gauge17,2011-05-28 21:00,wind,2011-05-28 23:18,138,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-29 00:00,pressure,2011-05-29 03:18,198,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-29 00:00,wind,2011-05-29 03:18,198,missing,missing,none,outside,none,missing
+Calumet Harbor,gauge17,2011-05-29 03:00,pressure,2011-05-29 03:42,42,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-29 03:00,wind,2011-05-29 03:42,42,missing,missing,none,outside,none,missing
+Calumet Harbor,gauge17,2011-05-29 21:00,pressure,2011-05-29 23:36,156,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-29 21:00,wind,2011-05-29 23:36,156,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-30 00:00,pressure,2011-05-30 00:54,54,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-30 00:00,wind,2011-05-30 00:54,54,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-30 03:00,pressure,2011-05-30 04:18,78,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-30 03:00,wind,2011-05-30 04:18,78,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-30 06:00,pressure,2011-05-30 07:12,72,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-30 06:00,wind,2011-05-30 07:12,72,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-30 09:00,pressure,2011-05-30 10:54,114,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-30 09:00,wind,2011-05-30 10:54,114,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-30 12:00,pressure,2011-05-30 13:54,114,none,none,none,outside,none,missing
+Calumet Harbor,gauge17,2011-05-30 12:00,wind,2011-05-30 13:54,114,none,none,none,outside,none,missing
+Calumet Harbor,gauge17,2011-05-30 15:00,pressure,2011-05-30 16:24,84,missing,missing,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-30 15:00,wind,2011-05-30 16:24,84,missing,missing,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-30 18:00,pressure,2011-05-30 18:54,54,none,none,none,outside,missing,none
+Calumet Harbor,gauge17,2011-05-30 18:00,wind,2011-05-30 18:54,54,none,none,none,outside,missing,none
+Calumet Harbor,gauge17,2011-05-31 05:00,pressure,2011-05-31 06:54,114,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-05-31 05:00,wind,2011-05-31 06:54,114,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-06-09 06:00,pressure,2011-06-09 07:06,66,48,at_or_after,none,none,-30,6
+Calumet Harbor,gauge17,2011-06-09 06:00,wind,2011-06-09 07:06,66,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2011-06-09 09:00,pressure,2011-06-09 11:00,120,none,none,none,none,-6,none
+Calumet Harbor,gauge17,2011-06-09 09:00,wind,2011-06-09 11:00,120,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2011-06-09 12:00,pressure,2011-06-09 12:42,42,0,at_or_after,none,none,30,none
+Calumet Harbor,gauge17,2011-06-09 12:00,wind,2011-06-09 12:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-06-09 15:00,pressure,2011-06-09 15:36,36,none,none,none,none,6,none
+Calumet Harbor,gauge17,2011-06-09 15:00,wind,2011-06-09 15:36,36,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2011-06-09 18:00,pressure,2011-06-09 18:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-06-09 18:00,wind,2011-06-09 18:30,30,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2011-06-10 00:00,pressure,2011-06-10 01:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-06-10 00:00,wind,2011-06-10 01:42,102,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2011-06-10 15:00,pressure,2011-06-10 17:00,120,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-06-10 15:00,wind,2011-06-10 17:00,120,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2011-06-10 18:00,pressure,2011-06-10 19:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-06-10 18:00,wind,2011-06-10 19:42,102,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2011-06-10 21:00,pressure,2011-06-10 21:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-06-10 21:00,wind,2011-06-10 21:30,30,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2011-06-15 18:00,pressure,2011-06-15 20:42,162,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-06-15 18:00,wind,2011-06-15 20:42,162,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-06-22 11:00,pressure,2011-06-22 14:12,192,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2011-06-22 11:00,wind,2011-06-22 14:12,192,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2011-07-01 01:00,pressure,2011-07-01 02:18,78,none,none,outside,none,outside,none
+Calumet Harbor,gauge17,2011-07-01 01:00,wind,2011-07-01 02:18,78,none,none,outside,missing,outside,none
+Calumet Harbor,gauge17,2011-07-01 04:00,pressure,2011-07-01 05:36,96,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2011-07-01 04:00,wind,2011-07-01 05:36,96,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2011-07-01 10:00,pressure,2011-07-01 11:06,66,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2011-07-01 10:00,wind,2011-07-01 11:06,66,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2011-07-01 13:00,pressure,2011-07-01 15:06,126,none,none,outside,none,none,-18
+Calumet Harbor,gauge17,2011-07-01 13:00,wind,2011-07-01 15:06,126,none,none,outside,none,none,-6
+Calumet Harbor,gauge17,2011-07-01 19:00,pressure,2011-07-01 20:30,90,none,none,outside,none,18,none
+Calumet Harbor,gauge17,2011-07-01 19:00,wind,2011-07-01 20:30,90,none,none,outside,none,30,none
+Calumet Harbor,gauge17,2011-07-01 22:00,pressure,2011-07-02 00:06,126,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2011-07-01 22:00,wind,2011-07-02 00:06,126,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2011-07-11 17:00,pressure,2011-07-11 17:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-07-11 17:00,wind,2011-07-11 17:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-07-11 20:00,pressure,2011-07-11 21:06,66,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2011-07-11 20:00,wind,2011-07-11 21:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-07-11 23:00,pressure,2011-07-11 23:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-07-11 23:00,wind,2011-07-11 23:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-07-20 12:00,pressure,2011-07-20 13:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-07-20 12:00,wind,2011-07-20 13:12,72,none,none,none,none,missing,none
+Calumet Harbor,gauge17,2011-07-24 00:00,pressure,2011-07-24 01:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-07-24 00:00,wind,2011-07-24 01:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2011-07-28 06:00,pressure,2011-07-28 07:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-07-28 06:00,wind,2011-07-28 07:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-07-28 09:00,pressure,2011-07-28 12:06,186,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-07-28 09:00,wind,2011-07-28 12:06,186,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2011-08-03 02:00,pressure,2011-08-03 02:36,36,30,at_or_after,outside,none,none,none
+Calumet Harbor,gauge17,2011-08-03 02:00,wind,2011-08-03 02:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2011-08-03 05:00,pressure,2011-08-03 06:24,84,none,none,outside,none,-18,none
+Calumet Harbor,gauge17,2011-08-03 05:00,wind,2011-08-03 06:24,84,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2012-03-30 16:00,pressure,2012-03-30 18:06,126,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-03-30 16:00,wind,2012-03-30 18:06,126,none,none,none,outside,none,missing
+Calumet Harbor,gauge17,2012-03-30 19:00,pressure,2012-03-30 22:00,180,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-03-30 19:00,wind,2012-03-30 22:00,180,none,none,missing,outside,none,none
+Calumet Harbor,gauge17,2012-04-02 07:00,pressure,2012-04-02 07:48,48,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2012-04-02 07:00,wind,2012-04-02 07:48,48,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2012-04-03 15:00,pressure,2012-04-03 16:12,72,none,none,outside,missing,none,none
+Calumet Harbor,gauge17,2012-04-03 15:00,wind,2012-04-03 16:12,72,missing,missing,outside,missing,none,none
+Calumet Harbor,gauge17,2012-04-03 18:00,pressure,2012-04-03 19:06,66,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2012-04-03 18:00,wind,2012-04-03 19:06,66,none,none,outside,none,missing,none
+Calumet Harbor,gauge17,2012-05-02 19:00,pressure,2012-05-02 21:36,156,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2012-05-02 19:00,wind,2012-05-02 21:36,156,none,none,outside,missing,none,none
+Calumet Harbor,gauge17,2012-05-03 16:00,pressure,2012-05-03 16:54,54,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2012-05-03 16:00,wind,2012-05-03 16:54,54,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2012-05-04 04:00,pressure,2012-05-04 06:36,156,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2012-05-04 04:00,wind,2012-05-04 06:36,156,none,none,outside,none,-24,none
+Calumet Harbor,gauge17,2012-05-04 07:00,pressure,2012-05-04 07:48,48,none,none,outside,none,none,24
+Calumet Harbor,gauge17,2012-05-04 07:00,wind,2012-05-04 07:48,48,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2012-05-04 10:00,pressure,2012-05-04 11:24,84,-12,before_start,outside,none,none,none
+Calumet Harbor,gauge17,2012-05-04 10:00,wind,2012-05-04 11:24,84,missing,missing,outside,none,none,none
+Calumet Harbor,gauge17,2012-05-06 07:00,pressure,2012-05-06 07:42,42,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2012-05-06 07:00,wind,2012-05-06 07:42,42,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2012-05-26 11:00,pressure,2012-05-26 12:18,78,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-26 11:00,wind,2012-05-26 12:18,78,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-26 17:00,pressure,2012-05-26 19:36,156,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-26 17:00,wind,2012-05-26 19:36,156,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-26 20:00,pressure,2012-05-26 20:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-26 20:00,wind,2012-05-26 20:36,36,none,none,none,outside,none,missing
+Calumet Harbor,gauge17,2012-05-26 23:00,pressure,2012-05-27 00:12,72,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-26 23:00,wind,2012-05-27 00:12,72,missing,missing,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-27 02:00,pressure,2012-05-27 04:54,174,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-27 02:00,wind,2012-05-27 04:54,174,none,none,none,outside,missing,none
+Calumet Harbor,gauge17,2012-05-27 05:00,pressure,2012-05-27 06:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-27 05:00,wind,2012-05-27 06:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-27 08:00,pressure,2012-05-27 08:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-27 08:00,wind,2012-05-27 08:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-27 11:00,pressure,2012-05-27 11:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-27 11:00,wind,2012-05-27 11:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-27 14:00,pressure,2012-05-27 14:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-27 14:00,wind,2012-05-27 14:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-27 17:00,pressure,2012-05-27 18:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-27 17:00,wind,2012-05-27 18:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-27 20:00,pressure,2012-05-27 22:00,120,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-27 20:00,wind,2012-05-27 22:00,120,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-27 23:00,pressure,2012-05-28 00:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-27 23:00,wind,2012-05-28 00:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-28 02:00,pressure,2012-05-28 03:48,108,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-28 02:00,wind,2012-05-28 03:48,108,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-28 05:00,pressure,2012-05-28 05:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-28 05:00,wind,2012-05-28 05:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-05-28 08:00,pressure,2012-05-28 10:06,126,none,none,missing,outside,none,none
+Calumet Harbor,gauge17,2012-05-28 08:00,wind,2012-05-28 10:06,126,none,none,missing,outside,none,none
+Calumet Harbor,gauge17,2012-06-30 06:00,pressure,2012-06-30 09:00,180,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-06-30 06:00,wind,2012-06-30 09:00,180,none,none,missing,outside,none,none
+Calumet Harbor,gauge17,2012-06-30 12:00,pressure,2012-06-30 13:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-06-30 12:00,wind,2012-06-30 13:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-07-24 13:00,pressure,2012-07-24 13:36,36,none,none,none,missing,48,none
+Calumet Harbor,gauge17,2012-07-24 13:00,wind,2012-07-24 13:36,36,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2012-07-26 14:00,pressure,2012-07-26 14:48,48,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-07-26 14:00,wind,2012-07-26 14:48,48,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-07-31 10:00,pressure,2012-07-31 10:42,42,none,none,42,outside,54,missing
+Calumet Harbor,gauge17,2012-07-31 10:00,wind,2012-07-31 10:42,42,none,none,60,outside,none,missing
+Calumet Harbor,gauge17,2012-08-05 04:00,pressure,2012-08-05 04:42,42,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2012-08-05 04:00,wind,2012-08-05 04:42,42,none,none,outside,missing,none,none
+Calumet Harbor,gauge17,2012-08-05 07:00,pressure,2012-08-05 07:30,30,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2012-08-05 07:00,wind,2012-08-05 07:30,30,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2012-10-26 08:00,pressure,2012-10-26 09:12,72,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2012-10-26 08:00,wind,2012-10-26 09:12,72,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2013-04-10 01:00,pressure,2013-04-10 03:00,120,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-10 01:00,wind,2013-04-10 03:00,120,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-10 16:00,pressure,2013-04-10 16:48,48,-30,before_start,none,none,none,-24
+Calumet Harbor,gauge17,2013-04-10 16:00,wind,2013-04-10 16:48,48,none,none,none,none,none,-24
+Calumet Harbor,gauge17,2013-04-10 19:00,pressure,2013-04-10 19:48,48,-24,before_start,missing,54,-30,-24
+Calumet Harbor,gauge17,2013-04-10 19:00,wind,2013-04-10 19:48,48,-24,before_start,missing,none,none,none
+Calumet Harbor,gauge17,2013-04-10 22:00,pressure,2013-04-10 23:30,90,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2013-04-10 22:00,wind,2013-04-10 23:30,90,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-11 01:00,pressure,2013-04-11 04:12,192,none,none,none,none,none,0
+Calumet Harbor,gauge17,2013-04-11 01:00,wind,2013-04-11 04:12,192,42,at_or_after,none,none,none,6
+Calumet Harbor,gauge17,2013-04-11 04:00,pressure,2013-04-11 05:12,72,none,none,none,48,none,none
+Calumet Harbor,gauge17,2013-04-11 04:00,wind,2013-04-11 05:12,72,-18,before_start,none,none,none,none
+Calumet Harbor,gauge17,2013-04-11 07:00,pressure,2013-04-11 10:12,192,none,none,none,-30,0,none
+Calumet Harbor,gauge17,2013-04-11 07:00,wind,2013-04-11 10:12,192,none,none,none,-30,6,none
+Calumet Harbor,gauge17,2013-04-11 10:00,pressure,2013-04-11 10:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-11 10:00,wind,2013-04-11 10:48,48,none,none,none,none,-30,none
+Calumet Harbor,gauge17,2013-04-11 13:00,pressure,2013-04-11 14:12,72,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2013-04-11 13:00,wind,2013-04-11 14:12,72,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2013-04-11 16:00,pressure,2013-04-11 16:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-11 16:00,wind,2013-04-11 16:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-11 19:00,pressure,2013-04-11 22:18,198,none,none,none,12,none,none
+Calumet Harbor,gauge17,2013-04-11 19:00,wind,2013-04-11 22:18,198,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-16 12:00,pressure,2013-04-16 12:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-16 12:00,wind,2013-04-16 12:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-17 23:00,pressure,2013-04-18 00:12,72,48,at_or_after,none,none,-30,none
+Calumet Harbor,gauge17,2013-04-17 23:00,wind,2013-04-18 00:12,72,none,none,none,none,0,none
+Calumet Harbor,gauge17,2013-04-18 02:00,pressure,2013-04-18 03:06,66,none,none,none,none,54,-6
+Calumet Harbor,gauge17,2013-04-18 02:00,wind,2013-04-18 03:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-18 05:00,pressure,2013-04-18 06:18,78,-18,before_start,54,none,none,24
+Calumet Harbor,gauge17,2013-04-18 05:00,wind,2013-04-18 06:18,78,none,none,60,none,none,24
+Calumet Harbor,gauge17,2013-04-18 08:00,pressure,2013-04-18 09:42,102,0,at_or_after,none,none,42,6
+Calumet Harbor,gauge17,2013-04-18 08:00,wind,2013-04-18 09:42,102,0,at_or_after,none,none,none,none
+Calumet Harbor,gauge17,2013-04-18 11:00,pressure,2013-04-18 11:48,48,60,at_or_after,none,none,54,none
+Calumet Harbor,gauge17,2013-04-18 11:00,wind,2013-04-18 11:48,48,none,none,none,none,54,none
+Calumet Harbor,gauge17,2013-04-18 14:00,pressure,2013-04-18 15:18,78,none,none,missing,none,30,none
+Calumet Harbor,gauge17,2013-04-18 14:00,wind,2013-04-18 15:18,78,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2013-04-18 17:00,pressure,2013-04-18 18:48,108,none,none,none,none,none,42
+Calumet Harbor,gauge17,2013-04-18 17:00,wind,2013-04-18 18:48,108,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-18 20:00,pressure,2013-04-18 21:12,72,-24,before_start,none,none,none,42
+Calumet Harbor,gauge17,2013-04-18 20:00,wind,2013-04-18 21:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-18 23:00,pressure,2013-04-18 23:30,30,none,none,none,none,18,none
+Calumet Harbor,gauge17,2013-04-18 23:00,wind,2013-04-18 23:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-19 02:00,pressure,2013-04-19 03:30,90,none,none,none,none,24,none
+Calumet Harbor,gauge17,2013-04-19 02:00,wind,2013-04-19 03:30,90,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-19 05:00,pressure,2013-04-19 05:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-19 05:00,wind,2013-04-19 05:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-19 08:00,pressure,2013-04-19 09:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-19 08:00,wind,2013-04-19 09:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-19 11:00,pressure,2013-04-19 13:00,120,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-04-19 11:00,wind,2013-04-19 13:00,120,none,none,none,none,none,-12
+Calumet Harbor,gauge17,2013-05-29 11:00,pressure,2013-05-29 13:30,150,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2013-05-29 11:00,wind,2013-05-29 13:30,150,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2013-06-12 17:00,pressure,2013-06-12 18:24,84,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2013-06-12 17:00,wind,2013-06-12 18:24,84,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2013-06-12 20:00,pressure,2013-06-12 21:00,60,none,none,none,none,missing,none
+Calumet Harbor,gauge17,2013-06-12 20:00,wind,2013-06-12 21:00,60,none,none,none,none,missing,none
+Calumet Harbor,gauge17,2013-06-12 23:00,pressure,2013-06-13 01:24,144,30,at_or_after,none,none,60,missing
+Calumet Harbor,gauge17,2013-06-12 23:00,wind,2013-06-13 01:24,144,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2013-06-13 02:00,pressure,2013-06-13 02:36,36,none,none,none,none,-12,missing
+Calumet Harbor,gauge17,2013-06-13 02:00,wind,2013-06-13 02:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-06-13 05:00,pressure,2013-06-13 06:30,90,none,none,none,none,missing,none
+Calumet Harbor,gauge17,2013-06-13 05:00,wind,2013-06-13 06:30,90,none,none,none,none,missing,none
+Calumet Harbor,gauge17,2013-06-13 08:00,pressure,2013-06-13 10:54,174,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-06-13 08:00,wind,2013-06-13 10:54,174,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2013-06-13 11:00,pressure,2013-06-13 13:54,174,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2013-06-13 11:00,wind,2013-06-13 13:54,174,none,none,missing,none,none,missing
+Calumet Harbor,gauge17,2013-06-25 18:00,pressure,2013-06-25 19:42,102,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2013-06-25 18:00,wind,2013-06-25 19:42,102,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2013-06-25 21:00,pressure,2013-06-25 23:06,126,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2013-06-25 21:00,wind,2013-06-25 23:06,126,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2013-08-22 09:00,pressure,2013-08-22 09:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2013-08-22 09:00,wind,2013-08-22 09:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2014-04-13 01:00,pressure,2014-04-13 02:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2014-04-13 01:00,wind,2014-04-13 02:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2014-04-13 07:00,pressure,2014-04-13 07:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2014-04-13 07:00,wind,2014-04-13 07:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2014-04-13 10:00,pressure,2014-04-13 12:54,174,none,none,none,none,none,none
+Calumet Harbor,gauge17,2014-04-13 10:00,wind,2014-04-13 12:54,174,none,none,none,none,none,none
+Calumet Harbor,gauge17,2014-04-13 13:00,pressure,2014-04-13 15:30,150,none,none,none,none,none,none
+Calumet Harbor,gauge17,2014-04-13 13:00,wind,2014-04-13 15:30,150,none,none,none,none,none,none
+Calumet Harbor,gauge17,2014-04-13 16:00,pressure,2014-04-13 18:24,144,none,none,missing,missing,none,none
+Calumet Harbor,gauge17,2014-04-13 16:00,wind,2014-04-13 18:24,144,none,none,missing,missing,none,none
+Calumet Harbor,gauge17,2014-04-13 19:00,pressure,2014-04-13 20:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2014-04-13 19:00,wind,2014-04-13 20:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2014-04-14 01:00,pressure,2014-04-14 01:36,36,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2014-04-14 01:00,wind,2014-04-14 01:36,36,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2014-04-14 04:00,pressure,2014-04-14 06:06,126,none,none,none,none,none,none
+Calumet Harbor,gauge17,2014-04-14 04:00,wind,2014-04-14 06:06,126,42,at_or_after,none,none,6,none
+Calumet Harbor,gauge17,2014-04-14 10:00,pressure,2014-04-14 11:24,84,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2014-04-14 10:00,wind,2014-04-14 11:24,84,missing,missing,none,none,-24,36
+Calumet Harbor,gauge17,2014-05-07 22:00,pressure,2014-05-07 23:00,60,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2014-05-07 22:00,wind,2014-05-07 23:00,60,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2014-05-08 07:00,pressure,2014-05-08 07:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2014-05-08 07:00,wind,2014-05-08 07:54,54,none,none,none,-30,none,none
+Calumet Harbor,gauge17,2014-05-08 13:00,pressure,2014-05-08 13:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2014-05-08 13:00,wind,2014-05-08 13:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2014-06-17 16:00,pressure,2014-06-17 17:12,72,missing,missing,none,none,none,missing
+Calumet Harbor,gauge17,2014-06-17 16:00,wind,2014-06-17 17:12,72,missing,missing,none,none,none,missing
+Calumet Harbor,gauge17,2014-06-18 18:00,pressure,2014-06-18 18:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2014-06-18 18:00,wind,2014-06-18 18:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2014-06-18 21:00,pressure,2014-06-18 21:36,36,missing,missing,none,none,none,missing
+Calumet Harbor,gauge17,2014-06-18 21:00,wind,2014-06-18 21:36,36,missing,missing,none,none,none,missing
+Calumet Harbor,gauge17,2014-06-19 00:00,pressure,2014-06-19 00:54,54,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2014-06-19 00:00,wind,2014-06-19 00:54,54,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2014-06-19 03:00,pressure,2014-06-19 05:42,162,none,none,none,none,missing,none
+Calumet Harbor,gauge17,2014-06-19 03:00,wind,2014-06-19 05:42,162,none,none,none,none,missing,none
+Calumet Harbor,gauge17,2014-06-30 11:00,pressure,2014-06-30 12:36,96,none,none,none,outside,18,none
+Calumet Harbor,gauge17,2014-06-30 11:00,wind,2014-06-30 12:36,96,none,none,none,outside,54,none
+Calumet Harbor,gauge17,2014-07-01 05:00,pressure,2014-07-01 05:42,42,-18,before_start,outside,none,0,none
+Calumet Harbor,gauge17,2014-07-01 05:00,wind,2014-07-01 05:42,42,none,none,outside,none,54,none
+Calumet Harbor,gauge17,2014-07-01 08:00,pressure,2014-07-01 08:36,36,none,none,outside,none,-12,none
+Calumet Harbor,gauge17,2014-07-01 08:00,wind,2014-07-01 08:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2014-07-01 11:00,pressure,2014-07-01 13:12,132,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2014-07-01 11:00,wind,2014-07-01 13:12,132,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2014-07-01 17:00,pressure,2014-07-01 17:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2014-07-01 17:00,wind,2014-07-01 17:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2014-07-01 23:00,pressure,2014-07-02 00:06,66,none,none,outside,none,none,missing
+Calumet Harbor,gauge17,2014-07-01 23:00,wind,2014-07-02 00:06,66,none,none,outside,none,none,missing
+Calumet Harbor,gauge17,2014-07-02 05:00,pressure,2014-07-02 06:24,84,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2014-07-02 05:00,wind,2014-07-02 06:24,84,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2014-07-02 08:00,pressure,2014-07-02 10:42,162,missing,missing,outside,none,missing,none
+Calumet Harbor,gauge17,2014-07-02 08:00,wind,2014-07-02 10:42,162,missing,missing,outside,none,missing,none
+Calumet Harbor,gauge17,2014-09-04 20:00,pressure,2014-09-04 20:48,48,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2014-09-04 20:00,wind,2014-09-04 20:48,48,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2014-09-04 23:00,pressure,2014-09-04 23:42,42,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2014-09-04 23:00,wind,2014-09-04 23:42,42,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2014-09-05 02:00,pressure,2014-09-05 03:24,84,none,none,outside,none,none,missing
+Calumet Harbor,gauge17,2014-09-05 02:00,wind,2014-09-05 03:24,84,none,none,outside,none,none,missing
+Calumet Harbor,gauge17,2014-09-05 05:00,pressure,2014-09-05 05:36,36,missing,missing,outside,none,none,none
+Calumet Harbor,gauge17,2014-09-05 05:00,wind,2014-09-05 05:36,36,missing,missing,outside,none,none,none
+Calumet Harbor,gauge17,2014-09-05 08:00,pressure,2014-09-05 10:54,174,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2014-09-05 08:00,wind,2014-09-05 10:54,174,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2014-09-05 11:00,pressure,2014-09-05 11:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2014-09-05 11:00,wind,2014-09-05 11:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2014-09-06 09:00,pressure,2014-09-06 10:18,78,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2014-09-06 09:00,wind,2014-09-06 10:18,78,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2015-04-09 17:00,pressure,2015-04-09 17:42,42,none,none,none,none,missing,missing
+Calumet Harbor,gauge17,2015-04-09 17:00,wind,2015-04-09 17:42,42,none,none,none,none,missing,missing
+Calumet Harbor,gauge17,2015-04-09 20:00,pressure,2015-04-09 21:36,96,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2015-04-09 20:00,wind,2015-04-09 21:36,96,missing,missing,none,none,none,60
+Calumet Harbor,gauge17,2015-04-10 05:00,pressure,2015-04-10 05:48,48,missing,missing,missing,missing,none,none
+Calumet Harbor,gauge17,2015-04-10 05:00,wind,2015-04-10 05:48,48,missing,missing,missing,missing,none,24
+Calumet Harbor,gauge17,2015-04-10 08:00,pressure,2015-04-10 10:00,120,none,none,none,missing,missing,none
+Calumet Harbor,gauge17,2015-04-10 08:00,wind,2015-04-10 10:00,120,none,none,none,missing,missing,none
+Calumet Harbor,gauge17,2015-04-10 11:00,pressure,2015-04-10 12:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2015-04-10 11:00,wind,2015-04-10 12:18,78,none,none,none,none,-6,none
+Calumet Harbor,gauge17,2015-04-10 14:00,pressure,2015-04-10 15:48,108,none,none,missing,missing,none,none
+Calumet Harbor,gauge17,2015-04-10 14:00,wind,2015-04-10 15:48,108,none,none,missing,missing,none,none
+Calumet Harbor,gauge17,2015-04-10 17:00,pressure,2015-04-10 17:54,54,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2015-04-10 17:00,wind,2015-04-10 17:54,54,none,none,none,missing,none,18
+Calumet Harbor,gauge17,2015-06-20 22:00,pressure,2015-06-20 22:54,54,none,none,none,none,-18,30
+Calumet Harbor,gauge17,2015-06-20 22:00,wind,2015-06-20 22:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2015-06-21 01:00,pressure,2015-06-21 02:00,60,24,at_or_after,none,none,none,none
+Calumet Harbor,gauge17,2015-06-21 01:00,wind,2015-06-21 02:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2015-06-21 04:00,pressure,2015-06-21 05:54,114,none,none,none,none,-30,none
+Calumet Harbor,gauge17,2015-06-21 04:00,wind,2015-06-21 05:54,114,none,none,none,none,none,none
+Calumet Harbor,gauge17,2015-06-21 07:00,pressure,2015-06-21 08:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2015-06-21 07:00,wind,2015-06-21 08:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2015-06-22 21:00,pressure,2015-06-22 21:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2015-06-22 21:00,wind,2015-06-22 21:42,42,-6,before_start,none,none,none,none
+Calumet Harbor,gauge17,2015-06-23 00:00,pressure,2015-06-23 01:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2015-06-23 00:00,wind,2015-06-23 01:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2015-06-23 06:00,pressure,2015-06-23 06:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2015-06-23 06:00,wind,2015-06-23 06:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2015-07-13 13:00,pressure,2015-07-13 13:36,36,-24,before_start,none,none,none,missing
+Calumet Harbor,gauge17,2015-07-13 13:00,wind,2015-07-13 13:36,36,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2015-07-13 16:00,pressure,2015-07-13 17:06,66,missing,missing,none,none,none,missing
+Calumet Harbor,gauge17,2015-07-13 16:00,wind,2015-07-13 17:06,66,missing,missing,none,none,none,missing
+Calumet Harbor,gauge17,2015-07-13 19:00,pressure,2015-07-13 19:36,36,missing,missing,none,missing,missing,none
+Calumet Harbor,gauge17,2015-07-13 19:00,wind,2015-07-13 19:36,36,missing,missing,none,missing,missing,none
+Calumet Harbor,gauge17,2015-07-13 22:00,pressure,2015-07-13 23:42,102,none,none,none,none,missing,-18
+Calumet Harbor,gauge17,2015-07-13 22:00,wind,2015-07-13 23:42,102,none,none,none,none,missing,-12
+Calumet Harbor,gauge17,2015-07-14 01:00,pressure,2015-07-14 03:30,150,missing,missing,none,none,none,missing
+Calumet Harbor,gauge17,2015-07-14 01:00,wind,2015-07-14 03:30,150,missing,missing,none,none,none,missing
+Calumet Harbor,gauge17,2015-07-18 18:00,pressure,2015-07-18 19:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2015-07-18 18:00,wind,2015-07-18 19:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2015-07-19 06:00,pressure,2015-07-19 08:54,174,none,none,none,none,none,none
+Calumet Harbor,gauge17,2015-07-19 06:00,wind,2015-07-19 08:54,174,none,none,none,none,none,none
+Calumet Harbor,gauge17,2015-08-02 23:00,pressure,2015-08-02 23:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2015-08-02 23:00,wind,2015-08-02 23:36,36,6,at_or_after,outside,none,none,none
+Calumet Harbor,gauge17,2015-08-03 02:00,pressure,2015-08-03 03:36,96,18,at_or_after,outside,none,none,none
+Calumet Harbor,gauge17,2015-08-03 02:00,wind,2015-08-03 03:36,96,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2015-08-03 05:00,pressure,2015-08-03 06:12,72,none,none,outside,none,42,none
+Calumet Harbor,gauge17,2015-08-03 05:00,wind,2015-08-03 06:12,72,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2015-08-03 08:00,pressure,2015-08-03 09:36,96,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2015-08-03 08:00,wind,2015-08-03 09:36,96,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2015-08-03 11:00,pressure,2015-08-03 12:30,90,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2015-08-03 11:00,wind,2015-08-03 12:30,90,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2015-08-15 04:00,pressure,2015-08-15 04:48,48,none,none,none,none,54,missing
+Calumet Harbor,gauge17,2015-08-15 04:00,wind,2015-08-15 04:48,48,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2016-03-31 02:00,pressure,2016-03-31 02:48,48,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2016-03-31 02:00,wind,2016-03-31 02:48,48,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2016-04-04 02:00,pressure,2016-04-04 03:18,78,0,at_or_after,outside,none,none,none
+Calumet Harbor,gauge17,2016-04-04 02:00,wind,2016-04-04 03:18,78,0,at_or_after,outside,none,none,none
+Calumet Harbor,gauge17,2016-04-06 09:00,pressure,2016-04-06 09:54,54,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2016-04-06 09:00,wind,2016-04-06 09:54,54,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2016-06-11 05:00,pressure,2016-06-11 06:18,78,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2016-06-11 05:00,wind,2016-06-11 06:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2016-07-22 00:00,pressure,2016-07-22 02:36,156,-12,before_start,none,none,none,none
+Calumet Harbor,gauge17,2016-07-22 00:00,wind,2016-07-22 02:36,156,none,none,none,none,none,none
+Calumet Harbor,gauge17,2016-07-24 11:00,pressure,2016-07-24 13:42,162,none,none,none,none,none,none
+Calumet Harbor,gauge17,2016-07-24 11:00,wind,2016-07-24 13:42,162,none,none,none,none,none,none
+Calumet Harbor,gauge17,2016-09-21 23:00,pressure,2016-09-22 00:00,60,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2016-09-21 23:00,wind,2016-09-22 00:00,60,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2017-03-01 11:00,pressure,2017-03-01 11:36,36,none,none,outside,none,missing,none
+Calumet Harbor,gauge17,2017-03-01 11:00,wind,2017-03-01 11:36,36,none,none,outside,none,missing,none
+Calumet Harbor,gauge17,2017-03-01 14:00,pressure,2017-03-01 15:12,72,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2017-03-01 14:00,wind,2017-03-01 15:12,72,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2017-03-01 17:00,pressure,2017-03-01 18:18,78,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2017-03-01 17:00,wind,2017-03-01 18:18,78,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2017-03-07 19:00,pressure,2017-03-07 21:12,132,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2017-03-07 19:00,wind,2017-03-07 21:12,132,none,none,outside,18,none,none
+Calumet Harbor,gauge17,2017-03-20 06:00,pressure,2017-03-20 07:00,60,30,at_or_after,none,none,none,none
+Calumet Harbor,gauge17,2017-03-20 06:00,wind,2017-03-20 07:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-03-24 06:00,pressure,2017-03-24 09:00,180,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-03-24 06:00,wind,2017-03-24 09:00,180,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-03-24 09:00,pressure,2017-03-24 09:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-03-24 09:00,wind,2017-03-24 09:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-03-24 15:00,pressure,2017-03-24 15:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-03-24 15:00,wind,2017-03-24 15:42,42,none,none,none,none,none,6
+Calumet Harbor,gauge17,2017-03-31 03:00,pressure,2017-03-31 03:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2017-03-31 03:00,wind,2017-03-31 03:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2017-03-31 06:00,pressure,2017-03-31 06:30,30,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2017-03-31 06:00,wind,2017-03-31 06:30,30,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2017-04-10 15:00,pressure,2017-04-10 16:24,84,none,none,none,missing,none,-24
+Calumet Harbor,gauge17,2017-04-10 15:00,wind,2017-04-10 16:24,84,-18,before_start,none,none,none,none
+Calumet Harbor,gauge17,2017-04-20 07:00,pressure,2017-04-20 09:42,162,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-04-20 07:00,wind,2017-04-20 09:42,162,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-04-20 10:00,pressure,2017-04-20 11:00,60,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2017-04-20 10:00,wind,2017-04-20 11:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-04-20 13:00,pressure,2017-04-20 13:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-04-20 13:00,wind,2017-04-20 13:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-04-20 16:00,pressure,2017-04-20 16:48,48,none,none,none,none,missing,none
+Calumet Harbor,gauge17,2017-04-20 16:00,wind,2017-04-20 16:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-04-20 19:00,pressure,2017-04-20 19:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-04-20 19:00,wind,2017-04-20 19:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-04-20 22:00,pressure,2017-04-20 23:54,114,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2017-04-20 22:00,wind,2017-04-20 23:54,114,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2017-04-21 01:00,pressure,2017-04-21 01:48,48,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2017-04-21 01:00,wind,2017-04-21 01:48,48,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2017-04-30 07:00,pressure,2017-04-30 07:48,48,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2017-04-30 07:00,wind,2017-04-30 07:48,48,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2017-04-30 10:00,pressure,2017-04-30 12:24,144,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2017-04-30 10:00,wind,2017-04-30 12:24,144,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2017-05-16 03:00,pressure,2017-05-16 03:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-05-16 03:00,wind,2017-05-16 03:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-05-16 06:00,pressure,2017-05-16 07:36,96,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-05-16 06:00,wind,2017-05-16 07:36,96,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-05-16 09:00,pressure,2017-05-16 09:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-05-16 09:00,wind,2017-05-16 09:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-05-16 15:00,pressure,2017-05-16 17:12,132,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2017-05-16 15:00,wind,2017-05-16 17:12,132,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2017-05-17 02:00,pressure,2017-05-17 04:30,150,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-05-17 02:00,wind,2017-05-17 04:30,150,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-06-20 23:00,pressure,2017-06-20 23:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-06-20 23:00,wind,2017-06-20 23:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-07-12 15:00,pressure,2017-07-12 15:36,36,-30,before_start,none,none,none,none
+Calumet Harbor,gauge17,2017-07-12 15:00,wind,2017-07-12 15:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-07-12 18:00,pressure,2017-07-12 18:30,30,none,none,none,none,-24,none
+Calumet Harbor,gauge17,2017-07-12 18:00,wind,2017-07-12 18:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-07-12 21:00,pressure,2017-07-12 21:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-07-12 21:00,wind,2017-07-12 21:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-07-20 10:00,pressure,2017-07-20 12:30,150,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-07-20 10:00,wind,2017-07-20 12:30,150,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-07-20 13:00,pressure,2017-07-20 13:36,36,0,at_or_after,none,none,42,none
+Calumet Harbor,gauge17,2017-07-20 13:00,wind,2017-07-20 13:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-07-20 16:00,pressure,2017-07-20 17:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2017-07-20 16:00,wind,2017-07-20 17:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-04-04 02:00,pressure,2018-04-04 04:48,168,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-04-04 02:00,wind,2018-04-04 04:48,168,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-04-04 05:00,pressure,2018-04-04 07:18,138,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-04-04 05:00,wind,2018-04-04 07:18,138,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-04-13 20:00,pressure,2018-04-13 22:06,126,-6,before_start,none,none,none,none
+Calumet Harbor,gauge17,2018-04-13 20:00,wind,2018-04-13 22:06,126,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-04-13 23:00,pressure,2018-04-14 00:00,60,none,none,none,none,60,none
+Calumet Harbor,gauge17,2018-04-13 23:00,wind,2018-04-14 00:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-04-14 05:00,pressure,2018-04-14 07:54,174,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-04-14 05:00,wind,2018-04-14 07:54,174,none,none,none,none,-12,-24
+Calumet Harbor,gauge17,2018-04-14 08:00,pressure,2018-04-14 09:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-04-14 08:00,wind,2018-04-14 09:00,60,12,at_or_after,none,none,none,-18
+Calumet Harbor,gauge17,2018-04-14 11:00,pressure,2018-04-14 11:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-04-14 11:00,wind,2018-04-14 11:30,30,12,at_or_after,none,none,42,none
+Calumet Harbor,gauge17,2018-04-15 01:00,pressure,2018-04-15 02:12,72,none,none,none,none,missing,-6
+Calumet Harbor,gauge17,2018-04-15 01:00,wind,2018-04-15 02:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-03 06:00,pressure,2018-05-03 07:00,60,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-05-03 06:00,wind,2018-05-03 07:00,60,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-05-03 09:00,pressure,2018-05-03 10:54,114,none,none,outside,missing,none,none
+Calumet Harbor,gauge17,2018-05-03 09:00,wind,2018-05-03 10:54,114,none,none,outside,missing,none,none
+Calumet Harbor,gauge17,2018-05-03 15:00,pressure,2018-05-03 18:18,198,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-05-03 15:00,wind,2018-05-03 18:18,198,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-05-03 21:00,pressure,2018-05-04 00:24,204,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-05-03 21:00,wind,2018-05-04 00:24,204,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-05-04 00:00,pressure,2018-05-04 01:24,84,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-05-04 00:00,wind,2018-05-04 01:24,84,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-05-11 21:00,pressure,2018-05-11 23:48,168,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-11 21:00,wind,2018-05-11 23:48,168,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-12 00:00,pressure,2018-05-12 00:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-12 00:00,wind,2018-05-12 00:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-13 05:00,pressure,2018-05-13 05:36,36,-6,before_start,none,none,none,none
+Calumet Harbor,gauge17,2018-05-13 05:00,wind,2018-05-13 05:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-13 08:00,pressure,2018-05-13 09:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-13 08:00,wind,2018-05-13 09:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-13 11:00,pressure,2018-05-13 12:00,60,none,none,-6,none,none,none
+Calumet Harbor,gauge17,2018-05-13 11:00,wind,2018-05-13 12:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-13 17:00,pressure,2018-05-13 18:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-13 17:00,wind,2018-05-13 18:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-14 11:00,pressure,2018-05-14 11:54,54,-18,before_start,none,none,none,none
+Calumet Harbor,gauge17,2018-05-14 11:00,wind,2018-05-14 11:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-14 14:00,pressure,2018-05-14 16:18,138,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-14 14:00,wind,2018-05-14 16:18,138,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-14 17:00,pressure,2018-05-14 18:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-14 17:00,wind,2018-05-14 18:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-14 20:00,pressure,2018-05-14 21:30,90,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-14 20:00,wind,2018-05-14 21:30,90,none,none,none,none,none,none
+Calumet Harbor,gauge17,2018-05-14 23:00,pressure,2018-05-15 00:24,84,none,none,none,none,none,0
+Calumet Harbor,gauge17,2018-05-14 23:00,wind,2018-05-15 00:24,84,none,none,none,none,none,0
+Calumet Harbor,gauge17,2018-05-15 02:00,pressure,2018-05-15 02:42,42,42,at_or_after,none,none,-12,none
+Calumet Harbor,gauge17,2018-05-15 02:00,wind,2018-05-15 02:42,42,42,at_or_after,none,none,none,none
+Calumet Harbor,gauge17,2018-05-15 14:00,pressure,2018-05-15 15:12,72,missing,missing,missing,none,none,none
+Calumet Harbor,gauge17,2018-05-15 14:00,wind,2018-05-15 15:12,72,missing,missing,missing,none,none,none
+Calumet Harbor,gauge17,2018-05-15 17:00,pressure,2018-05-15 18:06,66,none,none,none,none,missing,none
+Calumet Harbor,gauge17,2018-05-15 17:00,wind,2018-05-15 18:06,66,none,none,none,none,missing,none
+Calumet Harbor,gauge17,2018-06-07 01:00,pressure,2018-06-07 01:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-06-07 01:00,wind,2018-06-07 01:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-06-07 10:00,pressure,2018-06-07 11:30,90,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-06-07 10:00,wind,2018-06-07 11:30,90,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-06-16 09:00,pressure,2018-06-16 10:00,60,none,none,none,none,-6,missing
+Calumet Harbor,gauge17,2018-06-16 09:00,wind,2018-06-16 10:00,60,none,none,none,none,6,missing
+Calumet Harbor,gauge17,2018-08-29 01:00,pressure,2018-08-29 02:54,114,36,at_or_after,none,outside,none,none
+Calumet Harbor,gauge17,2018-08-29 01:00,wind,2018-08-29 02:54,114,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2018-08-29 04:00,pressure,2018-08-29 04:54,54,24,at_or_after,none,outside,none,none
+Calumet Harbor,gauge17,2018-08-29 04:00,wind,2018-08-29 04:54,54,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2018-08-29 07:00,pressure,2018-08-29 07:36,36,none,none,none,outside,42,-6
+Calumet Harbor,gauge17,2018-08-29 07:00,wind,2018-08-29 07:36,36,none,none,none,outside,none,-6
+Calumet Harbor,gauge17,2018-08-29 10:00,pressure,2018-08-29 10:36,36,-6,before_start,none,outside,none,none
+Calumet Harbor,gauge17,2018-08-29 10:00,wind,2018-08-29 10:36,36,-6,before_start,none,outside,none,none
+Calumet Harbor,gauge17,2018-08-29 13:00,pressure,2018-08-29 15:12,132,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2018-08-29 13:00,wind,2018-08-29 15:12,132,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2018-08-29 16:00,pressure,2018-08-29 16:54,54,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2018-08-29 16:00,wind,2018-08-29 16:54,54,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2018-08-29 19:00,pressure,2018-08-29 21:48,168,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2018-08-29 19:00,wind,2018-08-29 21:48,168,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2018-10-01 07:00,pressure,2018-10-01 08:30,90,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-10-01 07:00,wind,2018-10-01 08:30,90,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-10-01 10:00,pressure,2018-10-01 10:30,30,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-10-01 10:00,wind,2018-10-01 10:30,30,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-10-01 13:00,pressure,2018-10-01 14:30,90,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-10-01 13:00,wind,2018-10-01 14:30,90,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-10-02 04:00,pressure,2018-10-02 04:54,54,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-10-02 04:00,wind,2018-10-02 04:54,54,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2018-10-06 15:00,pressure,2018-10-06 15:36,36,none,none,outside,missing,none,none
+Calumet Harbor,gauge17,2018-10-06 15:00,wind,2018-10-06 15:36,36,none,none,outside,missing,none,none
+Calumet Harbor,gauge17,2018-10-06 18:00,pressure,2018-10-06 20:12,132,none,none,outside,none,none,missing
+Calumet Harbor,gauge17,2018-10-06 18:00,wind,2018-10-06 20:12,132,none,none,outside,none,none,missing
+Calumet Harbor,gauge17,2019-05-01 16:00,pressure,2019-05-01 18:00,120,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2019-05-01 16:00,wind,2019-05-01 18:00,120,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2019-05-22 13:00,pressure,2019-05-22 14:36,96,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-05-22 13:00,wind,2019-05-22 14:36,96,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-05-22 16:00,pressure,2019-05-22 17:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-05-22 16:00,wind,2019-05-22 17:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-05-22 22:00,pressure,2019-05-22 23:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-05-22 22:00,wind,2019-05-22 23:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-05-24 23:00,pressure,2019-05-24 23:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-05-24 23:00,wind,2019-05-24 23:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-05-25 02:00,pressure,2019-05-25 02:30,30,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-05-25 02:00,wind,2019-05-25 02:30,30,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-05-25 05:00,pressure,2019-05-25 05:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-05-25 05:00,wind,2019-05-25 05:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-05-25 08:00,pressure,2019-05-25 08:48,48,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-05-25 08:00,wind,2019-05-25 08:48,48,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-05-28 22:00,pressure,2019-05-28 22:54,54,none,none,none,outside,30,none
+Calumet Harbor,gauge17,2019-05-28 22:00,wind,2019-05-28 22:54,54,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-05-29 01:00,pressure,2019-05-29 01:42,42,none,none,none,outside,none,24
+Calumet Harbor,gauge17,2019-05-29 01:00,wind,2019-05-29 01:42,42,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-05-29 04:00,pressure,2019-05-29 06:00,120,none,none,0,outside,0,24
+Calumet Harbor,gauge17,2019-05-29 04:00,wind,2019-05-29 06:00,120,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-05-29 07:00,pressure,2019-05-29 09:24,144,0,at_or_after,-24,outside,none,none
+Calumet Harbor,gauge17,2019-05-29 07:00,wind,2019-05-29 09:24,144,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-05-29 10:00,pressure,2019-05-29 12:24,144,none,none,none,outside,0,none
+Calumet Harbor,gauge17,2019-05-29 10:00,wind,2019-05-29 12:24,144,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-05-29 13:00,pressure,2019-05-29 15:30,150,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-05-29 13:00,wind,2019-05-29 15:30,150,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-05-29 16:00,pressure,2019-05-29 17:42,102,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-05-29 16:00,wind,2019-05-29 17:42,102,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-05-29 19:00,pressure,2019-05-29 21:42,162,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-05-29 19:00,wind,2019-05-29 21:42,162,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-06-01 15:00,pressure,2019-06-01 17:54,174,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2019-06-01 15:00,wind,2019-06-01 17:54,174,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2019-06-01 18:00,pressure,2019-06-01 19:18,78,none,none,outside,none,none,24
+Calumet Harbor,gauge17,2019-06-01 18:00,wind,2019-06-01 19:18,78,none,none,outside,none,none,24
+Calumet Harbor,gauge17,2019-07-18 21:00,pressure,2019-07-18 21:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-07-18 21:00,wind,2019-07-18 21:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-07-20 09:00,pressure,2019-07-20 09:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-07-20 09:00,wind,2019-07-20 09:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-07-20 21:00,pressure,2019-07-20 22:48,108,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-07-20 21:00,wind,2019-07-20 22:48,108,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-07-21 00:00,pressure,2019-07-21 00:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-07-21 00:00,wind,2019-07-21 00:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-07-21 03:00,pressure,2019-07-21 04:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-07-21 03:00,wind,2019-07-21 04:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-07-21 12:00,pressure,2019-07-21 13:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-07-21 12:00,wind,2019-07-21 13:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-08-18 15:00,pressure,2019-08-18 18:12,192,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-08-18 15:00,wind,2019-08-18 18:12,192,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-08-18 18:00,pressure,2019-08-18 21:06,186,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-08-18 18:00,wind,2019-08-18 21:06,186,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-08-18 21:00,pressure,2019-08-18 21:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-08-18 21:00,wind,2019-08-18 21:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2019-09-03 15:00,pressure,2019-09-03 17:24,144,none,none,outside,none,none,42
+Calumet Harbor,gauge17,2019-09-03 15:00,wind,2019-09-03 17:24,144,none,none,outside,none,-18,none
+Calumet Harbor,gauge17,2019-09-03 18:00,pressure,2019-09-03 19:48,108,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2019-09-03 18:00,wind,2019-09-03 19:48,108,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2019-09-03 21:00,pressure,2019-09-03 22:30,90,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2019-09-03 21:00,wind,2019-09-03 22:30,90,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2019-09-06 05:00,pressure,2019-09-06 05:54,54,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2019-09-06 05:00,wind,2019-09-06 05:54,54,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2019-09-28 02:00,pressure,2019-09-28 02:30,30,none,none,none,outside,none,-18
+Calumet Harbor,gauge17,2019-09-28 02:00,wind,2019-09-28 02:30,30,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-09-28 05:00,pressure,2019-09-28 06:18,78,none,none,none,outside,none,-12
+Calumet Harbor,gauge17,2019-09-28 05:00,wind,2019-09-28 06:18,78,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-09-28 08:00,pressure,2019-09-28 09:54,114,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-09-28 08:00,wind,2019-09-28 09:54,114,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-09-28 11:00,pressure,2019-09-28 12:06,66,none,none,none,outside,0,none
+Calumet Harbor,gauge17,2019-09-28 11:00,wind,2019-09-28 12:06,66,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-11-30 12:00,pressure,2019-11-30 13:18,78,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-11-30 12:00,wind,2019-11-30 13:18,78,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-11-30 15:00,pressure,2019-11-30 16:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-11-30 15:00,wind,2019-11-30 16:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-11-30 18:00,pressure,2019-11-30 18:48,48,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2019-11-30 18:00,wind,2019-11-30 18:48,48,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2020-03-20 19:00,pressure,2020-03-20 20:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2020-03-20 19:00,wind,2020-03-20 20:06,66,18,at_or_after,missing,none,none,none
+Calumet Harbor,gauge17,2020-03-27 01:00,pressure,2020-03-27 03:18,138,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2020-03-27 01:00,wind,2020-03-27 03:18,138,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2020-03-28 10:00,pressure,2020-03-28 12:00,120,-24,before_start,none,outside,none,none
+Calumet Harbor,gauge17,2020-03-28 10:00,wind,2020-03-28 12:00,120,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2020-03-28 19:00,pressure,2020-03-28 19:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2020-03-28 19:00,wind,2020-03-28 19:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2020-03-28 22:00,pressure,2020-03-28 23:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2020-03-28 22:00,wind,2020-03-28 23:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2020-03-29 01:00,pressure,2020-03-29 01:42,42,none,none,none,outside,none,6
+Calumet Harbor,gauge17,2020-03-29 01:00,wind,2020-03-29 01:42,42,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2020-04-08 00:00,pressure,2020-04-08 00:54,54,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2020-04-08 00:00,wind,2020-04-08 00:54,54,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2020-04-08 03:00,pressure,2020-04-08 04:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2020-04-08 03:00,wind,2020-04-08 04:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2020-04-09 01:00,pressure,2020-04-09 01:36,36,none,none,none,none,-24,none
+Calumet Harbor,gauge17,2020-04-09 01:00,wind,2020-04-09 01:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2020-04-09 04:00,pressure,2020-04-09 04:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2020-04-09 04:00,wind,2020-04-09 04:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2020-04-09 07:00,pressure,2020-04-09 07:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2020-04-09 07:00,wind,2020-04-09 07:48,48,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2020-04-09 10:00,pressure,2020-04-09 11:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2020-04-09 10:00,wind,2020-04-09 11:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2020-04-21 06:00,pressure,2020-04-21 06:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2020-04-21 06:00,wind,2020-04-21 06:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2020-06-03 09:00,pressure,2020-06-03 10:00,60,missing,missing,outside,missing,missing,missing
+Calumet Harbor,gauge17,2020-06-03 09:00,wind,2020-06-03 10:00,60,missing,missing,outside,missing,missing,missing
+Calumet Harbor,gauge17,2020-06-03 12:00,pressure,2020-06-03 12:48,48,missing,missing,outside,missing,missing,missing
+Calumet Harbor,gauge17,2020-06-03 12:00,wind,2020-06-03 12:48,48,missing,missing,outside,missing,missing,missing
+Calumet Harbor,gauge17,2020-06-03 15:00,pressure,2020-06-03 15:30,30,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2020-06-03 15:00,wind,2020-06-03 15:30,30,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2020-06-03 18:00,pressure,2020-06-03 18:42,42,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2020-06-03 18:00,wind,2020-06-03 18:42,42,missing,missing,outside,24,missing,missing
+Calumet Harbor,gauge17,2020-06-03 21:00,pressure,2020-06-03 21:36,36,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2020-06-03 21:00,wind,2020-06-03 21:36,36,missing,missing,outside,none,missing,missing
+Calumet Harbor,gauge17,2020-06-27 01:00,pressure,2020-06-27 01:42,42,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2020-06-27 01:00,wind,2020-06-27 01:42,42,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2020-08-11 06:00,pressure,2020-08-11 06:30,30,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2020-08-11 06:00,wind,2020-08-11 06:30,30,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2020-08-25 13:00,pressure,2020-08-25 14:30,90,none,none,none,outside,24,missing
+Calumet Harbor,gauge17,2020-08-25 13:00,wind,2020-08-25 14:30,90,none,none,none,outside,none,missing
+Calumet Harbor,gauge17,2020-08-25 16:00,pressure,2020-08-25 17:00,60,missing,missing,none,outside,none,none
+Calumet Harbor,gauge17,2020-08-25 16:00,wind,2020-08-25 17:00,60,missing,missing,none,outside,none,none
+Calumet Harbor,gauge17,2020-08-25 19:00,pressure,2020-08-25 21:30,150,none,none,none,outside,missing,none
+Calumet Harbor,gauge17,2020-08-25 19:00,wind,2020-08-25 21:30,150,none,none,none,outside,missing,none
+Calumet Harbor,gauge17,2020-08-26 01:00,pressure,2020-08-26 01:30,30,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2020-08-26 01:00,wind,2020-08-26 01:30,30,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2020-09-06 16:00,pressure,2020-09-06 17:36,96,none,none,outside,none,42,none
+Calumet Harbor,gauge17,2020-09-06 16:00,wind,2020-09-06 17:36,96,none,none,outside,none,42,none
+Calumet Harbor,gauge17,2020-09-08 12:00,pressure,2020-09-08 14:42,162,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2020-09-08 12:00,wind,2020-09-08 14:42,162,none,none,none,none,none,none
+Calumet Harbor,gauge17,2020-09-09 00:00,pressure,2020-09-09 01:00,60,none,none,missing,none,none,missing
+Calumet Harbor,gauge17,2020-09-09 00:00,wind,2020-09-09 01:00,60,missing,missing,missing,missing,none,none
+Calumet Harbor,gauge17,2020-09-09 03:00,pressure,2020-09-09 05:06,126,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2020-09-09 03:00,wind,2020-09-09 05:06,126,none,none,none,missing,missing,none
+Calumet Harbor,gauge17,2020-09-09 09:00,pressure,2020-09-09 10:00,60,missing,missing,none,none,30,missing
+Calumet Harbor,gauge17,2020-09-09 09:00,wind,2020-09-09 10:00,60,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2020-10-21 04:00,pressure,2020-10-21 04:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2020-10-21 04:00,wind,2020-10-21 04:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2020-10-22 07:00,pressure,2020-10-22 07:30,30,none,none,missing,none,30,none
+Calumet Harbor,gauge17,2020-10-22 07:00,wind,2020-10-22 07:30,30,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2020-10-22 10:00,pressure,2020-10-22 11:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2020-10-22 10:00,wind,2020-10-22 11:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2020-10-23 19:00,pressure,2020-10-23 20:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2020-10-23 19:00,wind,2020-10-23 20:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-18 11:00,pressure,2021-06-18 11:48,48,42,at_or_after,none,none,none,none
+Calumet Harbor,gauge17,2021-06-18 11:00,wind,2021-06-18 11:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-18 14:00,pressure,2021-06-18 15:42,102,none,none,none,none,-12,none
+Calumet Harbor,gauge17,2021-06-18 14:00,wind,2021-06-18 15:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-18 17:00,pressure,2021-06-18 17:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-18 17:00,wind,2021-06-18 17:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-18 20:00,pressure,2021-06-18 21:30,90,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-18 20:00,wind,2021-06-18 21:30,90,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-19 14:00,pressure,2021-06-19 15:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-19 14:00,wind,2021-06-19 15:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-19 17:00,pressure,2021-06-19 17:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-19 17:00,wind,2021-06-19 17:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-19 20:00,pressure,2021-06-19 20:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-19 20:00,wind,2021-06-19 20:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-21 04:00,pressure,2021-06-21 05:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-21 04:00,wind,2021-06-21 05:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-21 07:00,pressure,2021-06-21 07:54,54,none,none,none,none,-12,none
+Calumet Harbor,gauge17,2021-06-21 07:00,wind,2021-06-21 07:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-21 10:00,pressure,2021-06-21 12:30,150,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-21 10:00,wind,2021-06-21 12:30,150,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-06-21 13:00,pressure,2021-06-21 14:54,114,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2021-06-21 13:00,wind,2021-06-21 14:54,114,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2021-07-29 07:00,pressure,2021-07-29 09:00,120,-30,before_start,none,outside,none,none
+Calumet Harbor,gauge17,2021-07-29 07:00,wind,2021-07-29 09:00,120,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2021-07-29 10:00,pressure,2021-07-29 10:42,42,none,none,none,outside,48,none
+Calumet Harbor,gauge17,2021-07-29 10:00,wind,2021-07-29 10:42,42,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2021-07-29 13:00,pressure,2021-07-29 13:54,54,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2021-07-29 13:00,wind,2021-07-29 13:54,54,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2021-08-11 06:00,pressure,2021-08-11 07:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-08-11 06:00,wind,2021-08-11 07:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-08-11 09:00,pressure,2021-08-11 10:12,72,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2021-08-11 09:00,wind,2021-08-11 10:12,72,none,none,none,none,none,missing
+Calumet Harbor,gauge17,2021-08-11 12:00,pressure,2021-08-11 14:36,156,none,none,none,none,missing,missing
+Calumet Harbor,gauge17,2021-08-11 12:00,wind,2021-08-11 14:36,156,none,none,none,none,missing,missing
+Calumet Harbor,gauge17,2021-08-11 15:00,pressure,2021-08-11 17:18,138,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2021-08-11 15:00,wind,2021-08-11 17:18,138,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2021-08-11 18:00,pressure,2021-08-11 18:42,42,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2021-08-11 18:00,wind,2021-08-11 18:42,42,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2021-08-11 21:00,pressure,2021-08-11 22:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-08-11 21:00,wind,2021-08-11 22:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-08-12 00:00,pressure,2021-08-12 01:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-08-12 00:00,wind,2021-08-12 01:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-08-12 03:00,pressure,2021-08-12 04:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-08-12 03:00,wind,2021-08-12 04:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-08-12 06:00,pressure,2021-08-12 07:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-08-12 06:00,wind,2021-08-12 07:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-07 19:00,pressure,2021-09-07 19:54,54,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2021-09-07 19:00,wind,2021-09-07 19:54,54,none,none,outside,none,24,none
+Calumet Harbor,gauge17,2021-09-08 01:00,pressure,2021-09-08 02:36,96,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-08 01:00,wind,2021-09-08 02:36,96,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-13 00:00,pressure,2021-09-13 02:18,138,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-13 00:00,wind,2021-09-13 02:18,138,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-13 03:00,pressure,2021-09-13 05:06,126,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-13 03:00,wind,2021-09-13 05:06,126,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-13 06:00,pressure,2021-09-13 06:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-13 06:00,wind,2021-09-13 06:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-13 09:00,pressure,2021-09-13 09:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-13 09:00,wind,2021-09-13 09:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-13 12:00,pressure,2021-09-13 14:00,120,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-13 12:00,wind,2021-09-13 14:00,120,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-13 15:00,pressure,2021-09-13 15:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-13 15:00,wind,2021-09-13 15:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-13 18:00,pressure,2021-09-13 19:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-13 18:00,wind,2021-09-13 19:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-13 21:00,pressure,2021-09-13 21:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-13 21:00,wind,2021-09-13 21:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-14 06:00,pressure,2021-09-14 06:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2021-09-14 06:00,wind,2021-09-14 06:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-03-06 10:00,pressure,2022-03-06 10:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2022-03-06 10:00,wind,2022-03-06 10:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2022-03-06 16:00,pressure,2022-03-06 17:06,66,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2022-03-06 16:00,wind,2022-03-06 17:06,66,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2022-03-06 19:00,pressure,2022-03-06 19:42,42,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2022-03-06 19:00,wind,2022-03-06 19:42,42,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2022-03-07 01:00,pressure,2022-03-07 03:48,168,-18,before_start,outside,none,none,none
+Calumet Harbor,gauge17,2022-03-07 01:00,wind,2022-03-07 03:48,168,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2022-04-22 23:00,pressure,2022-04-23 00:06,66,none,none,none,none,0,none
+Calumet Harbor,gauge17,2022-04-22 23:00,wind,2022-04-23 00:06,66,none,none,none,none,12,none
+Calumet Harbor,gauge17,2022-05-11 21:00,pressure,2022-05-11 23:06,126,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-05-11 21:00,wind,2022-05-11 23:06,126,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-05-20 13:00,pressure,2022-05-20 14:54,114,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-05-20 13:00,wind,2022-05-20 14:54,114,36,at_or_after,none,none,none,none
+Calumet Harbor,gauge17,2022-05-20 19:00,pressure,2022-05-20 19:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-05-20 19:00,wind,2022-05-20 19:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-05-20 22:00,pressure,2022-05-20 23:36,96,30,at_or_after,none,none,none,none
+Calumet Harbor,gauge17,2022-05-20 22:00,wind,2022-05-20 23:36,96,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-05-21 13:00,pressure,2022-05-21 14:36,96,none,none,none,none,18,-12
+Calumet Harbor,gauge17,2022-05-21 13:00,wind,2022-05-21 14:36,96,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-05-21 16:00,pressure,2022-05-21 16:30,30,54,at_or_after,none,none,none,6
+Calumet Harbor,gauge17,2022-05-21 16:00,wind,2022-05-21 16:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-05-22 04:00,pressure,2022-05-22 05:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-05-22 04:00,wind,2022-05-22 05:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-06-14 00:00,pressure,2022-06-14 01:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-06-14 00:00,wind,2022-06-14 01:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-06-14 03:00,pressure,2022-06-14 05:24,144,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-06-14 03:00,wind,2022-06-14 05:24,144,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-06-14 09:00,pressure,2022-06-14 09:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-06-14 09:00,wind,2022-06-14 09:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-06-14 15:00,pressure,2022-06-14 16:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-06-14 15:00,wind,2022-06-14 16:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-06-16 12:00,pressure,2022-06-16 13:30,90,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-06-16 12:00,wind,2022-06-16 13:30,90,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-07-11 03:00,pressure,2022-07-11 04:42,102,none,none,none,none,0,none
+Calumet Harbor,gauge17,2022-07-11 03:00,wind,2022-07-11 04:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-07-11 06:00,pressure,2022-07-11 07:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-07-11 06:00,wind,2022-07-11 07:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-07-11 12:00,pressure,2022-07-11 13:18,78,none,none,none,none,none,6
+Calumet Harbor,gauge17,2022-07-11 12:00,wind,2022-07-11 13:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-07-24 07:00,pressure,2022-07-24 09:06,126,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-07-24 07:00,wind,2022-07-24 09:06,126,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-07-24 10:00,pressure,2022-07-24 11:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-07-24 10:00,wind,2022-07-24 11:00,60,none,none,none,none,none,-30
+Calumet Harbor,gauge17,2022-07-24 13:00,pressure,2022-07-24 13:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-07-24 13:00,wind,2022-07-24 13:36,36,-6,before_start,none,none,none,none
+Calumet Harbor,gauge17,2022-07-24 16:00,pressure,2022-07-24 17:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-07-24 16:00,wind,2022-07-24 17:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2022-08-03 23:00,pressure,2022-08-03 23:30,30,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2022-08-03 23:00,wind,2022-08-03 23:30,30,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2022-08-04 02:00,pressure,2022-08-04 02:54,54,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2022-08-04 02:00,wind,2022-08-04 02:54,54,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2022-08-04 05:00,pressure,2022-08-04 05:48,48,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2022-08-04 05:00,wind,2022-08-04 05:48,48,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2022-08-30 03:00,pressure,2022-08-30 05:24,144,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2022-08-30 03:00,wind,2022-08-30 05:24,144,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2022-09-20 20:00,pressure,2022-09-20 20:30,30,missing,missing,missing,none,none,none
+Calumet Harbor,gauge17,2022-09-20 20:00,wind,2022-09-20 20:30,30,missing,missing,missing,none,none,none
+Calumet Harbor,gauge17,2022-09-20 23:00,pressure,2022-09-21 00:48,108,none,none,none,none,missing,none
+Calumet Harbor,gauge17,2022-09-20 23:00,wind,2022-09-21 00:48,108,none,none,none,none,missing,none
+Calumet Harbor,gauge17,2022-09-26 02:00,pressure,2022-09-26 03:06,66,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2022-09-26 02:00,wind,2022-09-26 03:06,66,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2023-03-06 09:00,pressure,2023-03-06 09:30,30,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-03-06 09:00,wind,2023-03-06 09:30,30,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-03-06 12:00,pressure,2023-03-06 12:48,48,none,none,outside,none,none,-6
+Calumet Harbor,gauge17,2023-03-06 12:00,wind,2023-03-06 12:48,48,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-03-06 15:00,pressure,2023-03-06 16:48,108,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-03-06 15:00,wind,2023-03-06 16:48,108,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-03-06 18:00,pressure,2023-03-06 19:54,114,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-03-06 18:00,wind,2023-03-06 19:54,114,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-03-06 21:00,pressure,2023-03-06 23:18,138,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-03-06 21:00,wind,2023-03-06 23:18,138,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-01 04:00,pressure,2023-04-01 05:36,96,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-01 04:00,wind,2023-04-01 05:36,96,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-01 07:00,pressure,2023-04-01 08:12,72,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-01 07:00,wind,2023-04-01 08:12,72,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-01 10:00,pressure,2023-04-01 12:18,138,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-01 10:00,wind,2023-04-01 12:18,138,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-01 13:00,pressure,2023-04-01 13:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-01 13:00,wind,2023-04-01 13:36,36,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-05 05:00,pressure,2023-04-05 07:42,162,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-05 05:00,wind,2023-04-05 07:42,162,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-05 08:00,pressure,2023-04-05 09:06,66,none,none,outside,none,none,54
+Calumet Harbor,gauge17,2023-04-05 08:00,wind,2023-04-05 09:06,66,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-05 11:00,pressure,2023-04-05 12:12,72,48,at_or_after,outside,none,none,42
+Calumet Harbor,gauge17,2023-04-05 11:00,wind,2023-04-05 12:12,72,none,none,outside,none,none,-30
+Calumet Harbor,gauge17,2023-04-05 14:00,pressure,2023-04-05 14:42,42,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-05 14:00,wind,2023-04-05 14:42,42,0,at_or_after,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-05 17:00,pressure,2023-04-05 18:00,60,none,none,outside,none,54,none
+Calumet Harbor,gauge17,2023-04-05 17:00,wind,2023-04-05 18:00,60,none,none,outside,none,-18,none
+Calumet Harbor,gauge17,2023-04-05 20:00,pressure,2023-04-05 21:18,78,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-05 20:00,wind,2023-04-05 21:18,78,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-05 23:00,pressure,2023-04-06 02:06,186,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-05 23:00,wind,2023-04-06 02:06,186,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-06 02:00,pressure,2023-04-06 04:48,168,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-06 02:00,wind,2023-04-06 04:48,168,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-06 15:00,pressure,2023-04-06 17:30,150,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-06 15:00,wind,2023-04-06 17:30,150,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2023-04-19 21:00,pressure,2023-04-19 21:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-04-19 21:00,wind,2023-04-19 21:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-04-20 00:00,pressure,2023-04-20 03:06,186,none,none,none,none,-30,none
+Calumet Harbor,gauge17,2023-04-20 00:00,wind,2023-04-20 03:06,186,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-04-20 03:00,pressure,2023-04-20 03:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-04-20 03:00,wind,2023-04-20 03:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-04-20 06:00,pressure,2023-04-20 07:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-04-20 06:00,wind,2023-04-20 07:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-04-20 09:00,pressure,2023-04-20 10:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-04-20 09:00,wind,2023-04-20 10:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-04-20 12:00,pressure,2023-04-20 14:48,168,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-04-20 12:00,wind,2023-04-20 14:48,168,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-04-20 15:00,pressure,2023-04-20 18:06,186,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-04-20 15:00,wind,2023-04-20 18:06,186,none,none,none,none,48,none
+Calumet Harbor,gauge17,2023-04-20 18:00,pressure,2023-04-20 18:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-04-20 18:00,wind,2023-04-20 18:36,36,none,none,none,none,18,none
+Calumet Harbor,gauge17,2023-04-20 21:00,pressure,2023-04-20 21:42,42,none,none,none,none,none,-30
+Calumet Harbor,gauge17,2023-04-20 21:00,wind,2023-04-20 21:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-04-21 09:00,pressure,2023-04-21 11:30,150,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-04-21 09:00,wind,2023-04-21 11:30,150,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-04-21 12:00,pressure,2023-04-21 13:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-04-21 12:00,wind,2023-04-21 13:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-07-27 03:00,pressure,2023-07-27 03:54,54,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2023-07-27 03:00,wind,2023-07-27 03:54,54,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2023-07-29 09:00,pressure,2023-07-29 10:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2023-07-29 09:00,wind,2023-07-29 10:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2023-07-29 12:00,pressure,2023-07-29 13:24,84,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2023-07-29 12:00,wind,2023-07-29 13:24,84,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2023-07-29 15:00,pressure,2023-07-29 15:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2023-07-29 15:00,wind,2023-07-29 15:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2023-07-29 18:00,pressure,2023-07-29 20:24,144,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2023-07-29 18:00,wind,2023-07-29 20:24,144,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2023-10-24 00:00,pressure,2023-10-24 00:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2023-10-24 00:00,wind,2023-10-24 00:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-04-19 03:00,pressure,2024-04-19 05:30,150,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-04-19 03:00,wind,2024-04-19 05:30,150,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-04-19 06:00,pressure,2024-04-19 06:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-04-19 06:00,wind,2024-04-19 06:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-04-19 09:00,pressure,2024-04-19 11:00,120,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-04-19 09:00,wind,2024-04-19 11:00,120,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-05-03 18:00,pressure,2024-05-03 21:00,180,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2024-05-03 18:00,wind,2024-05-03 21:00,180,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2024-05-03 21:00,pressure,2024-05-03 21:30,30,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2024-05-03 21:00,wind,2024-05-03 21:30,30,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2024-05-08 07:00,pressure,2024-05-08 09:06,126,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-05-08 07:00,wind,2024-05-08 09:06,126,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-06-23 08:00,pressure,2024-06-23 09:48,108,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-06-23 08:00,wind,2024-06-23 09:48,108,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-06-25 06:00,pressure,2024-06-25 08:48,168,none,none,none,outside,none,36
+Calumet Harbor,gauge17,2024-06-25 06:00,wind,2024-06-25 08:48,168,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-06-25 09:00,pressure,2024-06-25 11:18,138,none,none,none,outside,none,-6
+Calumet Harbor,gauge17,2024-06-25 09:00,wind,2024-06-25 11:18,138,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-06-25 12:00,pressure,2024-06-25 12:30,30,-6,before_start,none,outside,none,none
+Calumet Harbor,gauge17,2024-06-25 12:00,wind,2024-06-25 12:30,30,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-06-25 15:00,pressure,2024-06-25 17:00,120,none,none,none,outside,12,none
+Calumet Harbor,gauge17,2024-06-25 15:00,wind,2024-06-25 17:00,120,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-06-25 18:00,pressure,2024-06-25 18:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-06-25 18:00,wind,2024-06-25 18:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-06-25 21:00,pressure,2024-06-25 23:12,132,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-06-25 21:00,wind,2024-06-25 23:12,132,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-06-26 00:00,pressure,2024-06-26 01:18,78,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-06-26 00:00,wind,2024-06-26 01:18,78,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-06-26 03:00,pressure,2024-06-26 04:18,78,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-06-26 03:00,wind,2024-06-26 04:18,78,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-06-26 06:00,pressure,2024-06-26 07:24,84,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-06-26 06:00,wind,2024-06-26 07:24,84,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-07-16 05:00,pressure,2024-07-16 06:18,78,none,none,none,none,-18,none
+Calumet Harbor,gauge17,2024-07-16 05:00,wind,2024-07-16 06:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-07-16 11:00,pressure,2024-07-16 13:18,138,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-07-16 11:00,wind,2024-07-16 13:18,138,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-07-16 14:00,pressure,2024-07-16 15:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-07-16 14:00,wind,2024-07-16 15:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-08-27 21:00,pressure,2024-08-27 22:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-08-27 21:00,wind,2024-08-27 22:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-08-28 00:00,pressure,2024-08-28 00:36,36,-18,before_start,none,outside,none,none
+Calumet Harbor,gauge17,2024-08-28 00:00,wind,2024-08-28 00:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-10-13 02:00,pressure,2024-10-13 03:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-10-13 02:00,wind,2024-10-13 03:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-10-13 08:00,pressure,2024-10-13 08:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-10-13 08:00,wind,2024-10-13 08:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2024-10-25 08:00,pressure,2024-10-25 08:54,54,none,none,none,outside,36,none
+Calumet Harbor,gauge17,2024-10-25 08:00,wind,2024-10-25 08:54,54,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-10-25 11:00,pressure,2024-10-25 13:30,150,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-10-25 11:00,wind,2024-10-25 13:30,150,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-10-25 14:00,pressure,2024-10-25 16:54,174,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-10-25 14:00,wind,2024-10-25 16:54,174,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-10-25 17:00,pressure,2024-10-25 18:42,102,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2024-10-25 17:00,wind,2024-10-25 18:42,102,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2025-03-28 18:00,pressure,2025-03-28 19:12,72,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2025-03-28 18:00,wind,2025-03-28 19:12,72,54,at_or_after,none,outside,none,18
+Calumet Harbor,gauge17,2025-03-29 18:00,pressure,2025-03-29 18:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2025-03-29 18:00,wind,2025-03-29 18:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2025-04-02 15:00,pressure,2025-04-02 16:00,60,0,at_or_after,outside,none,none,-18
+Calumet Harbor,gauge17,2025-04-02 15:00,wind,2025-04-02 16:00,60,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2025-04-02 18:00,pressure,2025-04-02 18:42,42,0,at_or_after,outside,none,18,none
+Calumet Harbor,gauge17,2025-04-02 18:00,wind,2025-04-02 18:42,42,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2025-04-02 21:00,pressure,2025-04-02 22:18,78,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2025-04-02 21:00,wind,2025-04-02 22:18,78,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2025-04-03 00:00,pressure,2025-04-03 01:12,72,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2025-04-03 00:00,wind,2025-04-03 01:12,72,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2025-04-03 03:00,pressure,2025-04-03 04:00,60,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2025-04-03 03:00,wind,2025-04-03 04:00,60,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2025-04-03 06:00,pressure,2025-04-03 07:30,90,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2025-04-03 06:00,wind,2025-04-03 07:30,90,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2025-04-18 17:00,pressure,2025-04-18 18:48,108,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-04-18 17:00,wind,2025-04-18 18:48,108,18,at_or_after,none,none,none,none
+Calumet Harbor,gauge17,2025-04-18 20:00,pressure,2025-04-18 22:00,120,54,at_or_after,none,none,none,none
+Calumet Harbor,gauge17,2025-04-18 20:00,wind,2025-04-18 22:00,120,none,none,none,60,6,none
+Calumet Harbor,gauge17,2025-04-18 23:00,pressure,2025-04-19 01:30,150,none,none,none,none,24,none
+Calumet Harbor,gauge17,2025-04-18 23:00,wind,2025-04-19 01:30,150,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-04-19 02:00,pressure,2025-04-19 03:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-04-19 02:00,wind,2025-04-19 03:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-04-19 05:00,pressure,2025-04-19 05:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-04-19 05:00,wind,2025-04-19 05:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-04-19 08:00,pressure,2025-04-19 08:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-04-19 08:00,wind,2025-04-19 08:42,42,none,none,none,60,none,none
+Calumet Harbor,gauge17,2025-04-19 11:00,pressure,2025-04-19 11:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-04-19 11:00,wind,2025-04-19 11:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-04-19 14:00,pressure,2025-04-19 14:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-04-19 14:00,wind,2025-04-19 14:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-04-19 20:00,pressure,2025-04-19 21:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-04-19 20:00,wind,2025-04-19 21:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-05-16 03:00,pressure,2025-05-16 04:54,114,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-05-16 03:00,wind,2025-05-16 04:54,114,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-05-16 06:00,pressure,2025-05-16 08:30,150,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-05-16 06:00,wind,2025-05-16 08:30,150,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-05-16 09:00,pressure,2025-05-16 10:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-05-16 09:00,wind,2025-05-16 10:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-05-16 12:00,pressure,2025-05-16 12:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-05-16 12:00,wind,2025-05-16 12:42,42,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-08-16 23:00,pressure,2025-08-16 23:42,42,-6,before_start,none,none,missing,none
+Calumet Harbor,gauge17,2025-08-16 23:00,wind,2025-08-16 23:42,42,none,none,none,none,missing,none
+Calumet Harbor,gauge17,2025-08-17 02:00,pressure,2025-08-17 03:06,66,none,none,none,none,-30,none
+Calumet Harbor,gauge17,2025-08-17 02:00,wind,2025-08-17 03:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-08-17 05:00,pressure,2025-08-17 05:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2025-08-17 05:00,wind,2025-08-17 05:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-03-07 09:00,pressure,2026-03-07 11:36,156,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2026-03-07 09:00,wind,2026-03-07 11:36,156,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2026-03-07 15:00,pressure,2026-03-07 16:48,108,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2026-03-07 15:00,wind,2026-03-07 16:48,108,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2026-03-11 10:00,pressure,2026-03-11 10:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-03-11 10:00,wind,2026-03-11 10:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-03-11 13:00,pressure,2026-03-11 13:42,42,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2026-03-11 13:00,wind,2026-03-11 13:42,42,none,none,none,missing,none,none
+Calumet Harbor,gauge17,2026-03-11 16:00,pressure,2026-03-11 19:12,192,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-03-11 16:00,wind,2026-03-11 19:12,192,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-03-11 19:00,pressure,2026-03-11 19:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-03-11 19:00,wind,2026-03-11 19:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-03-11 22:00,pressure,2026-03-11 23:24,84,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2026-03-11 22:00,wind,2026-03-11 23:24,84,missing,missing,none,none,none,none
+Calumet Harbor,gauge17,2026-03-16 00:00,pressure,2026-03-16 03:00,180,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-03-16 00:00,wind,2026-03-16 03:00,180,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-03-16 03:00,pressure,2026-03-16 04:54,114,none,none,none,none,30,none
+Calumet Harbor,gauge17,2026-03-16 03:00,wind,2026-03-16 04:54,114,none,none,none,none,6,none
+Calumet Harbor,gauge17,2026-03-16 09:00,pressure,2026-03-16 09:30,30,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-03-16 09:00,wind,2026-03-16 09:30,30,none,none,none,-24,none,none
+Calumet Harbor,gauge17,2026-03-22 11:00,pressure,2026-03-22 12:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-03-22 11:00,wind,2026-03-22 12:00,60,-24,before_start,none,none,none,-30
+Calumet Harbor,gauge17,2026-03-22 14:00,pressure,2026-03-22 16:48,168,6,at_or_after,none,none,none,none
+Calumet Harbor,gauge17,2026-03-22 14:00,wind,2026-03-22 16:48,168,none,none,48,none,42,none
+Calumet Harbor,gauge17,2026-03-22 17:00,pressure,2026-03-22 17:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-03-22 17:00,wind,2026-03-22 17:54,54,none,none,-18,none,-24,none
+Calumet Harbor,gauge17,2026-03-22 20:00,pressure,2026-03-22 22:12,132,none,none,54,none,none,none
+Calumet Harbor,gauge17,2026-03-22 20:00,wind,2026-03-22 22:12,132,none,none,48,none,none,none
+Calumet Harbor,gauge17,2026-03-22 23:00,pressure,2026-03-23 00:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-03-22 23:00,wind,2026-03-23 00:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-03-26 21:00,pressure,2026-03-26 22:00,60,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-03-26 21:00,wind,2026-03-26 22:00,60,none,none,none,outside,none,30
+Calumet Harbor,gauge17,2026-03-27 00:00,pressure,2026-03-27 00:42,42,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-03-27 00:00,wind,2026-03-27 00:42,42,48,at_or_after,none,outside,none,none
+Calumet Harbor,gauge17,2026-03-27 03:00,pressure,2026-03-27 04:12,72,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-03-27 03:00,wind,2026-03-27 04:12,72,none,none,none,outside,18,none
+Calumet Harbor,gauge17,2026-03-27 06:00,pressure,2026-03-27 07:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-03-27 06:00,wind,2026-03-27 07:30,90,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-03-31 08:00,pressure,2026-03-31 09:24,84,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-03-31 08:00,wind,2026-03-31 09:24,84,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-03-31 14:00,pressure,2026-03-31 14:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-03-31 14:00,wind,2026-03-31 14:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-03-31 17:00,pressure,2026-03-31 20:00,180,none,none,none,outside,none,missing
+Calumet Harbor,gauge17,2026-03-31 17:00,wind,2026-03-31 20:00,180,none,none,none,outside,none,missing
+Calumet Harbor,gauge17,2026-04-04 12:00,pressure,2026-04-04 15:00,180,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2026-04-04 12:00,wind,2026-04-04 15:00,180,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2026-04-14 10:00,pressure,2026-04-14 11:12,72,none,none,none,none,30,none
+Calumet Harbor,gauge17,2026-04-14 10:00,wind,2026-04-14 11:12,72,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-14 13:00,pressure,2026-04-14 13:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-14 13:00,wind,2026-04-14 13:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-14 16:00,pressure,2026-04-14 18:06,126,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-14 16:00,wind,2026-04-14 18:06,126,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-14 19:00,pressure,2026-04-14 19:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-14 19:00,wind,2026-04-14 19:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-14 22:00,pressure,2026-04-14 23:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-14 22:00,wind,2026-04-14 23:06,66,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-15 01:00,pressure,2026-04-15 02:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-15 01:00,wind,2026-04-15 02:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-15 04:00,pressure,2026-04-15 04:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-15 04:00,wind,2026-04-15 04:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-15 07:00,pressure,2026-04-15 07:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-15 07:00,wind,2026-04-15 07:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-15 10:00,pressure,2026-04-15 11:48,108,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-15 10:00,wind,2026-04-15 11:48,108,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-15 13:00,pressure,2026-04-15 13:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-15 13:00,wind,2026-04-15 13:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-15 16:00,pressure,2026-04-15 17:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-15 16:00,wind,2026-04-15 17:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-15 19:00,pressure,2026-04-15 19:48,48,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-15 19:00,wind,2026-04-15 19:48,48,none,none,30,none,none,none
+Calumet Harbor,gauge17,2026-04-15 22:00,pressure,2026-04-16 00:00,120,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-15 22:00,wind,2026-04-16 00:00,120,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-16 01:00,pressure,2026-04-16 03:54,174,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-16 01:00,wind,2026-04-16 03:54,174,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-16 04:00,pressure,2026-04-16 06:48,168,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-16 04:00,wind,2026-04-16 06:48,168,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-16 10:00,pressure,2026-04-16 13:06,186,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-16 10:00,wind,2026-04-16 13:06,186,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-16 16:00,pressure,2026-04-16 18:12,132,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-16 16:00,wind,2026-04-16 18:12,132,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-16 19:00,pressure,2026-04-16 21:18,138,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-16 19:00,wind,2026-04-16 21:18,138,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-04-18 16:00,pressure,2026-04-18 18:06,126,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2026-04-18 16:00,wind,2026-04-18 18:06,126,none,none,missing,none,none,none
+Calumet Harbor,gauge17,2026-04-27 21:00,pressure,2026-04-27 21:30,30,none,none,none,outside,6,none
+Calumet Harbor,gauge17,2026-04-27 21:00,wind,2026-04-27 21:30,30,none,none,none,outside,30,none
+Calumet Harbor,gauge17,2026-04-28 00:00,pressure,2026-04-28 00:48,48,48,at_or_after,none,outside,none,none
+Calumet Harbor,gauge17,2026-04-28 00:00,wind,2026-04-28 00:48,48,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-04-28 03:00,pressure,2026-04-28 03:48,48,none,none,none,outside,48,none
+Calumet Harbor,gauge17,2026-04-28 03:00,wind,2026-04-28 03:48,48,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-04-28 09:00,pressure,2026-04-28 09:42,42,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-04-28 09:00,wind,2026-04-28 09:42,42,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-04-28 12:00,pressure,2026-04-28 12:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-04-28 12:00,wind,2026-04-28 12:36,36,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-04-28 15:00,pressure,2026-04-28 18:12,192,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-04-28 15:00,wind,2026-04-28 18:12,192,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-05-12 23:00,pressure,2026-05-13 02:24,204,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-05-12 23:00,wind,2026-05-13 02:24,204,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-05-18 02:00,pressure,2026-05-18 03:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-05-18 02:00,wind,2026-05-18 03:18,78,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-06-06 12:00,pressure,2026-06-06 12:42,42,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2026-06-06 12:00,wind,2026-06-06 12:42,42,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2026-06-11 08:00,pressure,2026-06-11 08:54,54,none,none,none,none,missing,none
+Calumet Harbor,gauge17,2026-06-11 08:00,wind,2026-06-11 08:54,54,none,none,none,none,missing,none
+Calumet Harbor,gauge17,2026-06-11 11:00,pressure,2026-06-11 12:30,90,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-06-11 11:00,wind,2026-06-11 12:30,90,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-06-11 23:00,pressure,2026-06-12 00:36,96,54,at_or_after,none,none,none,none
+Calumet Harbor,gauge17,2026-06-11 23:00,wind,2026-06-12 00:36,96,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-06-12 02:00,pressure,2026-06-12 04:12,132,none,none,none,none,18,none
+Calumet Harbor,gauge17,2026-06-12 02:00,wind,2026-06-12 04:12,132,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-06-12 05:00,pressure,2026-06-12 06:30,90,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-06-12 05:00,wind,2026-06-12 06:30,90,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-06-12 08:00,pressure,2026-06-12 08:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-06-12 08:00,wind,2026-06-12 08:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-06-12 11:00,pressure,2026-06-12 12:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-06-12 11:00,wind,2026-06-12 12:24,84,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-06-12 14:00,pressure,2026-06-12 14:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-06-12 14:00,wind,2026-06-12 14:54,54,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-06-13 02:00,pressure,2026-06-13 02:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-06-13 02:00,wind,2026-06-13 02:36,36,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-06-17 21:00,pressure,2026-06-17 21:36,36,none,none,-24,none,none,none
+Calumet Harbor,gauge17,2026-06-17 21:00,wind,2026-06-17 21:36,36,none,none,-24,none,none,none
+Calumet Harbor,gauge17,2026-06-18 00:00,pressure,2026-06-18 01:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-06-18 00:00,wind,2026-06-18 01:42,102,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-06-28 23:00,pressure,2026-06-29 02:12,192,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-06-28 23:00,wind,2026-06-29 02:12,192,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-06-29 02:00,pressure,2026-06-29 02:42,42,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-06-29 02:00,wind,2026-06-29 02:42,42,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-06-29 05:00,pressure,2026-06-29 07:54,174,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-06-29 05:00,wind,2026-06-29 07:54,174,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-07-04 14:00,pressure,2026-07-04 15:18,78,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2026-07-04 14:00,wind,2026-07-04 15:18,78,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2026-07-13 16:00,pressure,2026-07-13 18:48,168,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-07-13 16:00,wind,2026-07-13 18:48,168,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-07-27 15:00,pressure,2026-07-27 18:12,192,none,none,none,outside,none,42
+Calumet Harbor,gauge17,2026-07-27 15:00,wind,2026-07-27 18:12,192,none,none,none,outside,none,30
+Calumet Harbor,gauge17,2026-07-27 18:00,pressure,2026-07-27 18:54,54,none,none,none,outside,none,0
+Calumet Harbor,gauge17,2026-07-27 18:00,wind,2026-07-27 18:54,54,none,none,none,outside,none,-12
+Calumet Harbor,gauge17,2026-07-27 21:00,pressure,2026-07-27 22:54,114,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-07-27 21:00,wind,2026-07-27 22:54,114,none,none,none,outside,none,none
+Calumet Harbor,gauge17,2026-08-11 17:00,pressure,2026-08-11 18:48,108,none,none,none,none,0,none
+Calumet Harbor,gauge17,2026-08-11 17:00,wind,2026-08-11 18:48,108,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-08-11 23:00,pressure,2026-08-12 00:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-08-11 23:00,wind,2026-08-12 00:00,60,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-09-02 18:00,pressure,2026-09-02 18:54,54,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2026-09-02 18:00,wind,2026-09-02 18:54,54,none,none,outside,none,none,none
+Calumet Harbor,gauge17,2026-09-04 16:00,pressure,2026-09-04 17:12,72,missing,missing,outside,none,none,none
+Calumet Harbor,gauge17,2026-09-04 16:00,wind,2026-09-04 17:12,72,missing,missing,outside,none,none,none
+Calumet Harbor,gauge17,2026-09-04 19:00,pressure,2026-09-04 19:36,36,none,none,outside,none,missing,none
+Calumet Harbor,gauge17,2026-09-04 19:00,wind,2026-09-04 19:36,36,none,none,outside,none,missing,none
+Calumet Harbor,gauge17,2026-09-19 09:00,pressure,2026-09-19 11:00,120,none,none,none,none,none,none
+Calumet Harbor,gauge17,2026-09-19 09:00,wind,2026-09-19 11:00,120,none,none,none,none,none,none
