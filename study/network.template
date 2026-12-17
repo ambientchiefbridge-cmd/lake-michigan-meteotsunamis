@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twenty airport barometers · Lake Michigan</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:#132f3d;font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header>div,footer{max-width:1070px;padding:0 24px;margin:auto}
+header{background:#102f40;color:#f3f8f7;padding:40px 0 32px;border-bottom:5px solid #2f9987}header p{color:#d8e7e7;max-width:775px;margin:10px 0}
+small,.k{font:700 12px/1.5 system-ui;letter-spacing:1.6px;text-transform:uppercase;color:#13645e}
+header .k{color:#83decc}h1,h2{font:normal clamp(33px,4.6vw,50px)/1.1 Georgia,serif;letter-spacing:-.022em;margin:10px 0}
+h2{font-size:30px}h3{font-size:18px;margin:10px 0}section{background:#fff;border:1px solid #d6e1e1;border-radius:12px;margin:20px 0;padding:24px}
+.controls,.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.controls{grid-template-columns:1.5fr 1fr 1fr 1.6fr}
+label{font-size:13px;color:#455e68;font-weight:600;min-width:0}select,button{margin-top:5px;font:inherit;color:#143444;border:1px solid #b3c8ca;padding:9px;border-radius:6px;background:white;max-width:100%;cursor:pointer}select{width:100%}button{margin-right:8px}button[aria-pressed=true]{background:#185f5a;color:white;border-color:#185f5a}
+.note{color:#46616c;font-size:14px}aside{background:#fcf3de;color:#61451b;border-left:4px solid #d59b3e;margin:17px 0 0;padding:12px 16px;font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:9px;text-align:right;border-bottom:1px solid #dce5e5;white-space:nowrap}tr>*:first-child{text-align:left;white-space:normal}th{color:#3c5662;font-size:13px}tr.chosen{font-weight:650;background:#e2f3ee;color:#0d544d}
+.scroll{overflow:auto}.stats{display:flex;gap:24px;margin-top:16px;flex-wrap:wrap}.stats div{flex:1;min-width:130px}strong{font-weight:650}.stats b{font:normal 36px/1.2 Georgia;color:#10595b;display:block}
+.bar,.track{background:#edf1f0;border-radius:4px;height:11px;position:relative;overflow:hidden}.bar span,.track span{display:block;height:100%;background:#147669;border-radius:3px}.track{height:16px;background:repeating-linear-gradient(90deg,#e6eeec 0,#e6eeec calc(15% - 1px),#cadbd9 calc(15% - 1px),#cadbd9 15%)}.track span{position:absolute}
+.data{display:grid;grid-template-columns:48px 1fr 69px 57px;gap:12px;align-items:center;font-size:14px;padding:5px 0}
+.data>span{text-align:right}.data.old .bar span,.track span.alt{background:#29648c}summary{font-weight:bold;cursor:pointer;margin:15px 0 8px}.evidence{display:grid;grid-template-columns:50px 1fr 105px 96px;gap:8px;align-items:center;padding:7px 0;font-size:14px}
+a{color:#165e6a}footer{margin-bottom:30px;font-size:14px;color:#42565e}
+@media(max-width:780px){.controls{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}main,header>div,footer{padding:0 12px}section{padding:15px;margin:14px 0}h2{font-size:26px}header{padding:25px 0}header p{font-size:15px}.stats{gap:12px}.stats b{font-size:29px}td,th{padding:7px 5px}.evidence{grid-template-columns:40px 1fr 82px 71px;font-size:12px;gap:5px}.data{gap:7px}.stats div{min-width:110px}.controls label:first-child,.controls label:last-child{grid-column:span 2}.controls label:nth-child(3){grid-row:2;grid-column:2}table{font-size:12px}th{font-size:11px;white-space:normal;line-height:1.15}td,th{padding:7px 3px}.stats b{font-weight:bold}}
+</style></head><body>
+<header><div><div class="k">Lake Michigan &nbsp; / &nbsp; Replay 09 &nbsp; / &nbsp; 1998–2026</div>
+<h1>What did 13 more airports add?</h1>
+<p>The larger array filled 25 of 37 coverage gaps. The original pressure rule gained no detections. A later experiment recovered two Ludington swings with over an hour of notice each. Its false-message savings came from the water-level rule.</p></div></header>
+<main><section>
+<div class="k">01 &nbsp; / &nbsp; Paired replay</div><h2>Count the gains and the cost</h2>
+<div class="controls">
+<label>Observation period<select id="panel"><option value="tests">All evaluation periods</option><option value="recent">Apr–Oct 2022–26</option><option value="archive">Apr–Oct 2000–09</option><option value="outer">Mar &amp; Nov 2010–26</option><option value="legacy">May–Sep 1998–99</option><option value="development">Calibration 2010–21</option><option value="check">Mar &amp; Nov 2000–09</option></select></label>
+<label>Harbor<select id="port"><option>Both</option><option>Ludington</option><option>Holland</option></select></label>
+<label>Study stage<select id="stage"><option>Primary</option><option>Joint</option><option selected>Sensitivity</option><option>Latency</option></select></label>
+<label>Rule<select id="rule"></select></label></div>
+<p id="exposure" class="note"></p><div class="scroll"><table><thead><tr><th>Schedule</th><th>Hourly hits</th><th>Starts reached</th><th>False hours</th><th>False messages</th></tr></thead><tbody id="scores"></tbody></table></div>
+<div class="stats" id="delta"></div>
+<p id="lead" class="note"></p><aside id="interpret"></aside>
+<p class="note">A start is a qualifying rapid gauge swing. Hourly flags cover starts 30 to under 90 minutes ahead. Messages combine watches lasting up to three hours with one-hour supplements. Each start is compared individually with v0.8. False messages and false hours overlap.</p>
+<details><summary>How to read the rule names</summary><div id="gloss" class="note"></div></details></section>
+<section><div class="k">02 &nbsp; / &nbsp; Airport histories</div><h2>Coverage before the decision</h2>
+<p id="cover" class="note"></p><div class="grid" id="coverage"></div>
+<p class="note" id="funnel"></p>
+<details><summary>Inspect all 20 stations</summary>
+<p class="note">Blue indicates original airports and green indicates additions. The right columns show the percentage of eligible hours with adequate data and the count of original missed coverage gaps that each airport observed. Stations overlap.</p>
+<div class="grid" id="sites"></div></details></section>
+<section><div class="k">03 &nbsp; / &nbsp; Two additional Ludington starts · UTC</div><h2>Which readings supported the two gains?</h2>
+<p class="note">These two historical cases stay fixed when the filters change. Bars mark the pressure intervals used to fit each track, with the separate confirming interval in blue. Times are observation timestamps. Actual delivery is unknown.</p>
+<div id="dates"></div><div id="story"></div>
+<h3>What if pressure data were later?</h3>
+<p class="note">Across both evaluation harbors, refit the full pressure component and keep the water schedule fixed. The last two columns compare notice to v0.8.</p>
+<div class="scroll"><table><thead><tr><th>Extra wait</th><th>Reached</th><th>False messages</th><th>Gained</th><th>Lost</th></tr></thead><tbody id="delays"></tbody></table></div>
+<aside>These two gains helped us choose the local threshold. With simulated early-network outages at otherwise covered times, neither reduced network reached any of 24 previously unwarned starts at that threshold. These observations cannot establish atmospheric causation or operational warning performance.</aside>
+</section></main>
+<footer>Independent historical research · No live alerts · NOAA and Iowa Environmental Mesonet observations · <a href="https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/v0.9.0/docs/NETWORK.md">Methods, limitations and source files</a></footer>
+<script>
+const {panels,cases}=__DATA__;
+const el=k=>document.getElementById(k), fmt=n=>n.toLocaleString('en-US');
+const labels={original:'Seven airports',expanded:'Twenty airports',five:'Five supporters',six:'Six supporters',arrival:'Arrival in window',late:'Extra 20 minutes',hour_old:'Hour-old reading',opposite:'Opposite sign',early:'Six early additions',no_floor:'No local minimum',one_hpa:'1 hPa confirmation',gaps:'Branch gaps',agreement_gap:'Agreement + gaps',agreement_gap5:'Agreement + five',witness:'Extra witness',witness_gap:'Witness + gaps',union:'Either network',intersection:'Both networks',track:'Track alone',track6:'Track alone with six'};
+const screens={water:'Water',fixed:'Fixed',fade:'Fading',fade7:'Fading 7',coverage:'Coverage',two:'Two hours',weak:'Weak',seven:'Weak 7',control:'Weak water'};
+const adds={none:'None',original:'v0.8',gap:'Gaps',water:'Upstream gauge',target:'Timed',six:'Six',half:'Half',gap_half:'Half at gaps',six_half:'Six and half',strict:'Strict',strict_gap:'Strict + gaps',old15:'Hour-old 15',reverse15:'Opposite 15',delay15:'Delayed 15'};
+function label(k){
+ const [stage,s,a]=k.split('.');
+ if(stage==='Primary')return labels[s];
+ if(stage==='Latency')return '+'+a.slice(3)+' minutes';
+ return screens[s.replace('_still','')]+(s.endsWith('_still')?' still':'')+' / '+(adds[a]||a.replace('target','Timed ').replace('cm','Floor ')+' cm');
+}
+const explanations={Primary:'The original 2 hPa test used four supporting airports and a separate confirmation. The full network reached the same four starts and added 20 false messages overall. The other rules vary timing, agreement or thresholds.',Joint:'The first follow-up crossed nine watch schedules with eleven supplemental rules. None improved both false-alarm counts, reached more starts and kept all prior leads across the evaluation periods.',Sensitivity:'These thresholds were tested after inspecting the two gains. Water / Timed 15 cm uses local fading and two upstream water checks to remove flags. It uses the expanded air pressure track only to fill gaps. In the combined sample, false messages tie v0.7.',Latency:'The delay applies to both airport networks and the separate confirmation. Refit at each issue time with the remaining observations. Water and radar cutoffs remain unchanged.'};
+el('gloss').textContent='Joint and sensitivity names show the watch screen first and the supplemental rule second. Fixed uses v0.7. Water requires fading motion and quiet upstream records. Fading also requires a quiet pressure network. Still permits no airport excursions. Weak uses a lower local range. Coverage skips the pressure activity test. A 7 uses only the original network. Timed requires the fitted arrival to land in the scoring window. Half asks for agreement of half the observable stations. See the methods for every definition.';
+function selectRules(){
+ const stage=el('stage').value, list=el('rule');
+ list.replaceChildren();
+ for(const k of Object.keys(panels['tests.Both'].rules))if(k.startsWith(stage+'.'))list.add(new Option(label(k),k));
+ list.value={Primary:'Primary.expanded',Joint:'Joint.fade.gap',Sensitivity:'Sensitivity.water.target15',Latency:'Latency.water.min5'}[stage];
+ compare();
+}
+const row=(name,val,cls='')=>'<tr class="'+cls+'"><td>'+name+'</td>'+val.map(n=>'<td>'+fmt(n)+'</td>').join('')+'</tr>';
+function compare(){
+ const legacy=el('panel').value==='legacy';
+ el('port').options[2].disabled=legacy;if(legacy&&el('port').value==='Holland')el('port').value='Ludington';
+ const d=panels[el('panel').value+'.'+el('port').value],rules=d.rules;
+ const [hours,starts,old,more,gaps,restored,free,floor,confirm]=d.info;
+ const before=rules['Primary.original'],sel=rules[el('rule').value];
+ el('exposure').textContent=fmt(hours)+' eligible harbor-hours · '+starts+' starts'+(legacy?' · Ludington only':'')+' · '+sel[8]+' unscored watches';
+ el('scores').innerHTML=row('v0.7 reference',rules['Joint.fixed.none'].slice(0,4))+row('v0.8 pressure',before.slice(0,4))+row('Selected rule',sel.slice(0,4),'chosen');
+ el('delta').innerHTML=[['newly reached',sel[4]],['previously reached starts lost',sel[5]],['false hours saved',before[2]-sel[2]],['false messages saved',before[3]-sel[3]]].map(([k,v])=>'<div><b>'+fmt(v)+'</b>'+k+'</div>').join('');
+ el('lead').textContent='Compared with v0.8, '+sel[6]+' starts received later notice and '+sel[7]+' hourly detections were lost. Negative savings mean more false alarms.';
+ el('interpret').textContent=explanations[el('stage').value];
+ el('cover').textContent='At least five airports must each have 80% of pressure differences available. Coverage changed by '+fmt(more-old)+' harbor-hours.';
+ el('coverage').innerHTML=[['Seven airports',old],['Twenty airports',more]].map(([k,n])=>'<div><strong>'+k+'</strong> · '+fmt(n)+' hours ('+(100*n/hours).toFixed(1)+'%)<div class="bar" style="margin-top:8px"><span style="width:'+n/hours*100+'%"></span></div></div>').join('');
+ el('funnel').textContent='Of '+gaps+' hourly misses with insufficient data, '+restored+' gained coverage. Of these, '+free+' had no active watch, '+floor+' also cleared 10 cm locally and '+confirm+' also had an eligible 2 hPa change of either sign.';
+ const sites=Object.entries(d.stations).map(([k,[n,a]],i)=>'<div class="data '+(i<7?'old':'')+'"><b>'+k+'</b><div class="bar"><span style="width:'+100*n/hours+'%"></span></div><span>'+(100*n/hours).toFixed(1)+'%</span><span>'+a+' / '+gaps+'</span></div>');
+ el('sites').innerHTML='<div>'+sites.slice(0,10).join('')+'</div><div>'+sites.slice(10).join('')+'</div>';
+}
+function story(utc){
+ const items=cases[utc],q=items[0],age=t=>(Date.parse(utc.replace(' ','T')+'Z')-Date.parse(t.replace(' ','T')+'Z'))/60000;
+ for(const b of el('dates').children)b.setAttribute('aria-pressed',b.value===utc);
+ el('story').innerHTML='<h3>Issue '+utc.slice(11)+' · Swing start '+q.start.slice(11)+' · '+q.lead+' min notice</h3>'+items.map(r=>'<div class="evidence"><strong>'+r.station+'</strong><div class="track"><span class="'+(r.role==='confirm'?'alt':'')+'" style="left:'+(200-age(r.begin))/2+'%;width:'+(age(r.begin)-age(r.end))/2+'%"></span></div><div>'+r.begin.slice(11)+'–'+r.end.slice(11)+'</div><div>+'+Number(r.rise_hpa).toFixed(2)+' hPa</div></div>').join('')+'<p class="note">The gauge fell '+Math.abs(q.change_cm)+' cm by '+q.cross.slice(11)+' UTC. Its subsequent reversal measured '+q.rebound_cm+' cm. The estimated lead uses the earlier swing start.</p>';
+}
+for(const k of Object.keys(cases)){
+ const b=document.createElement('button');b.value=k;b.textContent=k.slice(0,10);b.onclick=()=>story(k);el('dates').append(b);
+}
+el('delays').innerHTML=[0,5,10,15,20].map(n=>{const a=panels['tests.Both'].rules['Latency.water.min'+n];return row(n+' min',[a[1],a[3],a[4],a[5]])}).join('');
+el('stage').onchange=selectRules;for(const k of ['panel','port','rule'])el(k).onchange=compare;
+selectRules();story(Object.keys(cases)[0]);
+</script></body></html>

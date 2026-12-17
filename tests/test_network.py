@@ -178,3 +178,25 @@ class NetworkTests(unittest.TestCase):
             self.assertEqual(len(records), 5)
             self.assertEqual(sum(r["role"] == "confirm" for r in records), 1)
             self.assertTrue(all(r["end"] < r["utc"] for r in records))
+
+    def test_latency_full_pressure_component(self):
+        rows = [
+            q
+            for q in read("network_latency_joint.csv")
+            if q["port"] == "Both" and q["panel"] == "tests"
+        ]
+        self.assertEqual(len(rows), 5)
+        self.assertEqual(
+            [(r["supplement"], int(r["gained"]), int(r["lost"])) for r in rows],
+            [
+                ("min0", 2, 0),
+                ("min5", 2, 1),
+                ("min10", 0, 1),
+                ("min15", 0, 1),
+                ("min20", 0, 1),
+            ],
+        )
+        for row in rows:
+            self.assertEqual(
+                int(row["reached"]), 172 + int(row["gained"]) - int(row["lost"])
+            )

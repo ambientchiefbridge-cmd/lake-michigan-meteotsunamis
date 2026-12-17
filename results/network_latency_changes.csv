@@ -1,0 +1,12 @@
+port,panel,utc,start,screen,supplement,gap,hour07,hour08,hour,notice07,notice08,notice
+Ludington,archive,2003-04-03 18:00,2003-04-03 19:24,water,min0,1,0,0,84,0,0,84
+Ludington,outer,2024-11-17 05:00,2024-11-17 06:12,water,min0,1,0,0,72,0,0,72
+Ludington,archive,2003-04-03 18:00,2003-04-03 19:24,water,min5,1,0,0,84,0,0,84
+Ludington,outer,2024-11-17 05:00,2024-11-17 06:12,water,min5,1,0,0,72,0,0,72
+Ludington,outer,2025-03-15 07:00,2025-03-15 07:48,water,min5,0,0,48,0,0,48,0
+Ludington,development,2018-08-28 22:00,2018-08-28 22:36,water,min10,0,0,36,0,0,36,0
+Ludington,outer,2025-03-15 07:00,2025-03-15 07:48,water,min10,0,0,48,0,0,48,0
+Ludington,development,2018-08-28 22:00,2018-08-28 22:36,water,min15,0,0,36,0,0,36,0
+Ludington,outer,2025-03-15 07:00,2025-03-15 07:48,water,min15,0,0,48,0,0,48,0
+Ludington,development,2018-08-28 22:00,2018-08-28 22:36,water,min20,0,0,36,0,0,36,0
+Ludington,outer,2025-03-15 07:00,2025-03-15 07:48,water,min20,0,0,48,0,0,48,0

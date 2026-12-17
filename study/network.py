@@ -1,6 +1,6 @@
 """Station expansion for the v0.8 pressure supplement, retaining the existing clocks."""
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 
 import numpy as np
 
@@ -180,6 +180,20 @@ def branches(c, extra):
     return result
 
 
+def delay_inputs(c, extra, sites, templates):
+    for b in sites:
+        _, p, step = series(b.name, extra)
+        travel = route(b.name, c.port)["minutes"]
+        for delay in (5, 10, 15, 20):
+            args = (p, step, c.h - ORIGIN, travel)
+            v = reading(*args, latency=delay)
+            for key in ("original", "expanded"):
+                t = templates[key]
+                # Erase ineligible offsets before indexing the shorter history.
+                offsets = np.where(t.offsets <= -10 - delay, t.offsets, 0)
+                yield b, delay, key, v, replace(t, offsets=offsets)
+
+
 def estimate(c, extra, store):
     n = len(c.h)
     local = (c.mag >= 100) & ~c.regional
@@ -212,6 +226,8 @@ def estimate(c, extra, store):
             )
             | (~c.regional & viable),
         }
+    lagged = list(delay_inputs(c, extra, sites, templates))
+    delayed = {lag: np.zeros(n, bool) for lag in (5, 10, 15, 20)}
     periods = c.year * 100 + np.where((c.month >= 5) & (c.month <= 9), 5, c.month)
     ready = np.zeros((n, ALL), bool)
     excursions = np.zeros_like(ready)
@@ -245,7 +261,27 @@ def estimate(c, extra, store):
                 branch.witnesses[i] = corroboration(
                     delta[j, OLD:], SITES[c.port], f.reports[i][:2], f.eta[i], f.sign[i]
                 )
-    return sites, ready, excursions
+        for branch, lag, key, values, template in lagged:
+            v = delta[:, :, : -(lag // 5)]
+            old = key == "original"
+            gap = available(v[:, :OLD]).sum(1) < 5
+            threshold = 2 if old else 1
+            ok = (
+                ~c.regional[ix]
+                & (c.mag[ix] >= (100 if old else 150))
+                & (values.strongest()[ix] >= threshold)
+                & (~gap if old else gap)
+            )
+            if not ok.any():
+                continue
+            result = Fit.blank(len(ix))
+            fit(result, v, np.arange(len(ix)), ok, template, branch.name == "Milwaukee")
+            observed = np.where(result.sign > 0, values.peak[ix, 0], values.peak[ix, 1])
+            got = (result.support >= 4) & (observed >= threshold)
+            if not old:
+                got &= (result.eta >= 30) & (result.eta < 90)
+            delayed[lag][ix] |= got
+    return sites, ready, excursions, delayed
 
 
 def decisions(c, sites):

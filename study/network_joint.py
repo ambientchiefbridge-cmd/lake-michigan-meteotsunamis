@@ -96,11 +96,29 @@ def leads(c, base, active, flag):
     return (base.hourly + c.lead * flag, base.watch + c.lead * msg, msg)
 
 
-def joint(x, sites, rules, ready, excursions, rows, changes, audit, sensitivity=False):
+def joint(
+    x,
+    sites,
+    rules,
+    ready,
+    excursions,
+    rows,
+    changes,
+    audit,
+    sensitivity=False,
+    delays=None,
+):
     c = x.c
     gap = ready[:, :OLD].sum(1) < 5
     add = (additions if sensitivity else supplements)(x, sites, rules, gap)
     drops, last, two = removals(x, ready, excursions, sensitivity)
+    if delays is not None:
+        assert sensitivity
+        add = {
+            "min0": add["target15"],
+            **{"min" + str(k): v for k, v in delays.items()},
+        }
+        drops = {"water": drops["water"]}
     original = (x.base.hourly > 0) | x.base.false
     ref_h, ref_w, ref_m = leads(c, x.base, x.active, rules["original"])
     codes, idx = np.unique(

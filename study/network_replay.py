@@ -193,15 +193,26 @@ def run():
     records, years, stations = [], [], []
     rows, changes, audit = [], [], []
     sensitivity = ([], [], [])
+    latency = ([], [], [])
     outages = []
     with np.load(PATH) as z:
         for x in contexts():
             c = x.c
-            branches, ready, excursions = estimate(c, x.extra, z)
+            branches, ready, excursions, delayed = estimate(c, x.extra, z)
             coverage = completeness(x, branches, ready)
             rules = decisions(c, branches)
             joint(x, branches, rules, ready, excursions, rows, changes, audit)
             joint(x, branches, rules, ready, excursions, *sensitivity, sensitivity=True)
+            joint(
+                x,
+                branches,
+                rules,
+                ready,
+                excursions,
+                *latency,
+                sensitivity=True,
+                delays=delayed,
+            )
             outages.extend(simulate(x, branches, rules, coverage["old_ready"]))
             years.extend(annual(x, rules, coverage))
             records.extend(ledger(x, branches, ready, rules))
@@ -237,6 +248,7 @@ def run():
     verify(records, summary)
     publish(rows, changes, audit)
     publish(*sensitivity, prefix="network_sensitivity_")
+    publish(*latency, prefix="network_latency_")
     save("network_outages.csv", list(total(outages)))
     save("network_sensitivity_intervals.csv", list(intervals(sensitivity[0])))
     save("network_counts.csv", summary)
