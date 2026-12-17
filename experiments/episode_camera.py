@@ -5,7 +5,7 @@ from datetime import datetime
 
 from study.cohort import read
 
-from .shoreline import H
+from .shoreline import CACHE, H
 from .shoreline_data import photo, write
 
 
@@ -38,6 +38,7 @@ def requests():
 
 
 def collect():
+    CACHE.mkdir(parents=True, exist_ok=True)
     with ThreadPoolExecutor(3) as pool:
         rows = list(pool.map(photo, requests()))
         frames = [datetime.fromisoformat(r["utc"]) for r in rows if r["status"] == 200]

@@ -15,6 +15,8 @@ from study.swings import candidates
 from study.timing_replay import clock
 
 from .altimeter_data import PORT
+from .calumet import CAL
+from .calumet import levels as calumet_levels
 from .direction import levels, watch
 from .shoreline import crossings
 
@@ -71,6 +73,8 @@ def quiet(w):
 
 
 def bucket(port, year, month):
+    if port == CAL:
+        return "south" if year >= 2022 else "south_early"
     if port == PORT:
         return "transfer" if year >= 2022 else "transfer_early"
     if year >= 2022:
@@ -80,10 +84,14 @@ def bucket(port, year, month):
     return "fit" if year < 2018 else "calibration"
 
 
+def local_levels(port, y, m):
+    return calumet_levels(y, m) if port == CAL else levels(port, y, m)
+
+
 @lru_cache(maxsize=20)
 def series(port, y, m):
     """Return the same physically disjoint blocks as the parent clock."""
-    water = levels(port, y, m)
+    water = local_levels(port, y, m)
     zero = datetime(y, m, 1)
     events = defaultdict(list)
     for k, i, _, _ in candidates(water):
@@ -163,16 +171,91 @@ def schedules():
                 "v09": (water, remaining, extra),
             },
         )
-    c, base, _, _ = watch(PORT, range(2010, 2027))
-    yield c, {"gauge17": (base, None, None)}
+    for port in (PORT, CAL):
+        c, base, _, _ = watch(port, range(2010, 2027), load=local_levels)
+        yield c, {"gauge17": (base, None, None)}
+
+
+def later_reversals(water, zero):
+    """Post-hoc sensitivity check. Keep at most one later reversing run per cluster."""
+    ix = (
+        np.flatnonzero(
+            np.ptp(np.lib.stride_tricks.sliding_window_view(water, 6), axis=1)
+            >= 0.3 - 1e-8
+        )
+        + 5
+    )
+    roots = ix[np.diff(np.r_[-100, ix]) > 60]
+    weak = {}
+    for t, r in crossings(water, zero):
+        i = int((datetime.fromisoformat(r["cross"]) - zero).total_seconds() // 360)
+        first = int(roots[roots.searchsorted(i, side="right") - 1])
+        if i == first:
+            assert r["reason"] == "reversal"
+            weak[first] = r
+        elif first in weak and r["reversal_cm"] >= 15:
+            original = weak.pop(first)
+            # Require observed separation before the cluster and no missing samples
+            # through the end of the second reversal test.
+            if first >= 65 and np.isfinite(water[first - 65 : i + 11]).all():
+                yield t, original, r
+
+
+def hidden_events(c, rules):
+    eligible = set(c.h)
+    for y in np.unique(c.year):
+        if y < 2022 and c.port not in (PORT, CAL):
+            continue
+        for m in (3, 4, 5, 10, 11):
+            water = series(c.port, y, m)[0]
+            for t, early, later in later_reversals(water, datetime(y, m, 1)):
+                slot = (int(np.datetime64(t, "m").astype(int)) - 30) // 60
+                if slot not in eligible:
+                    continue
+                for rule in rules:
+                    yield {
+                        "port": c.port,
+                        "split": bucket(c.port, y, m),
+                        "rule": rule,
+                        "initial_start": early["start"],
+                        "initial_change_cm": early["change_cm"],
+                        "initial_reversal_cm": early["reversal_cm"],
+                        "later_start": later["start"],
+                        "later_change_cm": later["change_cm"],
+                        "later_reversal_cm": later["reversal_cm"],
+                    }
+
+
+def hidden_leads(rows, hidden):
+    owners = {}
+    for r in rows:
+        for t, _ in r["moves"]:
+            owners[r["port"], r["rule"], t] = r
+    for h in hidden:
+        key = (h["port"], h["rule"], h["later_start"])
+        record = owners.get(key)
+        if record is None:
+            h.update(issue="", action="miss", minutes=0)
+        else:
+            dt = datetime.fromisoformat(h["later_start"]) - datetime.fromisoformat(
+                record["issue"]
+            )
+            h.update(
+                issue=record["issue"],
+                action=record["action"],
+                minutes=int(dt.total_seconds() / 60),
+            )
+    return hidden
 
 
 def collect():
     ledger = []
+    hidden = []
     events = {}
     counts = Counter()
     for c, rules in schedules():
         port = c.port
+        hidden.extend(hidden_events(c, rules))
         split = np.array(
             [bucket(port, y, m) for y, m in zip(c.year, c.month, strict=True)]
         )
@@ -217,7 +300,7 @@ def collect():
                         "future_range_cm": peak,
                     }
                 )
-    return ledger, events, counts
+    return ledger, events, counts, hidden
 
 
 def fit(rows):
@@ -490,9 +573,12 @@ def scores(rows, leads, counts):
         "transfer_early",
         "fit",
         "calibration",
+        "south",
+        "south_early",
     ):
-        transfer = split.startswith("transfer")
-        for port in [PORT] if transfer else ["both", "Ludington", "Holland"]:
+        transfer = split.startswith(("transfer", "south"))
+        single = CAL if split.startswith("south") else PORT
+        for port in [single] if transfer else ["both", "Ludington", "Holland"]:
             years = Counter()
             for (p, s, y), n in counts.items():
                 if split == s and port in ("both", p):
@@ -537,8 +623,27 @@ def export(r):
     }
 
 
+def southern_case(rows):
+    """Link the published June 25 case to original unshifted positions in the summer block."""
+    data, events = series(CAL, 2024, 5)
+    first = (31 + 24) * 240
+    issued = {r["issue"]: r["action"] for r in rows if r["port"] == CAL}
+    for k in range(first, first + 240):
+        t = f"2024-06-25 {(k - first) // 10:02}:{(k % 10) * 6:02}"
+        half = data[k - 5 : k + 1]
+        yield {
+            "utc": t,
+            "igld_m": round(float(data[k]), 3) if np.isfinite(data[k]) else None,
+            "trailing_30m_cm": round(float(np.ptp(half)) * 100, 1)
+            if np.isfinite(half).all()
+            else None,
+            "start": "|".join(events.get(k, ())),
+            "message": issued.get(t, ""),
+        }
+
+
 def main():
-    rows, events, counts = collect()
+    rows, events, counts, hidden = collect()
     model = fit(rows)
     leads = attach(rows, events)
     save("episode_model.csv", model)
@@ -546,6 +651,8 @@ def main():
     save("episode_leads.csv", leads)
     save("episode_messages.csv", [export(r) for r in rows])
     save("episode_views.csv", annotations(rows))
+    save("episode_hidden.csv", hidden_leads(rows, hidden))
+    save("episode_calumet_day.csv", list(southern_case(rows)))
 
 
 if __name__ == "__main__":

@@ -6,6 +6,8 @@
 
 [Plan frozen before scoring](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/272220a/experiments/episodes-plan.md) · [Scores, individual years and year omissions](../results/episode_scores.csv) · [Every decision](../results/episode_messages.csv) · [All notice times including misses](../results/episode_leads.csv) · [Camera checks](../results/episode_views.csv)
 
+The [Calumet Harbor transfer test](calumet.md) found 477 of 632 repeat windows. A separate audit there and at Port Inland identified 17 later swings hidden by the six-hour grouping.
+
 ## Two separate decisions
 
 A message covers possible starts from 30 minutes after issue through the remainder of its original one-, two- or three-hour slot, excluding its end. The latest crossing of a 30 cm range can come 30 minutes after the last eligible start.

@@ -108,3 +108,58 @@ class EpisodeTests(unittest.TestCase):
             any(r["action"] == "cancel" and r["observed"] == "quiet" for r in windows)
         )
         self.assertEqual(len(read("episode_views.csv")), 11)
+
+
+class SouthernTests(unittest.TestCase):
+    def test_weak_first_and_gap(self):
+        from datetime import datetime
+
+        from experiments.episodes import later_reversals
+
+        w = np.zeros(180)
+        w[80:] = 0.31
+        w[85:] = 0.21
+        w[110:] = 0.55
+        w[115:] = 0.21
+        # More reversing runs in the same chain do not double-count the episode.
+        w[130:] = 0.55
+        w[135:] = 0.21
+        origin = datetime(2024, 3, 1)
+        runs = list(later_reversals(w, origin))
+        self.assertEqual(len(runs), 1)
+        self.assertEqual(runs[0][1]["reversal_cm"], 10)
+        self.assertEqual(runs[0][2]["reversal_cm"], 34)
+        w[98] = np.nan
+        self.assertEqual(list(later_reversals(w, origin)), [])
+
+    def test_calumet_transfer(self):
+        leads = [r for r in read("episode_leads.csv") if r["port"] == "Calumet Harbor"]
+        self.assertEqual(len(leads), 379)
+        self.assertEqual(sum(int(r["original"]) > 0 for r in leads), 309)
+        self.assertTrue(all(r["original"] == r["after_cancel"] for r in leads))
+        counts = [
+            r
+            for r in read("episode_scores.csv")
+            if r["port"] == "Calumet Harbor" and r["sample"] == "all"
+        ]
+        self.assertEqual(sum(int(r["canceled"]) for r in counts), 37)
+        self.assertEqual(sum(int(r["canceled_quiet"]) for r in counts), 7)
+
+    def test_june_case(self):
+        from experiments.calumet import CAL
+
+        day = {r["utc"][-5:]: r for r in read("episode_calumet_day.csv")}
+        self.assertEqual(len(day), 240)
+        self.assertEqual(day["06:06"]["start"], "short")
+        self.assertEqual(day["08:48"]["start"], "repeat")
+        self.assertEqual(day["12:00"]["message"], "update")
+        self.assertAlmostEqual(
+            float(day["15:06"]["igld_m"]) - float(day["15:30"]["igld_m"]), 1.03
+        )
+        hidden = read("episode_hidden.csv")
+        self.assertEqual(len(hidden), 17)
+        self.assertEqual(sum(r["port"] == CAL for r in hidden), 15)
+        self.assertEqual(
+            [r["minutes"] for r in hidden if r["initial_start"] == "2024-06-25 06:06"],
+            ["168"],
+        )

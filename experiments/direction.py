@@ -66,12 +66,12 @@ def levels(site, y, m):
         return np.concatenate([z[f"{prefix}_{k:02}"] for k in months])
 
 
-def watch(site, years):
+def watch(site, years, load=levels):
     rows = []
     events = {}
     for y in years:
         for m in (3, 4, 5, 10, 11):
-            w = levels(site, y, m)
+            w = load(site, y, m)
             rows.extend(records([y], lambda _, a=w: (a, np.full_like(a, np.nan)), m))
             for start, end, move, rev in candidates(w):
                 events[stamp(y, start, m)] = (
