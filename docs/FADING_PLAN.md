@@ -1,0 +1,11 @@
+# Follow-up on fading movement
+
+The primary [crossing test](CROSSING_PLAN.md) recovered 20 starts at a cost of 3,689 extra false hours. The confirmation screen lost three starts. We have inspected those cases. This exploratory plan precedes computing the following comparisons or scoring **any** Wisconsin target swings. It uses the same gauge series as the crossing test. No parameter search or pooling of the two directions.
+
+Test a different use for remote movement. Only consider removing an existing flag if the local maximum 30-minute range over the past three hours was below 30 cm and the largest 30-minute range within the final hour was **under half** the three-hour maximum and **under 10 cm**. Keep flags with a radar depth match on the original Michigan model. No reduction will receive credit for removing hours because of a prior 30 cm observation.
+
+1. Compare that local decay test alone, then with protection from either Wisconsin station at its training percentile, then protection at the fixed 10 cm cutoff. A missing remote history also protects the flag. Compare the training-percentile test with source readings shifted one hour earlier. Separately test requiring that the last two hours have a maximum range under 15 cm as well as the percentile protection.
+2. For each, run both ordinary suppression and suppression only between original watch openings. Recompute individual hourly and three-hour leads, losses and delays. Keep the same panels and success criteria. Report development separately.
+3. Check transfer to Milwaukee and Kewaunee as new targets. Use **the same gauge-only 19 cm parent** in both directions at all four ports because we lack corresponding westbound radar features. Retain the original gauge event definition, season boundaries, thresholds and travel times with routes reversed. Count new Wisconsin starts and compare both timing directions to their one-hour and one-day shifts, including complete history comparisons. Applying these tests to the west shore cannot validate the full Michigan model or establish propagation direction.
+
+There is no new prediction of hazard severity here. A successful result restricted to repeat hourly flags must be clearly distinguished from reducing false three-hour watches.
