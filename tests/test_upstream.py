@@ -1,9 +1,11 @@
 import unittest
 from collections import defaultdict
+from datetime import datetime, timedelta
 
 import numpy as np
 
 from experiments import upstream as u
+from experiments import upstream_audit as audit
 from experiments import upstream_rank as rank
 from experiments import upstream_watches as watches
 from experiments.canal import CANAL
@@ -12,6 +14,53 @@ from study.network import NAMES
 
 
 class ForecastTests(unittest.TestCase):
+    def test_audit_off_grid_and_full_water_window(self):
+        # At minute 5 the first eligible start is minute 36 and the last is 90.
+        w = np.zeros(30)
+        tags = {5: ["new"], 15: ["repeat"], 16: ["new"]}
+        self.assertEqual(audit.classify(w, tags, 5)[0], "repeat")
+        self.assertEqual(audit.classify(w, {}, 5)[0], "quiet")
+        w[20] = 0.10
+        self.assertEqual(audit.classify(w, {}, 5)[:2], ("other", 10.0))
+        w[20] = np.nan
+        self.assertEqual(audit.classify(w, {}, 5)[0], "missing")
+        self.assertEqual(audit.classify(w, {**tags, 6: ["short"]}, 5)[0], "short")
+
+    def test_adjacent_time_limits(self):
+        now = datetime(2022, 5, 1)
+        for lead in (0, 29, 30, 89, 90, 119, 120):
+            starts = [now - timedelta(minutes=10), now + timedelta(minutes=lead)]
+            self.assertEqual(
+                audit.nearby_start(starts, now), lead if lead < 120 else None
+            )
+
+    def test_exact_retention_strata(self):
+        # Two of the three in one year, one of two in the other.
+        rows = [
+            {"year": y, "prior_cm": "14.0", "retain": k, "outcome": outcome}
+            for y, k, outcome in [
+                (2018, 1, "recovered"),
+                (2018, 1, "recovered"),
+                (2018, 0, "false"),
+                (2019, 1, "recovered"),
+                (2019, 0, "earlier"),
+            ]
+        ]
+        expected, probability = audit.retention(rows)
+        self.assertAlmostEqual(expected, 4 / 3 + 1 / 2)
+        self.assertAlmostEqual(probability, 1 / 6)
+
+    def test_official_starts_and_audit_agree(self):
+        rows = read("upstream_audit.csv")
+        self.assertEqual(
+            len(rows),
+            sum(r["outcome"] != "censored" for r in read("upstream_messages.csv")),
+        )
+        for r in rows:
+            lead = int(r["start_within_2h_min"] or -1)
+            self.assertEqual(30 <= lead < 90, r["water"] == "new")
+            self.assertEqual(r["water"] == "new", r["outcome"] != "false")
+
     def test_counts_and_missing_history(self):
         mask = np.ones((5, 100), bool)
         mask[0, 49] = False

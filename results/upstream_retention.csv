@@ -1,0 +1,41 @@
+port,rule,delay,mode,candidates,selected,recovered,kept,expected,chance_all
+Ludington,gauge17,10,rank,254,167,6,6,4.580779,0.18996201
+Ludington,gauge17,10,rank_floor,181,141,6,6,4.580779,0.18996201
+Ludington,gauge17,20,rank,247,173,7,6,5.3262,0.1317689
+Ludington,gauge17,20,rank_floor,175,140,6,6,4.780745,0.241576317
+Ludington,v07,10,rank,252,165,5,5,3.768711,0.24018165
+Ludington,v07,10,rank_floor,179,139,5,5,3.768711,0.24018165
+Ludington,v07,20,rank,250,177,5,4,3.790734,0.232979142
+Ludington,v07,20,rank_floor,178,144,4,4,3.24528,0.427128427
+Ludington,v09,10,rank,247,160,3,3,2.257387,0.423443223
+Ludington,v09,10,rank_floor,174,134,3,3,2.257387,0.423443223
+Ludington,v09,20,rank,244,171,3,2,2.224769,0.384555469
+Ludington,v09,20,rank_floor,172,138,2,2,1.679315,0.70501836
+Holland,gauge17,10,rank,444,233,2,2,1.570492,0.616393443
+Holland,gauge17,10,rank_floor,135,108,2,2,1.570492,0.616393443
+Holland,gauge17,20,rank,451,261,2,2,1.678171,0.70405522
+Holland,gauge17,20,rank_floor,134,114,2,2,1.678171,0.70405522
+Holland,v07,10,rank,441,228,2,2,1.55,0.6
+Holland,v07,10,rank_floor,130,103,2,2,1.55,0.6
+Holland,v07,20,rank,447,256,2,2,1.666667,0.694367498
+Holland,v07,20,rank_floor,128,108,2,2,1.666667,0.694367498
+Holland,v09,10,rank,435,222,0,0,0.0,
+Holland,v09,10,rank_floor,125,98,0,0,0.0,
+Holland,v09,20,rank,441,250,0,0,0.0,
+Holland,v09,20,rank_floor,123,103,0,0,0.0,
+Port Inland,gauge17,10,rank,1326,395,9,8,4.353967,0.00022951
+Port Inland,gauge17,10,rank_floor,557,269,8,7,4.319484,0.00665578
+Port Inland,gauge17,20,rank,1340,406,9,7,4.225174,7.6776e-05
+Port Inland,gauge17,20,rank_floor,572,281,6,5,3.717902,0.043639559
+Calumet Harbor,gauge17,10,rank,817,627,20,20,16.693594,0.020724754
+Calumet Harbor,gauge17,10,rank_floor,579,492,18,18,15.44407,0.058184469
+Calumet Harbor,gauge17,20,rank,715,568,18,18,15.213423,0.034384559
+Calumet Harbor,gauge17,20,rank_floor,498,437,15,15,13.450191,0.184202993
+Menominee,gauge17,10,rank,1608,527,0,0,0.0,
+Menominee,gauge17,10,rank_floor,87,67,0,0,0.0,
+Menominee,gauge17,20,rank,1496,511,0,0,0.0,
+Menominee,gauge17,20,rank_floor,84,64,0,0,0.0,
+Sturgeon Bay Canal,gauge17,10,rank,1403,819,5,5,4.045468,0.343709499
+Sturgeon Bay Canal,gauge17,10,rank_floor,642,508,5,5,4.045468,0.343709499
+Sturgeon Bay Canal,gauge17,20,rank,1317,803,5,5,4.268303,0.442307851
+Sturgeon Bay Canal,gauge17,20,rank_floor,620,498,5,5,4.268303,0.442307851
