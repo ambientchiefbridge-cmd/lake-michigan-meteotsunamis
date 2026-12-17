@@ -15,6 +15,7 @@ from .crossing_inputs import request
 from .port_inputs import AIR, CACHE, jobs, pressure
 from .season_radar import CROPS
 from .season_radar import run as radar
+from .shore_inputs import MANIFEST as SHORE
 
 MANIFEST = "recovery_sources.csv"
 PATH = root / "inputs" / "recovery.npz"
@@ -61,7 +62,12 @@ def verify(write=False):
 
 
 def package():
-    files = [CACHE / r["file"] for r in read(MANIFEST) if r["sha256"] != "unavailable"]
+    files = [
+        CACHE / r["file"]
+        for source in (MANIFEST, SHORE)
+        for r in read(source)
+        if r["sha256"] != "unavailable"
+    ]
     files.extend(
         CROPS[r["port"]].directory / (r["frame"] + ".npz")
         for r in read("recovery_frames.csv")

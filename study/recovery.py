@@ -4,6 +4,7 @@ from collections import Counter, defaultdict
 
 import numpy as np
 
+from . import shore
 from .cohort import read, save
 from .crossing_clocks import PANELS, stamp
 from .recovery_features import contexts
@@ -95,7 +96,7 @@ def static(x, needed, known):
     }
 
 
-def counts(x, rules, needed, known):
+def counts(x, rules, needed, known, coverage=None):
     c = x.c
     ix0 = np.searchsorted(sorted(PANELS), c.panel)
     labels, ix = np.unique(c.year * 10 + ix0, return_inverse=True)
@@ -104,7 +105,7 @@ def counts(x, rules, needed, known):
     def cols(fields):
         return {k: np.bincount(ix[v], minlength=size) for k, v in fields.items()}
 
-    fixed = cols(static(x, needed, known))
+    fixed = cols({**static(x, needed, known), **(coverage or {})})
     fixed["hours"] = np.bincount(ix)
     for name, flag in rules.items():
         values = {**fixed, **cols(increments(x, flag))}
@@ -118,7 +119,7 @@ def counts(x, rules, needed, known):
             }
 
 
-def common(x, rules):
+def common(x, rules, support=None):
     c = x.c
     for panel in ("check",) if x.extra else PANELS:
         if panel == "check":
@@ -133,6 +134,8 @@ def common(x, rules):
             & x.pressure["ready"]
             & x.pressure["late_ready"]
         )
+        if support is not None:
+            ok = support
         eligible = use & ~c.regional & (c.mag >= 100) & ok
         for k, mask in rules.items():
             signal = eligible & mask
@@ -231,7 +234,7 @@ def resample(annual):
                 }
 
 
-def ledger(x, rules, needed, known, match):
+def ledger(x, rules, needed, known, match, gauges=None):
     c = x.c
     for i in np.flatnonzero(c.truth | np.logical_or.reduce(list(rules.values()))):
         q = x.reports.get(i, {})
@@ -270,6 +273,12 @@ def ledger(x, rules, needed, known, match):
             r[site + "_front_min"] = d["west"][i] if np.isfinite(d["west"][i]) else ""
             for k in ("age", "aligned", "coupled"):
                 r[site + "_" + k + "_min"] = int(d[k][i]) if d[k][i] >= 0 else ""
+        if gauges is not None:
+            for name, d in gauges.items():
+                r[name + "_seen"] = int(d["seen"][i])
+                r[name + "_complete"] = int(d["complete"][i])
+                for k in ("departure", "pressure_age", "pressure_delta"):
+                    r[name + "_" + k] = d[k][i] if d["paired"][i] else ""
         for k, v in rules.items():
             r["add_" + k] = int(v[i])
         yield r
@@ -313,12 +322,24 @@ def validate(rows, events):
 def run():
     weather = {(q["port"], q["utc"]): q for q in read("recovery_weather.csv")}
     annual, controls, records = [], [], []
+    more, matched, log = [], [], []
     for x in contexts():
         needed, known, match = radar(x, weather)
         rules = proposals(x, match)
         annual.extend(counts(x, rules, needed, known))
         controls.extend(common(x, rules))
         records.extend(ledger(x, rules, needed, known, match))
+        flags, coverage, gauges = shore.evaluate(x)
+        more.extend(counts(x, flags, needed, known, coverage))
+        for prefix in ("kwn", "pair"):
+            subset = {k: v for k, v in flags.items() if k.startswith(prefix)}
+            subset["joint"] = rules["joint"]
+            matched.extend(
+                r
+                for r in common(x, subset, coverage[prefix + "_windows"])
+                if r["rule"] != "joint"
+            )
+        log.extend(ledger(x, flags, needed, known, match, gauges))
     assert not weather
     events = [q for q in records if q["start"]]
     rows = list(total(annual))
@@ -329,6 +350,15 @@ def run():
     save("recovery_annual.csv", annual)
     save("recovery_matched.csv", list(total(controls)))
     save("recovery_resamples.csv", list(resample(annual)))
+    rows = list(total(more))
+    observed = [q for q in log if q["start"]]
+    validate(rows, observed)
+    save("shore_counts.csv", rows)
+    save("shore_events.csv", observed)
+    save("shore_candidates.csv", [q for q in log if not q["regional"]])
+    save("shore_annual.csv", more)
+    save("shore_matched.csv", list(total(matched)))
+    save("shore_resamples.csv", list(resample(more)))
 
 
 if __name__ == "__main__":
