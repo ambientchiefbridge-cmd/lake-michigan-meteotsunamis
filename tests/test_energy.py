@@ -4,7 +4,8 @@ import unittest
 
 import numpy as np
 
-from experiments import energy, lake, response
+from experiments import energy, energy_local, energy_test, lake, response
+from study.cohort import read
 
 
 class Solver(unittest.TestCase):
@@ -51,3 +52,84 @@ class Solver(unittest.TestCase):
                 self.assertEqual(
                     round(float(pred), 1), response.response_cm(levels, issue)
                 )
+
+
+class AlertAudit(unittest.TestCase):
+    def test_only_calibration_outcomes_set_limits(self):
+        def alert(year, score, large):
+            return {
+                "port": "Test",
+                "year": year,
+                "delay": 10,
+                "issue": str(year),
+                "start": "",
+                "large": large,
+                "coupled": score,
+            }
+
+        rows = [
+            alert(2009, 0.2, 1),
+            alert(2010, 0.4, 0),
+            alert(2021, 0.7, 1),
+            alert(2022, 0.1, 1),
+        ]
+        scores = {response.key(r): r for r in rows}
+        (limit,) = energy_test.thresholds(rows, scores, ("coupled",))
+        self.assertEqual((limit["cutoff"], limit["removed"]), (0.7, 1))
+
+    def test_same_site_pairs(self):
+        # Two comparisons in A, one tied pair in B, none in C.
+        y = np.array([True, False, False, True, False, True])
+        s = np.array([2.0, 1.0, 3.0, 4.0, 4.0, 5.0])
+        self.assertEqual(
+            energy_local.local_auc(y, s, np.array(list("AAABBC"))), (3, 0.5)
+        )
+
+    def test_crossing_baseline_matches_every_clock(self):
+        fields = ("scope", "rule", "period", "delay", "sample", "year")
+
+        def counts(file, mode):
+            return {
+                tuple(r[k] for k in fields): [
+                    r[f]
+                    for f in (
+                        "hours",
+                        "starts",
+                        "reached",
+                        "long",
+                        "earlier",
+                        "false",
+                        "large_added",
+                    )
+                ]
+                for r in read(file)
+                if r["mode"] == mode
+            }
+
+        crossing = counts("energy_scores.csv", "crossing")
+        self.assertTrue(crossing)
+        self.assertEqual(crossing, counts("energy_local_scores.csv", "previous"))
+
+    def test_each_minute_and_each_vote(self):
+        rows = [
+            r
+            for r in read("energy_leads.csv")
+            if response.main_schedule(r) and int(r["year"]) >= 2022
+        ]
+        self.assertEqual(len(rows), 624)
+        self.assertTrue(
+            all(r["previous"] == r["coupled"] == r["stacked"] for r in rows)
+        )
+        self.assertEqual(len(read("energy_local_refits.csv")), 105)
+        for r in read("energy_local_messages.csv"):
+            for mode in energy_local.MODELS:
+                votes = int(r["votes_" + mode])
+                self.assertIn(votes, range(23))
+                self.assertEqual(int(r["stable_" + mode]), int(votes < 22))
+                self.assertGreaterEqual(int(r["stable_" + mode]), int(r[mode]))
+        loss = [
+            (r["port"], r["delay"], r["previous"], r["stable_plus_coupled"])
+            for r in read("energy_local_leads.csv")
+            if response.main_schedule(r) and r["previous"] != r["stable_plus_coupled"]
+        ]
+        self.assertEqual(loss, [("Holland", "10", "69", "54")])

@@ -116,6 +116,29 @@ def run():
         balance.extend(passages(g, name, periods, responses))
     save("energy_sites.csv", sites)
     save("energy_balance.csv", balance)
+    # Illustration only. 1 hPa, arrival 60 minutes after a six-minute issue.
+    save(
+        "energy_field.csv",
+        [
+            {
+                "speed_ms": speed,
+                "north_deg": angle,
+                "work_gj": round(float(responses[speed, angle, PORTS[0]]["work"]), 3),
+                **{
+                    p: round(
+                        float(responses[speed, angle, p]["coupled"][-30 - OFFSETS[0]]),
+                        3,
+                    )
+                    for p in PORTS
+                },
+            }
+            for angle in reversed(ANGLES)
+            for speed in SPEEDS
+        ],
+    )
+    from .energy_figure import draw
+
+    draw()
     save(
         "energy_predictions.csv",
         [predict(r, responses) for r in response_data.records("tracks")],

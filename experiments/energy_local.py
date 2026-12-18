@@ -18,9 +18,19 @@ MODELS = ("common", *("plus_" + m for m in ADDITIONS))
 BASE = (*response.AIR, *response.WATER, *PORTS, "sin_month", "cos_month")
 
 
-def forecasts(rows, scores):
+def omission_masks(rows):
+    for field, groups in (("year", range(2010, 2022)), ("port", PORTS)):
+        values = np.array([r[field] for r in rows])
+        for group in groups:
+            yield group, values != group
+
+
+def forecasts(rows, scores, messages, refits, masks):
     train = np.array([2010 <= r["year"] <= 2021 and r["delay"] == 10 for r in rows])
     target = np.array([bool(r["large"]) for r in rows])
+    _, protected = energy_test.calibration_set(messages)
+    index = {key(r): i for i, r in enumerate(rows)}
+    protect = np.array([index[key(m)] for m in protected])
     for r in rows:
         phase = 2 * np.pi * int(r["issue"][5:7]) / 12
         r.update({site: int(r["port"] == site) for site in PORTS})
@@ -45,6 +55,27 @@ def forecasts(rows, scores):
             }
         for r, v in zip(rows, p, strict=True):
             r[model] = round(float(v), 9)
+        full = np.array([r[model] for r in rows])
+        votes = (full < full[protect].min()).astype(int)
+        for group, include in masks:
+            use = train & include
+            _, _, _, prob, _ = fit(x, use, target)
+            prob = np.array([round(float(v), 9) for v in prob])
+            limit = prob[protect].min()
+            votes += prob < limit
+            refits.append(
+                {
+                    "model": model,
+                    "omit": group,
+                    "train": int(use.sum()),
+                    "large": int(target[use].sum()),
+                    "protected": len(protect),
+                    "cutoff": float(limit),
+                }
+            )
+        assert not votes[protect].any()
+        for r, v in zip(rows, votes, strict=True):
+            r["votes_" + model] = int(v)
 
 
 def local_auc(y, s, sites):
@@ -122,11 +153,18 @@ def run():
     survivors = {key(r) for r in messages if main_schedule(r) and r["crossing"] == "1"}
     for r in rows:
         r["survivor"] = int(key(r) in survivors)
-    save("energy_local_models.csv", list(forecasts(rows, scores)))
+    refits, masks = [], list(omission_masks(rows))
+    save(
+        "energy_local_models.csv",
+        list(forecasts(rows, scores, messages, refits, masks)),
+    )
+    save("energy_local_refits.csv", refits)
     fields = ("port", "delay", "issue", "survivor", "large", *MODELS)
     save("energy_local_predictions.csv", [{k: r[k] for k in fields} for r in rows])
     save("energy_local_skill.csv", list(evaluate(rows)))
-    energy_test.warnings(messages, {key(r): r for r in rows}, conditional=MODELS)
+    energy_test.warnings(
+        messages, {key(r): r for r in rows}, conditional=MODELS, fits=1 + len(masks)
+    )
 
 
 if __name__ == "__main__":

@@ -30,6 +30,10 @@ jobs:
       - run: python -m experiments.response
       - run: python -m experiments.coherence
       - run: python -m experiments.coherence_test
+      - run: python -m experiments.energy
+      - run: python -m experiments.energy_test
+      - run: python -m experiments.energy_local
+      - run: git diff --exit-code -- 'results/energy_*.csv' experiments/energy-field.svg
       - run: git diff --exit-code -- 'results/coherence_*.csv'
       - run: git diff --exit-code -- 'results/response_*.csv'
       - run: git diff --exit-code -- 'results/upstream_*.csv'

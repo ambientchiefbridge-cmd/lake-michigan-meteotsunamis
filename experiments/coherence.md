@@ -6,6 +6,8 @@
 
 [Pre-scoring plan](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/b15d8f4/experiments/coherence-plan.md) · [Instrument comparisons](../results/coherence_tracks.csv) · [Forecast scores](../results/coherence_predictions.csv) · [Every alert](../results/coherence_messages.csv) · [Individual lead times](../results/coherence_leads.csv)
 
+The [pressure-work experiment](energy.md) follows these forecasts into the lake and tests the effect of water depth, speed, direction and harbor resonance on warning decisions.
+
 ## What counts as a crossing?
 
 The [20-airport model](upstream.md) estimates direction, speed, pressure sign and arrival time from stations upstream. Its fitted front must have support from at least four airports. Independently, project that front back from its target to [Kewaunee MET](https://www.ndbc.noaa.gov/station_history.php?station=KWNW3) and [Port Washington](https://www.ndbc.noaa.gov/station_history.php?station=PWAW3) in Wisconsin. Take the station nearer the projected line among those within 100 km of it and 15–180 minutes upstream. Keep that selection even when its data are missing. The window for each station is the predicted time plus or minus 15 minutes.

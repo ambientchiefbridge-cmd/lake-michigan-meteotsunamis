@@ -14,11 +14,16 @@ from .response import key, main_schedule
 POLICIES = (*MODES, "crossing", "stacked", "either")
 
 
-def thresholds(messages, scores, modes=MODES):
+def calibration_set(messages):
     calibration = [
         m for m in messages if main_schedule(m) and 2010 <= int(m["year"]) <= 2021
     ]
     protected = [m for m in calibration if m["start"] or int(m["large"])]
+    return calibration, protected
+
+
+def thresholds(messages, scores, modes=MODES):
+    calibration, protected = calibration_set(messages)
     for mode in modes:
         limit = min(scores[key(m)][mode] for m in protected)
         yield {
@@ -64,9 +69,11 @@ def decisions(m, scores, limits, *, direct=True):
     }
 
 
-def warnings(messages, scores, *, conditional=()):
+def warnings(messages, scores, *, conditional=(), fits=0):
     prefix = "energy_local" if conditional else "energy"
     policies = conditional or POLICIES
+    if fits:
+        policies = (*policies, *("stable_" + p for p in conditional))
     cutoffs = list(thresholds(messages, scores, conditional or MODES))
     save(f"{prefix}_limits.csv", cutoffs)
     limits = {r["mode"]: r["cutoff"] for r in cutoffs}
@@ -75,9 +82,15 @@ def warnings(messages, scores, *, conditional=()):
         if conditional and m["crossing"] == "0":
             assert not m["start"] and m["large"] == "0"
             continue
-        alerts[report.clock(m)].append(
-            decisions(m, scores[key(m)], limits, direct=not conditional)
-        )
+        forecast = scores[key(m)]
+        record = decisions(m, forecast, limits, direct=not conditional)
+        if fits:
+            for model in conditional:
+                votes = forecast["votes_" + model]
+                record["votes_" + model] = votes
+                record["stable_" + model] = int(votes < fits)
+                assert record["stable_" + model] >= record[model]
+        alerts[report.clock(m)].append(record)
     save(f"{prefix}_messages.csv", [r for rows in alerts.values() for r in rows])
     for e in read("response_leads.csv"):
         events[report.clock(e)].append({**e, "rank_floor": e["previous"]})
