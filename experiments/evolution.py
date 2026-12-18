@@ -137,7 +137,15 @@ def tracks(rows, mesh, *, include_past=False):
 
 
 def responses(
-    g, mesh, periods, balance, relative=RELATIVE, outflow=None, *, unfiltered=None
+    g,
+    mesh,
+    periods,
+    balance,
+    relative=RELATIVE,
+    outflow=None,
+    *,
+    unfiltered=None,
+    native=None,
 ):
     """One five-minute unit step per knot and plane. Linearity covers every history."""
     ports = sorted(periods)
@@ -169,6 +177,13 @@ def responses(
                     }
                 )
                 for i, p in enumerate(ports):
+                    if native is not None:
+                        name = f"{p}_{speed}_{angle}"
+                        if j == 0:
+                            native[name] = np.empty((6, len(t) + 1))
+                        # Preserve the arrival offset and native solver samples.
+                        native[name][j, 0] = arrival[i]
+                        native[name][j, 1:] = x[:, i]
                     if unfiltered is not None:
                         cells[i, j] = 100 * np.interp(
                             arrival[i] + 60 * relative, t, x[:, i], left=0

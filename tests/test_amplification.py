@@ -11,6 +11,44 @@ from study.cohort import read
 
 
 class AmplificationTests(unittest.TestCase):
+    def test_short_selection_training_only(self):
+        from experiments import amplification_short as alt
+
+        t = np.arange(60) * 6
+        power = alt.spectrum(
+            np.array([np.sin(2 * np.pi * t / p) for p in (22.5, 30, 45)])
+        )
+        training = np.array([True, False, False])
+        sites = np.array([0, 1, 2])
+        for _ in range(2):
+            result = alt.select(power, training, sites)
+            self.assertEqual(result[0][:2], (16, 1))
+            self.assertEqual(result[2][:2], (16, 0))
+            power[1:] *= 1000
+
+    def test_same_receiver_projection(self):
+        g = lake.grid(np.full((1, 2), 10.0), 1000, 1000, 30)
+        both, projected = wavefield.covariance(
+            g, np.array([0, 1]), [30, 60], receivers=[(1, 60), (0, 30), (0, 24)]
+        )
+        np.testing.assert_allclose(projected[:2], both[::-1], atol=1e-10)
+        self.assertEqual(
+            wavefield.operator(both, receiver=projected)((0, 1)).shape, (3, 61, 62)
+        )
+
+    def test_agreement_only_protects(self):
+        for prefix in ("amplification", "amplification_archive", "amplification_folds"):
+            parents = read(prefix + "_messages.csv")
+            for a, b in zip(parents, read(prefix + "_short_messages.csv"), strict=True):
+                self.assertEqual(
+                    (a["port"], a["rule"], a["issue"], a["delay"]),
+                    (b["port"], b["rule"], b["issue"], b["delay"]),
+                )
+                for s in ("expanded", "interactions"):
+                    self.assertEqual(
+                        b["agree_" + s], max(a["timed_history"], b["timed_" + s])
+                    )
+
     def test_receiver_lag_and_filter_orientation(self):
         g = lake.grid(np.full((1, 2), 10.0), 1000, 1000, 30)
         nodes = np.array([0, 1])
@@ -57,7 +95,11 @@ class AmplificationTests(unittest.TestCase):
         self.assertEqual(scores[-1, 2], scores[-1, 3])
 
     def test_warning_ledgers(self):
-        for prefix in ("amplification", "amplification_archive", "amplification_folds"):
+        for prefix in (
+            p + s
+            for p in ("amplification", "amplification_archive", "amplification_folds")
+            for s in ("", "_short")
+        ):
             leads = read(prefix + "_leads.csv")
             for r in read(prefix + "_audit.csv"):
                 if r["sample"] != "all":

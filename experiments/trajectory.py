@@ -16,6 +16,7 @@ RELATIVE = np.arange(-100, 385)
 # The suffix used by the existing issue-time forecast stays identical.
 HISTORY = root / "cache" / "trajectory_history.npz"
 CELLS = root / "cache" / "trajectory_cells.npz"
+NATIVE = root / "cache" / "trajectory_native.npz"
 EXTENDED = np.arange(-720, RELATIVE[-1] + 1)
 BINS = ("p30", "p90", "p150", "p210", "p270", "p330")
 
@@ -26,8 +27,15 @@ def build():
     checks = []
     result = {}
     cells = {}
+    native = {}
     for (port, speed, heading), curve in ev.responses(
-        g, ev.Mesh(g), periods, checks, relative=EXTENDED, unfiltered=cells
+        g,
+        ev.Mesh(g),
+        periods,
+        checks,
+        relative=EXTENDED,
+        unfiltered=cells,
+        native=native,
     ):
         result[f"{port}_{speed}_{heading}"] = curve
     assert len(checks) == 546 and len(result) == len(periods) * 91
@@ -35,6 +43,7 @@ def build():
     assert np.array_equal(EXTENDED[-len(RELATIVE) :], RELATIVE)
     np.savez(HISTORY, **result)
     assert cells.keys() == result.keys()
+    np.savez(NATIVE, **native)
     np.savez(CELLS, **{k: v[:, -len(RELATIVE) :] for k, v in cells.items()})
     np.savez(
         BANK, **{name: curve[:, -len(RELATIVE) :] for name, curve in result.items()}

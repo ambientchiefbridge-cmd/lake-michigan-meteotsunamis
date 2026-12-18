@@ -131,7 +131,7 @@ def ridge(a, y, train, interactions=0):
     return np.expm1(a @ coef).clip(min=0), coef
 
 
-def fit(train, y, preds, history, sites):
+def fit(train, y, preds, history, sites, *, extra=None):
     """Return forecasts for all rows using only explicitly selected training labels."""
     assert train.any() and np.isfinite(y[train]).all() and np.all(preds >= 0)
     osc, cell = preds.T
@@ -151,15 +151,17 @@ def fit(train, y, preds, history, sites):
     )
     med = (count * med + SHRINK * overall) / (count + SHRINK)
     h = np.column_stack((np.ones(len(y)), standardize(history, train), sites))
-    z = standardize(np.log1p(preds), train)
+    inputs = preds if extra is None else np.column_stack((preds, extra))
+    z = standardize(np.log1p(inputs), train)
     common = np.column_stack((h, z))
     local = (sites[:, :, None] * z[:, None, :]).reshape(len(y), -1)
     a, _ = ridge(h, y, train)
     b, bc = ridge(common, y, train)
     c, cc = ridge(np.column_stack((common, local)), y, train, local.shape[1])
-    slopes = cc[common.shape[1] - 2 : common.shape[1]] + cc[common.shape[1] :].reshape(
-        -1, 2
-    )
+    width = z.shape[1]
+    slopes = cc[common.shape[1] - width : common.shape[1]] + cc[
+        common.shape[1] :
+    ].reshape(-1, width)
     result = np.stack(
         [osc, cell, osc * shared, osc * (sites @ gain), sites @ med, a, b, c], axis=1
     )
@@ -174,8 +176,8 @@ def fit(train, y, preds, history, sites):
                 "global_gain": round(float(shared), 7),
                 "site_gain": round(float(gain[i]), 7),
                 "median": round(float(med[i]), 6),
-                "common_osc": round(float(bc[-2]), 7),
-                "common_cell": round(float(bc[-1]), 7),
+                "common_osc": round(float(bc[-width]), 7),
+                "common_cell": round(float(bc[-width + 1]), 7),
                 "local_osc": round(float(slopes[i, 0]), 7),
                 "local_cell": round(float(slopes[i, 1]), 7),
             }

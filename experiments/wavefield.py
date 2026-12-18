@@ -43,7 +43,7 @@ def impulses(g, nodes, steps):
     return values
 
 
-def covariance(g, nodes, periods, *, include_cells=False):
+def covariance(g, nodes, periods, *, include_cells=False, receivers=None):
     """Filter the free-wave covariance through the two distinct harbor responses."""
     assert 360 % g.dt == 0
     step = 360 // g.dt
@@ -64,6 +64,18 @@ def covariance(g, nodes, periods, *, include_cells=False):
             out[i, j] = c
             out[j, i] = c[::-1]
     norm = out[:, :, LAG].diagonal().mean()
+    if receivers is not None:
+        # Alternative target periods, leaving each observation filter fixed.
+        projected = np.empty((len(receivers), n, 2 * LAG + 1))
+        for k, (i, period) in enumerate(receivers):
+            a = lake.oscillator(unit, g.dt, period)
+            for j, b in enumerate(filters):
+                v = raw[:, i, j]
+                h = fftconvolve(a, b[::-1])
+                projected[k, j] = fftconvolve(np.r_[v[:0:-1], v], h, mode="valid")[
+                    ::step
+                ]
+        return out / norm, projected / norm
     if not include_cells:
         return out / norm
     # Cov(cell_i(t+lag), gauge_j(t)) retains the filter on the measured
@@ -96,7 +108,7 @@ def operator(cov, *, receiver=None):
         a += np.eye(len(a))
         inv = contrast @ solve(a, contrast.T, assume_a="pos")
         cross = receiver[
-            np.arange(len(cov))[:, None, None], p, LAG + FUTURE[:, None] - t
+            np.arange(len(receiver))[:, None, None], p, LAG + FUTURE[:, None] - t
         ]
         return cross @ inv
 
@@ -130,7 +142,7 @@ def front(curves, profile, offset, phase):
     return (base + (ix - left) * (levels[a, b, left + 1] - base)).sum(axis=1)
 
 
-def reconstruct(weights, w, t, curves, profile, tr, *, receiver_curve=None):
+def condition(w, t, curves, profile, tr):
     p = lake.PORTS.index(tr["port"])
     active, h = history(w, t)
     target = active.index(p)
@@ -142,6 +154,13 @@ def reconstruct(weights, w, t, curves, profile, tr, *, receiver_curve=None):
     # The first eligible sample is 5 or 6 grid steps after floor(issue/6).
     begin = (t + 35) // 6
     sl = slice(begin - t // 6 - 5, begin - t // 6 - 5 + 60)
+    return p, active, h, target, eta, residual, begin, sl
+
+
+def reconstruct(weights, w, t, curves, profile, tr, *, receiver_curve=None):
+    p, active, h, target, eta, residual, begin, sl = condition(
+        w, t, curves, profile, tr
+    )
     local = weights((p,))[p, sl] @ residual[target]
     network = weights(active)[p, sl] @ residual.ravel()
     if receiver_curve is None:

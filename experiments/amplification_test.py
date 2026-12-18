@@ -22,7 +22,7 @@ def compare(rows, delta):
     return {**wf.interval(rows, delta), "sign_tail": round(tail, 7)}
 
 
-def scores(rows, scope, sample, year):
+def scores(rows, scope, sample, year, *, models=amp.MODELS, comparisons=COMPARISONS):
     ports = np.array([r["port"] for r in rows])
     for horizon, label in zip(
         amp.HORIZONS, ("early_cm", "max_observed_cm"), strict=True
@@ -30,15 +30,15 @@ def scores(rows, scope, sample, year):
         y = np.array([float(r[label]) for r in rows])
         large = y >= 30
         losses = {}
-        for name in amp.MODELS:
+        for name in models:
             s = np.array([r[name + "_" + horizon] for r in rows])
             err = s - y
             losses[name] = abs(err)
             auc = response_report.performance(large, s)
             pairs, within = energy_local.local_auc(large, s, ports)
             more = {}
-            if name in COMPARISONS:
-                ref = COMPARISONS[name]
+            if name in comparisons:
+                ref = comparisons[name]
                 delta = losses[ref] - losses[name]
                 more = {"comparator": ref, "mae_gain": round(float(delta.mean()), 7)}
                 if sample == "all" and scope in ("all", "Kewaunee"):
@@ -67,24 +67,24 @@ def scores(rows, scope, sample, year):
             }
 
 
-def metrics(rows, scope):
+def metrics(rows, scope, **kwargs):
     if scope in ("all", "Kewaunee"):
         for kind, year, part in response_report.subsets(rows, annual=True):
             if part:
-                yield from scores(part, scope, kind, year)
+                yield from scores(part, scope, kind, year, **kwargs)
     else:
-        yield from scores(rows, scope, "all", "")
+        yield from scores(rows, scope, "all", "", **kwargs)
     first = [r for r in rows if r["first_retained"]]
     if first:
-        yield from scores(first, scope, "first", "")
+        yield from scores(first, scope, "first", "", **kwargs)
 
 
-def spectral(curves, w):
+def spectral(curves, w, labels=("osc", "cell")):
     points = np.concatenate((curves, w[:, None, :]), axis=1)
     band = amp.power(points)
     delta = points[:, :, 5:] - points[:, :, :-5]
-    for j, label in enumerate(("osc", "cell", "observed")):
-        err = delta[:, j] - delta[:, 2]
+    for j, label in enumerate((*labels, "observed")):
+        err = delta[:, j] - delta[:, -1]
         yield {
             "signal": label,
             "n": len(curves),

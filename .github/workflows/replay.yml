@@ -57,6 +57,7 @@ jobs:
       - run: python -m unittest discover -s tests -p test_wavefield.py -v
       - run: python -m experiments.amplification
       - run: python -m experiments.amplification_test
+      - run: python -m experiments.amplification_short
       - run: git diff --exit-code -- 'results/amplification_*.csv'
       - run: python -m unittest discover -s tests -p test_amplification.py -v
   replay:
