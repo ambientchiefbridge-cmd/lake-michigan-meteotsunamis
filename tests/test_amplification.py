@@ -11,6 +11,39 @@ from study.cohort import read
 
 
 class AmplificationTests(unittest.TestCase):
+    def test_harmonic_units_and_linear_trend(self):
+        from experiments.amplification_controls import measure
+
+        t = np.arange(31) * 6
+        x = 7 * np.sin(2 * np.pi * t / 22.5) + 18 + 0.5 * t
+        features = measure(x[None, :], 32, 10)
+        self.assertAlmostEqual(np.expm1(features[0, 0]), 7)
+        self.assertAlmostEqual(features[0, 2], 0)
+
+    def test_conditional_chance_includes_earliest_late_issue(self):
+        from experiments.amplification_controls import conditional
+
+        group = [
+            dict(
+                port="Kewaunee",
+                issue=f"2012-03-01 0{i}:00",
+                year=2012,
+                prior_cm=15,
+                timed_history=0,
+                keep=int(i != 1),
+                start="verified" if i == 2 else "",
+                late_min=240 - 60 * i,
+                **{"class": "late" if i < 2 else "intermediate"},
+            )
+            for i in range(3)
+        ]
+        result = conditional(group, "keep")
+        self.assertAlmostEqual(result["chance_standard"], 2 / 3)
+        self.assertAlmostEqual(result["chance_both"], 1 / 3)
+        self.assertEqual(result["late_harm"], 0)
+        group[0]["keep"], group[1]["keep"] = 0, 1
+        self.assertEqual(conditional(group, "keep")["late_harm"], 1)
+
     def test_short_selection_training_only(self):
         from experiments import amplification_short as alt
 
@@ -39,11 +72,17 @@ class AmplificationTests(unittest.TestCase):
     def test_agreement_only_protects(self):
         for prefix in ("amplification", "amplification_archive", "amplification_folds"):
             parents = read(prefix + "_messages.csv")
-            for a, b in zip(parents, read(prefix + "_short_messages.csv"), strict=True):
-                self.assertEqual(
-                    (a["port"], a["rule"], a["issue"], a["delay"]),
-                    (b["port"], b["rule"], b["issue"], b["delay"]),
-                )
+            controls = read(prefix + "_controls_messages.csv")
+            for a, b, c in zip(
+                parents, read(prefix + "_short_messages.csv"), controls, strict=True
+            ):
+                for field in ("port", "rule", "issue", "delay"):
+                    self.assertEqual(a[field], b[field])
+                    self.assertEqual(a[field], c[field])
+                for s in ("common", "slopes", "measured"):
+                    self.assertEqual(
+                        c["agree_" + s], max(a["timed_history"], c["timed_" + s])
+                    )
                 for s in ("expanded", "interactions"):
                     self.assertEqual(
                         b["agree_" + s], max(a["timed_history"], b["timed_" + s])
@@ -98,7 +137,7 @@ class AmplificationTests(unittest.TestCase):
         for prefix in (
             p + s
             for p in ("amplification", "amplification_archive", "amplification_folds")
-            for s in ("", "_short")
+            for s in ("", "_short", "_controls")
         ):
             leads = read(prefix + "_leads.csv")
             for r in read(prefix + "_audit.csv"):

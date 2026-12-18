@@ -1,0 +1,15 @@
+period,delay,rule,before,after,port,issue,restored,class
+2010-2021,10,primary,agree_common,agree_measured,Port Inland,2014-08-25 12:45,1,intermediate
+2010-2021,10,primary,agree_common,agree_measured,Holland,2021-06-18 05:50,0,intermediate
+2010-2021,10,plain,agree_common,agree_measured,Port Inland,2014-08-25 12:45,1,intermediate
+2010-2021,10,plain,agree_common,agree_measured,Holland,2021-06-18 05:50,0,intermediate
+2010-2021,20,primary,agree_common,agree_expanded,Sturgeon Bay Canal,2021-08-25 00:20,1,intermediate
+2010-2021,20,primary,agree_slopes,agree_interactions,Green Bay East,2020-08-11 00:25,1,quiet
+2010-2021,20,primary,agree_common,agree_measured,Port Inland,2015-11-18 14:35,1,intermediate
+2010-2021,20,primary,agree_common,agree_measured,Sturgeon Bay Canal,2010-10-26 14:20,1,intermediate
+2010-2021,20,primary,agree_common,agree_measured,Sturgeon Bay Canal,2014-08-25 21:40,1,intermediate
+2010-2021,20,plain,agree_common,agree_expanded,Sturgeon Bay Canal,2021-08-25 00:20,1,intermediate
+2010-2021,20,plain,agree_slopes,agree_interactions,Green Bay East,2020-08-11 00:25,1,quiet
+2010-2021,20,plain,agree_common,agree_measured,Port Inland,2015-11-18 14:35,1,intermediate
+2010-2021,20,plain,agree_common,agree_measured,Sturgeon Bay Canal,2010-10-26 14:20,1,intermediate
+2010-2021,20,plain,agree_common,agree_measured,Sturgeon Bay Canal,2014-08-25 21:40,1,intermediate

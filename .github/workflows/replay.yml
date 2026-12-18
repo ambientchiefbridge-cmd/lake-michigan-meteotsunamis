@@ -58,7 +58,9 @@ jobs:
       - run: python -m experiments.amplification
       - run: python -m experiments.amplification_test
       - run: python -m experiments.amplification_short
-      - run: git diff --exit-code -- 'results/amplification_*.csv'
+      - run: python -m experiments.amplification_controls
+      - run: python -m experiments.amplification_chart
+      - run: git diff --exit-code -- 'results/amplification_*.csv' experiments/amplification-errors.svg
       - run: python -m unittest discover -s tests -p test_amplification.py -v
   replay:
     runs-on: ubuntu-latest

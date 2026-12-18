@@ -95,7 +95,7 @@ def spectral(curves, w, labels=("osc", "cell")):
         }
 
 
-def decisions(rows):
+def decisions(rows, *, retain=()):
     routes = {r["port"]: r for r in read("returns_paths.csv")}
     for r in rows:
         returns_veto.apply(r, routes[r["port"]], {s: r[s] for s in amp.MODELS})
@@ -124,6 +124,7 @@ def decisions(rows):
                 "timed_opposite_cm",
                 "early_cm",
                 "max_observed_cm",
+                *retain,
                 *POLICIES,
             ) and not c.endswith(("_early", "_full")):
                 del r[c]

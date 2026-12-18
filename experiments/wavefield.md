@@ -2,6 +2,8 @@
 
 `status: unvalidated-hypothesis`
 
+Follow-up study — [Kewaunee, harbor amplification and the warning audit](amplification.md)
+
 **Use the other gauges to study the next hour. Keep the warning rule unchanged.** Adding the other shores reduced mean squared error for signed half-hour changes by about 1% for starts 30–90 minutes ahead. This benefit survived omitting any one recent year. Beyond three hours the same correction made predictions worse. A version that learned how much weight to give other harbors assigned them zero weight in that last window.
 
 The statistical model using the reconstructed water and a prior opposite-shore check removed **19 / 10** false messages from **5,500 / 5,458** in 2022–26, with all standard leads intact. The [previous experimental check](returns.md) removed 14 / 8. The additional net reduction was **five / two**. One earlier association at Ludington fell from 176 to 106 minutes. Simpler or deliberately reversed inputs sometimes did as well or better. These results give little reason to credit the extra cancellations to correctly modeled wave timing.

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 490" width="960" height="490" role="img" aria-labelledby="title desc">
+<title id="title">Early peak forecast errors at Kewaunee by atmospheric delay</title>
+<desc id="desc">Local scaling improves on pooled scaling. The local median and forecasts using gauge history give smaller mean absolute errors.</desc>
+<rect width="960" height="490" fill="#f5f8fa"/>
+<g font-family="Arial, sans-serif" fill="#15324b">
+<text x="28" y="35" font-size="14" font-weight="700" text-anchor="start" fill="#006b69">KEWAUNEE   /   LAKE MICHIGAN     •     2022–26</text>
+<text x="28" y="73" font-size="29" font-weight="700" text-anchor="start" fill="#15324b">How far off was the predicted swing?</text>
+<text x="28" y="102" font-size="16" font-weight="400" text-anchor="start" fill="#15324b">Mean absolute error in cm for the largest half-hour range starting 30 to under 90 minutes ahead</text>
+<text x="28" y="179" font-size="16" font-weight="400" text-anchor="start" fill="#15324b">Original 72-minute filter</text>
+<text x="28" y="219" font-size="16" font-weight="400" text-anchor="start" fill="#15324b">One multiplier for the lake</text>
+<text x="28" y="259" font-size="16" font-weight="700" text-anchor="start" fill="#15324b">Kewaunee multiplier</text>
+<text x="28" y="299" font-size="16" font-weight="400" text-anchor="start" fill="#15324b">Faster filter + local multiplier</text>
+<text x="28" y="339" font-size="16" font-weight="400" text-anchor="start" fill="#15324b">Local median alone</text>
+<text x="28" y="379" font-size="16" font-weight="700" text-anchor="start" fill="#15324b">Recent gauge history</text>
+<text x="28" y="419" font-size="16" font-weight="400" text-anchor="start" fill="#15324b">Gauge history + lake model</text>
+<text x="290" y="141" font-size="16" font-weight="700" text-anchor="start" fill="#15324b">10-minute delay   ·   143 forecasts</text>
+<rect x="290" y="163" width="236.38" height="20" rx="2" fill="#8295a8"/>
+<text x="594" y="179" font-size="16" font-weight="700" text-anchor="end" fill="#15324b">14.77</text>
+<rect x="290" y="203" width="197.25" height="20" rx="2" fill="#8295a8"/>
+<text x="594" y="219" font-size="16" font-weight="700" text-anchor="end" fill="#15324b">12.33</text>
+<rect x="290" y="243" width="121.70" height="20" rx="2" fill="#167975"/>
+<text x="594" y="259" font-size="16" font-weight="700" text-anchor="end" fill="#15324b">7.61</text>
+<rect x="290" y="283" width="109.77" height="20" rx="2" fill="#167975"/>
+<text x="594" y="299" font-size="16" font-weight="700" text-anchor="end" fill="#15324b">6.86</text>
+<rect x="290" y="323" width="67.26" height="20" rx="2" fill="#435975"/>
+<text x="594" y="339" font-size="16" font-weight="700" text-anchor="end" fill="#15324b">4.20</text>
+<rect x="290" y="363" width="63.14" height="20" rx="2" fill="#254b77"/>
+<text x="594" y="379" font-size="16" font-weight="700" text-anchor="end" fill="#15324b">3.95</text>
+<rect x="290" y="403" width="62.42" height="20" rx="2" fill="#254b77"/>
+<text x="594" y="419" font-size="16" font-weight="700" text-anchor="end" fill="#15324b">3.90</text>
+<text x="624" y="141" font-size="16" font-weight="700" text-anchor="start" fill="#15324b">20-minute delay   ·   128 forecasts</text>
+<rect x="624" y="163" width="234.95" height="20" rx="2" fill="#8295a8"/>
+<text x="928" y="179" font-size="16" font-weight="700" text-anchor="end" fill="#15324b">14.68</text>
+<rect x="624" y="203" width="191.28" height="20" rx="2" fill="#8295a8"/>
+<text x="928" y="219" font-size="16" font-weight="700" text-anchor="end" fill="#15324b">11.96</text>
+<rect x="624" y="243" width="129.89" height="20" rx="2" fill="#167975"/>
+<text x="928" y="259" font-size="16" font-weight="700" text-anchor="end" fill="#15324b">8.12</text>
+<rect x="624" y="283" width="125.94" height="20" rx="2" fill="#167975"/>
+<text x="928" y="299" font-size="16" font-weight="700" text-anchor="end" fill="#15324b">7.87</text>
+<rect x="624" y="323" width="69.93" height="20" rx="2" fill="#435975"/>
+<text x="928" y="339" font-size="16" font-weight="700" text-anchor="end" fill="#15324b">4.37</text>
+<rect x="624" y="363" width="64.98" height="20" rx="2" fill="#254b77"/>
+<text x="928" y="379" font-size="16" font-weight="700" text-anchor="end" fill="#15324b">4.06</text>
+<rect x="624" y="403" width="65.03" height="20" rx="2" fill="#254b77"/>
+<text x="928" y="419" font-size="16" font-weight="700" text-anchor="end" fill="#15324b">4.06</text>
+<path d="M28 435 H930" stroke="#c5d0da"/>
+<text x="28" y="465" font-size="15" font-weight="400" text-anchor="start" fill="#15324b">Only 2 and 1 forecasts, respectively, had observed early ranges of 30 cm or more. The samples overlap.</text>
+</g></svg>
