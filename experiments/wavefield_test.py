@@ -97,7 +97,11 @@ def evaluate(prefix, years, previous, group):
         assert r["RCS"] == int(original.pop(k)["RCS"])
         assert r["timed_RCS"] == int(timed.pop(k)["timed_RCS"])
     assert not original and not timed
-    nowcast_test.warnings(group, ("original", *POLICIES), prefix, years)
+    score_warnings(prefix, years, group, POLICIES, skill=True)
+
+
+def score_warnings(prefix, years, group, policies, *, skill=False):
+    nowcast_test.warnings(group, ("original", *policies), prefix, years)
     reference = prior.starts()
     out = defaultdict(list)
     for d in (10, 20):
@@ -108,9 +112,10 @@ def evaluate(prefix, years, previous, group):
             use = [
                 r for r in group if r["delay"] == d and r["original"] and selector(r)
             ]
-            out["audit"].extend(prior.audit(use, d, rule, POLICIES))
+            out["audit"].extend(prior.audit(use, d, rule, policies))
             if rule == "primary":
-                out["events"].extend(base.associations(use, d, reference, POLICIES))
+                out["events"].extend(base.associations(use, d, reference, policies))
+            if rule == "primary" and skill:
                 out["skill"].extend(
                     prior.skill(
                         use, d, models=MODELS, baseline="RCS", interval=interval

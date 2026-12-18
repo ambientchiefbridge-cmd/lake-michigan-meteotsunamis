@@ -2,6 +2,8 @@
 
 `status: unvalidated-hypothesis`
 
+Follow-up study — [Does the moving lake improve a forecast?](wavefield.md)
+
 **Keep the current warnings.** A low response forecast alone cut lead time at Holland. A safeguard using the opposite gauge preserved every standard warning minute in both replays. It saved **14 / 8** of **5,500 / 5,458** false messages in 2022–26, about **0.25% / 0.15%**. This is a candidate for independent testing. Chance preservation was common. A separate held-year check lost a five-hour association at Milwaukee. The evidence is too weak to assign individual waves to particular storms.
 
 Pairs are the same study at **10 / 20 minutes of atmospheric reporting delay**. Do not add them. Changes are relative to the existing [fading pressure screen](evolution.md) after the two-shore check. Only airport additions are eligible for cancellation. The standard target is a new gauge swing starting 30 to under 90 minutes after issue. A later start, 90 to under 360 minutes after issue, is tracked separately. A strict warning failure includes losing even one minute of the original lead on any start.

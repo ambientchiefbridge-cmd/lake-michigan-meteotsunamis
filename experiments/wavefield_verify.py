@@ -56,12 +56,14 @@ def sign_test(rows, values):
     return round(float(np.mean(signs @ monthly >= monthly.sum() - 1e-9)), 6)
 
 
-def summary(rows, values):
+def summary(rows, values, names=NAMES, *, detailed=True):
     n = len(rows)
     years = np.array([r["year"] for r in rows])
-    net = NAMES.index("network")
-    ref = NAMES.index("local")
+    net = names.index("network")
+    ref = names.index("local")
     for sample, year, part in response_report.subsets(rows, annual=True):
+        if not detailed and sample != "all":
+            break
         take = (
             years == year
             if sample == "only"
@@ -71,11 +73,11 @@ def summary(rows, values):
         )
         x = values[take]
         assert len(x) == len(part)
-        for k, name in enumerate(NAMES):
+        for k, name in enumerate(names):
             loss, mae, estimate, truth = x[:, k].mean(axis=0)
             gain = x[:, ref, 0] - x[:, k, 0]
             diagnostics = {}
-            if sample == "all":
+            if sample == "all" and detailed:
                 diagnostics = interval(part, gain)
                 if k == net:
                     diagnostics["sign_tail"] = sign_test(part, x[:, -1, 0] - x[:, k, 0])
@@ -99,7 +101,7 @@ def run():
     with np.load(wavefield.PATH) as z:
         paths = z["paths"]
     assert len(index) == len(paths)
-    records, paired = [], []
+    records, paired, strata = [], [], []
     for prefix, years, _ in ERAS:
         span = f"{years.start}-{years.stop - 1}"
         groups = defaultdict(list)
@@ -131,11 +133,28 @@ def run():
             rows = [r for r, _ in group]
             for window in WINDOWS:
                 values = np.array([v[window] for _, v in group])
+                # Exploratory stratification by outcome. These labels are used
+                # only after the forecast, never for fitting or cancellation.
+                for hit in (True, False):
+                    mask = np.array([bool(r["start"]) == hit for r in rows])
+                    if mask.any():
+                        sub = [r for i, r in enumerate(rows) if mask[i]]
+                        strata.extend(
+                            {
+                                "period": span,
+                                "delay": d,
+                                "window": window,
+                                "on_time": int(hit),
+                                **out,
+                            }
+                            for out in summary(sub, values[mask], detailed=False)
+                        )
                 records.extend(
                     {"period": span, "delay": d, "window": window, **out}
                     for out in summary(rows, values)
                 )
     save("wavefield_displacement.csv", paired)
+    save("wavefield_by_outcome.csv", strata)
     save("wavefield_verification.csv", records)
 
 

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="530" viewBox="0 0 990 530" role="img">
+<title>Forecast improvement from adding remote gauges</title>
+<desc>For forecasts starting 30 to 90 minutes ahead the benefit was positive. After three hours, unit weights increased error and the fitted remote contribution was zero.</desc>
+<rect width="100%" height="100%" fill="white"/><g font-family="Arial,sans-serif">
+<text x="29" y="36" font-size="26" fill="#132f49" font-weight="700" text-anchor="start">Other gauges help most in the first forecast window</text>
+<text x="29" y="64" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">Change in mean squared error for signed 30-minute water-level changes, 2022–26 (cm²)</text>
+<line x1="34" y1="92" x2="56" y2="92" stroke="#006b62" stroke-width="4"/>
+<text x="66" y="97" font-size="16" fill="#006b62" font-weight="700" text-anchor="start">Fixed weights</text>
+<line x1="208" y1="92" x2="230" y2="92" stroke="#6949a2" stroke-width="4"/>
+<text x="240" y="97" font-size="16" fill="#6949a2" font-weight="700" text-anchor="start">Fitted weights</text>
+<text x="29" y="137" font-size="15" fill="#485f74" font-weight="700" text-anchor="start">Start ahead</text>
+<text x="155" y="137" font-size="15" fill="#485f74" font-weight="700" text-anchor="start">Delay</text>
+<text x="381" y="137" font-size="15" fill="#485f74" font-weight="700" text-anchor="middle">Larger error</text>
+<text x="765" y="137" font-size="15" fill="#485f74" font-weight="700" text-anchor="middle">Smaller error</text>
+<line x1="291" y1="149" x2="291" y2="433" stroke="#dae4eb" stroke-width="1"/>
+<text x="291" y="455" font-size="14" fill="#485f74" font-weight="400" text-anchor="middle">-2</text>
+<line x1="379.5" y1="149" x2="379.5" y2="433" stroke="#dae4eb" stroke-width="1"/>
+<text x="379.5" y="455" font-size="14" fill="#485f74" font-weight="400" text-anchor="middle">-1.5</text>
+<line x1="468" y1="149" x2="468" y2="433" stroke="#dae4eb" stroke-width="1"/>
+<text x="468" y="455" font-size="14" fill="#485f74" font-weight="400" text-anchor="middle">-1</text>
+<line x1="556.5" y1="149" x2="556.5" y2="433" stroke="#dae4eb" stroke-width="1"/>
+<text x="556.5" y="455" font-size="14" fill="#485f74" font-weight="400" text-anchor="middle">-0.5</text>
+<line x1="645" y1="149" x2="645" y2="433" stroke="#8497a7" stroke-width="2"/>
+<text x="645" y="455" font-size="14" fill="#485f74" font-weight="400" text-anchor="middle">0</text>
+<line x1="733.5" y1="149" x2="733.5" y2="433" stroke="#dae4eb" stroke-width="1"/>
+<text x="733.5" y="455" font-size="14" fill="#485f74" font-weight="400" text-anchor="middle">0.5</text>
+<line x1="822" y1="149" x2="822" y2="433" stroke="#dae4eb" stroke-width="1"/>
+<text x="822" y="455" font-size="14" fill="#485f74" font-weight="400" text-anchor="middle">1</text>
+<line x1="28" y1="149" x2="959" y2="149" stroke="#c9d7df" stroke-width="1"/>
+<text x="29" y="200" font-size="16" fill="#132f49" font-weight="700" text-anchor="start">30–90 min</text>
+<text x="158" y="179" font-size="15" fill="#485f74" font-weight="400" text-anchor="start">10 m</text>
+<line x1="713.09" y1="165" x2="822.44" y2="165" stroke="#006b62" stroke-width="2.5"/>
+<circle cx="768.37" cy="165" r="5" fill="#006b62"/>
+<text x="955" y="170" font-size="15" fill="#006b62" font-weight="700" text-anchor="end">+0.70</text>
+<line x1="706.47" y1="183" x2="772.42" y2="183" stroke="#6949a2" stroke-width="2.5"/>
+<circle cx="739.17" cy="183" r="5" fill="#6949a2"/>
+<text x="955" y="188" font-size="15" fill="#6949a2" font-weight="700" text-anchor="end">+0.53</text>
+<text x="158" y="225" font-size="15" fill="#485f74" font-weight="400" text-anchor="start">20 m</text>
+<line x1="707.21" y1="211" x2="836.94" y2="211" stroke="#006b62" stroke-width="2.5"/>
+<circle cx="770.58" cy="211" r="5" fill="#006b62"/>
+<text x="955" y="216" font-size="15" fill="#006b62" font-weight="700" text-anchor="end">+0.71</text>
+<line x1="700.63" y1="229" x2="783.82" y2="229" stroke="#6949a2" stroke-width="2.5"/>
+<circle cx="741.81" cy="229" r="5" fill="#6949a2"/>
+<text x="955" y="234" font-size="15" fill="#6949a2" font-weight="700" text-anchor="end">+0.55</text>
+<line x1="28" y1="245" x2="959" y2="245" stroke="#c9d7df" stroke-width="1"/>
+<text x="29" y="296" font-size="16" fill="#132f49" font-weight="700" text-anchor="start">90–180 min</text>
+<text x="158" y="275" font-size="15" fill="#485f74" font-weight="400" text-anchor="start">10 m</text>
+<line x1="557.52" y1="261" x2="689.48" y2="261" stroke="#006b62" stroke-width="2.5"/>
+<circle cx="624.98" cy="261" r="5" fill="#006b62"/>
+<text x="955" y="266" font-size="15" fill="#006b62" font-weight="700" text-anchor="end">-0.11</text>
+<line x1="641.65" y1="279" x2="664.29" y2="279" stroke="#6949a2" stroke-width="2.5"/>
+<circle cx="653.15" cy="279" r="5" fill="#6949a2"/>
+<text x="955" y="284" font-size="15" fill="#6949a2" font-weight="700" text-anchor="end">+0.05</text>
+<text x="158" y="321" font-size="15" fill="#485f74" font-weight="400" text-anchor="start">20 m</text>
+<line x1="537.13" y1="307" x2="688.91" y2="307" stroke="#006b62" stroke-width="2.5"/>
+<circle cx="615.23" cy="307" r="5" fill="#006b62"/>
+<text x="955" y="312" font-size="15" fill="#006b62" font-weight="700" text-anchor="end">-0.17</text>
+<line x1="639.73" y1="325" x2="664.89" y2="325" stroke="#6949a2" stroke-width="2.5"/>
+<circle cx="652.47" cy="325" r="5" fill="#6949a2"/>
+<text x="955" y="330" font-size="15" fill="#6949a2" font-weight="700" text-anchor="end">+0.04</text>
+<line x1="28" y1="341" x2="959" y2="341" stroke="#c9d7df" stroke-width="1"/>
+<text x="29" y="392" font-size="16" fill="#132f49" font-weight="700" text-anchor="start">180–360 min</text>
+<text x="158" y="371" font-size="15" fill="#485f74" font-weight="400" text-anchor="start">10 m</text>
+<line x1="308.58" y1="357" x2="575.44" y2="357" stroke="#006b62" stroke-width="2.5"/>
+<circle cx="457.9" cy="357" r="5" fill="#006b62"/>
+<text x="955" y="362" font-size="15" fill="#006b62" font-weight="700" text-anchor="end">-1.06</text>
+<line x1="645.0" y1="375" x2="645.0" y2="375" stroke="#6949a2" stroke-width="2.5"/>
+<circle cx="645.0" cy="375" r="5" fill="#6949a2"/>
+<text x="955" y="380" font-size="15" fill="#6949a2" font-weight="700" text-anchor="end">0.00</text>
+<text x="158" y="417" font-size="15" fill="#485f74" font-weight="400" text-anchor="start">20 m</text>
+<line x1="288.77" y1="403" x2="564.5" y2="403" stroke="#006b62" stroke-width="2.5"/>
+<circle cx="436.03" cy="403" r="5" fill="#006b62"/>
+<text x="955" y="408" font-size="15" fill="#006b62" font-weight="700" text-anchor="end">-1.18</text>
+<line x1="645.0" y1="421" x2="645.0" y2="421" stroke="#6949a2" stroke-width="2.5"/>
+<circle cx="645.0" cy="421" r="5" fill="#6949a2"/>
+<text x="955" y="426" font-size="15" fill="#6949a2" font-weight="700" text-anchor="end">0.00</text>
+<text x="29" y="489" font-size="16" fill="#132f49" font-weight="400" text-anchor="start">Each point compares all gauges with the local gauge under the same weighting method.</text>
+<text x="29" y="512" font-size="15" fill="#485f74" font-weight="400" text-anchor="start">Lines show 95% intervals from month blocks. Fitted remote weight reaches zero after three hours.</text>
+</g></svg>

@@ -51,7 +51,9 @@ jobs:
       - run: python -m experiments.wavefield
       - run: python -m experiments.wavefield_test
       - run: python -m experiments.wavefield_verify
-      - run: git diff --exit-code -- 'results/wavefield_*.csv'
+      - run: python -m experiments.wavefield_decay
+      - run: python -m experiments.wavefield_chart
+      - run: git diff --exit-code -- 'results/wavefield_*.csv' experiments/wavefield-skill.svg
       - run: python -m unittest discover -s tests -p test_wavefield.py -v
   replay:
     runs-on: ubuntu-latest
