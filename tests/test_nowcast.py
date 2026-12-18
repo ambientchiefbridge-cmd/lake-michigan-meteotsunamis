@@ -4,8 +4,12 @@ import unittest
 
 import numpy as np
 
+from experiments import evolution as ev
 from experiments import lake
+from experiments import nowcast as forecast
 from experiments import nowcast_lake as water
+from experiments import nowcast_motion as motion
+from experiments import nowcast_test as audit
 
 
 class SurfaceStress(unittest.TestCase):
@@ -39,3 +43,69 @@ class SurfaceStress(unittest.TestCase):
         np.testing.assert_allclose(x.sum(axis=1), 0)
         np.testing.assert_allclose(x[0, 0] - x[1, 0], 70)
         np.testing.assert_allclose(water.peak(x[:, 0]), 30)
+
+
+class ArrivalClocks(unittest.TestCase):
+    def test_motion_sign(self):
+        x = np.zeros((55, 70))
+        x[23:29, 20:26] = np.arange(36).reshape(6, 6)
+        y = np.roll(x, (-4, 7), axis=(0, 1))
+        u, v, c = motion.velocity(x, y, np.ones_like(x, dtype=bool), 80)
+        np.testing.assert_allclose(
+            [u, v, c], [7 * 0.04 * 80 / 1.2, 4 * 0.04 * 111.2 / 1.2, 1]
+        )
+        self.assertIsNone(motion.velocity(x * 0, y, np.ones_like(x, dtype=bool), 80))
+
+    def test_vector_stress(self):
+        raw = np.array([[[100, 270], [100, 180], [200, 180], [-1, -1]]])
+        w = motion.stress(raw)[0]
+        expected = 1.225 * 0.0013 * (10 * 1852 / 3600) ** 2
+        np.testing.assert_allclose(
+            w[:3], [[expected, 0], [0, expected], [0, 4 * expected]], atol=1e-12
+        )
+        self.assertTrue(np.isnan(w[3]).all())
+
+    def test_exposure_and_updates(self):
+        # Only the just-completed window may enter a refreshed pressure fit.
+        a = np.zeros((3, 16))
+        a[:, 12:] = 2
+        location = np.column_stack((np.ones(3), np.zeros((3, 2))))
+        centers = np.full(3, 11)
+        args = (centers, location, np.ones(3), 1)
+        self.assertEqual(motion.correction(a[:, :15], *args), (None, 0))
+        shift, n = motion.correction(a, *args)
+        self.assertEqual(n, 3)
+        self.assertGreater(shift, 0)
+        self.assertEqual(motion.estimates(70, {}, None, None)["all_three"], 70)
+
+    def test_causal_cutoffs(self):
+        tr, grid, tau, tick = next(forecast.groups(forecast.cases().values()))
+        mesh = ev.Mesh(lake.lake("base"))
+        wind, n, dw, nw, sequence = motion.update(grid, tau, tick, tr, mesh)
+        original = ev.fields(grid, tick, tr, mesh)[0]
+        cut = tick - int(tr["delay"]) // 5
+        for j in range(7):
+            corrupted = grid.copy()
+            corrupted[:, cut + j + 1 :] = np.nan
+            future = tau.copy()
+            future[:, cut + 1 :] = 9999
+            field, n2, dw2, nw2, changes = motion.update(
+                corrupted, future, tick, tr, mesh
+            )
+            np.testing.assert_array_equal(field, wind)
+            self.assertEqual((n, dw, nw), (n2, dw2, nw2))
+            self.assertEqual(sequence[: j + 1], changes[: j + 1])
+            np.testing.assert_array_equal(
+                original, ev.fields(corrupted, tick, tr, mesh)[0]
+            )
+
+    def test_fixed_target(self):
+        x = np.full(26, 10000)
+        x[3:] = 10009
+        self.assertEqual(audit.atmospheric_target(x, 0, 1), (None, 0.9))
+        x[5:] = 10020
+        x[7:] += 11
+        x[13:] += 40
+        self.assertEqual(audit.atmospheric_target(x, 0, 1), (50, 1.1))
+        x[12] = -1
+        self.assertEqual(audit.atmospheric_target(x, 0, 1), (None, None))
