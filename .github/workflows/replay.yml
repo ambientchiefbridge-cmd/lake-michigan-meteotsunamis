@@ -30,6 +30,11 @@ jobs:
       - run: python -m experiments.nowcast_window
       - run: git diff --exit-code -- 'results/nowcast_*.csv' experiments/nowcast-window.svg
       - run: python -m unittest discover -s tests -p test_nowcast.py -v
+      - run: python -m experiments.trajectory
+      - run: python -m experiments.trajectory_labels
+      - run: python -m experiments.trajectory_test
+      - run: git diff --exit-code -- 'results/trajectory_*.csv'
+      - run: python -m unittest discover -s tests -p test_trajectory.py -v
   replay:
     runs-on: ubuntu-latest
     timeout-minutes: 20
