@@ -78,6 +78,7 @@ def measurements(path, records):
             "delay": delay,
             "year": year,
             "issue": issue,
+            "ends": ends,
             "pred": np.array([[float(a[m]) for a in part] for m in ev.FAMILIES]),
             "observed": observed,
             "near": abs(ends) <= 15,
@@ -130,9 +131,26 @@ def assess(windows):
                     yield {**head, "set": "shared", **result}
 
 
+def verification_rows(windows):
+    """Keep future observations in a different table from pressure predictions."""
+    for r in windows:
+        for i, phase in enumerate(r["ends"]):
+            yield {
+                "port": r["port"],
+                "delay": r["delay"],
+                "issue": r["issue"],
+                "phase": int(phase),
+                **{
+                    tag: float(r["observed"][tag][i]) if tag in r["observed"] else ""
+                    for tag in OFFSETS
+                },
+            }
+
+
 def run():
     save("evolution_air.csv", list(predict()))
     windows = list(measurements(source.PATH, read("evolution_air.csv")))
+    save("evolution_measured.csv", list(verification_rows(windows)))
     save("evolution_weather.csv", list(assess(windows)))
 
 

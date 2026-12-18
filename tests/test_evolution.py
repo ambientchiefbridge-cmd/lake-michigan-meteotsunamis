@@ -7,6 +7,7 @@ import numpy as np
 from experiments import evolution as ev
 from experiments import evolution_pressure as air
 from experiments import lake
+from experiments.response import key, main_schedule
 from study.cohort import read
 
 
@@ -74,3 +75,67 @@ class EvolvingPressure(unittest.TestCase):
         curve = np.zeros((6, len(ev.RELATIVE)))
         curve[1, ev.RELATIVE == -54] = 2
         self.assertEqual(float(ev.water(tr, profile, curve)[0]), 2)
+
+
+class TransferAudit(unittest.TestCase):
+    def test_external_paired_records(self):
+        pred = read("evolution_air.csv")
+        obs = read("evolution_measured.csv")
+        self.assertEqual(len({key(r) for r in pred}), 1446)
+        for a, b in zip(pred, obs, strict=True):
+            self.assertEqual((key(a), a["phase"]), (key(b), b["phase"]))
+            self.assertLessEqual(abs(int(a["phase"])), 30)
+        for d, n in [("10", 373), ("20", 358)]:
+            self.assertEqual(
+                len({key(r) for r in obs if r["delay"] == d and r["arrival"]}), n
+            )
+
+    def test_original_cutoff_replay(self):
+        old = read("energy_local_predictions.csv")
+        new = read("evolution_local_predictions.csv")
+        for a, b in zip(old, new, strict=True):
+            self.assertEqual(key(a), key(b))
+            self.assertEqual(a["common"], b["common"])
+            self.assertEqual(a["plus_coupled"], b["plus_range_step"])
+        recent = [
+            r
+            for r in read("evolution_leads.csv")
+            if main_schedule(r) and int(r["year"]) >= 2022
+        ]
+        self.assertEqual(len(recent), 624)
+        self.assertTrue(all(r["previous"] == r["fade"] for r in recent))
+        messages = [
+            r
+            for r in read("evolution_messages.csv")
+            if main_schedule(r) and int(r["year"]) >= 2022 and r["fade"] == "0"
+        ]
+        self.assertEqual(
+            [sum(r["delay"] == d for r in messages) for d in ("10", "20")], [26, 22]
+        )
+        self.assertTrue(
+            all(r["large"] == "0" and r["outcome"] == "false" for r in messages)
+        )
+
+    def test_influence(self):
+        rows = [r for r in read("evolution_sensitivity.csv") if r["sample"] == "all"]
+        self.assertEqual(len(rows), 6 * 21 * 2)
+        for r in rows:
+            if r["mode"] == "fade":
+                self.assertEqual(
+                    int(r["lost"]) + int(r["shortened"]) + int(r["large_removed"]), 0
+                )
+
+    def test_straits_reuses_cutoffs(self):
+        limits = {r["mode"]: float(r["cutoff"]) for r in read("evolution_limits.csv")}
+        raw = {key(r): r for r in read("mackinaw_predictions.csv")}
+        messages = read("mackinaw_messages.csv")
+        self.assertEqual(len(messages), 22)
+        for r in messages:
+            for mode in ev.FAMILIES:
+                self.assertEqual(
+                    float(raw[key(r)][mode]) >= limits[mode], r[mode] == "1"
+                )
+        windows = read("mackinaw_windows.csv")
+        self.assertEqual(sum(int(r["large_windows"]) for r in windows), 2)
+        self.assertEqual(sum(int(r["qualifying_starts"]) for r in windows), 0)
+        self.assertEqual(read("mackinaw_leads.csv"), [])

@@ -6,6 +6,8 @@
 
 [Initial plan](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/f32bb19/experiments/energy-plan.md) · [Frozen predictions](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/e0ba175/results/energy_predictions.csv) · [Conditional forecast plan](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/977c8ca/experiments/energy-update-plan.md) · [Stability plan](https://github.com/ambientchiefbridge-cmd/lake-michigan-meteotsunamis/blob/670370c/experiments/energy-stability-plan.md)
 
+The [follow-up with evolving pressure fields](evolution.md) tests how the result changes when the front varies in shape and strength, with independent checks at two new barometers and a tenth water gauge.
+
 ## What would a harbor notice?
 
 ![Lake energy and modeled half-hour ranges at Calumet Harbor and Holland for 91 pressure fronts](energy-field.svg)
