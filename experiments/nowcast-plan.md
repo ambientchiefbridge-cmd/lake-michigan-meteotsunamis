@@ -1,0 +1,21 @@
+# Can a live pressure update, radar motion and surface stress improve notice?
+
+`status: unvalidated-hypothesis`
+
+Freeze the metrics before scoring. The previous [evolving field](evolution.md) saved 26 / 22 messages. Use its 2022–26 candidate additions after the two-shore check, both 10 and 20 minute data delays, primary and plain schedules. Repeat the pressure arrival check at the two independent atmospheric targets, Big Sable Point and St. Joseph (2022–25). These sites were excluded from training, but previous work examined outcomes at all sites. No new threshold selection or reference change.
+
+## Three inputs
+
+* Radar. Take the latest scheduled IEM N0R frame on the :10, :30, :50 UTC grid at the reporting cutoff and its predecessor 20 minutes earlier. Use normalized spatial cross-correlation west of the target and project echoes toward the target. Use only eastward 5–45 m/s motion with correlation at least .45 and at least 100 km² of 35 dBZ echoes reaching within 30 km. If a pair is absent, late or uninformative, keep the original estimate for the radar component. Report coverage.
+* Wind. Use the 20 upstream airports' five-minute sampled wind vectors. Convert to stress with air density 1.225 kg/m³ and constant drag coefficient .0013. Infer passage time from changes in the vector over ten minutes of at least .05 Pa. Also add both horizontal components of the evolving stress anomaly to the pressure-driven shallow-water response, using the established timing and six spatial weights. The wind observations are land-based proxies.
+* Pressure. Every five minutes refit the timing residual of the original front to the strongest same-sign ten-minute airport changes of at least .75 hPa within 20 minutes of expected passage. Use only completed search windows through the reporting cutoff. Apply the same residual calculation to wind. Regularize the local timing plane toward no correction. No target observations enter a forecast.
+
+## Scores
+
+Combine the original arrival time and each available independent estimate with equal weights, testing all eight subsets including the unchanged forecast. Limit the final time to 30–100 minutes after original issue. Record the issue estimate and six subsequent five-minute pressure updates, holding the initial radar and wind products fixed to isolate the value of refreshing pressure. Later revisions never cancel or re-time a warning.
+
+For atmospheric timing, use the largest signed ten-minute jump above .9 hPa ending 30–120 minutes after issue, first maximum on ties. Require complete measurements across this fixed window. Measure mean absolute error, median error, signed bias and share within 15 minutes. Include a fixed 60-minute control. Report matched common cases, per-site results, year omissions and performance where each component actually supplied a correction. Evaluate the predicted front time separately against actual water onset for every improved primary warning. A pressure arrival and a water start can differ. Use paired resampling of whole calendar month-year blocks across sites for error differences.
+
+For decisions, transport the original pressure history to the issue-time ETA, add stress only in wind variants, measure half-hour ranges on the original clock, and apply the frozen .16234 cm modeled-range floor. Compare all eight screens against the unfiltered airport additions and against the original fading field. Also test conservative agreement between the original and the all-input screen, canceling only when both are below threshold. Missing components fall back to their original contributions. Check every lead and every removed large range, both reporting delays, exact plain-gauge exposure, false counts, precision, false per 720 hours, evaluation-year omissions and matched random preservation. Any lost minute fails the lead requirement. All water outcomes are gauge proxies.
+
+Sources include [IEM radar composites](https://mesonet.agron.iastate.edu/docs/nexrad_mosaic/), [IEM airport measurements](https://mesonet.agron.iastate.edu/request/asos/1min.phtml), [NOAA surface stress](https://repository.library.noaa.gov/view/noaa/49337) and [Great Lakes modeling](https://www.nature.com/articles/s41598-019-38716-2).
