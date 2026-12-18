@@ -1,0 +1,148 @@
+model,omit,train,large,protected,cutoff
+common,2010,9229,611,128,0.008281007
+common,2011,9063,600,128,0.007863268
+common,2012,9420,659,128,0.007496131
+common,2013,9152,495,128,0.008750964
+common,2014,9434,638,128,0.00724819
+common,2015,9626,660,128,0.00723486
+common,2016,9627,675,128,0.007497923
+common,2017,9302,649,128,0.008514949
+common,2018,9446,617,128,0.006086656
+common,2019,9049,615,128,0.006774706
+common,2020,9397,649,128,0.00724716
+common,2021,9741,667,128,0.007643555
+common,Calumet Harbor,8930,441,128,0.003975744
+common,Green Bay East,10147,685,128,0.007685562
+common,Holland,8666,648,128,0.008211333
+common,Kewaunee,9023,480,128,0.007984288
+common,Ludington,8690,609,128,0.00197113
+common,Menominee,9012,685,128,0.007717524
+common,Milwaukee,9385,615,128,0.006780727
+common,Port Inland,9054,662,128,0.005543286
+common,Sturgeon Bay Canal,8901,655,128,0.007508791
+plus_range_step,2010,9229,611,128,0.008975072
+plus_range_step,2011,9063,600,128,0.008572063
+plus_range_step,2012,9420,659,128,0.008509688
+plus_range_step,2013,9152,495,128,0.010203984
+plus_range_step,2014,9434,638,128,0.008252812
+plus_range_step,2015,9626,660,128,0.007700766
+plus_range_step,2016,9627,675,128,0.008586156
+plus_range_step,2017,9302,649,128,0.008820978
+plus_range_step,2018,9446,617,128,0.00630145
+plus_range_step,2019,9049,615,128,0.007151177
+plus_range_step,2020,9397,649,128,0.007550741
+plus_range_step,2021,9741,667,128,0.008024576
+plus_range_step,Calumet Harbor,8930,441,128,0.00396725
+plus_range_step,Green Bay East,10147,685,128,0.008254408
+plus_range_step,Holland,8666,648,128,0.008922048
+plus_range_step,Kewaunee,9023,480,128,0.009389278
+plus_range_step,Ludington,8690,609,128,0.002707285
+plus_range_step,Menominee,9012,685,128,0.008267632
+plus_range_step,Milwaukee,9385,615,128,0.007538372
+plus_range_step,Port Inland,9054,662,128,0.007028223
+plus_range_step,Sturgeon Bay Canal,8901,655,128,0.008573231
+plus_range_support,2010,9229,611,128,0.009036572
+plus_range_support,2011,9063,600,128,0.008436472
+plus_range_support,2012,9420,659,128,0.008171732
+plus_range_support,2013,9152,495,128,0.010236722
+plus_range_support,2014,9434,638,128,0.007884287
+plus_range_support,2015,9626,660,128,0.007720588
+plus_range_support,2016,9627,675,128,0.008125425
+plus_range_support,2017,9302,649,128,0.008806081
+plus_range_support,2018,9446,617,128,0.006289354
+plus_range_support,2019,9049,615,128,0.007132542
+plus_range_support,2020,9397,649,128,0.007566423
+plus_range_support,2021,9741,667,128,0.008041415
+plus_range_support,Calumet Harbor,8930,441,128,0.004315323
+plus_range_support,Green Bay East,10147,685,128,0.008265139
+plus_range_support,Holland,8666,648,128,0.00891167
+plus_range_support,Kewaunee,9023,480,128,0.010086062
+plus_range_support,Ludington,8690,609,128,0.002851224
+plus_range_support,Menominee,9012,685,128,0.00827918
+plus_range_support,Milwaukee,9385,615,128,0.007542085
+plus_range_support,Port Inland,9054,662,128,0.006795758
+plus_range_support,Sturgeon Bay Canal,8901,655,128,0.008365611
+plus_range_uniform,2010,9229,611,128,0.01020585
+plus_range_uniform,2011,9063,600,128,0.009635105
+plus_range_uniform,2012,9420,659,128,0.009352272
+plus_range_uniform,2013,9152,495,128,0.0102893
+plus_range_uniform,2014,9434,638,128,0.009329636
+plus_range_uniform,2015,9626,660,128,0.008630949
+plus_range_uniform,2016,9627,675,128,0.009549297
+plus_range_uniform,2017,9302,649,128,0.009723948
+plus_range_uniform,2018,9446,617,128,0.007269175
+plus_range_uniform,2019,9049,615,128,0.007905834
+plus_range_uniform,2020,9397,649,128,0.008454559
+plus_range_uniform,2021,9741,667,128,0.009036282
+plus_range_uniform,Calumet Harbor,8930,441,128,0.004372876
+plus_range_uniform,Green Bay East,10147,685,128,0.009336131
+plus_range_uniform,Holland,8666,648,128,0.010177528
+plus_range_uniform,Kewaunee,9023,480,128,0.009839405
+plus_range_uniform,Ludington,8690,609,128,0.003117523
+plus_range_uniform,Menominee,9012,685,128,0.009345391
+plus_range_uniform,Milwaukee,9385,615,128,0.007932767
+plus_range_uniform,Port Inland,9054,662,128,0.007485944
+plus_range_uniform,Sturgeon Bay Canal,8901,655,128,0.009688286
+plus_range_spatial,2010,9229,611,128,0.009645744
+plus_range_spatial,2011,9063,600,128,0.009523808
+plus_range_spatial,2012,9420,659,128,0.008530758
+plus_range_spatial,2013,9152,495,128,0.009620916
+plus_range_spatial,2014,9434,638,128,0.008959394
+plus_range_spatial,2015,9626,660,128,0.008754729
+plus_range_spatial,2016,9627,675,128,0.008952699
+plus_range_spatial,2017,9302,649,128,0.009677245
+plus_range_spatial,2018,9446,617,128,0.007444592
+plus_range_spatial,2019,9049,615,128,0.008491627
+plus_range_spatial,2020,9397,649,128,0.008735095
+plus_range_spatial,2021,9741,667,128,0.009574613
+plus_range_spatial,Calumet Harbor,8930,441,128,0.004389423
+plus_range_spatial,Green Bay East,10147,685,128,0.009300224
+plus_range_spatial,Holland,8666,648,128,0.009913962
+plus_range_spatial,Kewaunee,9023,480,128,0.009384638
+plus_range_spatial,Ludington,8690,609,128,0.003584035
+plus_range_spatial,Menominee,9012,685,128,0.009351232
+plus_range_spatial,Milwaukee,9385,615,128,0.008707014
+plus_range_spatial,Port Inland,9054,662,128,0.007327848
+plus_range_spatial,Sturgeon Bay Canal,8901,655,128,0.009607524
+plus_range_fade,2010,9229,611,128,0.009292303
+plus_range_fade,2011,9063,600,128,0.009194659
+plus_range_fade,2012,9420,659,128,0.00829995
+plus_range_fade,2013,9152,495,128,0.008546922
+plus_range_fade,2014,9434,638,128,0.008671386
+plus_range_fade,2015,9626,660,128,0.008437187
+plus_range_fade,2016,9627,675,128,0.008690577
+plus_range_fade,2017,9302,649,128,0.009423879
+plus_range_fade,2018,9446,617,128,0.007206432
+plus_range_fade,2019,9049,615,128,0.008029261
+plus_range_fade,2020,9397,649,128,0.008454403
+plus_range_fade,2021,9741,667,128,0.009129011
+plus_range_fade,Calumet Harbor,8930,441,128,0.004922832
+plus_range_fade,Green Bay East,10147,685,128,0.0090199
+plus_range_fade,Holland,8666,648,128,0.00963605
+plus_range_fade,Kewaunee,9023,480,128,0.009230221
+plus_range_fade,Ludington,8690,609,128,0.003533835
+plus_range_fade,Menominee,9012,685,128,0.009069807
+plus_range_fade,Milwaukee,9385,615,128,0.008390445
+plus_range_fade,Port Inland,9054,662,128,0.006747178
+plus_range_fade,Sturgeon Bay Canal,8901,655,128,0.009220656
+plus_range_flip,2010,9229,611,128,0.009149769
+plus_range_flip,2011,9063,600,128,0.009117079
+plus_range_flip,2012,9420,659,128,0.008936052
+plus_range_flip,2013,9152,495,128,0.00884587
+plus_range_flip,2014,9434,638,128,0.008670511
+plus_range_flip,2015,9626,660,128,0.00854954
+plus_range_flip,2016,9627,675,128,0.008887739
+plus_range_flip,2017,9302,649,128,0.009512646
+plus_range_flip,2018,9446,617,128,0.007101774
+plus_range_flip,2019,9049,615,128,0.007678507
+plus_range_flip,2020,9397,649,128,0.008173933
+plus_range_flip,2021,9741,667,128,0.008829278
+plus_range_flip,Calumet Harbor,8930,441,128,0.003868451
+plus_range_flip,Green Bay East,10147,685,128,0.009116996
+plus_range_flip,Holland,8666,648,128,0.009795539
+plus_range_flip,Kewaunee,9023,480,128,0.008701864
+plus_range_flip,Ludington,8690,609,128,0.003046961
+plus_range_flip,Menominee,9012,685,128,0.009127061
+plus_range_flip,Milwaukee,9385,615,128,0.008100905
+plus_range_flip,Port Inland,9054,662,128,0.006918198
+plus_range_flip,Sturgeon Bay Canal,8901,655,128,0.009144077

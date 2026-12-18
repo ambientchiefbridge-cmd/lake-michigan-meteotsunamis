@@ -1,0 +1,7 @@
+mode,calibration,protected,cutoff,units,removed
+step,4293,128,0.14729,cm,18
+support,4293,128,0.42506,cm,68
+uniform,4293,128,0.25644,cm,148
+spatial,4293,128,0.19032,cm,61
+fade,4293,128,0.16234,cm,144
+flip,4293,128,0.11916,cm,120

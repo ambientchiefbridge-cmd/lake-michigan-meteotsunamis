@@ -1,0 +1,8 @@
+mode,calibration,protected,cutoff,units,removed
+common,4293,128,0.007683264,probability,703
+plus_range_step,4293,128,0.008254341,probability,775
+plus_range_support,4293,128,0.008265019,probability,793
+plus_range_uniform,4293,128,0.009336527,probability,947
+plus_range_spatial,4293,128,0.009295945,probability,964
+plus_range_fade,4293,128,0.009015715,probability,929
+plus_range_flip,4293,128,0.009116577,probability,919

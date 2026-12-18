@@ -22,7 +22,7 @@ def calibration_set(messages):
     return calibration, protected
 
 
-def thresholds(messages, scores, modes=MODES):
+def thresholds(messages, scores, modes=MODES, units=None):
     calibration, protected = calibration_set(messages)
     for mode in modes:
         limit = min(scores[key(m)][mode] for m in protected)
@@ -31,7 +31,8 @@ def thresholds(messages, scores, modes=MODES):
             "calibration": len(calibration),
             "protected": len(protected),
             "cutoff": limit,
-            "units": (
+            "units": units
+            or (
                 "probability"
                 if mode not in MODES
                 else {"work": "GJ", "pressure": "hPa"}.get(mode, "cm")
@@ -69,12 +70,12 @@ def decisions(m, scores, limits, *, direct=True):
     }
 
 
-def warnings(messages, scores, *, conditional=(), fits=0):
-    prefix = "energy_local" if conditional else "energy"
+def warnings(messages, scores, *, conditional=(), fits=0, prefix=None, units=None):
+    prefix = prefix or ("energy_local" if conditional else "energy")
     policies = conditional or POLICIES
     if fits:
         policies = (*policies, *("stable_" + p for p in conditional))
-    cutoffs = list(thresholds(messages, scores, conditional or MODES))
+    cutoffs = list(thresholds(messages, scores, conditional or MODES, units))
     save(f"{prefix}_limits.csv", cutoffs)
     limits = {r["mode"]: r["cutoff"] for r in cutoffs}
     alerts, events = defaultdict(list), defaultdict(list)

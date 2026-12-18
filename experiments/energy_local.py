@@ -25,7 +25,11 @@ def omission_masks(rows):
             yield group, values != group
 
 
-def forecasts(rows, scores, messages, refits, masks):
+def forecasts(
+    rows, scores, messages, refits, masks, *, additions=ADDITIONS, models=MODELS
+):
+    if set(additions).intersection(BASE):
+        raise ValueError("simulated inputs must have distinct names")
     train = np.array([2010 <= r["year"] <= 2021 and r["delay"] == 10 for r in rows])
     target = np.array([bool(r["large"]) for r in rows])
     _, protected = energy_test.calibration_set(messages)
@@ -35,9 +39,9 @@ def forecasts(rows, scores, messages, refits, masks):
         phase = 2 * np.pi * int(r["issue"][5:7]) / 12
         r.update({site: int(r["port"] == site) for site in PORTS})
         r.update(sin_month=np.sin(phase), cos_month=np.cos(phase))
-        for mode in ADDITIONS:
+        for mode in additions:
             r[mode] = np.log1p(float(scores[key(r)][mode]))
-    for model in MODELS:
+    for model in models:
         columns = BASE if model == "common" else (*BASE, model.removeprefix("plus_"))
         x = np.array([[r[column] for column in columns] for r in rows])
         means, sd, coef, p, _ = fit(x, train, target)
@@ -107,7 +111,7 @@ def error_interval(rows, y, s, samples):
     }
 
 
-def evaluate(rows):
+def evaluate(rows, *, additions=ADDITIONS, models=MODELS):
     samples = (
         5 * np.arange(9)[None, :, None]
         + np.random.default_rng(9087077).integers(5, size=(10000, 9, 5))
@@ -122,15 +126,15 @@ def evaluate(rows):
         for sample, year, use in report.subsets(part, annual=True):
             y = np.array([bool(r["large"]) for r in use])
             sites = np.array([r["port"] for r in use])
-            for model in (*MODELS, *ADDITIONS):
+            for model in (*models, *additions):
                 s = np.array([r[model] for r in use])
                 pairs, within = local_auc(y, s, sites)
                 stats = report.performance(y, s)
-                if model in ADDITIONS:
+                if model in additions:
                     stats["mean_score"] = stats["brier"] = ""
                 extra = (
                     error_interval(use, y, s, samples)
-                    if model in MODELS[1:] and sample == "all"
+                    if model in models[1:] and sample == "all"
                     else {}
                 )
                 yield {
@@ -146,24 +150,43 @@ def evaluate(rows):
                 }
 
 
-def run():
+def run(*, source="energy", additions=ADDITIONS, scores=None):
+    prefix = source + "_local"
+    models = ("common", *("plus_" + m for m in additions))
     rows = list(response.inputs(response_data.records("tracks")).values())
-    scores = {key(r): r for r in read("energy_predictions.csv")}
+    if scores is None:
+        scores = {key(r): r for r in read(f"{source}_predictions.csv")}
     messages = read("coherence_messages.csv")
     survivors = {key(r) for r in messages if main_schedule(r) and r["crossing"] == "1"}
     for r in rows:
         r["survivor"] = int(key(r) in survivors)
     refits, masks = [], list(omission_masks(rows))
     save(
-        "energy_local_models.csv",
-        list(forecasts(rows, scores, messages, refits, masks)),
+        f"{prefix}_models.csv",
+        list(
+            forecasts(
+                rows,
+                scores,
+                messages,
+                refits,
+                masks,
+                additions=additions,
+                models=models,
+            )
+        ),
     )
-    save("energy_local_refits.csv", refits)
-    fields = ("port", "delay", "issue", "survivor", "large", *MODELS)
-    save("energy_local_predictions.csv", [{k: r[k] for k in fields} for r in rows])
-    save("energy_local_skill.csv", list(evaluate(rows)))
+    save(f"{prefix}_refits.csv", refits)
+    fields = ("port", "delay", "issue", "survivor", "large", *models)
+    save(f"{prefix}_predictions.csv", [{k: r[k] for k in fields} for r in rows])
+    save(
+        f"{prefix}_skill.csv", list(evaluate(rows, additions=additions, models=models))
+    )
     energy_test.warnings(
-        messages, {key(r): r for r in rows}, conditional=MODELS, fits=1 + len(masks)
+        messages,
+        {key(r): r for r in rows},
+        conditional=models,
+        fits=1 + len(masks),
+        prefix=prefix,
     )
 
 
