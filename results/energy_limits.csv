@@ -1,0 +1,10 @@
+mode,calibration,protected,cutoff,units,removed
+coupled,4293,128,0.14729,cm,18
+pressure,4293,128,0.8212,hPa,17
+work,4293,128,28.10408,GJ,49
+flat,4293,128,0.22834,cm,58
+lake,4293,128,0.35423,cm,45
+fixed,4293,128,0.10114,cm,9
+reverse,4293,128,0.74654,cm,192
+swapped,4293,128,0.42734,cm,74
+fine,4293,128,0.25118,cm,25
