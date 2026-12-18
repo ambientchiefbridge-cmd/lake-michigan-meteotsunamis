@@ -132,7 +132,7 @@ def tracks(rows, mesh):
                 yield tr, values, coverage
 
 
-def responses(g, mesh, periods, balance):
+def responses(g, mesh, periods, balance, relative=RELATIVE):
     """One five-minute unit step per knot and plane. Linearity covers every history."""
     ports = sorted(periods)
     targets, nodes, _ = lake.points(g, {p: SITES[p] for p in ports})
@@ -142,8 +142,8 @@ def responses(g, mesh, periods, balance):
         for speed in SPEEDS:
             finish = (along - along.min()) / speed + 600
             arrival = (targets @ direction - along.min()) / speed + 600
-            until = max(finish.max(), arrival.max()) + RELATIVE[-1] * 60 + g.dt
-            traces = np.empty((len(ports), 6, len(RELATIVE)))
+            until = max(finish.max(), arrival.max()) + relative[-1] * 60 + g.dt
+            traces = np.empty((len(ports), 6, len(relative)))
             for j, weight in enumerate(mesh.load):
                 t, x, w, e, drift = lake.simulate(
                     g, finish, nodes, until, loading=weight, rise=300
@@ -163,7 +163,7 @@ def responses(g, mesh, periods, balance):
                 for i, p in enumerate(ports):
                     y = lake.oscillator(x[:, i], g.dt, periods[p])
                     traces[i, j] = 100 * np.interp(
-                        arrival[i] + 60 * RELATIVE, t, y, left=0
+                        arrival[i] + 60 * relative, t, y, left=0
                     )
             for p, curve in zip(ports, traces, strict=True):
                 yield (p, speed, angle), curve
