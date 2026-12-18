@@ -57,9 +57,9 @@ def readiness(coverage):
         assert start == len(ready)
 
 
-def transfer(sites, years, months=upstream.MONTHS):
+def transfer(sites, years, months=upstream.MONTHS, *, load=levels, save_readiness=True):
     tracks, coverage = upstream.prepare(sites, years, months)
-    if 2022 in years:
+    if 2022 in years and save_readiness:
         save("response_readiness.csv", list(readiness(coverage)))
     grouped = defaultdict(list)
     for row in tracks:
@@ -68,12 +68,12 @@ def transfer(sites, years, months=upstream.MONTHS):
         )
     base, messages, leads = [], [], []
     for site in sites:
-        c, result, _, _ = watch(site, years, load=levels, months=months)
+        c, result, _, _ = watch(site, years, load=load, months=months)
         _, _, opened, original, _, _, busy = assign(
             c, (result, None, None), {}, np.ones(len(c.h), bool)
         )
         for year in years:
-            grid = upstream_watches.annual_grid(c, year, coverage, levels)
+            grid = upstream_watches.annual_grid(c, year, coverage, load)
             ix, _, _, _, _, targets, starts, _ = grid
             parent = original[targets]
             for delay in upstream.DELAYS:

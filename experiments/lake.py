@@ -69,11 +69,11 @@ def lake(name, flat=False):
     return g
 
 
-def points(g):
+def points(g, sites=data.SITES):
     targets = np.array(
         [
             [(lon + 88) * EAST, (lat - 46.09) * NORTH]
-            for lat, lon in (data.SITES[p] for p in PORTS)
+            for lat, lon in (sites[p] for p in sorted(sites))
         ]
     )
     d = np.linalg.norm(targets[:, None, :] - g.xy, axis=2)
@@ -123,13 +123,13 @@ def oscillator(eta, dt, minutes):
     return lfilter(b, a, eta)
 
 
-def periods():
+def periods(ports=PORTS, load=data.levels):
     """Equal weight per available year, using only pre-evaluation water."""
-    for port in PORTS:
+    for port in ports:
         years = range(2020, 2022) if port == data.canal.GREEN else range(2010, 2019)
         spectra, total = [], 0
         for year in years:
-            x = np.concatenate([blocks(data.levels(port, year, m)) for m in MONTHS])
+            x = np.concatenate([blocks(load(port, year, m)) for m in MONTHS])
             if len(x):
                 spectra.append(x.mean(axis=0))
                 total += len(x)

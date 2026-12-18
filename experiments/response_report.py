@@ -215,11 +215,13 @@ def targets(r):
         yield "all", "plain"
 
 
-def summary(annual, policies=POLICIES, group_by=targets):
+def summary(annual, policies=POLICIES, group_by=targets, group_period=period):
     groups = defaultdict(list)
     for r in annual:
         for scope, rule in group_by(r):
-            groups[scope, rule, period(r["year"]), r["delay"], r["mode"]].append(r)
+            groups[scope, rule, group_period(r["year"]), r["delay"], r["mode"]].append(
+                r
+            )
     for (scope, rule, era, d, mode), records in sorted(groups.items()):
         for sample, year, use in subsets(records, annual=True):
             fields = {

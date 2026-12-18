@@ -10,9 +10,8 @@ from study.network import LOCATIONS, NAMES, extra_grid
 from study.network_inputs import PATH
 from study.recovery_features import airport_grid
 
-from . import evolution_data, lake, response_data, upstream
+from . import canal, evolution_data, lake, response_data, upstream
 from .energy import ANGLES, SPEEDS
-from .lake import PORTS
 from .response import key
 from .upstream_watches import minute
 
@@ -20,7 +19,8 @@ PHASE = np.arange(-25, 31, 5)
 FAMILIES = ("step", "support", "uniform", "spatial", "fade", "flip")
 # Earliest sampled time minus latest increment, through latest minus earliest.
 RELATIVE = np.arange(-85, 115)
-SITES = {**response_data.SITES, **evolution_data.SITES}
+STRAITS = {canal.MACK: (45.77722, -84.72111)}
+SITES = {**response_data.SITES, **evolution_data.SITES, **STRAITS}
 
 
 def xy(latlon):
@@ -134,7 +134,8 @@ def tracks(rows, mesh):
 
 def responses(g, mesh, periods, balance):
     """One five-minute unit step per knot and plane. Linearity covers every history."""
-    targets, nodes, _ = lake.points(g)
+    ports = sorted(periods)
+    targets, nodes, _ = lake.points(g, {p: SITES[p] for p in ports})
     for angle in ANGLES:
         direction = lake.vector(angle)
         along = g.xy @ direction
@@ -142,7 +143,7 @@ def responses(g, mesh, periods, balance):
             finish = (along - along.min()) / speed + 600
             arrival = (targets @ direction - along.min()) / speed + 600
             until = max(finish.max(), arrival.max()) + RELATIVE[-1] * 60 + g.dt
-            traces = np.empty((len(PORTS), 6, len(RELATIVE)))
+            traces = np.empty((len(ports), 6, len(RELATIVE)))
             for j, weight in enumerate(mesh.load):
                 t, x, w, e, drift = lake.simulate(
                     g, finish, nodes, until, loading=weight, rise=300
@@ -159,12 +160,12 @@ def responses(g, mesh, periods, balance):
                         "balance_pass": 1,
                     }
                 )
-                for i, p in enumerate(PORTS):
+                for i, p in enumerate(ports):
                     y = lake.oscillator(x[:, i], g.dt, periods[p])
                     traces[i, j] = 100 * np.interp(
                         arrival[i] + 60 * RELATIVE, t, y, left=0
                     )
-            for p, curve in zip(PORTS, traces, strict=True):
+            for p, curve in zip(ports, traces, strict=True):
                 yield (p, speed, angle), curve
 
 

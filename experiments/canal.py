@@ -18,8 +18,10 @@ STATION = "9087072"
 MANIFEST = "canal_sources.csv"
 PATH = root / "inputs" / "canal.npz"
 GREEN = "Green Bay East"
+MACK = "Mackinaw City"
 SOURCES = {
     CANAL: (STATION, "SBC", MANIFEST, PATH),
+    MACK: ("9075080", "MAC", "mackinaw_sources.csv", root / "inputs" / "mackinaw.npz"),
     GREEN: (
         "9087077",
         "GBE",
@@ -77,6 +79,12 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--download", action="store_true")
     cli.add_argument("--write", action="store_true")
-    cli.add_argument("--green-bay", action="store_true")
+    group = cli.add_mutually_exclusive_group()
+    group.add_argument("--green-bay", action="store_true")
+    group.add_argument("--mackinaw", action="store_true")
     args = cli.parse_args()
-    build(args.download, args.write, GREEN if args.green_bay else CANAL)
+    build(
+        args.download,
+        args.write,
+        MACK if args.mackinaw else GREEN if args.green_bay else CANAL,
+    )
