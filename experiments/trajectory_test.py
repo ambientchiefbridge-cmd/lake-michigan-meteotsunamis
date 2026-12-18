@@ -70,8 +70,8 @@ def features(r):
     }
 
 
-def fit(rows):
-    x = [features(r) for r in rows]
+def fit(rows, *, transform=features, models=MODELS):
+    x = [transform(r) for r in rows]
     train = np.array(
         [
             2010 <= r["year"] <= 2018
@@ -86,7 +86,7 @@ def fit(rows):
     y = np.array([bool(r["any_large"]) for r in rows])
     # An observed crossing is protected even in an incomplete calibration window.
     protect = calibrate & np.array([bool(r["protected"]) for r in rows])
-    for name, columns in MODELS.items():
+    for name, columns in models.items():
         matrix = np.array([[v[k] for k in columns] for v in x])
         mean, sd, b, scores, _ = upstream_rank.fit(matrix, train, y)
         scores = scores.round(9)

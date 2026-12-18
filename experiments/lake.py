@@ -85,12 +85,14 @@ def vector(degrees):
     return np.array([np.cos(rad), np.sin(rad)])
 
 
-def simulate(g, finish, nodes, until, *, loading=None, rise=600):
+def simulate(g, finish, nodes, until, *, loading=None, rise=600, outflow=None):
     """A 100 Pa front completes its rise at each cell's finish time.
 
     Leapfrog velocity potential at half steps and elevation at full steps.
     Use the centered volume change for pressure work, including startup.
-    Optional spatial loading multiplies pressure at each wet cell.
+    Optional spatial loading multiplies pressure at each wet cell. For open
+    faces, outflow is the local loss rate in 1/s per metre of elevation.
+    Energy and volume balances then include transport out of the domain.
     """
     if rise <= 0 or finish.min() < rise or until < finish.max():
         raise ValueError("incomplete passage")
@@ -99,6 +101,11 @@ def simulate(g, finish, nodes, until, *, loading=None, rise=600):
     phi = np.zeros_like(g.h)
     last = eta = np.zeros_like(g.h)
     work = 0.0
+    export = 0.0
+    volume = 0.0
+    if outflow is not None:
+        edges = np.flatnonzero(outflow)
+        alpha = outflow[edges] * g.dt / 2
     begin = finish - rise
     for n, now in enumerate(t[:-1]):
         r = np.clip((now - begin) / rise, 0, 1)
@@ -109,11 +116,22 @@ def simulate(g, finish, nodes, until, *, loading=None, rise=600):
         # Remove the spatially constant (arbitrary) part of the potential.
         phi -= phi.mean()
         new = eta + g.dt * (g.k @ phi)
+        if outflow is not None:
+            # Time-centered outward flow c*eta on radiating faces. Account for
+            # both half-steps entering the centered work identity below.
+            h = eta[edges]
+            new[edges] = (new[edges] - alpha * h) / (1 + alpha)
+            volume += float(alpha @ (new[edges] + h))
+            flux = alpha * (new[edges] + 2 * h + last[edges])
+            export += 0.5 * RHO * G * (h @ flux)
+            work -= 0.5 * (p[edges] @ flux)
         work -= 0.5 * (p @ (new - last))
         last, eta = eta, new
         traces[n + 1] = eta[nodes]
     energy = 0.5 * RHO * g.area * (phi @ (g.k @ phi) + G * (eta @ last))
-    return t, traces, work * g.area, energy, float(eta.mean())
+    if outflow is not None:
+        energy += export * g.area
+    return t, traces, work * g.area, energy, float(eta.mean() + volume / len(eta))
 
 
 def oscillator(eta, dt, minutes):

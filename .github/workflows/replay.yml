@@ -5,7 +5,7 @@ permissions:
 jobs:
   evolution:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     env:
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
@@ -38,6 +38,11 @@ jobs:
       - run: python -m experiments.trajectory_chart
       - run: git diff --exit-code -- 'results/trajectory_*.csv' experiments/trajectory-first.svg
       - run: python -m unittest discover -s tests -p test_trajectory.py -v
+      - run: python -m experiments.returns
+      - run: python -m experiments.returns_features
+      - run: python -m experiments.returns_test
+      - run: git diff --exit-code -- 'results/returns_*.csv'
+      - run: python -m unittest discover -s tests -p test_returns.py -v
   replay:
     runs-on: ubuntu-latest
     timeout-minutes: 20

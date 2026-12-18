@@ -114,7 +114,7 @@ def fields(grid, tick, tr, mesh):
     }
 
 
-def tracks(rows, mesh):
+def tracks(rows, mesh, *, include_past=False):
     grouped = defaultdict(list)
     for tr in rows:
         m = int(tr["issue"][5:7])
@@ -129,10 +129,14 @@ def tracks(rows, mesh):
                 clock = minute(tr["issue"]) - start
                 assert clock % 5 == 0
                 values, coverage = fields(grid, clock // 5, tr, mesh)
-                yield tr, values, coverage
+                if include_past:
+                    end = clock // 5 - int(tr["delay"]) // 5 + 1
+                    yield tr, values, coverage, grid[:, :end]
+                else:
+                    yield tr, values, coverage
 
 
-def responses(g, mesh, periods, balance, relative=RELATIVE):
+def responses(g, mesh, periods, balance, relative=RELATIVE, outflow=None):
     """One five-minute unit step per knot and plane. Linearity covers every history."""
     ports = sorted(periods)
     targets, nodes, _ = lake.points(g, {p: SITES[p] for p in ports})
@@ -146,7 +150,7 @@ def responses(g, mesh, periods, balance, relative=RELATIVE):
             traces = np.empty((len(ports), 6, len(relative)))
             for j, weight in enumerate(mesh.load):
                 t, x, w, e, drift = lake.simulate(
-                    g, finish, nodes, until, loading=weight, rise=300
+                    g, finish, nodes, until, loading=weight, rise=300, outflow=outflow
                 )
                 assert w > 0 and abs(w - e) < 1e-9 * w and abs(drift) < 1e-12
                 balance.append(
