@@ -1,0 +1,6 @@
+mode,calibration,protected,cutoff,units,removed
+common,4293,128,0.007683264,probability,703
+plus_coupled,4293,128,0.008254341,probability,775
+plus_lake,4293,128,0.008254836,probability,774
+plus_reverse,4293,128,0.008455863,probability,827
+plus_swapped,4293,128,0.008359958,probability,795

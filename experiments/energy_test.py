@@ -14,25 +14,35 @@ from .response import key, main_schedule
 POLICIES = (*MODES, "crossing", "stacked", "either")
 
 
-def thresholds(messages, scores):
+def thresholds(messages, scores, modes=MODES):
     calibration = [
         m for m in messages if main_schedule(m) and 2010 <= int(m["year"]) <= 2021
     ]
     protected = [m for m in calibration if m["start"] or int(m["large"])]
-    for mode in MODES:
+    for mode in modes:
         limit = min(scores[key(m)][mode] for m in protected)
         yield {
             "mode": mode,
             "calibration": len(calibration),
             "protected": len(protected),
             "cutoff": limit,
-            "units": "GJ" if mode == "work" else "hPa" if mode == "pressure" else "cm",
+            "units": (
+                "probability"
+                if mode not in MODES
+                else {"work": "GJ", "pressure": "hPa"}.get(mode, "cm")
+            ),
             "removed": sum(scores[key(m)][mode] < limit for m in calibration),
         }
 
 
-def decisions(m, scores, limits):
-    keep = {mode: int(scores[mode] >= limits[mode]) for mode in MODES}
+def decisions(m, scores, limits, *, direct=True):
+    keep = {mode: int(scores[mode] >= cutoff) for mode, cutoff in limits.items()}
+    if direct:
+        keep.update(
+            crossing=int(m["crossing"]),
+            stacked=min(keep["coupled"], int(m["crossing"])),
+            either=max(keep["coupled"], keep["fine"]),
+        )
     return {
         **{
             k: m[k]
@@ -51,33 +61,40 @@ def decisions(m, scores, limits):
         "prior_cm": float(m["prior_cm"]),
         "large": int(m["large"]),
         **keep,
-        "crossing": int(m["crossing"]),
-        "stacked": min(keep["coupled"], int(m["crossing"])),
-        "either": max(keep["coupled"], keep["fine"]),
     }
 
 
-def warnings(messages, scores):
-    cutoffs = list(thresholds(messages, scores))
-    save("energy_limits.csv", cutoffs)
+def warnings(messages, scores, *, conditional=()):
+    prefix = "energy_local" if conditional else "energy"
+    policies = conditional or POLICIES
+    cutoffs = list(thresholds(messages, scores, conditional or MODES))
+    save(f"{prefix}_limits.csv", cutoffs)
     limits = {r["mode"]: r["cutoff"] for r in cutoffs}
     alerts, events = defaultdict(list), defaultdict(list)
     for m in messages:
-        alerts[report.clock(m)].append(decisions(m, scores[key(m)], limits))
-    save("energy_messages.csv", [r for rows in alerts.values() for r in rows])
+        if conditional and m["crossing"] == "0":
+            assert not m["start"] and m["large"] == "0"
+            continue
+        alerts[report.clock(m)].append(
+            decisions(m, scores[key(m)], limits, direct=not conditional)
+        )
+    save(f"{prefix}_messages.csv", [r for rows in alerts.values() for r in rows])
     for e in read("response_leads.csv"):
         events[report.clock(e)].append({**e, "rank_floor": e["previous"]})
     ledger, annual = [], []
     for base in data.clocks():
         k = report.clock(base)
+        if conditional:
+            # The original upstream assertion predates the crossing filter.
+            base.pop("false", None)
         annual.extend(
             report.evaluate_year(
-                base, events.pop(k, []), alerts.pop(k, []), ledger, POLICIES
+                base, events.pop(k, []), alerts.pop(k, []), ledger, policies
             )
         )
     assert not alerts and not events
-    save("energy_leads.csv", ledger)
-    save("energy_scores.csv", list(report.summary(annual, POLICIES)))
+    save(f"{prefix}_leads.csv", ledger)
+    save(f"{prefix}_scores.csv", list(report.summary(annual, policies)))
 
 
 def rankings(rows, scores):
