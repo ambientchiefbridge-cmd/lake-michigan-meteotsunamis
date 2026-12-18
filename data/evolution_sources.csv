@@ -1,0 +1,9 @@
+station,year,month,status,valid,sha256_raw,url
+BSBM4,2022,0,ok,26793,d8a5187fad56447e0f46581a5e6064917e8527f79eea31978a627fb97d4a0a07,https://www.ndbc.noaa.gov/data/historical/stdmet/bsbm4h2022.txt.gz
+BSBM4,2023,0,ok,11891,9897d06872fe7eb5986d1ea186d8c64f665cec3c437e2831f685eb1902c65e0d,https://www.ndbc.noaa.gov/data/historical/stdmet/bsbm4h2023.txt.gz
+BSBM4,2024,0,ok,39319,e5da6a0e4748ec9f8428a81f08caed560ea0cc11af6d92d73bb704e0f993216a,https://www.ndbc.noaa.gov/data/historical/stdmet/bsbm4h2024.txt.gz
+BSBM4,2025,0,ok,39324,2d18fe9363cec5bc0de456890e025ff39fdc2af3469cb141e6eb9cd226713577,https://www.ndbc.noaa.gov/data/historical/stdmet/bsbm4h2025.txt.gz
+SJOM4,2022,0,ok,22613,b8f49c050fd575c44d913824f8b9e8112fe545c75f9cfd74b2bb3f76acb077d7,https://www.ndbc.noaa.gov/data/historical/stdmet/sjom4h2022.txt.gz
+SJOM4,2023,0,ok,14846,84924e88bace03f7deac2132cfcf6a8c143895d3a853f7a7ad1cbb522cf3e458,https://www.ndbc.noaa.gov/data/historical/stdmet/sjom4h2023.txt.gz
+SJOM4,2024,0,ok,32423,a779d0278b0b5be39956310fb7dd5ef019caf2c7c189616bb8309372abb99054,https://www.ndbc.noaa.gov/data/historical/stdmet/sjom4h2024.txt.gz
+SJOM4,2025,0,ok,44,2d703263f645e5757d78c36d79397a7d7f4fa4d0ea21094d1f9d5c35d2b77c82,https://www.ndbc.noaa.gov/data/historical/stdmet/sjom4h2025.txt.gz

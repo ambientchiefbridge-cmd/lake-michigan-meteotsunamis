@@ -85,23 +85,26 @@ def vector(degrees):
     return np.array([np.cos(rad), np.sin(rad)])
 
 
-def simulate(g, finish, nodes, until):
-    """A 100 Pa front completes its ten-minute rise at each cell's finish time.
+def simulate(g, finish, nodes, until, *, loading=None, rise=600):
+    """A 100 Pa front completes its rise at each cell's finish time.
 
     Leapfrog velocity potential at half steps and elevation at full steps.
     Use the centered volume change for pressure work, including startup.
+    Optional spatial loading multiplies pressure at each wet cell.
     """
-    if finish.min() < 600 or until < finish.max():
+    if rise <= 0 or finish.min() < rise or until < finish.max():
         raise ValueError("incomplete passage")
     t = np.arange(0, until + g.dt, g.dt)
     traces = np.zeros((len(t), len(nodes)))
     phi = np.zeros_like(g.h)
     last = eta = np.zeros_like(g.h)
     work = 0.0
-    begin = finish - 600
+    begin = finish - rise
     for n, now in enumerate(t[:-1]):
-        r = np.clip((now - begin) / 600, 0, 1)
+        r = np.clip((now - begin) / rise, 0, 1)
         p = 100 * r * r * (3 - 2 * r)
+        if loading is not None:
+            p *= loading
         phi -= g.dt * (G * eta + p / RHO)
         # Remove the spatially constant (arbitrary) part of the potential.
         phi -= phi.mean()

@@ -57,8 +57,8 @@ def decode(raw, y, m):
     return result
 
 
-def build(fetch=False, save=False):
-    planned = list(jobs())
+def build(fetch=False, save=False, *, sources=None, archive=PATH, ledger=MANIFEST):
+    planned = list(jobs() if sources is None else sources)
     manifest = []
     grids = {}
     if fetch:
@@ -67,7 +67,7 @@ def build(fetch=False, save=False):
         if not save:
             wanted = [
                 j
-                for j, r in zip(planned, read(MANIFEST), strict=True)
+                for j, r in zip(planned, read(ledger), strict=True)
                 if r["status"] == "ok"
             ]
         with ThreadPoolExecutor(3) as workers:
@@ -102,10 +102,10 @@ def build(fetch=False, save=False):
             }
         )
     if save:
-        write(MANIFEST, manifest)
-        np.savez_compressed(PATH, **grids)
-    assert read(MANIFEST) == manifest
-    with np.load(PATH) as z:
+        write(ledger, manifest)
+        np.savez_compressed(archive, **grids)
+    assert read(ledger) == manifest
+    with np.load(archive) as z:
         assert set(grids) == set(z.files)
         for k, v in grids.items():
             np.testing.assert_array_equal(z[k], v)
