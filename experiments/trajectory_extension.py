@@ -126,14 +126,9 @@ def evaluate(rows, events, cuts, mode):
     }, revised
 
 
-def run():
-    rows = list(model.inputs())
-    list(model.fit(rows))
-    limits = list(thresholds(rows))
-    save("trajectory_extension_limits.csv", limits)
+def compare(retained, limits, source="trajectory", expected_starts=312):
     cuts = {(r["delay"], r["mode"]): r["cutoff"] for r in limits}
-    retained = [r for r in model.decisions(rows) if r["original"]]
-    leads = read("trajectory_leads.csv")
+    leads = read(f"{source}_leads.csv")
     ledger, summary = [], []
     choices = []
     for r in retained:
@@ -145,7 +140,7 @@ def run():
             slot = window(mode, r, cuts)
             record[mode] = slot[0] if slot else ""
         choices.append(record)
-    save("trajectory_extension_slots.csv", choices)
+    save(f"{source}_extension_slots.csv", choices)
     for rule, select in (
         ("primary", main_schedule),
         ("plain", lambda r: r["rule"] == "gauge17"),
@@ -157,7 +152,7 @@ def run():
                 for r in leads
                 if int(r["delay"]) == d and select(r)
             }
-            assert len(original) == 312
+            assert len(original) == expected_starts
             updated = {k: {"original": v} for k, v in original.items()}
             for kind, year, part in response_report.subsets(base, annual=True):
                 years = {r["year"] for r in part}
@@ -182,8 +177,16 @@ def run():
                 ledger.append(
                     {"rule": rule, "delay": d, "port": p, "start": start, **values}
                 )
-    save("trajectory_extension_scores.csv", summary)
-    save("trajectory_extension_leads.csv", ledger)
+    save(f"{source}_extension_scores.csv", summary)
+    save(f"{source}_extension_leads.csv", ledger)
+
+
+def run():
+    rows = list(model.inputs())
+    list(model.fit(rows))
+    limits = list(thresholds(rows))
+    save("trajectory_extension_limits.csv", limits)
+    compare([r for r in model.decisions(rows) if r["original"]], limits)
 
 
 if __name__ == "__main__":

@@ -33,12 +33,13 @@ CLASSES = (
 )
 
 
-def inputs():
-    forecasts = {key(r): r for r in read("trajectory_forecasts.csv")}
-    observed = {key(r): r for r in read("trajectory_observations.csv")}
+def inputs(archive=False):
+    prefix = "trajectory_archive" if archive else "trajectory"
+    forecasts = {key(r): r for r in read(f"{prefix}_forecasts.csv")}
+    observed = {key(r): r for r in read(f"{prefix}_observations.csv")}
     assert forecasts.keys() == observed.keys()
     for m in read("evolution_messages.csv"):
-        if int(m["year"]) < 2010:
+        if (int(m["year"]) < 2010) != archive:
             continue
         k = key(m)
         obs = observed[k]
@@ -73,7 +74,7 @@ def fit(rows):
     x = [features(r) for r in rows]
     train = np.array(
         [
-            r["year"] <= 2018
+            2010 <= r["year"] <= 2018
             and r["delay"] == 10
             and r["complete"]
             and main_schedule(r)
@@ -110,7 +111,7 @@ def fit(rows):
             r[name] = int(s >= floor)
 
 
-def decisions(rows):
+def decisions(rows, archive=False):
     threshold = float(
         next(r["cutoff"] for r in read("evolution_limits.csv") if r["mode"] == "fade")
     )
@@ -118,20 +119,24 @@ def decisions(rows):
         key(r): int(r["past_motion"]) for r in read("nowcast_calibration_messages.csv")
     }
     for r in rows:
-        if r["year"] < 2022:
+        if not (r["year"] < 2010 if archive else r["year"] >= 2022):
             continue
         for mode, col in RAW.items():
+            if archive and mode.startswith("revised"):
+                continue
             r[mode] = int(float(r[col]) >= threshold)
-        assert r["original"] == int(r["fade"]) and r["revised"] == reference[key(r)]
-        assert r["six_hour"] >= r["original"] and r["revised_full"] >= r["revised"]
+        assert r["six_hour"] >= r["original"] == int(r["fade"])
+        if not archive:
+            assert r["revised_full"] >= r["revised"] == reference[key(r)]
         yield r
 
 
 def interval(rows, values):
-    bins = [5 * (int(r["issue"][5:7]) - 3) + r["year"] - 2022 for r in rows]
-    count = np.bincount(bins, minlength=45)
-    total = np.bincount(bins, weights=values, minlength=45)
-    pick = nowcast_test.samples(5)
+    base, years = (2000, 10) if rows[0]["year"] < 2010 else (2022, 5)
+    bins = [years * (int(r["issue"][5:7]) - 3) + r["year"] - base for r in rows]
+    count = np.bincount(bins, minlength=9 * years)
+    total = np.bincount(bins, weights=values, minlength=9 * years)
+    pick = nowcast_test.samples(years)
     n = count[pick].sum(axis=1)
     ok = n > 0
     q = np.quantile(total[pick].sum(axis=1)[ok] / n[ok], [0.025, 0.975])
@@ -236,7 +241,7 @@ def matches(group, delay, controls):
             }
 
 
-def associations(group, delay, starts):
+def associations(group, delay, starts, policies=POLICIES):
     events = defaultdict(list)
     for r in group:
         if r["class"] == "late":
@@ -253,14 +258,14 @@ def associations(group, delay, starts):
             "first_issue": min(r["issue"] for r in rows),
             "earliest": max(r["late_min"] for r in rows),
         }
-        for name in POLICIES:
+        for name in policies:
             head[name] = max((r["late_min"] for r in rows if r[name]), default=0)
         yield head
 
 
-def counts(group, delay):
+def counts(group, delay, policies=POLICIES):
     for sample, y, rows in report.subsets(group, annual=True):
-        for mode in ("all", *POLICIES):
+        for mode in ("all", *policies):
             chosen = rows if mode == "all" else [r for r in rows if not r[mode]]
             labels = Counter(r["class"] for r in chosen)
             yield {
@@ -280,12 +285,9 @@ def counts(group, delay):
             }
 
 
-def run():
-    rows = list(inputs())
-    save("trajectory_models.csv", list(fit(rows)))
-    messages = list(decisions(rows))
-    nowcast_test.warnings(messages, POLICIES, "trajectory")
-    controls = {key(r): r for r in read("trajectory_controls.csv")}
+def evaluate(messages, policies, prefix, years):
+    nowcast_test.warnings(messages, policies, prefix, years)
+    controls = {key(r): r for r in read(f"{prefix}_controls.csv")}
     starts = {
         (r["port"], int(r["delay"]), r["start"]): int(r["fade"])
         for r in read("evolution_leads.csv")
@@ -295,11 +297,17 @@ def run():
     for d in (10, 20):
         part = [r for r in messages if main_schedule(r) and r["delay"] == d]
         results["matches"].extend(matches(part, d, controls))
-        results["events"].extend(associations(part, d, starts))
-        results["counts"].extend(counts(part, d))
+        results["events"].extend(associations(part, d, starts, policies))
+        results["counts"].extend(counts(part, d, policies))
         results["skill"].extend(skill(part, d))
     for k, rows in results.items():
-        save("trajectory_" + k + ".csv", rows)
+        save(f"{prefix}_{k}.csv", rows)
+
+
+def run():
+    rows = list(inputs())
+    save("trajectory_models.csv", list(fit(rows)))
+    evaluate(list(decisions(rows)), POLICIES, "trajectory", range(2022, 2027))
 
 
 if __name__ == "__main__":

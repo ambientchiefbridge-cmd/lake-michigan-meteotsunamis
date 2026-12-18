@@ -34,7 +34,9 @@ jobs:
       - run: python -m experiments.trajectory_labels
       - run: python -m experiments.trajectory_test
       - run: python -m experiments.trajectory_extension
-      - run: git diff --exit-code -- 'results/trajectory_*.csv'
+      - run: python -m experiments.trajectory_archive
+      - run: python -m experiments.trajectory_chart
+      - run: git diff --exit-code -- 'results/trajectory_*.csv' experiments/trajectory-first.svg
       - run: python -m unittest discover -s tests -p test_trajectory.py -v
   replay:
     runs-on: ubuntu-latest

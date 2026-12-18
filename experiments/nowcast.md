@@ -2,6 +2,8 @@
 
 `status: unvalidated-hypothesis`
 
+The [six-hour follow-up](trajectory.md) checks all eligible airport messages for late starts, matched background rates and the cost of extending watch windows.
+
 **Keep the current warning rule.** Projecting radar echoes helped predict when a pressure change would reach shore. A correction trained on earlier years cut another **35 / 28** false messages without reducing notice in that replay. But almost every additional cancellation moved the modeled response just beyond the scoring window. A second calibration test lost an entire warning. Use the timing estimates for research, with no change to the reference.
 
 Pairs show simulated **10 / 20 minute reporting delays** on overlapping cases. Never add them. The comparison is with the [original fading pressure field](evolution.md) unless specified. [First plan](nowcast-plan.md) · [Wind controls](nowcast-controls.md) · [Shuffle plan after the first results](nowcast-audit-plan.md) · [Calibration plan after the shuffle](nowcast-calibration-plan.md).

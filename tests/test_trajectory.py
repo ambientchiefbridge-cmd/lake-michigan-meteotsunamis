@@ -5,6 +5,7 @@ import unittest
 import numpy as np
 
 from experiments import trajectory as model
+from experiments import trajectory_archive as archive
 from experiments import trajectory_extension as extension
 from experiments import trajectory_labels as audit
 from experiments import trajectory_test as score
@@ -72,6 +73,34 @@ class Windows(unittest.TestCase):
 
 
 class Audit(unittest.TestCase):
+    def test_six_hour_exclusion_uses_every_previous_message(self):
+        rows = [
+            {"port": "site", "delay": 10, "issue": f"2024-04-01 {hour:02}:00"}
+            for hour in (0, 4, 8, 14)
+        ]
+        self.assertEqual(list(archive.first(rows[::-1])), [rows[0], rows[-1]])
+
+    def test_tighter_match_cannot_create_controls(self):
+        for prefix in ("trajectory", "trajectory_archive"):
+            base = {key(r): r for r in read(prefix + "_controls.csv")}
+            for r in read(prefix + "_tight_controls.csv"):
+                offsets = set(r["day_offsets"].split())
+                self.assertNotIn("0", offsets)
+                self.assertTrue(offsets <= set(base[key(r)]["day_offsets"].split()))
+                self.assertEqual(
+                    set(r["late_offsets"].split()),
+                    offsets & set(base[key(r)]["late_offsets"].split()),
+                )
+                self.assertEqual(len(offsets), int(r["matched"]))
+
+    def test_archive_complete_without_radar(self):
+        rows = read("trajectory_archive_messages.csv")
+        self.assertEqual(len(rows), 659)
+        for r in rows:
+            self.assertLess(int(r["year"]), 2010)
+            self.assertNotIn("revised", r)
+            self.assertGreaterEqual(int(r["six_hour"]), int(r["original"]))
+
     def test_identical_start_clock(self):
         forecasts = {key(r): r for r in read("trajectory_forecasts.csv")}
         old = {key(r): float(r["fade"]) for r in read("evolution_predictions.csv")}

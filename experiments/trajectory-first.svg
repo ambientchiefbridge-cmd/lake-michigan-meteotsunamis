@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="508" viewBox="0 0 940 508" role="img">
+<title>Qualifying late starts after first airport alerts versus matched dates</title>
+<desc>Late starts were more frequent after first alerts in both the recent replay and the earlier archive.</desc>
+<rect width="940" height="508" fill="white"/><g font-family="Arial,sans-serif">
+<text x="30" y="39" font-size="25" font-weight="700" fill="#152f48" text-anchor="start">How often did a new swing begin 90 minutes to 6 hours later?</text>
+<text x="30" y="69" font-size="17" font-weight="400" fill="#486278" text-anchor="start">First airport alerts with no on-time start, matched by harbor, clock time and recent gauge motion</text>
+<text x="30" y="110" font-size="15" font-weight="700" fill="#486278" text-anchor="start">Data delay</text>
+<text x="176" y="110" font-size="15" font-weight="700" fill="#994501" text-anchor="start">Matched days</text>
+<text x="502" y="110" font-size="15" font-weight="700" fill="#006c65" text-anchor="start">After alert</text>
+<text x="808" y="110" font-size="15" font-weight="700" fill="#486278" text-anchor="middle">Starts / alerts</text>
+<path d="M180 124 L180 400" fill="none" stroke="#d7e0e7" stroke-width="1"/>
+<text x="180" y="423" font-size="15" font-weight="400" fill="#486278" text-anchor="middle">0%</text>
+<path d="M340 124 L340 400" fill="none" stroke="#d7e0e7" stroke-width="1"/>
+<text x="340" y="423" font-size="15" font-weight="400" fill="#486278" text-anchor="middle">5%</text>
+<path d="M500 124 L500 400" fill="none" stroke="#d7e0e7" stroke-width="1"/>
+<text x="500" y="423" font-size="15" font-weight="400" fill="#486278" text-anchor="middle">10%</text>
+<path d="M660 124 L660 400" fill="none" stroke="#d7e0e7" stroke-width="1"/>
+<text x="660" y="423" font-size="15" font-weight="400" fill="#486278" text-anchor="middle">15%</text>
+<text x="30" y="147" font-size="17" font-weight="700" fill="#152f48" text-anchor="start">2022–26   ·   Nine harbors</text>
+<text x="30" y="189" font-size="16" font-weight="400" fill="#486278" text-anchor="start">10 min</text>
+<path d="M220.53 184 L608.71 184" fill="none" stroke="#afc9cb" stroke-width="4"/>
+<rect x="214.53" y="178" width="12" height="12" fill="#994501"/>
+<circle cx="608.71" cy="184" r="7" fill="#006c65"/>
+<text x="206.53" y="190" font-size="16" font-weight="700" fill="#994501" text-anchor="end">1.27%</text>
+<text x="623.71" y="190" font-size="16" font-weight="700" fill="#006c65" text-anchor="start">13.40%</text>
+<text x="808" y="190" font-size="17" font-weight="700" fill="#152f48" text-anchor="middle">56 / 418</text>
+<text x="30" y="238" font-size="16" font-weight="400" fill="#486278" text-anchor="start">20 min</text>
+<path d="M221.74 233 L613.33 233" fill="none" stroke="#afc9cb" stroke-width="4"/>
+<rect x="215.74" y="227" width="12" height="12" fill="#994501"/>
+<circle cx="613.33" cy="233" r="7" fill="#006c65"/>
+<text x="207.74" y="239" font-size="16" font-weight="700" fill="#994501" text-anchor="end">1.30%</text>
+<text x="628.33" y="239" font-size="16" font-weight="700" fill="#006c65" text-anchor="start">13.54%</text>
+<text x="808" y="239" font-size="17" font-weight="700" fill="#152f48" text-anchor="middle">52 / 384</text>
+<text x="30" y="288" font-size="17" font-weight="700" fill="#152f48" text-anchor="start">2000–09   ·   Four harbors</text>
+<text x="30" y="330" font-size="16" font-weight="400" fill="#486278" text-anchor="start">10 min</text>
+<path d="M206.79 325 L575.06 325" fill="none" stroke="#afc9cb" stroke-width="4"/>
+<rect x="200.79" y="319" width="12" height="12" fill="#994501"/>
+<circle cx="575.06" cy="325" r="7" fill="#006c65"/>
+<text x="192.79" y="331" font-size="16" font-weight="700" fill="#994501" text-anchor="end">0.84%</text>
+<text x="590.06" y="331" font-size="16" font-weight="700" fill="#006c65" text-anchor="start">12.35%</text>
+<text x="808" y="331" font-size="17" font-weight="700" fill="#152f48" text-anchor="middle">20 / 162</text>
+<text x="30" y="379" font-size="16" font-weight="400" fill="#486278" text-anchor="start">20 min</text>
+<path d="M196.81 374 L577.39 374" fill="none" stroke="#afc9cb" stroke-width="4"/>
+<rect x="190.81" y="368" width="12" height="12" fill="#994501"/>
+<circle cx="577.39" cy="374" r="7" fill="#006c65"/>
+<text x="182.81" y="380" font-size="16" font-weight="700" fill="#994501" text-anchor="end">0.53%</text>
+<text x="592.39" y="380" font-size="16" font-weight="700" fill="#006c65" text-anchor="start">12.42%</text>
+<text x="808" y="380" font-size="17" font-weight="700" fill="#152f48" text-anchor="middle">19 / 153</text>
+<path d="M30 440 L910 440" fill="none" stroke="#c9d6dd" stroke-width="1"/>
+<text x="30" y="463" font-size="15" font-weight="400" fill="#486278" text-anchor="start">The comparison uses the first addition after a six-hour gap. Prior peak motion must match within 2 cm.</text>
+<text x="30" y="487" font-size="15" font-weight="400" fill="#486278" text-anchor="start">Both delays replay overlapping cases. A later gauge swing can have a different cause from the original alert.</text>
+</g></svg>

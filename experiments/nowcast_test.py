@@ -57,18 +57,21 @@ def decisions():
     assert used == set(scores)
 
 
-def warnings(messages=None, policies=POLICIES, prefix="nowcast"):
+def warnings(
+    messages=None, policies=POLICIES, prefix="nowcast", years=range(2022, 2027)
+):
     if messages is None:
         messages = list(decisions())
     save(f"{prefix}_messages.csv", messages)
     alerts, events = defaultdict(list), defaultdict(list)
     for m in messages:
         alerts[report.clock(m)].append(m)
-    for r in recent("evolution_leads"):
-        events[report.clock(r)].append({**r, "rank_floor": r["previous"]})
+    for r in read("evolution_leads.csv"):
+        if int(r["year"]) in years:
+            events[report.clock(r)].append({**r, "rank_floor": r["previous"]})
     annual, ledger = [], []
     for base in data.clocks():
-        if int(base["year"]) < 2022:
+        if int(base["year"]) not in years:
             continue
         k = report.clock(base)
         base.pop("false", None)

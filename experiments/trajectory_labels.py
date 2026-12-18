@@ -82,7 +82,7 @@ def band(peak):
     return sum(peak >= x for x in (10, 17, 30, 50))
 
 
-def controls(w, t, events, prior):
+def controls(w, t, events, prior, *, tighter=False):
     """Weight dates equally within an alert, then alerts equally."""
     days = []
     for shift in range(-28, 29):
@@ -92,6 +92,8 @@ def controls(w, t, events, prior):
             continue
         h = response.history(w, offset)
         if not h or band(h["prior_cm"]) != band(prior):
+            continue
+        if tighter and abs(h["prior_cm"] - prior) > 2 + 1e-8:
             continue
         if not np.isfinite(w[begin - 21 : begin + 75]).all():
             continue
@@ -107,10 +109,10 @@ def controls(w, t, events, prior):
     }
 
 
-def run():
+def run(archive=False):
     groups = defaultdict(dict)
     for m in read("evolution_messages.csv"):
-        if int(m["year"]) >= 2010:
+        if (int(m["year"]) < 2010) == archive:
             groups[block(key(m))][key(m)] = m
     rows, comparison = [], []
     for (p, y, mo), messages in sorted(groups.items()):
@@ -127,10 +129,15 @@ def run():
             assert verdict["early_cm"] == float(m["peak_cm"])
             assert verdict["on_time_min"] == int(m["lead"]), (m, verdict)
             rows.append({**head, **h, **verdict})
-            if y >= 2022 and verdict["complete"] and not verdict["on_time_min"]:
+            if (
+                (archive or y >= 2022)
+                and verdict["complete"]
+                and not verdict["on_time_min"]
+            ):
                 comparison.append({**head, **controls(w, t, events, h["prior_cm"])})
-    save("trajectory_observations.csv", rows)
-    save("trajectory_controls.csv", comparison)
+    prefix = "trajectory_archive" if archive else "trajectory"
+    save(f"{prefix}_observations.csv", rows)
+    save(f"{prefix}_controls.csv", comparison)
 
 
 if __name__ == "__main__":

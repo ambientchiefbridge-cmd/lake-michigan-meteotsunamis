@@ -51,8 +51,12 @@ def summaries(t, values):
     }
 
 
-def predict():
-    keys = {key(r) for r in read("evolution_messages.csv") if int(r["year"]) >= 2010}
+def predict(archive=False):
+    keys = {
+        key(r)
+        for r in read("evolution_messages.csv")
+        if (int(r["year"]) < 2010) == archive
+    }
     records = [r for r in response_data.records("tracks") if key(r) in keys]
     prior = {key(r): float(r["fade"]) for r in read("evolution_predictions.csv")}
     updated = {
@@ -74,7 +78,10 @@ def predict():
             row.update(adjusted_short=info["p30"], adjusted_full=info["full"])
         predictions.append(row)
     assert not keys
-    save("trajectory_forecasts.csv", predictions)
+    save(
+        "trajectory_archive_forecasts.csv" if archive else "trajectory_forecasts.csv",
+        predictions,
+    )
     print("Checked", len(predictions), "short-window forecasts")
 
 
