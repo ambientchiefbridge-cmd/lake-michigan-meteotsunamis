@@ -2,6 +2,8 @@
 
 `status: unvalidated-hypothesis`
 
+Follow-up study — [Can we tell a reflected wave from ongoing motion or a later storm?](returns.md)
+
 **Keep the existing alert times and cancellation rule.** A new swing was roughly ten times as common after a first airport alert that missed its one-hour target as on closely matched dates. This held up in an earlier decade. The six-hour simulation gave a useful ranking against quiet water, but little improvement over simpler predictors across all alerts. Suppressing low scores shortened one warning. Projecting the peak to a specific half hour performed poorly.
 
 Pairs throughout represent **10 / 20 minute reporting delays** on overlapping cases. The unit is one message unless explicitly labeled as a distinct harbor start. Do not add the two schedules.

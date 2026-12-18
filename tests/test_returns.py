@@ -11,6 +11,77 @@ from experiments.upstream_watches import minute
 
 
 class DistantShore(unittest.TestCase):
+    def test_year_isolation_and_null(self):
+        from experiments import returns_folds as folds
+        from study.cohort import read
+
+        limits = read("returns_folds_limits.csv")
+        self.assertEqual(len(limits), 2 * len(folds.YEARS))
+        for f in limits:
+            fit = set(map(int, f["fit_years"].split()))
+            cal = set(map(int, f["cal_years"].split()))
+            self.assertEqual((len(fit), len(cal)), (8, 3))
+            self.assertEqual(fit | cal, set(folds.YEARS) - {int(f["omit"])})
+
+        head = {
+            "port": "Holland",
+            "year": 2010,
+            "delay": 10,
+            "rule": "gauge17",
+            "prior_cm": 12,
+            "original": 1,
+            "path": 0,
+            "complete": 1,
+        }
+        a, b = list(
+            folds.conditional(
+                [
+                    {
+                        **head,
+                        "class": "quiet",
+                        "protected": 0,
+                        "start": "",
+                        "recent_path": 0,
+                        "timed_path": 0,
+                    },
+                    {
+                        **head,
+                        "class": "on_time",
+                        "protected": 1,
+                        "start": "yes",
+                        "recent_path": 1,
+                        "timed_path": 1,
+                    },
+                ],
+                ["path"],
+                "test",
+            )
+        )[:2]
+        for row in [a, b]:
+            self.assertEqual(row["chance_preserve"], 0.5)
+            self.assertEqual(row["quiet_as_many"], 0.5)
+            self.assertEqual(row["chance_clear"], 0.5)
+
+    def test_audits_match_actual_warning_minutes(self):
+        from experiments.response import main_schedule
+        from study.cohort import read
+
+        for prefix in ["returns_folds"] + [
+            e + s
+            for e in ("returns", "returns_archive")
+            for s in ("", "_quiet", "_veto")
+        ]:
+            leads = [s for s in read(prefix + "_leads.csv") if main_schedule(s)]
+            for r in read(prefix + "_audit.csv"):
+                if r["sample"] != "all" or r["rule"] != "primary":
+                    continue
+                lost = sum(
+                    int(e[r["mode"]]) < int(e["original"])
+                    for e in leads
+                    if e["delay"] == r["delay"]
+                )
+                self.assertEqual(lost, int(r["on_time_harm"]))
+
     def test_opposite_timing_and_gaps(self):
         from experiments.returns_veto import prior
 

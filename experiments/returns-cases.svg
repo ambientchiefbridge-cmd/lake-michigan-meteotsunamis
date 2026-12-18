@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" role="img">
+<title>Two decisions using prior motion across the lake</title>
+<desc>Milwaukee activity kept a 69-minute warning for Holland. A quiet Holland gauge allowed cancellation five hours before a Milwaukee swing.</desc>
+<rect width="100%" height="100%" fill="white"/><g font-family="Arial,sans-serif">
+<text x="35" y="37" font-size="26" fill="#112f44" font-weight="700" text-anchor="start">What the opposite shore could tell us at issue time</text>
+<text x="35" y="63" font-size="16" fill="#486071" font-weight="400" text-anchor="start">Ten-minute reporting delay. Each line shows water level in cm relative to that gauge’s last available reading.</text>
+<path d="M36 91 L61 91" stroke="#006e67" stroke-width="4"/>
+<text x="70" y="96" font-size="15" fill="#112f44" font-weight="400" text-anchor="start">Opposite gauge, available</text>
+<path d="M295 91 L320 91" stroke="#112f44" stroke-width="4"/>
+<text x="329" y="96" font-size="15" fill="#112f44" font-weight="400" text-anchor="start">Target gauge, observed later</text>
+<path d="M589 91 L614 91" stroke="#a43e16" stroke-width="4"/>
+<text x="623" y="96" font-size="15" fill="#112f44" font-weight="400" text-anchor="start">First qualifying drop</text>
+<rect x="825" y="82" width="22" height="16" fill="#d8eaf7"/>
+<text x="856" y="96" font-size="15" fill="#112f44" font-weight="400" text-anchor="start">On-time window</text>
+<text x="35" y="128" font-size="18" fill="#112f44" font-weight="700" text-anchor="start">Holland   /   2022-09-20 14:45 UTC</text>
+<text x="965" y="128" font-size="17" fill="#006e67" font-weight="700" text-anchor="end">Keep    ·    Milwaukee range 17.0 cm</text>
+<rect x="407.5" y="160" width="99" height="140" fill="#d8eaf7"/>
+<path d="M47 285.0 L952 285.0" stroke="#e2eaef" stroke-width="1"/>
+<text x="39" y="290.0" font-size="13" fill="#486071" font-weight="400" text-anchor="end">-30</text>
+<path d="M47 260.0 L952 260.0" stroke="#e2eaef" stroke-width="1"/>
+<text x="39" y="265.0" font-size="13" fill="#486071" font-weight="400" text-anchor="end">-20</text>
+<path d="M47 235.0 L952 235.0" stroke="#e2eaef" stroke-width="1"/>
+<text x="39" y="240.0" font-size="13" fill="#486071" font-weight="400" text-anchor="end">-10</text>
+<path d="M47 210.0 L952 210.0" stroke="#aabfcd" stroke-width="1"/>
+<text x="39" y="215.0" font-size="13" fill="#486071" font-weight="400" text-anchor="end">0</text>
+<path d="M47 185.0 L952 185.0" stroke="#e2eaef" stroke-width="1"/>
+<text x="39" y="190.0" font-size="13" fill="#486071" font-weight="400" text-anchor="end">10</text>
+<path d="M47 160.0 L952 160.0" stroke="#e2eaef" stroke-width="1"/>
+<text x="39" y="165.0" font-size="13" fill="#486071" font-weight="400" text-anchor="end">20</text>
+<path d="M358 160 L358 300" stroke="#486071" stroke-width="1.5"/>
+<text x="61.0" y="318" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">-3 h</text>
+<text x="160.0" y="318" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">-2 h</text>
+<text x="259.0" y="318" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">-1 h</text>
+<text x="358.0" y="318" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">Issue</text>
+<text x="457.0" y="318" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">+1 h</text>
+<text x="556.0" y="318" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">+2 h</text>
+<text x="655.0" y="318" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">+3 h</text>
+<text x="754.0" y="318" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">+4 h</text>
+<text x="853.0" y="318" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">+5 h</text>
+<text x="952.0" y="318" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">+6 h</text>
+<polyline points="46.15,203.25 56.05,201.00 65.95,208.00 75.85,208.75 85.75,200.50 95.65,206.50 105.55,212.75 115.45,218.25 125.35,218.00 135.25,212.25 145.15,205.75 155.05,202.75 164.95,199.75 174.85,199.00 184.75,199.00 194.65,202.00 204.55,193.25 214.45,191.75 224.35,192.50 234.25,197.75 244.15,204.25 254.05,202.00 263.95,208.25 273.85,204.00 283.75,183.50 293.65,167.50 303.55,199.00 313.45,207.25 323.35,206.50 333.25,207.00 343.15,210.00" fill="none" stroke="#006e67" stroke-width="2.8" stroke-linejoin="round"/>
+<polyline points="362.95,234.00 372.85,225.75 382.75,223.25 392.65,228.25 402.55,232.75 412.45,231.25 422.35,237.75 432.25,219.25 442.15,215.00 452.05,220.75 461.95,227.25 471.85,213.50 481.75,237.50 491.65,240.50 501.55,255.00 511.45,292.25 521.35,273.00 531.25,255.50 541.15,244.00 551.05,223.50 560.95,214.75 570.85,244.25 580.75,244.75 590.65,228.50 600.55,234.00 610.45,232.75 620.35,248.25 630.25,246.50 640.15,242.50 650.05,237.50 659.95,237.75 669.85,235.00 679.75,237.00 689.65,246.75 699.55,230.50 709.45,237.50 719.35,254.25 729.25,244.00 739.15,238.25 749.05,242.25 758.95,240.25 768.85,245.75 778.75,241.00 788.65,226.25 798.55,236.50 808.45,233.25 818.35,238.00 828.25,241.75 838.15,237.25 848.05,237.75 857.95,244.25 867.85,228.00 877.75,227.75 887.65,225.00 897.55,239.00 907.45,240.00 917.35,254.00 927.25,244.50 937.15,235.50 947.05,235.25" fill="none" stroke="#112f44" stroke-width="2.25" stroke-linejoin="round"/>
+<polyline points="471.85,213.50 481.75,237.50 491.65,240.50 501.55,255.00 511.45,292.25" fill="none" stroke="#a43e16" stroke-width="4.5" stroke-linejoin="round"/>
+<text x="471.85" y="153" font-size="15" fill="#a43e16" font-weight="700" text-anchor="middle">+69 min   /   -31.5 cm</text>
+<text x="35" y="356" font-size="18" fill="#112f44" font-weight="700" text-anchor="start">Milwaukee   /   2019-10-05 21:30 UTC</text>
+<text x="965" y="356" font-size="17" fill="#a43e16" font-weight="700" text-anchor="end">Cancel    ·    Holland range 4.1 cm</text>
+<rect x="407.5" y="388" width="99" height="140" fill="#d8eaf7"/>
+<path d="M47 513.0 L952 513.0" stroke="#e2eaef" stroke-width="1"/>
+<text x="39" y="518.0" font-size="13" fill="#486071" font-weight="400" text-anchor="end">-30</text>
+<path d="M47 488.0 L952 488.0" stroke="#e2eaef" stroke-width="1"/>
+<text x="39" y="493.0" font-size="13" fill="#486071" font-weight="400" text-anchor="end">-20</text>
+<path d="M47 463.0 L952 463.0" stroke="#e2eaef" stroke-width="1"/>
+<text x="39" y="468.0" font-size="13" fill="#486071" font-weight="400" text-anchor="end">-10</text>
+<path d="M47 438.0 L952 438.0" stroke="#aabfcd" stroke-width="1"/>
+<text x="39" y="443.0" font-size="13" fill="#486071" font-weight="400" text-anchor="end">0</text>
+<path d="M47 413.0 L952 413.0" stroke="#e2eaef" stroke-width="1"/>
+<text x="39" y="418.0" font-size="13" fill="#486071" font-weight="400" text-anchor="end">10</text>
+<path d="M47 388.0 L952 388.0" stroke="#e2eaef" stroke-width="1"/>
+<text x="39" y="393.0" font-size="13" fill="#486071" font-weight="400" text-anchor="end">20</text>
+<path d="M358 388 L358 528" stroke="#486071" stroke-width="1.5"/>
+<text x="61.0" y="546" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">-3 h</text>
+<text x="160.0" y="546" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">-2 h</text>
+<text x="259.0" y="546" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">-1 h</text>
+<text x="358.0" y="546" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">Issue</text>
+<text x="457.0" y="546" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">+1 h</text>
+<text x="556.0" y="546" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">+2 h</text>
+<text x="655.0" y="546" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">+3 h</text>
+<text x="754.0" y="546" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">+4 h</text>
+<text x="853.0" y="546" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">+5 h</text>
+<text x="952.0" y="546" font-size="14" fill="#486071" font-weight="400" text-anchor="middle">+6 h</text>
+<polyline points="51.10,439.50 61.00,439.75 70.90,441.00 80.80,440.00 90.70,442.25 100.60,440.75 110.50,439.00 120.40,437.00 130.30,439.25 140.20,438.00 150.10,437.00 160.00,436.25 169.90,439.75 179.80,442.25 189.70,444.25 199.60,441.00 209.50,443.50 219.40,444.00 229.30,442.00 239.20,442.50 249.10,441.00 259.00,442.50 268.90,441.75 278.80,433.75 288.70,437.00 298.60,437.75 308.50,434.25 318.40,431.50 328.30,435.25 338.20,438.75 348.10,438.00" fill="none" stroke="#006e67" stroke-width="2.8" stroke-linejoin="round"/>
+<polyline points="358.00,430.25 367.90,453.25 377.80,442.25 387.70,431.75 397.60,428.25 407.50,411.00 417.40,417.50 427.30,419.50 437.20,426.50 447.10,427.25 457.00,436.75 466.90,452.25 476.80,467.50 486.70,443.00 496.60,424.75 506.50,428.25 516.40,430.75 526.30,429.75 536.20,450.25 546.10,442.50 556.00,428.25 565.90,447.00 575.80,437.25 585.70,435.25 595.60,442.75 605.50,418.00 615.40,417.00 625.30,442.25 635.20,455.50 645.10,445.00 655.00,451.25 664.90,441.50 674.80,420.00 684.70,439.00 694.60,436.50 704.50,440.25 714.40,461.50 724.30,447.75 734.20,451.00 744.10,442.75 754.00,438.50 763.90,440.50 773.80,430.00 783.70,442.00 793.60,469.75 803.50,472.25 813.40,448.00 823.30,448.25 833.20,465.25 843.10,471.25 853.00,398.00 862.90,407.00 872.80,477.75 882.70,478.25 892.60,448.25 902.50,464.25 912.40,432.25 922.30,413.50 932.20,478.50 942.10,416.50 952.00,404.75" fill="none" stroke="#112f44" stroke-width="2.25" stroke-linejoin="round"/>
+<polyline points="853.00,398.00 862.90,407.00 872.80,477.75" fill="none" stroke="#a43e16" stroke-width="4.5" stroke-linejoin="round"/>
+<text x="853.0" y="381" font-size="15" fill="#a43e16" font-weight="700" text-anchor="middle">+300 min   /   -31.9 cm</text>
+<text x="35" y="588" font-size="16" fill="#486071" font-weight="400" text-anchor="start">Blue spans +30 to under +90 minutes. The Milwaukee drop started outside that window.</text>
+</g></svg>

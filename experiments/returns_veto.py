@@ -36,6 +36,19 @@ def prior(w, t, travel):
     return {"recent": peak(previous), "timed": peak(matched)}
 
 
+def apply(r, route, base):
+    _, y, m = block(key(r))
+    t = minute(r["issue"]) - upstream.origin(y, m)
+    q = route["opposite"]
+    peaks = prior(levels(q, y, m), t, float(route["minutes"]))
+    r["original"] = int(r["fade"])
+    r["opposite"] = q
+    for w, cm in peaks.items():
+        r[w + "_opposite_cm"] = cm
+        for s, keep in base.items():
+            r[f"{w}_{s}"] = int(r["original"] and (keep or cm is None or cm >= 10))
+
+
 def run():
     routes = {r["port"]: r for r in read("returns_paths.csv")}
     existing = {}
@@ -50,20 +63,8 @@ def run():
         if 2010 <= r["year"] <= 2021:
             continue
         k = key(r)
-        p, y, m = block(k)
-        t = minute(r["issue"]) - upstream.origin(y, m)
-        route = routes[p]
-        q = route["opposite"]
-        peaks = prior(levels(q, y, m), t, float(route["minutes"]))
-        r["original"] = int(r["fade"])
-        r["opposite"] = q
         base = existing.pop((k, r["rule"]))
-        for w, cm in peaks.items():
-            r[w + "_opposite_cm"] = cm
-            for s in SCORES:
-                r[f"{w}_{s}"] = int(
-                    r["original"] and (base[s] or cm is None or cm >= 10)
-                )
+        apply(r, routes[r["port"]], {s: base[s] for s in SCORES})
         rows.append(r)
     assert not existing
     returns_quiet.compare(rows, "veto", POLICIES)
