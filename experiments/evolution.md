@@ -2,6 +2,8 @@
 
 `status: unvalidated-hypothesis`
 
+The [arrival study](nowcast.md) tests radar motion, wind stress and five-minute pressure updates against this forecast. It also checks where the modeled wave goes when a timing correction cancels a warning.
+
 **A changing pressure field removed 26 / 22 false alerts with every minute of notice intact in the nine-site replay.** The [previous constant step](energy.md) removed 3 / 1. Most of the difference was already present when we simply averaged aligned pressure histories across all passed airports. At two new barometers the model struggled to predict the timing of the actual pressure wave. The new water gauge recorded no qualifying starts. Keep the reference unchanged.
 
 Pairs throughout give **10 / 20 minutes of simulated airport reporting delay**. Both replays cover the same water events. Counts cannot be added across delays.

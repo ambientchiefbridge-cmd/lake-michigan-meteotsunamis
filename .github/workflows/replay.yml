@@ -27,7 +27,8 @@ jobs:
       - run: python -m experiments.nowcast_test
       - run: python -m experiments.nowcast_audit
       - run: python -m experiments.nowcast_calibration
-      - run: git diff --exit-code -- 'results/nowcast_*.csv'
+      - run: python -m experiments.nowcast_window
+      - run: git diff --exit-code -- 'results/nowcast_*.csv' experiments/nowcast-window.svg
       - run: python -m unittest discover -s tests -p test_nowcast.py -v
   replay:
     runs-on: ubuntu-latest
