@@ -33,6 +33,7 @@ jobs:
       - run: python -m experiments.trajectory
       - run: python -m experiments.trajectory_labels
       - run: python -m experiments.trajectory_test
+      - run: python -m experiments.trajectory_extension
       - run: git diff --exit-code -- 'results/trajectory_*.csv'
       - run: python -m unittest discover -s tests -p test_trajectory.py -v
   replay:

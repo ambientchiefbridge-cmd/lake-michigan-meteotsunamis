@@ -5,6 +5,7 @@ import unittest
 import numpy as np
 
 from experiments import trajectory as model
+from experiments import trajectory_extension as extension
 from experiments import trajectory_labels as audit
 from experiments import trajectory_test as score
 from experiments.response import key, main_schedule
@@ -12,6 +13,24 @@ from study.cohort import read
 
 
 class Windows(unittest.TestCase):
+    def test_union_and_repeat_chances(self):
+        self.assertEqual(
+            extension.length([(30, 90), (60, 120), (65, 80), (150, 180)]), 120
+        )
+        self.assertAlmostEqual(
+            extension.probability({"k": 4}, {"k": 2}, ["k", "k"], "path_fit"), 5 / 6
+        )
+        self.assertAlmostEqual(
+            extension.probability({}, {}, ["k", "k"], "peak_slot"), 1 - (8 / 9) ** 2
+        )
+
+    def test_all_extended_leads(self):
+        rows = read("trajectory_extension_leads.csv")
+        self.assertEqual(len(rows), 1248)
+        for r in rows:
+            for mode in extension.MODES:
+                self.assertGreaterEqual(int(r[mode]), int(r["original"]))
+
     def test_forecast_ends(self):
         curve = np.zeros((6, len(model.RELATIVE)))
         curve[0] = model.RELATIVE

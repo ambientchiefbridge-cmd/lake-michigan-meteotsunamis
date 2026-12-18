@@ -1,0 +1,2649 @@
+port,year,delay,rule,issue,class,late_min,blanket,history,short_fit,path_fit,peak_slot,middle_slot
+Ludington,2022,10,gauge17,2022-03-06 01:45,intermediate,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-03-06 02:50,intermediate,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-03-30 12:50,intermediate,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-04-06 04:15,intermediate,0,90,,,,300,210
+Ludington,2022,10,gauge17,2022-04-06 09:55,intermediate,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-04-06 11:15,intermediate,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-04-06 12:20,intermediate,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-04-13 07:05,intermediate,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-04-22 21:20,intermediate,0,90,,,,330,210
+Ludington,2022,10,gauge17,2022-05-06 00:30,intermediate,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-05-10 08:10,intermediate,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-06-08 19:15,intermediate,0,90,,,,330,210
+Ludington,2022,10,gauge17,2022-06-13 18:35,on_time,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-06-15 10:15,intermediate,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-06-15 23:35,late,157,90,,,,90,210
+Ludington,2022,10,gauge17,2022-06-16 01:35,on_time,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-07-10 23:25,intermediate,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-07-11 00:25,intermediate,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-07-11 01:25,intermediate,0,90,,,,210,210
+Ludington,2022,10,gauge17,2022-07-11 02:30,intermediate,0,90,,,,240,210
+Ludington,2022,10,gauge17,2022-07-23 09:40,intermediate,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-07-23 10:40,intermediate,0,90,,,,210,210
+Ludington,2022,10,gauge17,2022-08-03 09:00,intermediate,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-08-29 17:30,late,336,90,,,,90,210
+Ludington,2022,10,gauge17,2022-09-26 00:00,intermediate,0,90,,,,330,210
+Ludington,2022,10,gauge17,2022-10-12 16:45,intermediate,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-10-12 17:45,intermediate,0,90,,,,240,210
+Ludington,2022,10,gauge17,2022-10-13 00:50,intermediate,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-10-13 02:05,intermediate,0,90,,,,330,210
+Ludington,2022,10,gauge17,2022-10-25 20:25,intermediate,0,90,,,,90,210
+Ludington,2022,10,gauge17,2022-11-05 09:35,intermediate,0,90,,,,180,210
+Ludington,2022,20,gauge17,2022-03-06 01:55,intermediate,0,90,,,,90,210
+Ludington,2022,20,gauge17,2022-03-30 10:00,intermediate,0,90,,,,90,210
+Ludington,2022,20,gauge17,2022-04-06 04:25,intermediate,0,90,,,,270,210
+Ludington,2022,20,gauge17,2022-04-06 10:05,intermediate,0,90,,,,90,210
+Ludington,2022,20,gauge17,2022-04-06 11:25,intermediate,0,90,,,,90,210
+Ludington,2022,20,gauge17,2022-04-06 12:30,intermediate,0,90,,,,90,210
+Ludington,2022,20,gauge17,2022-04-13 07:00,intermediate,0,90,,,,90,210
+Ludington,2022,20,gauge17,2022-04-13 15:25,intermediate,0,90,,,,90,210
+Ludington,2022,20,gauge17,2022-04-22 21:30,intermediate,0,90,,,,330,210
+Ludington,2022,20,gauge17,2022-05-06 00:40,intermediate,0,90,,,,90,210
+Ludington,2022,20,gauge17,2022-05-10 08:20,intermediate,0,90,,,,330,210
+Ludington,2022,20,gauge17,2022-05-29 21:55,intermediate,0,90,,,,90,210
+Ludington,2022,20,gauge17,2022-06-08 19:30,intermediate,0,90,,,,180,210
+Ludington,2022,20,gauge17,2022-06-13 18:25,on_time,0,90,,,,90,210
+Ludington,2022,20,gauge17,2022-06-15 10:25,intermediate,0,90,,,,270,210
+Ludington,2022,20,gauge17,2022-06-15 23:45,late,147,90,,,,90,210
+Ludington,2022,20,gauge17,2022-06-16 01:45,repeat,0,90,,,,90,210
+Ludington,2022,20,gauge17,2022-07-06 03:30,intermediate,0,90,,,,330,210
+Ludington,2022,20,gauge17,2022-07-10 23:35,intermediate,0,90,,,,90,210
+Ludington,2022,20,gauge17,2022-07-11 00:35,intermediate,0,90,,,,90,210
+Ludington,2022,20,gauge17,2022-07-11 01:35,intermediate,0,90,,,,210,210
+Ludington,2022,20,gauge17,2022-07-11 02:40,intermediate,0,90,,,,240,210
+Ludington,2022,20,gauge17,2022-07-23 09:50,intermediate,0,90,,,,90,210
+Ludington,2022,20,gauge17,2022-08-29 17:40,late,326,90,,,,90,210
+Ludington,2022,20,gauge17,2022-09-26 00:10,intermediate,0,90,,,,330,210
+Ludington,2022,20,gauge17,2022-10-12 16:20,intermediate,0,90,,,,90,210
+Ludington,2022,20,gauge17,2022-10-12 17:55,intermediate,0,90,,,,210,210
+Ludington,2022,20,gauge17,2022-10-13 01:00,intermediate,0,90,,,,90,210
+Ludington,2022,20,gauge17,2022-10-25 20:35,intermediate,0,90,,,,90,210
+Ludington,2022,20,gauge17,2022-11-05 09:45,intermediate,0,90,,,,180,210
+Ludington,2022,10,v07,2022-03-07 04:15,intermediate,0,90,,,90,120,210
+Ludington,2022,10,v07,2022-03-07 06:15,intermediate,0,90,,,,330,210
+Ludington,2022,10,v07,2022-03-07 07:25,intermediate,0,90,,,,90,210
+Ludington,2022,10,v07,2022-03-30 12:50,intermediate,0,90,,,,90,210
+Ludington,2022,10,v07,2022-04-06 04:15,intermediate,0,90,,,,300,210
+Ludington,2022,10,v07,2022-04-06 09:55,intermediate,0,90,,,,90,210
+Ludington,2022,10,v07,2022-04-06 11:15,intermediate,0,90,,,,90,210
+Ludington,2022,10,v07,2022-04-06 12:20,intermediate,0,90,,,,90,210
+Ludington,2022,10,v07,2022-04-13 07:05,intermediate,0,90,,,,90,210
+Ludington,2022,10,v07,2022-04-22 21:20,intermediate,0,90,,,,330,210
+Ludington,2022,10,v07,2022-05-06 00:30,intermediate,0,90,,,,90,210
+Ludington,2022,10,v07,2022-05-10 08:10,intermediate,0,90,,,,90,210
+Ludington,2022,10,v07,2022-05-20 15:25,intermediate,0,90,,,,90,210
+Ludington,2022,10,v07,2022-05-20 16:50,intermediate,0,90,,,,90,210
+Ludington,2022,10,v07,2022-06-08 19:15,intermediate,0,90,,,,330,210
+Ludington,2022,10,v07,2022-06-13 18:35,on_time,0,90,,,,90,210
+Ludington,2022,10,v07,2022-06-15 10:15,intermediate,0,90,,,,90,210
+Ludington,2022,10,v07,2022-06-15 23:35,late,157,90,,,,90,210
+Ludington,2022,10,v07,2022-06-16 01:35,on_time,0,90,,,,90,210
+Ludington,2022,10,v07,2022-07-10 23:25,intermediate,0,90,,,,90,210
+Ludington,2022,10,v07,2022-07-11 00:25,intermediate,0,90,,,,90,210
+Ludington,2022,10,v07,2022-07-11 01:25,intermediate,0,90,,,,210,210
+Ludington,2022,10,v07,2022-07-11 02:30,intermediate,0,90,,,,240,210
+Ludington,2022,10,v07,2022-07-23 09:40,intermediate,0,90,,,,90,210
+Ludington,2022,10,v07,2022-07-23 10:40,intermediate,0,90,,,,210,210
+Ludington,2022,10,v07,2022-08-03 09:00,intermediate,0,90,,,,90,210
+Ludington,2022,10,v07,2022-08-29 17:30,late,336,90,,,,90,210
+Ludington,2022,10,v07,2022-09-26 00:00,intermediate,0,90,,,,330,210
+Ludington,2022,10,v07,2022-10-12 16:45,intermediate,0,90,,,,90,210
+Ludington,2022,10,v07,2022-10-12 17:45,intermediate,0,90,,,,240,210
+Ludington,2022,10,v07,2022-10-13 00:50,intermediate,0,90,,,,90,210
+Ludington,2022,10,v07,2022-10-13 02:05,intermediate,0,90,,,,330,210
+Ludington,2022,10,v07,2022-10-25 20:25,intermediate,0,90,,,,90,210
+Ludington,2022,20,v07,2022-03-07 03:55,intermediate,0,90,,,,120,210
+Ludington,2022,20,v07,2022-03-07 05:05,intermediate,0,90,,,90,90,210
+Ludington,2022,20,v07,2022-03-07 06:25,intermediate,0,90,,,,300,210
+Ludington,2022,20,v07,2022-03-07 07:35,intermediate,0,90,,,,90,210
+Ludington,2022,20,v07,2022-03-30 10:00,intermediate,0,90,,,,90,210
+Ludington,2022,20,v07,2022-03-30 13:00,intermediate,0,90,,,,240,210
+Ludington,2022,20,v07,2022-04-06 04:25,intermediate,0,90,,,,270,210
+Ludington,2022,20,v07,2022-04-06 10:05,intermediate,0,90,,,,90,210
+Ludington,2022,20,v07,2022-04-06 11:25,intermediate,0,90,,,,90,210
+Ludington,2022,20,v07,2022-04-06 12:30,intermediate,0,90,,,,90,210
+Ludington,2022,20,v07,2022-04-13 07:00,intermediate,0,90,,,,90,210
+Ludington,2022,20,v07,2022-04-13 15:25,intermediate,0,90,,,,90,210
+Ludington,2022,20,v07,2022-04-22 21:30,intermediate,0,90,,,,330,210
+Ludington,2022,20,v07,2022-05-06 00:40,intermediate,0,90,,,,90,210
+Ludington,2022,20,v07,2022-05-10 08:20,intermediate,0,90,,,,330,210
+Ludington,2022,20,v07,2022-05-20 15:35,intermediate,0,90,,,,180,210
+Ludington,2022,20,v07,2022-05-29 21:55,intermediate,0,90,,,,90,210
+Ludington,2022,20,v07,2022-06-08 19:30,intermediate,0,90,,,,180,210
+Ludington,2022,20,v07,2022-06-13 18:25,on_time,0,90,,,,90,210
+Ludington,2022,20,v07,2022-06-15 10:25,intermediate,0,90,,,,270,210
+Ludington,2022,20,v07,2022-06-15 23:45,late,147,90,,,,90,210
+Ludington,2022,20,v07,2022-06-16 01:45,repeat,0,90,,,,90,210
+Ludington,2022,20,v07,2022-07-06 03:30,intermediate,0,90,,,,330,210
+Ludington,2022,20,v07,2022-07-10 23:35,intermediate,0,90,,,,90,210
+Ludington,2022,20,v07,2022-07-11 00:35,intermediate,0,90,,,,90,210
+Ludington,2022,20,v07,2022-07-11 01:35,intermediate,0,90,,,,210,210
+Ludington,2022,20,v07,2022-07-11 02:40,intermediate,0,90,,,,240,210
+Ludington,2022,20,v07,2022-07-23 09:50,intermediate,0,90,,,,90,210
+Ludington,2022,20,v07,2022-08-29 17:40,late,326,90,,,,90,210
+Ludington,2022,20,v07,2022-09-26 00:10,intermediate,0,90,,,,330,210
+Ludington,2022,20,v07,2022-10-12 16:20,intermediate,0,90,,,,90,210
+Ludington,2022,20,v07,2022-10-12 17:55,intermediate,0,90,,,,210,210
+Ludington,2022,20,v07,2022-10-13 01:00,intermediate,0,90,,,,90,210
+Ludington,2022,20,v07,2022-10-25 20:35,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-03-07 04:15,intermediate,0,90,,,90,120,210
+Ludington,2022,10,v09,2022-03-07 06:15,intermediate,0,90,,,,330,210
+Ludington,2022,10,v09,2022-03-07 07:25,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-03-30 12:50,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-04-06 04:15,intermediate,0,90,,,,300,210
+Ludington,2022,10,v09,2022-04-06 09:55,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-04-06 11:15,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-04-06 12:20,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-04-13 07:05,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-04-22 21:20,intermediate,0,90,,,,330,210
+Ludington,2022,10,v09,2022-05-06 00:30,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-05-10 08:10,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-05-20 15:25,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-05-20 16:50,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-06-08 19:15,intermediate,0,90,,,,330,210
+Ludington,2022,10,v09,2022-06-13 18:35,on_time,0,90,,,,90,210
+Ludington,2022,10,v09,2022-06-15 10:15,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-06-15 23:35,late,157,90,,,,90,210
+Ludington,2022,10,v09,2022-06-16 01:35,on_time,0,90,,,,90,210
+Ludington,2022,10,v09,2022-07-10 23:25,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-07-11 00:25,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-07-11 02:30,intermediate,0,90,,,,240,210
+Ludington,2022,10,v09,2022-07-23 09:40,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-07-23 10:40,intermediate,0,90,,,,210,210
+Ludington,2022,10,v09,2022-08-03 09:00,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-08-29 17:30,late,336,90,,,,90,210
+Ludington,2022,10,v09,2022-09-26 00:00,intermediate,0,90,,,,330,210
+Ludington,2022,10,v09,2022-10-12 16:45,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-10-12 17:45,intermediate,0,90,,,,240,210
+Ludington,2022,10,v09,2022-10-13 00:50,intermediate,0,90,,,,90,210
+Ludington,2022,10,v09,2022-10-13 02:05,intermediate,0,90,,,,330,210
+Ludington,2022,10,v09,2022-10-25 20:25,intermediate,0,90,,,,90,210
+Ludington,2022,20,v09,2022-03-07 03:55,intermediate,0,90,,,,120,210
+Ludington,2022,20,v09,2022-03-07 05:05,intermediate,0,90,,,90,90,210
+Ludington,2022,20,v09,2022-03-07 06:25,intermediate,0,90,,,,300,210
+Ludington,2022,20,v09,2022-03-07 07:35,intermediate,0,90,,,,90,210
+Ludington,2022,20,v09,2022-03-30 10:00,intermediate,0,90,,,,90,210
+Ludington,2022,20,v09,2022-03-30 13:00,intermediate,0,90,,,,240,210
+Ludington,2022,20,v09,2022-04-06 04:25,intermediate,0,90,,,,270,210
+Ludington,2022,20,v09,2022-04-06 10:05,intermediate,0,90,,,,90,210
+Ludington,2022,20,v09,2022-04-06 11:25,intermediate,0,90,,,,90,210
+Ludington,2022,20,v09,2022-04-06 12:30,intermediate,0,90,,,,90,210
+Ludington,2022,20,v09,2022-04-13 07:00,intermediate,0,90,,,,90,210
+Ludington,2022,20,v09,2022-04-13 15:25,intermediate,0,90,,,,90,210
+Ludington,2022,20,v09,2022-04-22 21:30,intermediate,0,90,,,,330,210
+Ludington,2022,20,v09,2022-05-06 00:40,intermediate,0,90,,,,90,210
+Ludington,2022,20,v09,2022-05-10 08:20,intermediate,0,90,,,,330,210
+Ludington,2022,20,v09,2022-05-20 15:35,intermediate,0,90,,,,180,210
+Ludington,2022,20,v09,2022-05-29 21:55,intermediate,0,90,,,,90,210
+Ludington,2022,20,v09,2022-06-08 19:30,intermediate,0,90,,,,180,210
+Ludington,2022,20,v09,2022-06-13 18:25,on_time,0,90,,,,90,210
+Ludington,2022,20,v09,2022-06-15 10:25,intermediate,0,90,,,,270,210
+Ludington,2022,20,v09,2022-06-15 23:45,late,147,90,,,,90,210
+Ludington,2022,20,v09,2022-06-16 01:45,repeat,0,90,,,,90,210
+Ludington,2022,20,v09,2022-07-06 03:30,intermediate,0,90,,,,330,210
+Ludington,2022,20,v09,2022-07-10 23:35,intermediate,0,90,,,,90,210
+Ludington,2022,20,v09,2022-07-11 00:35,intermediate,0,90,,,,90,210
+Ludington,2022,20,v09,2022-07-11 02:40,intermediate,0,90,,,,240,210
+Ludington,2022,20,v09,2022-07-23 09:50,intermediate,0,90,,,,90,210
+Ludington,2022,20,v09,2022-08-29 17:40,late,326,90,,,,90,210
+Ludington,2022,20,v09,2022-09-26 00:10,intermediate,0,90,,,,330,210
+Ludington,2022,20,v09,2022-10-12 16:20,intermediate,0,90,,,,90,210
+Ludington,2022,20,v09,2022-10-12 17:55,intermediate,0,90,,,,210,210
+Ludington,2022,20,v09,2022-10-13 01:00,intermediate,0,90,,,,90,210
+Ludington,2022,20,v09,2022-10-25 20:35,intermediate,0,90,,,,90,210
+Ludington,2023,10,gauge17,2023-03-03 21:15,intermediate,0,90,,,,90,210
+Ludington,2023,10,gauge17,2023-03-06 03:30,intermediate,0,90,,,,180,210
+Ludington,2023,10,gauge17,2023-03-23 09:25,intermediate,0,90,,,,90,210
+Ludington,2023,10,gauge17,2023-03-23 10:25,intermediate,0,90,,,,90,210
+Ludington,2023,10,gauge17,2023-05-07 23:50,intermediate,0,90,,,,90,210
+Ludington,2023,10,gauge17,2023-05-08 03:50,intermediate,0,90,,,,300,210
+Ludington,2023,10,gauge17,2023-07-12 19:05,intermediate,0,90,,,,330,210
+Ludington,2023,10,gauge17,2023-07-26 15:40,gap,0,90,,,,90,210
+Ludington,2023,10,gauge17,2023-07-26 16:50,gap,0,90,,,,330,210
+Ludington,2023,10,gauge17,2023-07-28 06:30,intermediate,0,90,,,,90,210
+Ludington,2023,10,gauge17,2023-07-28 11:25,intermediate,0,90,,,,240,210
+Ludington,2023,10,gauge17,2023-08-12 05:50,intermediate,0,90,,,,90,210
+Ludington,2023,10,gauge17,2023-10-24 11:40,intermediate,0,90,,,,90,210
+Ludington,2023,10,gauge17,2023-10-24 12:40,intermediate,0,90,,,,90,210
+Ludington,2023,10,gauge17,2023-10-24 13:55,intermediate,0,90,,,,90,210
+Ludington,2023,20,gauge17,2023-03-03 21:25,intermediate,0,90,,,,90,210
+Ludington,2023,20,gauge17,2023-03-06 03:40,intermediate,0,90,,,,180,210
+Ludington,2023,20,gauge17,2023-03-23 09:25,intermediate,0,90,,,,90,210
+Ludington,2023,20,gauge17,2023-03-23 10:25,intermediate,0,90,,,,90,210
+Ludington,2023,20,gauge17,2023-05-08 04:00,intermediate,0,90,,,,270,210
+Ludington,2023,20,gauge17,2023-07-12 19:15,intermediate,0,90,,,,330,210
+Ludington,2023,20,gauge17,2023-07-26 14:55,gap,0,90,,,,90,210
+Ludington,2023,20,gauge17,2023-07-26 15:55,gap,0,90,,,,90,210
+Ludington,2023,20,gauge17,2023-07-26 17:00,gap,0,90,,,,330,210
+Ludington,2023,20,gauge17,2023-07-26 18:00,gap,0,90,,,,90,210
+Ludington,2023,20,gauge17,2023-07-28 06:50,intermediate,0,90,,,,150,210
+Ludington,2023,20,gauge17,2023-07-28 11:35,intermediate,0,90,,,,240,210
+Ludington,2023,20,gauge17,2023-10-23 16:30,intermediate,0,90,,,,150,210
+Ludington,2023,20,gauge17,2023-10-24 11:50,intermediate,0,90,,,,90,210
+Ludington,2023,20,gauge17,2023-10-24 12:50,intermediate,0,90,,,,90,210
+Ludington,2023,20,gauge17,2023-10-24 14:05,intermediate,0,90,,,,90,210
+Ludington,2023,10,v07,2023-03-03 21:15,intermediate,0,90,,,,90,210
+Ludington,2023,10,v07,2023-03-06 03:30,intermediate,0,90,,,,180,210
+Ludington,2023,10,v07,2023-03-23 09:25,intermediate,0,90,,,,90,210
+Ludington,2023,10,v07,2023-03-23 10:25,intermediate,0,90,,,,90,210
+Ludington,2023,10,v07,2023-05-07 23:50,intermediate,0,90,,,,90,210
+Ludington,2023,10,v07,2023-05-08 03:50,intermediate,0,90,,,,300,210
+Ludington,2023,10,v07,2023-07-12 19:05,intermediate,0,90,,,,330,210
+Ludington,2023,10,v07,2023-08-12 05:50,intermediate,0,90,,,,90,210
+Ludington,2023,20,v07,2023-03-03 21:25,intermediate,0,90,,,,90,210
+Ludington,2023,20,v07,2023-03-06 03:40,intermediate,0,90,,,,180,210
+Ludington,2023,20,v07,2023-03-23 09:25,intermediate,0,90,,,,90,210
+Ludington,2023,20,v07,2023-03-23 10:25,intermediate,0,90,,,,90,210
+Ludington,2023,20,v07,2023-05-08 04:00,intermediate,0,90,,,,270,210
+Ludington,2023,20,v07,2023-07-12 19:15,intermediate,0,90,,,,330,210
+Ludington,2023,20,v07,2023-07-26 17:00,gap,0,90,,,,330,210
+Ludington,2023,20,v07,2023-07-26 18:00,gap,0,90,,,,90,210
+Ludington,2023,20,v07,2023-10-23 16:30,intermediate,0,90,,,,150,210
+Ludington,2023,10,v09,2023-03-03 21:15,intermediate,0,90,,,,90,210
+Ludington,2023,10,v09,2023-03-06 03:30,intermediate,0,90,,,,180,210
+Ludington,2023,10,v09,2023-03-23 09:25,intermediate,0,90,,,,90,210
+Ludington,2023,10,v09,2023-03-23 10:25,intermediate,0,90,,,,90,210
+Ludington,2023,10,v09,2023-05-07 23:50,intermediate,0,90,,,,90,210
+Ludington,2023,10,v09,2023-05-08 03:50,intermediate,0,90,,,,300,210
+Ludington,2023,10,v09,2023-07-12 19:05,intermediate,0,90,,,,330,210
+Ludington,2023,10,v09,2023-08-12 05:50,intermediate,0,90,,,,90,210
+Ludington,2023,20,v09,2023-03-03 21:25,intermediate,0,90,,,,90,210
+Ludington,2023,20,v09,2023-03-06 03:40,intermediate,0,90,,,,180,210
+Ludington,2023,20,v09,2023-03-23 09:25,intermediate,0,90,,,,90,210
+Ludington,2023,20,v09,2023-03-23 10:25,intermediate,0,90,,,,90,210
+Ludington,2023,20,v09,2023-05-08 04:00,intermediate,0,90,,,,270,210
+Ludington,2023,20,v09,2023-07-12 19:15,intermediate,0,90,,,,330,210
+Ludington,2023,20,v09,2023-07-26 17:00,gap,0,90,,,,330,210
+Ludington,2023,20,v09,2023-07-26 18:00,gap,0,90,,,,90,210
+Ludington,2023,20,v09,2023-10-23 16:30,intermediate,0,90,,,,150,210
+Ludington,2024,10,gauge17,2024-03-05 00:05,intermediate,0,90,,,,330,210
+Ludington,2024,10,gauge17,2024-03-05 04:50,intermediate,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-03-24 22:10,intermediate,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-04-01 16:55,range,0,90,90,90,90,90,210
+Ludington,2024,10,gauge17,2024-04-01 20:40,late,140,90,90,,,90,210
+Ludington,2024,10,gauge17,2024-04-16 22:05,intermediate,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-04-17 02:15,late,339,90,,,,90,210
+Ludington,2024,10,gauge17,2024-04-17 03:40,late,254,90,,,,90,210
+Ludington,2024,10,gauge17,2024-04-17 04:45,late,189,90,,,,90,210
+Ludington,2024,10,gauge17,2024-04-17 06:50,on_time,0,90,,,,210,210
+Ludington,2024,10,gauge17,2024-04-18 08:35,intermediate,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-05-07 16:35,late,355,90,,,,90,210
+Ludington,2024,10,gauge17,2024-05-22 02:10,intermediate,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-05-22 03:10,intermediate,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-05-22 04:15,intermediate,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-05-22 05:25,intermediate,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-05-24 16:30,intermediate,0,90,,,,120,210
+Ludington,2024,10,gauge17,2024-05-24 17:35,intermediate,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-05-24 18:35,intermediate,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-05-24 19:35,intermediate,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-05-24 21:40,intermediate,0,90,,,,120,210
+Ludington,2024,10,gauge17,2024-06-13 21:00,intermediate,0,90,,,,210,210
+Ludington,2024,10,gauge17,2024-06-23 02:30,intermediate,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-06-25 03:45,intermediate,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-06-25 04:45,intermediate,0,90,,,,210,210
+Ludington,2024,10,gauge17,2024-06-25 08:10,late,224,90,,,,120,210
+Ludington,2024,10,gauge17,2024-06-25 09:15,late,159,90,90,,90,330,210
+Ludington,2024,10,gauge17,2024-06-28 16:10,intermediate,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-07-14 05:05,intermediate,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-07-14 06:30,intermediate,0,90,,,,120,210
+Ludington,2024,10,gauge17,2024-07-14 07:50,intermediate,0,90,,,,300,210
+Ludington,2024,10,gauge17,2024-07-15 03:35,late,343,90,,,,90,210
+Ludington,2024,10,gauge17,2024-10-12 22:10,intermediate,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-10-25 03:10,late,128,90,,,,90,210
+Ludington,2024,10,gauge17,2024-10-25 04:10,on_time,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-10-25 05:25,repeat,0,90,,,,90,210
+Ludington,2024,10,gauge17,2024-10-31 13:05,intermediate,0,90,,,,330,210
+Ludington,2024,10,gauge17,2024-11-17 04:45,on_time,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-03-05 00:30,intermediate,0,90,,,,330,210
+Ludington,2024,20,gauge17,2024-03-05 05:00,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-03-24 22:20,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-04-01 20:00,late,180,90,,,,90,210
+Ludington,2024,20,gauge17,2024-04-16 21:05,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-04-16 22:15,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-04-17 02:25,late,329,90,,,,90,210
+Ludington,2024,20,gauge17,2024-04-17 03:50,late,244,90,,,,90,210
+Ludington,2024,20,gauge17,2024-04-17 04:55,late,179,90,,,,90,210
+Ludington,2024,20,gauge17,2024-04-18 08:45,intermediate,0,90,,,,150,210
+Ludington,2024,20,gauge17,2024-05-07 16:45,late,345,90,,,,180,210
+Ludington,2024,20,gauge17,2024-05-22 03:20,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-05-22 04:25,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-05-22 05:35,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-05-24 16:40,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-05-24 17:45,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-05-24 18:45,intermediate,0,90,,,,240,210
+Ludington,2024,20,gauge17,2024-05-24 19:45,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-05-24 21:50,intermediate,0,90,,,,120,210
+Ludington,2024,20,gauge17,2024-06-13 21:10,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-06-23 00:25,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-06-23 01:25,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-06-23 02:25,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-06-25 03:55,intermediate,0,90,,,,180,210
+Ludington,2024,20,gauge17,2024-06-25 04:55,intermediate,0,90,,,,210,210
+Ludington,2024,20,gauge17,2024-06-25 08:20,late,214,90,,,,90,210
+Ludington,2024,20,gauge17,2024-06-25 09:25,late,149,90,90,,,330,210
+Ludington,2024,20,gauge17,2024-07-14 01:40,intermediate,0,90,,,,120,210
+Ludington,2024,20,gauge17,2024-07-14 03:05,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-07-14 06:10,intermediate,0,90,,,,210,210
+Ludington,2024,20,gauge17,2024-07-14 07:10,intermediate,0,90,,,,330,210
+Ludington,2024,20,gauge17,2024-07-14 10:40,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-08-27 15:40,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-10-12 22:20,intermediate,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-10-25 03:20,late,118,90,,,,90,210
+Ludington,2024,20,gauge17,2024-10-25 04:20,on_time,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-10-25 05:35,repeat,0,90,,,,90,210
+Ludington,2024,20,gauge17,2024-10-31 13:15,intermediate,0,90,,,,330,210
+Ludington,2024,20,gauge17,2024-11-17 03:10,late,182,90,,,,120,210
+Ludington,2024,20,gauge17,2024-11-17 04:55,on_time,0,90,,,,90,210
+Ludington,2024,10,v07,2024-03-05 00:05,intermediate,0,90,,,,330,210
+Ludington,2024,10,v07,2024-03-05 04:50,intermediate,0,90,,,,90,210
+Ludington,2024,10,v07,2024-03-24 22:10,intermediate,0,90,,,,90,210
+Ludington,2024,10,v07,2024-04-01 16:55,range,0,90,90,90,90,90,210
+Ludington,2024,10,v07,2024-04-16 22:05,intermediate,0,90,,,,90,210
+Ludington,2024,10,v07,2024-04-17 02:15,late,339,90,,,,90,210
+Ludington,2024,10,v07,2024-04-17 03:40,late,254,90,,,,90,210
+Ludington,2024,10,v07,2024-04-17 04:45,late,189,90,,,,90,210
+Ludington,2024,10,v07,2024-04-18 08:35,intermediate,0,90,,,,90,210
+Ludington,2024,10,v07,2024-04-18 15:45,intermediate,0,90,,,90,90,210
+Ludington,2024,10,v07,2024-05-07 16:35,late,355,90,,,,90,210
+Ludington,2024,10,v07,2024-05-22 02:10,intermediate,0,90,,,,90,210
+Ludington,2024,10,v07,2024-05-22 03:10,intermediate,0,90,,,,90,210
+Ludington,2024,10,v07,2024-05-22 04:15,intermediate,0,90,,,,90,210
+Ludington,2024,10,v07,2024-05-22 05:25,intermediate,0,90,,,,90,210
+Ludington,2024,10,v07,2024-05-24 16:30,intermediate,0,90,,,,120,210
+Ludington,2024,10,v07,2024-05-24 17:35,intermediate,0,90,,,,90,210
+Ludington,2024,10,v07,2024-05-24 18:35,intermediate,0,90,,,,90,210
+Ludington,2024,10,v07,2024-05-24 19:35,intermediate,0,90,,,,90,210
+Ludington,2024,10,v07,2024-05-24 21:40,intermediate,0,90,,,,120,210
+Ludington,2024,10,v07,2024-05-26 17:05,intermediate,0,90,,,,90,210
+Ludington,2024,10,v07,2024-06-13 21:00,intermediate,0,90,,,,210,210
+Ludington,2024,10,v07,2024-06-23 02:30,intermediate,0,90,,,,90,210
+Ludington,2024,10,v07,2024-06-25 03:45,intermediate,0,90,,,,90,210
+Ludington,2024,10,v07,2024-06-25 04:45,intermediate,0,90,,,,210,210
+Ludington,2024,10,v07,2024-06-28 16:10,intermediate,0,90,,,,90,210
+Ludington,2024,10,v07,2024-07-14 05:05,intermediate,0,90,,,,90,210
+Ludington,2024,10,v07,2024-07-14 06:30,intermediate,0,90,,,,120,210
+Ludington,2024,10,v07,2024-07-14 07:50,intermediate,0,90,,,,300,210
+Ludington,2024,10,v07,2024-07-15 03:35,late,343,90,,,,90,210
+Ludington,2024,10,v07,2024-10-12 22:10,intermediate,0,90,,,,90,210
+Ludington,2024,10,v07,2024-10-25 03:10,late,128,90,,,,90,210
+Ludington,2024,10,v07,2024-10-25 04:10,on_time,0,90,,,,90,210
+Ludington,2024,10,v07,2024-10-25 05:25,repeat,0,90,,,,90,210
+Ludington,2024,10,v07,2024-10-31 13:05,intermediate,0,90,,,,330,210
+Ludington,2024,10,v07,2024-11-17 04:45,on_time,0,90,,,,90,210
+Ludington,2024,20,v07,2024-03-05 00:30,intermediate,0,90,,,,330,210
+Ludington,2024,20,v07,2024-03-05 05:00,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-03-24 22:20,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-04-16 21:05,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-04-16 22:15,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-04-17 02:25,late,329,90,,,,90,210
+Ludington,2024,20,v07,2024-04-17 03:50,late,244,90,,,,90,210
+Ludington,2024,20,v07,2024-04-17 04:55,late,179,90,,,,90,210
+Ludington,2024,20,v07,2024-04-18 08:45,intermediate,0,90,,,,150,210
+Ludington,2024,20,v07,2024-04-18 15:55,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-05-07 16:45,late,345,90,,,,180,210
+Ludington,2024,20,v07,2024-05-22 01:20,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-05-22 03:20,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-05-22 04:25,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-05-22 05:35,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-05-24 16:40,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-05-24 17:45,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-05-24 18:45,intermediate,0,90,,,,240,210
+Ludington,2024,20,v07,2024-05-24 19:45,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-05-24 21:50,intermediate,0,90,,,,120,210
+Ludington,2024,20,v07,2024-05-26 17:15,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-06-13 21:10,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-06-23 00:25,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-06-23 01:25,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-06-23 02:25,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-06-25 03:55,intermediate,0,90,,,,180,210
+Ludington,2024,20,v07,2024-06-25 04:55,intermediate,0,90,,,,210,210
+Ludington,2024,20,v07,2024-07-14 01:40,intermediate,0,90,,,,120,210
+Ludington,2024,20,v07,2024-07-14 03:05,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-07-14 06:10,intermediate,0,90,,,,210,210
+Ludington,2024,20,v07,2024-07-14 07:10,intermediate,0,90,,,,330,210
+Ludington,2024,20,v07,2024-07-14 10:40,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-08-27 15:40,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-10-12 22:20,intermediate,0,90,,,,90,210
+Ludington,2024,20,v07,2024-10-25 03:20,late,118,90,,,,90,210
+Ludington,2024,20,v07,2024-10-25 04:20,on_time,0,90,,,,90,210
+Ludington,2024,20,v07,2024-10-25 05:35,repeat,0,90,,,,90,210
+Ludington,2024,20,v07,2024-10-31 13:15,intermediate,0,90,,,,330,210
+Ludington,2024,20,v07,2024-11-17 03:10,late,182,90,,,,120,210
+Ludington,2024,20,v07,2024-11-17 04:55,on_time,0,90,,,,90,210
+Ludington,2024,10,v09,2024-03-05 00:05,intermediate,0,90,,,,330,210
+Ludington,2024,10,v09,2024-03-05 04:50,intermediate,0,90,,,,90,210
+Ludington,2024,10,v09,2024-03-24 22:10,intermediate,0,90,,,,90,210
+Ludington,2024,10,v09,2024-04-01 16:55,range,0,90,90,90,90,90,210
+Ludington,2024,10,v09,2024-04-16 22:05,intermediate,0,90,,,,90,210
+Ludington,2024,10,v09,2024-04-17 02:15,late,339,90,,,,90,210
+Ludington,2024,10,v09,2024-04-17 03:40,late,254,90,,,,90,210
+Ludington,2024,10,v09,2024-04-18 08:35,intermediate,0,90,,,,90,210
+Ludington,2024,10,v09,2024-04-18 15:45,intermediate,0,90,,,90,90,210
+Ludington,2024,10,v09,2024-05-07 16:35,late,355,90,,,,90,210
+Ludington,2024,10,v09,2024-05-22 02:10,intermediate,0,90,,,,90,210
+Ludington,2024,10,v09,2024-05-22 04:15,intermediate,0,90,,,,90,210
+Ludington,2024,10,v09,2024-05-22 05:25,intermediate,0,90,,,,90,210
+Ludington,2024,10,v09,2024-05-24 16:30,intermediate,0,90,,,,120,210
+Ludington,2024,10,v09,2024-05-24 17:35,intermediate,0,90,,,,90,210
+Ludington,2024,10,v09,2024-05-24 18:35,intermediate,0,90,,,,90,210
+Ludington,2024,10,v09,2024-05-24 19:35,intermediate,0,90,,,,90,210
+Ludington,2024,10,v09,2024-05-24 21:40,intermediate,0,90,,,,120,210
+Ludington,2024,10,v09,2024-05-26 17:05,intermediate,0,90,,,,90,210
+Ludington,2024,10,v09,2024-06-13 21:00,intermediate,0,90,,,,210,210
+Ludington,2024,10,v09,2024-06-23 02:30,intermediate,0,90,,,,90,210
+Ludington,2024,10,v09,2024-06-25 03:45,intermediate,0,90,,,,90,210
+Ludington,2024,10,v09,2024-06-25 04:45,intermediate,0,90,,,,210,210
+Ludington,2024,10,v09,2024-06-28 16:10,intermediate,0,90,,,,90,210
+Ludington,2024,10,v09,2024-07-14 05:05,intermediate,0,90,,,,90,210
+Ludington,2024,10,v09,2024-07-14 06:30,intermediate,0,90,,,,120,210
+Ludington,2024,10,v09,2024-07-14 07:50,intermediate,0,90,,,,300,210
+Ludington,2024,10,v09,2024-07-15 03:35,late,343,90,,,,90,210
+Ludington,2024,10,v09,2024-10-12 22:10,intermediate,0,90,,,,90,210
+Ludington,2024,10,v09,2024-10-25 03:10,late,128,90,,,,90,210
+Ludington,2024,10,v09,2024-10-25 04:10,on_time,0,90,,,,90,210
+Ludington,2024,10,v09,2024-10-31 13:05,intermediate,0,90,,,,330,210
+Ludington,2024,10,v09,2024-11-17 04:45,on_time,0,90,,,,90,210
+Ludington,2024,20,v09,2024-03-05 00:30,intermediate,0,90,,,,330,210
+Ludington,2024,20,v09,2024-03-05 05:00,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-03-24 22:20,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-04-16 21:05,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-04-16 22:15,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-04-17 02:25,late,329,90,,,,90,210
+Ludington,2024,20,v09,2024-04-17 03:50,late,244,90,,,,90,210
+Ludington,2024,20,v09,2024-04-18 08:45,intermediate,0,90,,,,150,210
+Ludington,2024,20,v09,2024-04-18 15:55,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-05-07 16:45,late,345,90,,,,180,210
+Ludington,2024,20,v09,2024-05-22 01:20,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-05-22 04:25,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-05-22 05:35,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-05-24 16:40,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-05-24 17:45,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-05-24 18:45,intermediate,0,90,,,,240,210
+Ludington,2024,20,v09,2024-05-24 19:45,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-05-24 21:50,intermediate,0,90,,,,120,210
+Ludington,2024,20,v09,2024-05-26 17:15,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-06-13 21:10,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-06-23 00:25,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-06-23 01:25,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-06-23 02:25,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-06-25 03:55,intermediate,0,90,,,,180,210
+Ludington,2024,20,v09,2024-06-25 04:55,intermediate,0,90,,,,210,210
+Ludington,2024,20,v09,2024-07-14 01:40,intermediate,0,90,,,,120,210
+Ludington,2024,20,v09,2024-07-14 03:05,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-07-14 06:10,intermediate,0,90,,,,210,210
+Ludington,2024,20,v09,2024-07-14 07:10,intermediate,0,90,,,,330,210
+Ludington,2024,20,v09,2024-07-14 10:40,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-08-27 15:40,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-10-12 22:20,intermediate,0,90,,,,90,210
+Ludington,2024,20,v09,2024-10-25 03:20,late,118,90,,,,90,210
+Ludington,2024,20,v09,2024-10-25 04:20,on_time,0,90,,,,90,210
+Ludington,2024,20,v09,2024-10-31 13:15,intermediate,0,90,,,,330,210
+Ludington,2024,20,v09,2024-11-17 03:10,late,182,90,,,,120,210
+Ludington,2024,20,v09,2024-11-17 04:55,on_time,0,90,,,,90,210
+Ludington,2025,10,gauge17,2025-03-15 05:45,late,123,90,,,,90,210
+Ludington,2025,10,gauge17,2025-03-15 06:50,on_time,0,90,,,,90,210
+Ludington,2025,10,gauge17,2025-03-19 16:00,intermediate,0,90,,,,90,210
+Ludington,2025,10,gauge17,2025-03-28 12:00,late,144,90,,,,90,210
+Ludington,2025,10,gauge17,2025-03-28 13:00,on_time,0,90,,,,90,210
+Ludington,2025,10,gauge17,2025-07-12 02:25,intermediate,0,90,,,,210,210
+Ludington,2025,10,gauge17,2025-07-29 06:40,intermediate,0,90,,,,90,210
+Ludington,2025,10,gauge17,2025-07-29 07:40,intermediate,0,90,,,,300,210
+Ludington,2025,10,gauge17,2025-07-29 08:50,intermediate,0,90,,,,330,210
+Ludington,2025,10,gauge17,2025-08-16 17:45,late,159,90,,,,90,210
+Ludington,2025,20,gauge17,2025-03-15 05:55,late,113,90,,,,90,210
+Ludington,2025,20,gauge17,2025-03-15 07:00,on_time,0,90,,,,90,210
+Ludington,2025,20,gauge17,2025-03-19 16:10,intermediate,0,90,,,,90,210
+Ludington,2025,20,gauge17,2025-03-28 12:30,late,114,90,,,,90,210
+Ludington,2025,20,gauge17,2025-03-28 13:30,on_time,0,90,,,,90,210
+Ludington,2025,20,gauge17,2025-07-12 02:40,intermediate,0,90,,,,240,210
+Ludington,2025,20,gauge17,2025-07-29 06:50,intermediate,0,90,,,,90,210
+Ludington,2025,20,gauge17,2025-07-29 07:50,intermediate,0,90,,,,270,210
+Ludington,2025,20,gauge17,2025-07-29 09:00,intermediate,0,90,,,,330,210
+Ludington,2025,20,gauge17,2025-08-16 17:55,late,149,90,,,,90,210
+Ludington,2025,10,v07,2025-03-04 15:15,intermediate,0,90,,,,210,210
+Ludington,2025,10,v07,2025-03-15 05:45,late,123,90,,,,90,210
+Ludington,2025,10,v07,2025-03-15 06:50,on_time,0,90,,,,90,210
+Ludington,2025,10,v07,2025-03-19 16:00,intermediate,0,90,,,,90,210
+Ludington,2025,10,v07,2025-03-28 12:00,late,144,90,,,,90,210
+Ludington,2025,10,v07,2025-07-12 02:25,intermediate,0,90,,,,210,210
+Ludington,2025,10,v07,2025-07-29 06:40,intermediate,0,90,,,,90,210
+Ludington,2025,10,v07,2025-07-29 07:40,intermediate,0,90,,,,300,210
+Ludington,2025,10,v07,2025-07-29 08:50,intermediate,0,90,,,,330,210
+Ludington,2025,10,v07,2025-08-16 17:45,late,159,90,,,,90,210
+Ludington,2025,20,v07,2025-03-04 15:25,intermediate,0,90,,,,180,210
+Ludington,2025,20,v07,2025-03-15 05:55,late,113,90,,,,90,210
+Ludington,2025,20,v07,2025-03-15 07:00,on_time,0,90,,,,90,210
+Ludington,2025,20,v07,2025-03-19 16:10,intermediate,0,90,,,,90,210
+Ludington,2025,20,v07,2025-03-28 12:30,late,114,90,,,,90,210
+Ludington,2025,20,v07,2025-07-12 02:40,intermediate,0,90,,,,240,210
+Ludington,2025,20,v07,2025-07-29 06:50,intermediate,0,90,,,,90,210
+Ludington,2025,20,v07,2025-07-29 07:50,intermediate,0,90,,,,270,210
+Ludington,2025,20,v07,2025-07-29 09:00,intermediate,0,90,,,,330,210
+Ludington,2025,20,v07,2025-08-16 17:55,late,149,90,,,,90,210
+Ludington,2025,10,v09,2025-03-04 15:15,intermediate,0,90,,,,210,210
+Ludington,2025,10,v09,2025-03-15 05:45,late,123,90,,,,90,210
+Ludington,2025,10,v09,2025-03-15 06:50,on_time,0,90,,,,90,210
+Ludington,2025,10,v09,2025-03-19 16:00,intermediate,0,90,,,,90,210
+Ludington,2025,10,v09,2025-03-28 12:00,late,144,90,,,,90,210
+Ludington,2025,10,v09,2025-07-12 02:25,intermediate,0,90,,,,210,210
+Ludington,2025,10,v09,2025-07-29 06:40,intermediate,0,90,,,,90,210
+Ludington,2025,10,v09,2025-07-29 07:40,intermediate,0,90,,,,300,210
+Ludington,2025,10,v09,2025-07-29 08:50,intermediate,0,90,,,,330,210
+Ludington,2025,10,v09,2025-08-16 17:45,late,159,90,,,,90,210
+Ludington,2025,20,v09,2025-03-04 15:25,intermediate,0,90,,,,180,210
+Ludington,2025,20,v09,2025-03-15 05:55,late,113,90,,,,90,210
+Ludington,2025,20,v09,2025-03-19 16:10,intermediate,0,90,,,,90,210
+Ludington,2025,20,v09,2025-03-28 12:30,late,114,90,,,,90,210
+Ludington,2025,20,v09,2025-07-12 02:40,intermediate,0,90,,,,240,210
+Ludington,2025,20,v09,2025-07-29 06:50,intermediate,0,90,,,,90,210
+Ludington,2025,20,v09,2025-07-29 07:50,intermediate,0,90,,,,270,210
+Ludington,2025,20,v09,2025-07-29 09:00,intermediate,0,90,,,,330,210
+Ludington,2025,20,v09,2025-08-16 17:55,late,149,90,,,,90,210
+Ludington,2026,10,gauge17,2026-03-22 08:35,intermediate,0,90,,,,150,210
+Ludington,2026,10,gauge17,2026-03-26 11:45,intermediate,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-03-31 04:35,intermediate,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-04-02 13:40,intermediate,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-04-03 22:10,late,170,90,,,,90,210
+Ludington,2026,10,gauge17,2026-04-03 23:35,on_time,0,90,,,,150,210
+Ludington,2026,10,gauge17,2026-04-04 00:50,repeat,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-04-10 05:10,intermediate,0,90,,,,210,210
+Ludington,2026,10,gauge17,2026-04-17 21:45,intermediate,0,90,,,,240,210
+Ludington,2026,10,gauge17,2026-04-18 01:45,intermediate,0,90,,,,210,210
+Ludington,2026,10,gauge17,2026-04-18 02:45,late,333,90,,,,90,210
+Ludington,2026,10,gauge17,2026-05-12 10:30,intermediate,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-05-12 11:30,intermediate,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-05-12 13:45,intermediate,0,90,,,,150,210
+Ludington,2026,10,gauge17,2026-05-16 08:05,intermediate,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-05-16 10:50,intermediate,0,90,,,,300,210
+Ludington,2026,10,gauge17,2026-05-18 12:25,intermediate,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-05-18 14:00,intermediate,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-05-19 10:00,intermediate,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-06-17 11:45,intermediate,0,90,,,,210,210
+Ludington,2026,10,gauge17,2026-06-17 13:00,intermediate,0,90,,,,180,210
+Ludington,2026,10,gauge17,2026-06-17 15:35,intermediate,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-06-17 16:35,intermediate,0,90,,,,240,210
+Ludington,2026,10,gauge17,2026-06-17 21:35,intermediate,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-06-28 19:55,intermediate,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-06-28 21:00,intermediate,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-07-02 05:25,gap,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-07-27 15:15,intermediate,0,90,,,,210,210
+Ludington,2026,10,gauge17,2026-08-09 17:10,intermediate,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-08-09 18:15,intermediate,0,90,,,,330,210
+Ludington,2026,10,gauge17,2026-08-11 15:30,intermediate,0,90,,,,330,210
+Ludington,2026,10,gauge17,2026-08-11 16:50,intermediate,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-09-02 08:40,late,176,90,,,,90,210
+Ludington,2026,10,gauge17,2026-09-02 09:50,late,106,90,,,,90,210
+Ludington,2026,10,gauge17,2026-09-03 16:15,intermediate,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-09-18 19:00,intermediate,0,90,,,,90,210
+Ludington,2026,10,gauge17,2026-09-19 10:10,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-03-13 05:50,intermediate,0,90,,,,180,210
+Ludington,2026,20,gauge17,2026-03-22 08:45,intermediate,0,90,90,,,120,210
+Ludington,2026,20,gauge17,2026-03-26 11:55,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-03-31 04:45,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-04-02 13:50,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-04-03 22:20,late,160,90,,,,90,210
+Ludington,2026,20,gauge17,2026-04-03 23:45,on_time,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-04-10 05:30,intermediate,0,90,,,,180,210
+Ludington,2026,20,gauge17,2026-04-17 21:55,intermediate,0,90,,,,210,210
+Ludington,2026,20,gauge17,2026-04-18 01:55,intermediate,0,90,,,,330,210
+Ludington,2026,20,gauge17,2026-04-18 02:55,late,323,90,,,,90,210
+Ludington,2026,20,gauge17,2026-05-05 12:05,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-05-12 11:20,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-05-12 13:55,intermediate,0,90,,,,120,210
+Ludington,2026,20,gauge17,2026-05-16 08:15,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-05-18 08:15,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-05-18 12:35,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-05-18 14:15,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-05-19 10:10,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-06-17 11:55,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-06-17 15:40,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-06-17 16:40,intermediate,0,90,,,,330,210
+Ludington,2026,20,gauge17,2026-06-17 21:45,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-06-28 19:55,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-06-28 20:55,intermediate,0,90,,,,240,210
+Ludington,2026,20,gauge17,2026-07-02 05:35,gap,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-07-02 23:20,intermediate,0,90,,,,120,210
+Ludington,2026,20,gauge17,2026-07-27 15:25,intermediate,0,90,,,,180,210
+Ludington,2026,20,gauge17,2026-08-09 17:25,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-08-09 18:25,intermediate,0,90,,,,330,210
+Ludington,2026,20,gauge17,2026-08-11 15:40,intermediate,0,90,,,,330,210
+Ludington,2026,20,gauge17,2026-08-11 17:00,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-09-02 08:50,late,166,90,,,,90,210
+Ludington,2026,20,gauge17,2026-09-02 10:20,on_time,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-09-19 10:20,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-10-14 01:10,intermediate,0,90,,,,90,210
+Ludington,2026,20,gauge17,2026-10-14 03:05,intermediate,0,90,,,,240,210
+Ludington,2026,10,v07,2026-03-13 07:05,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-03-13 08:05,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-03-13 09:05,intermediate,0,90,,,,150,210
+Ludington,2026,10,v07,2026-03-22 08:35,intermediate,0,90,,,,150,210
+Ludington,2026,10,v07,2026-03-26 11:45,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-03-31 04:35,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-04-02 13:40,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-04-03 22:10,late,170,90,,,,90,210
+Ludington,2026,10,v07,2026-04-03 23:35,on_time,0,90,,,,150,210
+Ludington,2026,10,v07,2026-04-04 00:50,repeat,0,90,,,,90,210
+Ludington,2026,10,v07,2026-04-17 21:45,intermediate,0,90,,,,240,210
+Ludington,2026,10,v07,2026-04-18 01:45,intermediate,0,90,,,,210,210
+Ludington,2026,10,v07,2026-05-12 10:30,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-05-12 11:30,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-05-12 13:45,intermediate,0,90,,,,150,210
+Ludington,2026,10,v07,2026-05-16 08:05,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-05-16 10:50,intermediate,0,90,,,,300,210
+Ludington,2026,10,v07,2026-05-16 11:55,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-05-16 12:55,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-05-18 12:25,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-05-18 14:00,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-05-19 10:00,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-05-19 11:35,intermediate,0,90,90,90,90,180,210
+Ludington,2026,10,v07,2026-06-17 11:45,intermediate,0,90,,,,210,210
+Ludington,2026,10,v07,2026-06-17 13:00,intermediate,0,90,,,,180,210
+Ludington,2026,10,v07,2026-06-17 15:35,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-06-17 16:35,intermediate,0,90,,,,240,210
+Ludington,2026,10,v07,2026-06-17 18:05,intermediate,0,90,,,,330,210
+Ludington,2026,10,v07,2026-06-17 19:30,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-06-17 20:30,intermediate,0,90,,,,330,210
+Ludington,2026,10,v07,2026-06-17 21:35,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-06-28 18:55,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-06-28 19:55,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-06-28 21:00,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-07-02 05:25,gap,0,90,,,,90,210
+Ludington,2026,10,v07,2026-07-27 15:15,intermediate,0,90,,,,210,210
+Ludington,2026,10,v07,2026-08-09 17:10,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-08-11 15:30,intermediate,0,90,,,,330,210
+Ludington,2026,10,v07,2026-08-11 16:50,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-09-02 08:40,late,176,90,,,,90,210
+Ludington,2026,10,v07,2026-09-02 09:50,late,106,90,,,,90,210
+Ludington,2026,10,v07,2026-09-03 16:15,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-09-18 19:00,intermediate,0,90,,,,90,210
+Ludington,2026,10,v07,2026-09-19 10:10,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-03-13 05:50,intermediate,0,90,,,,180,210
+Ludington,2026,20,v07,2026-03-13 07:15,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-03-13 08:15,intermediate,0,90,,,,210,210
+Ludington,2026,20,v07,2026-03-13 09:15,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-03-22 08:45,intermediate,0,90,90,,,120,210
+Ludington,2026,20,v07,2026-03-26 11:55,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-03-31 04:45,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-04-02 13:50,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-04-03 22:20,late,160,90,,,,90,210
+Ludington,2026,20,v07,2026-04-03 23:45,on_time,0,90,,,,90,210
+Ludington,2026,20,v07,2026-04-17 21:55,intermediate,0,90,,,,210,210
+Ludington,2026,20,v07,2026-04-18 01:55,intermediate,0,90,,,,330,210
+Ludington,2026,20,v07,2026-05-05 12:05,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-05-12 11:20,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-05-12 13:55,intermediate,0,90,,,,120,210
+Ludington,2026,20,v07,2026-05-16 08:15,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-05-16 11:05,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-05-16 12:05,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-05-16 13:05,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-05-18 08:15,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-05-18 12:35,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-05-18 14:15,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-05-19 10:10,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-06-17 11:55,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-06-17 15:40,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-06-17 16:40,intermediate,0,90,,,,330,210
+Ludington,2026,20,v07,2026-06-17 18:25,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-06-17 19:45,intermediate,0,90,,,,180,210
+Ludington,2026,20,v07,2026-06-17 20:45,intermediate,0,90,,,,330,210
+Ludington,2026,20,v07,2026-06-17 21:45,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-06-28 18:55,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-06-28 19:55,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-06-28 20:55,intermediate,0,90,,,,240,210
+Ludington,2026,20,v07,2026-07-02 05:35,gap,0,90,,,,90,210
+Ludington,2026,20,v07,2026-07-02 23:20,intermediate,0,90,,,,120,210
+Ludington,2026,20,v07,2026-07-27 15:25,intermediate,0,90,,,,180,210
+Ludington,2026,20,v07,2026-08-09 17:25,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-08-11 15:40,intermediate,0,90,,,,330,210
+Ludington,2026,20,v07,2026-08-11 17:00,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-09-02 08:50,late,166,90,,,,90,210
+Ludington,2026,20,v07,2026-09-02 10:20,on_time,0,90,,,,90,210
+Ludington,2026,20,v07,2026-09-19 10:20,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-10-14 01:10,intermediate,0,90,,,,90,210
+Ludington,2026,20,v07,2026-10-14 03:05,intermediate,0,90,,,,240,210
+Ludington,2026,10,v09,2026-03-13 07:05,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-03-13 09:05,intermediate,0,90,,,,150,210
+Ludington,2026,10,v09,2026-03-22 08:35,intermediate,0,90,,,,150,210
+Ludington,2026,10,v09,2026-03-26 11:45,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-03-31 04:35,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-04-02 13:40,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-04-03 22:10,late,170,90,,,,90,210
+Ludington,2026,10,v09,2026-04-03 23:35,on_time,0,90,,,,150,210
+Ludington,2026,10,v09,2026-04-04 00:50,repeat,0,90,,,,90,210
+Ludington,2026,10,v09,2026-04-17 21:45,intermediate,0,90,,,,240,210
+Ludington,2026,10,v09,2026-04-18 01:45,intermediate,0,90,,,,210,210
+Ludington,2026,10,v09,2026-05-12 10:30,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-05-12 11:30,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-05-12 13:45,intermediate,0,90,,,,150,210
+Ludington,2026,10,v09,2026-05-16 08:05,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-05-16 10:50,intermediate,0,90,,,,300,210
+Ludington,2026,10,v09,2026-05-16 11:55,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-05-16 12:55,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-05-18 12:25,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-05-18 14:00,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-05-19 10:00,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-05-19 11:35,intermediate,0,90,90,90,90,180,210
+Ludington,2026,10,v09,2026-06-17 11:45,intermediate,0,90,,,,210,210
+Ludington,2026,10,v09,2026-06-17 13:00,intermediate,0,90,,,,180,210
+Ludington,2026,10,v09,2026-06-17 15:35,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-06-17 16:35,intermediate,0,90,,,,240,210
+Ludington,2026,10,v09,2026-06-17 18:05,intermediate,0,90,,,,330,210
+Ludington,2026,10,v09,2026-06-17 19:30,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-06-17 20:30,intermediate,0,90,,,,330,210
+Ludington,2026,10,v09,2026-06-17 21:35,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-06-28 18:55,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-06-28 19:55,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-06-28 21:00,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-07-02 05:25,gap,0,90,,,,90,210
+Ludington,2026,10,v09,2026-07-27 15:15,intermediate,0,90,,,,210,210
+Ludington,2026,10,v09,2026-08-09 17:10,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-08-11 15:30,intermediate,0,90,,,,330,210
+Ludington,2026,10,v09,2026-08-11 16:50,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-09-02 08:40,late,176,90,,,,90,210
+Ludington,2026,10,v09,2026-09-02 09:50,late,106,90,,,,90,210
+Ludington,2026,10,v09,2026-09-03 16:15,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-09-18 19:00,intermediate,0,90,,,,90,210
+Ludington,2026,10,v09,2026-09-19 10:10,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-03-13 05:50,intermediate,0,90,,,,180,210
+Ludington,2026,20,v09,2026-03-13 07:15,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-03-13 09:15,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-03-22 08:45,intermediate,0,90,90,,,120,210
+Ludington,2026,20,v09,2026-03-26 11:55,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-03-31 04:45,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-04-02 13:50,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-04-03 22:20,late,160,90,,,,90,210
+Ludington,2026,20,v09,2026-04-03 23:45,on_time,0,90,,,,90,210
+Ludington,2026,20,v09,2026-04-17 21:55,intermediate,0,90,,,,210,210
+Ludington,2026,20,v09,2026-04-18 01:55,intermediate,0,90,,,,330,210
+Ludington,2026,20,v09,2026-05-05 12:05,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-05-12 11:20,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-05-12 13:55,intermediate,0,90,,,,120,210
+Ludington,2026,20,v09,2026-05-16 08:15,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-05-16 11:05,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-05-16 12:05,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-05-16 13:05,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-05-18 08:15,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-05-18 12:35,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-05-18 14:15,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-05-19 10:10,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-06-17 11:55,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-06-17 15:40,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-06-17 16:40,intermediate,0,90,,,,330,210
+Ludington,2026,20,v09,2026-06-17 18:25,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-06-17 19:45,intermediate,0,90,,,,180,210
+Ludington,2026,20,v09,2026-06-17 20:45,intermediate,0,90,,,,330,210
+Ludington,2026,20,v09,2026-06-17 21:45,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-06-28 18:55,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-06-28 19:55,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-06-28 20:55,intermediate,0,90,,,,240,210
+Ludington,2026,20,v09,2026-07-02 05:35,gap,0,90,,,,90,210
+Ludington,2026,20,v09,2026-07-02 23:20,intermediate,0,90,,,,120,210
+Ludington,2026,20,v09,2026-07-27 15:25,intermediate,0,90,,,,180,210
+Ludington,2026,20,v09,2026-08-09 17:25,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-08-11 15:40,intermediate,0,90,,,,330,210
+Ludington,2026,20,v09,2026-08-11 17:00,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-09-02 08:50,late,166,90,,,,90,210
+Ludington,2026,20,v09,2026-09-02 10:20,on_time,0,90,,,,90,210
+Ludington,2026,20,v09,2026-09-19 10:20,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-10-14 01:10,intermediate,0,90,,,,90,210
+Ludington,2026,20,v09,2026-10-14 03:05,intermediate,0,90,,,,240,210
+Holland,2022,10,gauge17,2022-03-05 20:05,intermediate,0,90,,,,300,210
+Holland,2022,10,gauge17,2022-03-05 21:05,intermediate,0,90,,,,180,210
+Holland,2022,10,gauge17,2022-03-06 03:40,intermediate,0,90,,,,90,210
+Holland,2022,10,gauge17,2022-03-31 10:35,quiet,0,90,,,,90,210
+Holland,2022,10,gauge17,2022-04-06 09:55,gap,0,90,,,,300,210
+Holland,2022,10,gauge17,2022-04-12 23:20,intermediate,0,90,,,,150,210
+Holland,2022,10,gauge17,2022-04-22 19:40,intermediate,0,90,,,,210,210
+Holland,2022,10,gauge17,2022-04-22 21:10,intermediate,0,90,,,,330,210
+Holland,2022,10,gauge17,2022-05-19 07:30,intermediate,0,90,,,,90,210
+Holland,2022,10,gauge17,2022-05-20 16:50,intermediate,0,90,,,,330,210
+Holland,2022,10,gauge17,2022-06-13 21:35,late,91,90,,,,90,210
+Holland,2022,10,gauge17,2022-06-16 04:30,intermediate,0,90,,,,90,210
+Holland,2022,10,gauge17,2022-06-16 05:30,intermediate,0,90,,,,240,210
+Holland,2022,10,gauge17,2022-07-11 02:30,intermediate,0,90,,,,150,210
+Holland,2022,10,gauge17,2022-07-24 00:20,intermediate,0,90,,,,120,210
+Holland,2022,10,gauge17,2022-07-24 10:55,intermediate,0,90,,,,300,210
+Holland,2022,10,gauge17,2022-08-29 19:30,intermediate,0,90,,,,210,210
+Holland,2022,10,gauge17,2022-09-20 14:45,on_time,0,90,,,,120,210
+Holland,2022,20,gauge17,2022-03-05 20:15,intermediate,0,90,,,,300,210
+Holland,2022,20,gauge17,2022-03-05 21:15,intermediate,0,90,,,,180,210
+Holland,2022,20,gauge17,2022-03-06 03:50,intermediate,0,90,,,,90,210
+Holland,2022,20,gauge17,2022-03-07 05:00,intermediate,0,90,,,,180,210
+Holland,2022,20,gauge17,2022-03-31 10:45,quiet,0,90,,,,90,210
+Holland,2022,20,gauge17,2022-04-22 19:50,intermediate,0,90,,,,180,210
+Holland,2022,20,gauge17,2022-04-22 21:20,intermediate,0,90,,,,330,210
+Holland,2022,20,gauge17,2022-05-19 07:40,intermediate,0,90,,,,330,210
+Holland,2022,20,gauge17,2022-05-20 17:00,intermediate,0,90,,,,330,210
+Holland,2022,20,gauge17,2022-06-13 21:55,on_time,0,90,,,,330,210
+Holland,2022,20,gauge17,2022-06-16 03:45,intermediate,0,90,,,,240,210
+Holland,2022,20,gauge17,2022-06-16 05:40,intermediate,0,90,,,,210,210
+Holland,2022,20,gauge17,2022-07-11 02:45,intermediate,0,90,,,,210,210
+Holland,2022,20,gauge17,2022-07-23 22:55,intermediate,0,90,,,,300,210
+Holland,2022,20,gauge17,2022-07-24 00:30,intermediate,0,90,,,,150,210
+Holland,2022,20,gauge17,2022-07-24 10:05,intermediate,0,90,,,,120,210
+Holland,2022,20,gauge17,2022-07-24 11:05,intermediate,0,90,,,,270,210
+Holland,2022,20,gauge17,2022-08-29 19:40,intermediate,0,90,,,,210,210
+Holland,2022,20,gauge17,2022-09-20 14:55,on_time,0,90,,,,90,210
+Holland,2022,10,v07,2022-03-05 20:05,intermediate,0,90,,,,300,210
+Holland,2022,10,v07,2022-03-05 21:05,intermediate,0,90,,,,180,210
+Holland,2022,10,v07,2022-03-06 03:40,intermediate,0,90,,,,90,210
+Holland,2022,10,v07,2022-03-07 09:35,intermediate,0,90,,,,180,210
+Holland,2022,10,v07,2022-03-31 10:35,quiet,0,90,,,,90,210
+Holland,2022,10,v07,2022-04-06 09:55,gap,0,90,,,,300,210
+Holland,2022,10,v07,2022-04-12 23:20,intermediate,0,90,,,,150,210
+Holland,2022,10,v07,2022-04-22 19:40,intermediate,0,90,,,,210,210
+Holland,2022,10,v07,2022-04-22 21:10,intermediate,0,90,,,,330,210
+Holland,2022,10,v07,2022-05-19 07:30,intermediate,0,90,,,,90,210
+Holland,2022,10,v07,2022-05-20 16:50,intermediate,0,90,,,,330,210
+Holland,2022,10,v07,2022-06-13 21:35,late,91,90,,,,90,210
+Holland,2022,10,v07,2022-06-16 04:30,intermediate,0,90,,,,90,210
+Holland,2022,10,v07,2022-06-16 05:30,intermediate,0,90,,,,240,210
+Holland,2022,10,v07,2022-07-11 02:30,intermediate,0,90,,,,150,210
+Holland,2022,10,v07,2022-07-24 00:20,intermediate,0,90,,,,120,210
+Holland,2022,10,v07,2022-07-24 10:55,intermediate,0,90,,,,300,210
+Holland,2022,10,v07,2022-08-29 19:30,intermediate,0,90,,,,210,210
+Holland,2022,10,v07,2022-09-20 14:45,on_time,0,90,,,,120,210
+Holland,2022,20,v07,2022-03-05 20:15,intermediate,0,90,,,,300,210
+Holland,2022,20,v07,2022-03-05 21:15,intermediate,0,90,,,,180,210
+Holland,2022,20,v07,2022-03-06 03:50,intermediate,0,90,,,,90,210
+Holland,2022,20,v07,2022-03-07 05:00,intermediate,0,90,,,,180,210
+Holland,2022,20,v07,2022-03-07 09:45,intermediate,0,90,,,,180,210
+Holland,2022,20,v07,2022-03-31 10:45,quiet,0,90,,,,90,210
+Holland,2022,20,v07,2022-04-22 19:50,intermediate,0,90,,,,180,210
+Holland,2022,20,v07,2022-04-22 21:20,intermediate,0,90,,,,330,210
+Holland,2022,20,v07,2022-05-19 07:40,intermediate,0,90,,,,330,210
+Holland,2022,20,v07,2022-05-20 17:00,intermediate,0,90,,,,330,210
+Holland,2022,20,v07,2022-06-13 21:55,on_time,0,90,,,,330,210
+Holland,2022,20,v07,2022-06-16 03:45,intermediate,0,90,,,,240,210
+Holland,2022,20,v07,2022-06-16 05:40,intermediate,0,90,,,,210,210
+Holland,2022,20,v07,2022-07-11 02:45,intermediate,0,90,,,,210,210
+Holland,2022,20,v07,2022-07-23 22:55,intermediate,0,90,,,,300,210
+Holland,2022,20,v07,2022-07-24 00:30,intermediate,0,90,,,,150,210
+Holland,2022,20,v07,2022-07-24 10:05,intermediate,0,90,,,,120,210
+Holland,2022,20,v07,2022-07-24 11:05,intermediate,0,90,,,,270,210
+Holland,2022,20,v07,2022-08-29 19:40,intermediate,0,90,,,,210,210
+Holland,2022,20,v07,2022-09-20 14:55,on_time,0,90,,,,90,210
+Holland,2022,10,v09,2022-03-05 20:05,intermediate,0,90,,,,300,210
+Holland,2022,10,v09,2022-03-05 21:05,intermediate,0,90,,,,180,210
+Holland,2022,10,v09,2022-03-06 03:40,intermediate,0,90,,,,90,210
+Holland,2022,10,v09,2022-03-07 09:35,intermediate,0,90,,,,180,210
+Holland,2022,10,v09,2022-03-31 10:35,quiet,0,90,,,,90,210
+Holland,2022,10,v09,2022-04-06 09:55,gap,0,90,,,,300,210
+Holland,2022,10,v09,2022-04-12 23:20,intermediate,0,90,,,,150,210
+Holland,2022,10,v09,2022-04-22 19:40,intermediate,0,90,,,,210,210
+Holland,2022,10,v09,2022-04-22 21:10,intermediate,0,90,,,,330,210
+Holland,2022,10,v09,2022-05-19 07:30,intermediate,0,90,,,,90,210
+Holland,2022,10,v09,2022-05-20 16:50,intermediate,0,90,,,,330,210
+Holland,2022,10,v09,2022-06-13 21:35,late,91,90,,,,90,210
+Holland,2022,10,v09,2022-06-16 04:30,intermediate,0,90,,,,90,210
+Holland,2022,10,v09,2022-06-16 05:30,intermediate,0,90,,,,240,210
+Holland,2022,10,v09,2022-07-11 02:30,intermediate,0,90,,,,150,210
+Holland,2022,10,v09,2022-07-24 00:20,intermediate,0,90,,,,120,210
+Holland,2022,10,v09,2022-07-24 10:55,intermediate,0,90,,,,300,210
+Holland,2022,10,v09,2022-08-29 19:30,intermediate,0,90,,,,210,210
+Holland,2022,10,v09,2022-09-20 14:45,on_time,0,90,,,,120,210
+Holland,2022,20,v09,2022-03-05 20:15,intermediate,0,90,,,,300,210
+Holland,2022,20,v09,2022-03-05 21:15,intermediate,0,90,,,,180,210
+Holland,2022,20,v09,2022-03-06 03:50,intermediate,0,90,,,,90,210
+Holland,2022,20,v09,2022-03-07 05:00,intermediate,0,90,,,,180,210
+Holland,2022,20,v09,2022-03-07 09:45,intermediate,0,90,,,,180,210
+Holland,2022,20,v09,2022-03-31 10:45,quiet,0,90,,,,90,210
+Holland,2022,20,v09,2022-04-22 19:50,intermediate,0,90,,,,180,210
+Holland,2022,20,v09,2022-04-22 21:20,intermediate,0,90,,,,330,210
+Holland,2022,20,v09,2022-05-19 07:40,intermediate,0,90,,,,330,210
+Holland,2022,20,v09,2022-05-20 17:00,intermediate,0,90,,,,330,210
+Holland,2022,20,v09,2022-06-13 21:55,on_time,0,90,,,,330,210
+Holland,2022,20,v09,2022-06-16 03:45,intermediate,0,90,,,,240,210
+Holland,2022,20,v09,2022-06-16 05:40,intermediate,0,90,,,,210,210
+Holland,2022,20,v09,2022-07-11 02:45,intermediate,0,90,,,,210,210
+Holland,2022,20,v09,2022-07-23 22:55,intermediate,0,90,,,,300,210
+Holland,2022,20,v09,2022-07-24 00:30,intermediate,0,90,,,,150,210
+Holland,2022,20,v09,2022-07-24 10:05,intermediate,0,90,,,,120,210
+Holland,2022,20,v09,2022-07-24 11:05,intermediate,0,90,,,,270,210
+Holland,2022,20,v09,2022-08-29 19:40,intermediate,0,90,,,,210,210
+Holland,2022,20,v09,2022-09-20 14:55,on_time,0,90,,,,90,210
+Holland,2023,10,gauge17,2023-03-23 10:50,intermediate,0,90,,,,90,210
+Holland,2023,10,gauge17,2023-03-27 01:40,intermediate,0,90,,,,330,210
+Holland,2023,10,gauge17,2023-04-04 06:45,intermediate,0,90,,,,120,210
+Holland,2023,10,gauge17,2023-04-04 17:00,intermediate,0,90,,,,300,210
+Holland,2023,10,gauge17,2023-04-04 18:00,intermediate,0,90,,,,90,210
+Holland,2023,10,gauge17,2023-04-04 19:00,intermediate,0,90,,,,330,210
+Holland,2023,10,gauge17,2023-04-05 08:50,intermediate,0,90,,,,330,210
+Holland,2023,10,gauge17,2023-04-05 12:40,intermediate,0,90,,,,210,210
+Holland,2023,10,gauge17,2023-04-20 13:50,intermediate,0,90,,,,240,210
+Holland,2023,10,gauge17,2023-04-20 14:50,intermediate,0,90,,,,270,210
+Holland,2023,10,gauge17,2023-04-20 17:35,intermediate,0,90,,,,210,210
+Holland,2023,10,gauge17,2023-04-20 18:40,intermediate,0,90,,,,150,210
+Holland,2023,10,gauge17,2023-05-08 02:15,intermediate,0,90,,,,90,210
+Holland,2023,10,gauge17,2023-05-08 03:50,intermediate,0,90,,,,120,210
+Holland,2023,10,gauge17,2023-07-28 08:35,quiet,0,90,,,,150,210
+Holland,2023,10,gauge17,2023-07-28 09:50,intermediate,0,90,,,,210,210
+Holland,2023,10,gauge17,2023-07-29 02:35,intermediate,0,90,,,,240,210
+Holland,2023,10,gauge17,2023-07-29 06:35,intermediate,0,90,,,,90,210
+Holland,2023,20,gauge17,2023-03-27 01:50,intermediate,0,90,,,,180,210
+Holland,2023,20,gauge17,2023-04-04 06:55,intermediate,0,90,,,,120,210
+Holland,2023,20,gauge17,2023-04-04 17:10,intermediate,0,90,,,,330,210
+Holland,2023,20,gauge17,2023-04-04 18:10,intermediate,0,90,,,,180,210
+Holland,2023,20,gauge17,2023-04-04 19:10,intermediate,0,90,,,,300,210
+Holland,2023,20,gauge17,2023-04-05 09:00,intermediate,0,90,,,,330,210
+Holland,2023,20,gauge17,2023-04-05 12:55,intermediate,0,90,,,,120,210
+Holland,2023,20,gauge17,2023-04-20 14:00,intermediate,0,90,,,,240,210
+Holland,2023,20,gauge17,2023-04-20 15:00,intermediate,0,90,,,,300,210
+Holland,2023,20,gauge17,2023-04-20 17:45,intermediate,0,90,,,,180,210
+Holland,2023,20,gauge17,2023-04-20 18:50,intermediate,0,90,,,,150,210
+Holland,2023,20,gauge17,2023-05-08 01:00,intermediate,0,90,,,,120,210
+Holland,2023,20,gauge17,2023-05-08 02:25,intermediate,0,90,,,,330,210
+Holland,2023,20,gauge17,2023-07-28 09:10,quiet,0,90,,,,240,210
+Holland,2023,20,gauge17,2023-07-28 10:25,intermediate,0,90,,,,90,210
+Holland,2023,20,gauge17,2023-07-29 02:45,intermediate,0,90,,,,210,210
+Holland,2023,20,gauge17,2023-07-29 06:45,intermediate,0,90,,,,90,210
+Holland,2023,10,v07,2023-03-23 10:50,intermediate,0,90,,,,90,210
+Holland,2023,10,v07,2023-03-27 01:40,intermediate,0,90,,,,330,210
+Holland,2023,10,v07,2023-04-04 17:00,intermediate,0,90,,,,300,210
+Holland,2023,10,v07,2023-04-04 18:00,intermediate,0,90,,,,90,210
+Holland,2023,10,v07,2023-04-04 19:00,intermediate,0,90,,,,330,210
+Holland,2023,10,v07,2023-04-05 08:50,intermediate,0,90,,,,330,210
+Holland,2023,10,v07,2023-04-05 12:40,intermediate,0,90,,,,210,210
+Holland,2023,10,v07,2023-04-20 13:50,intermediate,0,90,,,,240,210
+Holland,2023,10,v07,2023-04-20 14:50,intermediate,0,90,,,,270,210
+Holland,2023,10,v07,2023-04-20 17:35,intermediate,0,90,,,,210,210
+Holland,2023,10,v07,2023-04-20 18:40,intermediate,0,90,,,,150,210
+Holland,2023,10,v07,2023-05-08 02:15,intermediate,0,90,,,,90,210
+Holland,2023,10,v07,2023-05-08 03:50,intermediate,0,90,,,,120,210
+Holland,2023,10,v07,2023-07-28 08:35,quiet,0,90,,,,150,210
+Holland,2023,10,v07,2023-07-28 09:50,intermediate,0,90,,,,210,210
+Holland,2023,10,v07,2023-07-29 02:35,intermediate,0,90,,,,240,210
+Holland,2023,10,v07,2023-07-29 06:35,intermediate,0,90,,,,90,210
+Holland,2023,20,v07,2023-03-27 01:50,intermediate,0,90,,,,180,210
+Holland,2023,20,v07,2023-04-04 17:10,intermediate,0,90,,,,330,210
+Holland,2023,20,v07,2023-04-04 18:10,intermediate,0,90,,,,180,210
+Holland,2023,20,v07,2023-04-04 19:10,intermediate,0,90,,,,300,210
+Holland,2023,20,v07,2023-04-05 09:00,intermediate,0,90,,,,330,210
+Holland,2023,20,v07,2023-04-05 12:55,intermediate,0,90,,,,120,210
+Holland,2023,20,v07,2023-04-20 14:00,intermediate,0,90,,,,240,210
+Holland,2023,20,v07,2023-04-20 15:00,intermediate,0,90,,,,300,210
+Holland,2023,20,v07,2023-04-20 17:45,intermediate,0,90,,,,180,210
+Holland,2023,20,v07,2023-04-20 18:50,intermediate,0,90,,,,150,210
+Holland,2023,20,v07,2023-05-08 01:00,intermediate,0,90,,,,120,210
+Holland,2023,20,v07,2023-05-08 02:25,intermediate,0,90,,,,330,210
+Holland,2023,20,v07,2023-07-28 09:10,quiet,0,90,,,,240,210
+Holland,2023,20,v07,2023-07-28 10:25,intermediate,0,90,,,,90,210
+Holland,2023,20,v07,2023-07-29 02:45,intermediate,0,90,,,,210,210
+Holland,2023,20,v07,2023-07-29 06:45,intermediate,0,90,,,,90,210
+Holland,2023,10,v09,2023-03-23 10:50,intermediate,0,90,,,,90,210
+Holland,2023,10,v09,2023-03-27 01:40,intermediate,0,90,,,,330,210
+Holland,2023,10,v09,2023-04-04 17:00,intermediate,0,90,,,,300,210
+Holland,2023,10,v09,2023-04-05 08:50,intermediate,0,90,,,,330,210
+Holland,2023,10,v09,2023-04-05 12:40,intermediate,0,90,,,,210,210
+Holland,2023,10,v09,2023-04-20 13:50,intermediate,0,90,,,,240,210
+Holland,2023,10,v09,2023-04-20 14:50,intermediate,0,90,,,,270,210
+Holland,2023,10,v09,2023-04-20 17:35,intermediate,0,90,,,,210,210
+Holland,2023,10,v09,2023-04-20 18:40,intermediate,0,90,,,,150,210
+Holland,2023,10,v09,2023-05-08 02:15,intermediate,0,90,,,,90,210
+Holland,2023,10,v09,2023-05-08 03:50,intermediate,0,90,,,,120,210
+Holland,2023,10,v09,2023-07-28 08:35,quiet,0,90,,,,150,210
+Holland,2023,10,v09,2023-07-28 09:50,intermediate,0,90,,,,210,210
+Holland,2023,10,v09,2023-07-29 02:35,intermediate,0,90,,,,240,210
+Holland,2023,10,v09,2023-07-29 06:35,intermediate,0,90,,,,90,210
+Holland,2023,20,v09,2023-03-27 01:50,intermediate,0,90,,,,180,210
+Holland,2023,20,v09,2023-04-04 17:10,intermediate,0,90,,,,330,210
+Holland,2023,20,v09,2023-04-05 12:55,intermediate,0,90,,,,120,210
+Holland,2023,20,v09,2023-04-20 14:00,intermediate,0,90,,,,240,210
+Holland,2023,20,v09,2023-04-20 15:00,intermediate,0,90,,,,300,210
+Holland,2023,20,v09,2023-04-20 17:45,intermediate,0,90,,,,180,210
+Holland,2023,20,v09,2023-04-20 18:50,intermediate,0,90,,,,150,210
+Holland,2023,20,v09,2023-05-08 01:00,intermediate,0,90,,,,120,210
+Holland,2023,20,v09,2023-05-08 02:25,intermediate,0,90,,,,330,210
+Holland,2023,20,v09,2023-07-28 09:10,quiet,0,90,,,,240,210
+Holland,2023,20,v09,2023-07-28 10:25,intermediate,0,90,,,,90,210
+Holland,2023,20,v09,2023-07-29 02:45,intermediate,0,90,,,,210,210
+Holland,2023,20,v09,2023-07-29 06:45,intermediate,0,90,,,,90,210
+Holland,2024,10,gauge17,2024-04-01 18:30,intermediate,0,90,,,,240,210
+Holland,2024,10,gauge17,2024-04-01 19:35,intermediate,0,90,,,,120,210
+Holland,2024,10,gauge17,2024-04-01 21:05,intermediate,0,90,,,,270,210
+Holland,2024,10,gauge17,2024-04-17 01:05,quiet,0,90,,,,90,210
+Holland,2024,10,gauge17,2024-04-17 02:15,intermediate,0,90,,,,90,210
+Holland,2024,10,gauge17,2024-04-17 03:40,intermediate,0,90,,,,270,210
+Holland,2024,10,gauge17,2024-04-18 15:45,intermediate,0,90,,,,210,210
+Holland,2024,10,gauge17,2024-05-07 17:25,intermediate,0,90,,,,300,210
+Holland,2024,10,gauge17,2024-05-07 20:20,intermediate,0,90,,,,330,210
+Holland,2024,10,gauge17,2024-05-08 02:20,intermediate,0,90,,,,270,210
+Holland,2024,10,gauge17,2024-05-21 18:30,intermediate,0,90,,,,90,210
+Holland,2024,10,gauge17,2024-05-22 01:55,quiet,0,90,,,,150,210
+Holland,2024,10,gauge17,2024-05-22 02:55,quiet,0,90,,,,270,210
+Holland,2024,10,gauge17,2024-05-24 21:30,quiet,0,90,,,,90,210
+Holland,2024,10,gauge17,2024-05-24 22:30,quiet,0,90,,,,150,210
+Holland,2024,10,gauge17,2024-06-25 11:10,intermediate,0,90,,,,120,210
+Holland,2024,20,gauge17,2024-03-05 04:20,intermediate,0,90,,,,120,210
+Holland,2024,20,gauge17,2024-03-05 05:20,intermediate,0,90,,,,240,210
+Holland,2024,20,gauge17,2024-03-05 06:25,intermediate,0,90,,,,90,210
+Holland,2024,20,gauge17,2024-03-05 08:05,intermediate,0,90,,,,90,210
+Holland,2024,20,gauge17,2024-04-01 06:05,intermediate,0,90,,,,240,210
+Holland,2024,20,gauge17,2024-04-01 18:40,intermediate,0,90,,,,240,210
+Holland,2024,20,gauge17,2024-04-01 20:40,intermediate,0,90,,,,150,210
+Holland,2024,20,gauge17,2024-04-01 21:40,gap,0,90,,,,270,210
+Holland,2024,20,gauge17,2024-04-17 02:25,intermediate,0,90,,,,90,210
+Holland,2024,20,gauge17,2024-04-17 03:25,intermediate,0,90,,,,210,210
+Holland,2024,20,gauge17,2024-04-18 15:55,intermediate,0,90,,,,330,210
+Holland,2024,20,gauge17,2024-05-07 20:30,intermediate,0,90,,,,330,210
+Holland,2024,20,gauge17,2024-05-08 02:30,intermediate,0,90,,,,270,210
+Holland,2024,20,gauge17,2024-05-22 00:10,quiet,0,90,,,,90,210
+Holland,2024,20,gauge17,2024-05-22 03:20,quiet,0,90,,,,270,210
+Holland,2024,20,gauge17,2024-05-24 19:55,quiet,0,90,,,,330,210
+Holland,2024,20,gauge17,2024-05-24 22:20,quiet,0,90,,,,300,210
+Holland,2024,20,gauge17,2024-06-25 11:20,intermediate,0,90,,,,120,210
+Holland,2024,10,v07,2024-04-01 18:30,intermediate,0,90,,,,240,210
+Holland,2024,10,v07,2024-04-01 19:35,intermediate,0,90,,,,120,210
+Holland,2024,10,v07,2024-04-17 01:05,quiet,0,90,,,,90,210
+Holland,2024,10,v07,2024-04-17 02:15,intermediate,0,90,,,,90,210
+Holland,2024,10,v07,2024-04-17 03:40,intermediate,0,90,,,,270,210
+Holland,2024,10,v07,2024-04-18 15:45,intermediate,0,90,,,,210,210
+Holland,2024,10,v07,2024-05-07 17:25,intermediate,0,90,,,,300,210
+Holland,2024,10,v07,2024-05-07 20:20,intermediate,0,90,,,,330,210
+Holland,2024,10,v07,2024-05-08 02:20,intermediate,0,90,,,,270,210
+Holland,2024,10,v07,2024-05-21 18:30,intermediate,0,90,,,,90,210
+Holland,2024,10,v07,2024-05-22 01:55,quiet,0,90,,,,150,210
+Holland,2024,10,v07,2024-05-22 02:55,quiet,0,90,,,,270,210
+Holland,2024,10,v07,2024-05-24 21:30,quiet,0,90,,,,90,210
+Holland,2024,10,v07,2024-05-24 22:30,quiet,0,90,,,,150,210
+Holland,2024,10,v07,2024-06-25 11:10,intermediate,0,90,,,,120,210
+Holland,2024,20,v07,2024-03-05 04:20,intermediate,0,90,,,,120,210
+Holland,2024,20,v07,2024-03-05 05:20,intermediate,0,90,,,,240,210
+Holland,2024,20,v07,2024-03-05 06:25,intermediate,0,90,,,,90,210
+Holland,2024,20,v07,2024-03-05 08:05,intermediate,0,90,,,,90,210
+Holland,2024,20,v07,2024-04-01 06:05,intermediate,0,90,,,,240,210
+Holland,2024,20,v07,2024-04-01 18:40,intermediate,0,90,,,,240,210
+Holland,2024,20,v07,2024-04-17 02:25,intermediate,0,90,,,,90,210
+Holland,2024,20,v07,2024-04-17 03:25,intermediate,0,90,,,,210,210
+Holland,2024,20,v07,2024-04-18 15:55,intermediate,0,90,,,,330,210
+Holland,2024,20,v07,2024-05-07 20:30,intermediate,0,90,,,,330,210
+Holland,2024,20,v07,2024-05-08 02:30,intermediate,0,90,,,,270,210
+Holland,2024,20,v07,2024-05-22 00:10,quiet,0,90,,,,90,210
+Holland,2024,20,v07,2024-05-22 03:20,quiet,0,90,,,,270,210
+Holland,2024,20,v07,2024-05-24 19:55,quiet,0,90,,,,330,210
+Holland,2024,20,v07,2024-05-24 22:20,quiet,0,90,,,,300,210
+Holland,2024,20,v07,2024-06-25 11:20,intermediate,0,90,,,,120,210
+Holland,2024,10,v09,2024-04-01 18:30,intermediate,0,90,,,,240,210
+Holland,2024,10,v09,2024-04-01 19:35,intermediate,0,90,,,,120,210
+Holland,2024,10,v09,2024-04-17 01:05,quiet,0,90,,,,90,210
+Holland,2024,10,v09,2024-04-17 02:15,intermediate,0,90,,,,90,210
+Holland,2024,10,v09,2024-04-17 03:40,intermediate,0,90,,,,270,210
+Holland,2024,10,v09,2024-04-18 15:45,intermediate,0,90,,,,210,210
+Holland,2024,10,v09,2024-05-07 17:25,intermediate,0,90,,,,300,210
+Holland,2024,10,v09,2024-05-07 20:20,intermediate,0,90,,,,330,210
+Holland,2024,10,v09,2024-05-08 02:20,intermediate,0,90,,,,270,210
+Holland,2024,10,v09,2024-05-21 18:30,intermediate,0,90,,,,90,210
+Holland,2024,10,v09,2024-05-22 01:55,quiet,0,90,,,,150,210
+Holland,2024,10,v09,2024-05-22 02:55,quiet,0,90,,,,270,210
+Holland,2024,10,v09,2024-05-24 21:30,quiet,0,90,,,,90,210
+Holland,2024,10,v09,2024-05-24 22:30,quiet,0,90,,,,150,210
+Holland,2024,20,v09,2024-03-05 04:20,intermediate,0,90,,,,120,210
+Holland,2024,20,v09,2024-03-05 05:20,intermediate,0,90,,,,240,210
+Holland,2024,20,v09,2024-03-05 06:25,intermediate,0,90,,,,90,210
+Holland,2024,20,v09,2024-03-05 08:05,intermediate,0,90,,,,90,210
+Holland,2024,20,v09,2024-04-01 06:05,intermediate,0,90,,,,240,210
+Holland,2024,20,v09,2024-04-01 18:40,intermediate,0,90,,,,240,210
+Holland,2024,20,v09,2024-04-17 02:25,intermediate,0,90,,,,90,210
+Holland,2024,20,v09,2024-04-17 03:25,intermediate,0,90,,,,210,210
+Holland,2024,20,v09,2024-04-18 15:55,intermediate,0,90,,,,330,210
+Holland,2024,20,v09,2024-05-07 20:30,intermediate,0,90,,,,330,210
+Holland,2024,20,v09,2024-05-08 02:30,intermediate,0,90,,,,270,210
+Holland,2024,20,v09,2024-05-22 00:10,quiet,0,90,,,,90,210
+Holland,2024,20,v09,2024-05-22 03:20,quiet,0,90,,,,270,210
+Holland,2024,20,v09,2024-05-24 19:55,quiet,0,90,,,,330,210
+Holland,2024,20,v09,2024-05-24 22:20,quiet,0,90,,,,300,210
+Holland,2025,10,gauge17,2025-03-19 20:55,intermediate,0,90,,,,150,210
+Holland,2025,10,gauge17,2025-03-19 22:20,intermediate,0,90,,,,300,210
+Holland,2025,10,gauge17,2025-03-19 23:20,intermediate,0,90,,,,150,210
+Holland,2025,10,gauge17,2025-03-20 00:40,intermediate,0,90,,,,270,210
+Holland,2025,10,gauge17,2025-03-20 01:55,intermediate,0,90,,,,90,210
+Holland,2025,10,gauge17,2025-08-16 23:35,intermediate,0,90,,,,240,210
+Holland,2025,20,gauge17,2025-03-19 21:05,intermediate,0,90,,,,150,210
+Holland,2025,20,gauge17,2025-03-19 22:30,intermediate,0,90,,,,300,210
+Holland,2025,20,gauge17,2025-03-19 23:30,intermediate,0,90,,,,120,210
+Holland,2025,20,gauge17,2025-03-20 00:50,intermediate,0,90,,,,270,210
+Holland,2025,20,gauge17,2025-08-16 23:45,intermediate,0,90,,,,240,210
+Holland,2025,10,v07,2025-03-19 20:55,intermediate,0,90,,,,150,210
+Holland,2025,10,v07,2025-03-19 22:20,intermediate,0,90,,,,300,210
+Holland,2025,10,v07,2025-03-19 23:20,intermediate,0,90,,,,150,210
+Holland,2025,10,v07,2025-03-20 00:40,intermediate,0,90,,,,270,210
+Holland,2025,10,v07,2025-03-20 01:55,intermediate,0,90,,,,90,210
+Holland,2025,10,v07,2025-08-16 23:35,intermediate,0,90,,,,240,210
+Holland,2025,20,v07,2025-03-19 21:05,intermediate,0,90,,,,150,210
+Holland,2025,20,v07,2025-03-19 22:30,intermediate,0,90,,,,300,210
+Holland,2025,20,v07,2025-03-19 23:30,intermediate,0,90,,,,120,210
+Holland,2025,20,v07,2025-03-20 00:50,intermediate,0,90,,,,270,210
+Holland,2025,20,v07,2025-08-16 23:45,intermediate,0,90,,,,240,210
+Holland,2025,10,v09,2025-03-19 20:55,intermediate,0,90,,,,150,210
+Holland,2025,10,v09,2025-03-19 22:20,intermediate,0,90,,,,300,210
+Holland,2025,10,v09,2025-03-19 23:20,intermediate,0,90,,,,150,210
+Holland,2025,10,v09,2025-03-20 00:40,intermediate,0,90,,,,270,210
+Holland,2025,10,v09,2025-03-20 01:55,intermediate,0,90,,,,90,210
+Holland,2025,10,v09,2025-08-16 23:35,intermediate,0,90,,,,240,210
+Holland,2025,20,v09,2025-03-19 21:05,intermediate,0,90,,,,150,210
+Holland,2025,20,v09,2025-03-19 22:30,intermediate,0,90,,,,300,210
+Holland,2025,20,v09,2025-03-19 23:30,intermediate,0,90,,,,120,210
+Holland,2025,20,v09,2025-03-20 00:50,intermediate,0,90,,,,270,210
+Holland,2025,20,v09,2025-08-16 23:45,intermediate,0,90,,,,240,210
+Holland,2026,10,gauge17,2026-03-06 18:15,intermediate,0,90,,,,210,210
+Holland,2026,10,gauge17,2026-03-07 12:10,intermediate,0,90,,,,120,210
+Holland,2026,10,gauge17,2026-03-11 02:35,intermediate,0,90,,,,150,210
+Holland,2026,10,gauge17,2026-03-15 18:55,intermediate,0,90,,,,90,210
+Holland,2026,10,gauge17,2026-03-26 19:20,intermediate,0,90,,,,120,210
+Holland,2026,10,gauge17,2026-03-26 20:20,intermediate,0,90,,,,330,210
+Holland,2026,10,gauge17,2026-03-31 04:35,intermediate,0,90,,,,330,210
+Holland,2026,10,gauge17,2026-03-31 05:45,intermediate,0,90,,,,300,210
+Holland,2026,10,gauge17,2026-03-31 09:15,intermediate,0,90,,,,330,210
+Holland,2026,10,gauge17,2026-03-31 10:55,intermediate,0,90,,,,330,210
+Holland,2026,10,gauge17,2026-03-31 18:45,gap,0,90,,,,300,210
+Holland,2026,10,gauge17,2026-04-04 02:05,intermediate,0,90,,,,270,210
+Holland,2026,10,gauge17,2026-04-04 03:05,intermediate,0,90,,,,90,210
+Holland,2026,10,gauge17,2026-04-04 04:05,intermediate,0,90,,,,90,210
+Holland,2026,10,gauge17,2026-04-04 05:05,intermediate,0,90,,,,240,210
+Holland,2026,10,gauge17,2026-04-15 00:30,range,0,90,,,,150,210
+Holland,2026,10,gauge17,2026-04-16 01:55,intermediate,0,90,,,,180,210
+Holland,2026,10,gauge17,2026-04-16 03:05,intermediate,0,90,,,,240,210
+Holland,2026,10,gauge17,2026-04-16 05:35,gap,0,90,,,,240,210
+Holland,2026,10,gauge17,2026-04-18 00:00,intermediate,0,90,,,,90,210
+Holland,2026,10,gauge17,2026-04-18 01:00,intermediate,0,90,,,,330,210
+Holland,2026,10,gauge17,2026-04-18 02:00,intermediate,0,90,,,,90,210
+Holland,2026,10,gauge17,2026-04-18 03:00,intermediate,0,90,,,,120,210
+Holland,2026,10,gauge17,2026-04-18 04:55,intermediate,0,90,,,,270,210
+Holland,2026,10,gauge17,2026-04-27 16:40,late,170,90,,,,240,210
+Holland,2026,10,gauge17,2026-04-27 17:40,late,110,90,,,,210,210
+Holland,2026,10,gauge17,2026-04-27 18:40,on_time,0,90,,,,210,210
+Holland,2026,10,gauge17,2026-05-12 16:55,intermediate,0,90,,,,120,210
+Holland,2026,10,gauge17,2026-05-16 08:50,intermediate,0,90,,,,270,210
+Holland,2026,10,gauge17,2026-05-16 10:25,intermediate,0,90,,,,210,210
+Holland,2026,10,gauge17,2026-05-16 11:25,intermediate,0,90,,,,330,210
+Holland,2026,10,gauge17,2026-05-16 12:30,intermediate,0,90,,,,210,210
+Holland,2026,10,gauge17,2026-05-17 11:15,gap,0,90,,,,90,210
+Holland,2026,10,gauge17,2026-05-18 11:10,quiet,0,90,,,,90,210
+Holland,2026,10,gauge17,2026-06-06 06:05,intermediate,0,90,,,,90,210
+Holland,2026,10,gauge17,2026-06-11 03:45,intermediate,0,90,,,,210,210
+Holland,2026,10,gauge17,2026-06-11 05:15,intermediate,0,90,,,,210,210
+Holland,2026,10,gauge17,2026-06-11 06:35,intermediate,0,90,,,,120,210
+Holland,2026,10,gauge17,2026-06-11 17:05,late,349,90,,,,90,210
+Holland,2026,10,gauge17,2026-06-11 18:05,late,289,90,,,,180,210
+Holland,2026,10,gauge17,2026-07-03 17:55,quiet,0,90,,,,210,210
+Holland,2026,10,gauge17,2026-07-27 16:30,intermediate,0,90,,,,120,210
+Holland,2026,10,gauge17,2026-07-27 17:30,intermediate,0,90,,,,210,210
+Holland,2026,10,gauge17,2026-07-27 18:30,intermediate,0,90,,,,330,210
+Holland,2026,10,gauge17,2026-07-27 19:35,intermediate,0,90,,,,120,210
+Holland,2026,10,gauge17,2026-08-11 14:45,intermediate,0,90,,,,330,210
+Holland,2026,10,gauge17,2026-08-11 16:00,intermediate,0,90,,,,180,210
+Holland,2026,10,gauge17,2026-09-03 18:20,quiet,0,90,,,,330,210
+Holland,2026,10,gauge17,2026-09-15 07:50,intermediate,0,90,,,,90,210
+Holland,2026,20,gauge17,2026-03-07 07:40,intermediate,0,90,,,,270,210
+Holland,2026,20,gauge17,2026-03-07 12:20,intermediate,0,90,,,,120,210
+Holland,2026,20,gauge17,2026-03-11 01:50,intermediate,0,90,,,,300,210
+Holland,2026,20,gauge17,2026-03-11 02:50,intermediate,0,90,,,,120,210
+Holland,2026,20,gauge17,2026-03-15 19:30,intermediate,0,90,,,,270,210
+Holland,2026,20,gauge17,2026-03-22 09:55,intermediate,0,90,,,,120,210
+Holland,2026,20,gauge17,2026-03-26 19:30,intermediate,0,90,,,,180,210
+Holland,2026,20,gauge17,2026-03-26 20:30,intermediate,0,90,,,,330,210
+Holland,2026,20,gauge17,2026-03-31 04:45,intermediate,0,90,,,,330,210
+Holland,2026,20,gauge17,2026-03-31 05:55,intermediate,0,90,,,,300,210
+Holland,2026,20,gauge17,2026-03-31 09:25,intermediate,0,90,,,,330,210
+Holland,2026,20,gauge17,2026-03-31 19:00,gap,0,90,,,,210,210
+Holland,2026,20,gauge17,2026-04-04 01:15,intermediate,0,90,,,,90,210
+Holland,2026,20,gauge17,2026-04-04 02:15,intermediate,0,90,,,,270,210
+Holland,2026,20,gauge17,2026-04-04 03:15,intermediate,0,90,,,,270,210
+Holland,2026,20,gauge17,2026-04-04 04:15,intermediate,0,90,,,,150,210
+Holland,2026,20,gauge17,2026-04-04 05:15,intermediate,0,90,,,,210,210
+Holland,2026,20,gauge17,2026-04-04 07:20,intermediate,0,90,,,,90,210
+Holland,2026,20,gauge17,2026-04-15 00:40,late,350,90,,,,150,210
+Holland,2026,20,gauge17,2026-04-16 02:05,intermediate,0,90,,,,150,210
+Holland,2026,20,gauge17,2026-04-16 03:15,gap,0,90,,,,180,210
+Holland,2026,20,gauge17,2026-04-16 05:45,gap,0,90,,,,240,210
+Holland,2026,20,gauge17,2026-04-17 21:55,intermediate,0,90,,,,150,210
+Holland,2026,20,gauge17,2026-04-18 00:10,intermediate,0,90,,,,90,210
+Holland,2026,20,gauge17,2026-04-18 01:10,intermediate,0,90,,,,210,210
+Holland,2026,20,gauge17,2026-04-18 02:10,intermediate,0,90,,,,90,210
+Holland,2026,20,gauge17,2026-04-18 03:10,intermediate,0,90,,,,120,210
+Holland,2026,20,gauge17,2026-04-27 16:50,late,160,90,,,,90,210
+Holland,2026,20,gauge17,2026-04-27 17:50,late,100,90,,,,210,210
+Holland,2026,20,gauge17,2026-04-27 18:50,on_time,0,90,,,,180,210
+Holland,2026,20,gauge17,2026-05-12 15:35,intermediate,0,90,,,,90,210
+Holland,2026,20,gauge17,2026-05-12 17:05,intermediate,0,90,,,,120,210
+Holland,2026,20,gauge17,2026-05-16 09:00,intermediate,0,90,,,,270,210
+Holland,2026,20,gauge17,2026-05-16 11:00,intermediate,0,90,,,,210,210
+Holland,2026,20,gauge17,2026-05-16 12:05,intermediate,0,90,,,,180,210
+Holland,2026,20,gauge17,2026-05-16 13:05,intermediate,0,90,,,,180,210
+Holland,2026,20,gauge17,2026-05-17 11:25,gap,0,90,,,,90,210
+Holland,2026,20,gauge17,2026-05-18 11:20,quiet,0,90,,,,90,210
+Holland,2026,20,gauge17,2026-06-06 06:15,intermediate,0,90,,,,90,210
+Holland,2026,20,gauge17,2026-06-11 03:55,intermediate,0,90,,,,210,210
+Holland,2026,20,gauge17,2026-06-11 05:25,intermediate,0,90,,,,180,210
+Holland,2026,20,gauge17,2026-06-11 06:45,intermediate,0,90,,,,120,210
+Holland,2026,20,gauge17,2026-06-11 17:15,late,339,90,,,,90,210
+Holland,2026,20,gauge17,2026-06-11 18:15,late,279,90,,,,180,210
+Holland,2026,20,gauge17,2026-06-28 23:30,intermediate,0,90,,,,150,210
+Holland,2026,20,gauge17,2026-07-03 18:05,quiet,0,90,,,,210,210
+Holland,2026,20,gauge17,2026-07-27 16:40,intermediate,0,90,,,,120,210
+Holland,2026,20,gauge17,2026-07-27 17:40,intermediate,0,90,,,,210,210
+Holland,2026,20,gauge17,2026-07-27 18:40,intermediate,0,90,,,,300,210
+Holland,2026,20,gauge17,2026-07-27 19:45,intermediate,0,90,,,,90,210
+Holland,2026,20,gauge17,2026-08-11 14:55,intermediate,0,90,,,,330,210
+Holland,2026,20,gauge17,2026-08-11 16:00,intermediate,0,90,,,,150,210
+Holland,2026,20,gauge17,2026-09-03 18:30,quiet,0,90,,,,330,210
+Holland,2026,20,gauge17,2026-09-15 05:55,intermediate,0,90,,,,90,210
+Holland,2026,20,gauge17,2026-09-15 08:00,intermediate,0,90,,,,90,210
+Holland,2026,10,v07,2026-03-06 18:15,intermediate,0,90,,,,210,210
+Holland,2026,10,v07,2026-03-07 12:10,intermediate,0,90,,,,120,210
+Holland,2026,10,v07,2026-03-11 02:35,intermediate,0,90,,,,150,210
+Holland,2026,10,v07,2026-03-13 12:25,intermediate,0,90,,,,330,210
+Holland,2026,10,v07,2026-03-15 18:55,intermediate,0,90,,,,90,210
+Holland,2026,10,v07,2026-03-26 19:20,intermediate,0,90,,,,120,210
+Holland,2026,10,v07,2026-03-31 14:45,intermediate,0,90,,,,300,210
+Holland,2026,10,v07,2026-03-31 18:45,gap,0,90,,,,300,210
+Holland,2026,10,v07,2026-04-04 02:05,intermediate,0,90,,,,270,210
+Holland,2026,10,v07,2026-04-04 03:05,intermediate,0,90,,,,90,210
+Holland,2026,10,v07,2026-04-04 04:05,intermediate,0,90,,,,90,210
+Holland,2026,10,v07,2026-04-04 05:05,intermediate,0,90,,,,240,210
+Holland,2026,10,v07,2026-04-15 00:30,range,0,90,,,,150,210
+Holland,2026,10,v07,2026-04-16 01:55,intermediate,0,90,,,,180,210
+Holland,2026,10,v07,2026-04-16 03:05,intermediate,0,90,,,,240,210
+Holland,2026,10,v07,2026-04-16 05:35,gap,0,90,,,,240,210
+Holland,2026,10,v07,2026-04-18 00:00,intermediate,0,90,,,,90,210
+Holland,2026,10,v07,2026-04-18 01:00,intermediate,0,90,,,,330,210
+Holland,2026,10,v07,2026-04-18 02:00,intermediate,0,90,,,,90,210
+Holland,2026,10,v07,2026-04-18 03:00,intermediate,0,90,,,,120,210
+Holland,2026,10,v07,2026-04-18 04:55,intermediate,0,90,,,,270,210
+Holland,2026,10,v07,2026-04-27 16:40,late,170,90,,,,240,210
+Holland,2026,10,v07,2026-04-27 17:40,late,110,90,,,,210,210
+Holland,2026,10,v07,2026-04-27 18:40,on_time,0,90,,,,210,210
+Holland,2026,10,v07,2026-05-12 16:55,intermediate,0,90,,,,120,210
+Holland,2026,10,v07,2026-05-16 08:50,intermediate,0,90,,,,270,210
+Holland,2026,10,v07,2026-05-16 10:25,intermediate,0,90,,,,210,210
+Holland,2026,10,v07,2026-05-16 11:25,intermediate,0,90,,,,330,210
+Holland,2026,10,v07,2026-05-16 12:30,intermediate,0,90,,,,210,210
+Holland,2026,10,v07,2026-05-17 11:15,gap,0,90,,,,90,210
+Holland,2026,10,v07,2026-05-18 11:10,quiet,0,90,,,,90,210
+Holland,2026,10,v07,2026-06-06 06:05,intermediate,0,90,,,,90,210
+Holland,2026,10,v07,2026-06-11 03:45,intermediate,0,90,,,,210,210
+Holland,2026,10,v07,2026-06-11 05:15,intermediate,0,90,,,,210,210
+Holland,2026,10,v07,2026-06-11 17:05,late,349,90,,,,90,210
+Holland,2026,10,v07,2026-06-11 18:05,late,289,90,,,,180,210
+Holland,2026,10,v07,2026-07-03 17:55,quiet,0,90,,,,210,210
+Holland,2026,10,v07,2026-07-27 16:30,intermediate,0,90,,,,120,210
+Holland,2026,10,v07,2026-07-27 17:30,intermediate,0,90,,,,210,210
+Holland,2026,10,v07,2026-07-27 18:30,intermediate,0,90,,,,330,210
+Holland,2026,10,v07,2026-07-27 19:35,intermediate,0,90,,,,120,210
+Holland,2026,10,v07,2026-08-11 14:45,intermediate,0,90,,,,330,210
+Holland,2026,10,v07,2026-08-11 16:00,intermediate,0,90,,,,180,210
+Holland,2026,10,v07,2026-09-03 18:20,quiet,0,90,,,,330,210
+Holland,2026,10,v07,2026-09-15 07:50,intermediate,0,90,,,,90,210
+Holland,2026,20,v07,2026-03-07 07:40,intermediate,0,90,,,,270,210
+Holland,2026,20,v07,2026-03-07 12:20,intermediate,0,90,,,,120,210
+Holland,2026,20,v07,2026-03-11 01:50,intermediate,0,90,,,,300,210
+Holland,2026,20,v07,2026-03-11 02:50,intermediate,0,90,,,,120,210
+Holland,2026,20,v07,2026-03-15 19:30,intermediate,0,90,,,,270,210
+Holland,2026,20,v07,2026-03-22 09:55,intermediate,0,90,,,,120,210
+Holland,2026,20,v07,2026-03-26 19:30,intermediate,0,90,,,,180,210
+Holland,2026,20,v07,2026-03-31 14:55,intermediate,0,90,,,,300,210
+Holland,2026,20,v07,2026-03-31 19:00,gap,0,90,,,,210,210
+Holland,2026,20,v07,2026-04-04 01:15,intermediate,0,90,,,,90,210
+Holland,2026,20,v07,2026-04-04 02:15,intermediate,0,90,,,,270,210
+Holland,2026,20,v07,2026-04-04 03:15,intermediate,0,90,,,,270,210
+Holland,2026,20,v07,2026-04-04 04:15,intermediate,0,90,,,,150,210
+Holland,2026,20,v07,2026-04-04 05:15,intermediate,0,90,,,,210,210
+Holland,2026,20,v07,2026-04-04 07:20,intermediate,0,90,,,,90,210
+Holland,2026,20,v07,2026-04-15 00:40,late,350,90,,,,150,210
+Holland,2026,20,v07,2026-04-16 02:05,intermediate,0,90,,,,150,210
+Holland,2026,20,v07,2026-04-16 03:15,gap,0,90,,,,180,210
+Holland,2026,20,v07,2026-04-16 05:45,gap,0,90,,,,240,210
+Holland,2026,20,v07,2026-04-17 21:55,intermediate,0,90,,,,150,210
+Holland,2026,20,v07,2026-04-18 00:10,intermediate,0,90,,,,90,210
+Holland,2026,20,v07,2026-04-18 01:10,intermediate,0,90,,,,210,210
+Holland,2026,20,v07,2026-04-18 02:10,intermediate,0,90,,,,90,210
+Holland,2026,20,v07,2026-04-18 03:10,intermediate,0,90,,,,120,210
+Holland,2026,20,v07,2026-04-27 16:50,late,160,90,,,,90,210
+Holland,2026,20,v07,2026-04-27 17:50,late,100,90,,,,210,210
+Holland,2026,20,v07,2026-04-27 18:50,on_time,0,90,,,,180,210
+Holland,2026,20,v07,2026-05-12 15:35,intermediate,0,90,,,,90,210
+Holland,2026,20,v07,2026-05-12 17:05,intermediate,0,90,,,,120,210
+Holland,2026,20,v07,2026-05-16 09:00,intermediate,0,90,,,,270,210
+Holland,2026,20,v07,2026-05-16 11:00,intermediate,0,90,,,,210,210
+Holland,2026,20,v07,2026-05-16 12:05,intermediate,0,90,,,,180,210
+Holland,2026,20,v07,2026-05-16 13:05,intermediate,0,90,,,,180,210
+Holland,2026,20,v07,2026-05-17 11:25,gap,0,90,,,,90,210
+Holland,2026,20,v07,2026-05-18 11:20,quiet,0,90,,,,90,210
+Holland,2026,20,v07,2026-06-06 06:15,intermediate,0,90,,,,90,210
+Holland,2026,20,v07,2026-06-11 03:55,intermediate,0,90,,,,210,210
+Holland,2026,20,v07,2026-06-11 05:25,intermediate,0,90,,,,180,210
+Holland,2026,20,v07,2026-06-11 17:15,late,339,90,,,,90,210
+Holland,2026,20,v07,2026-06-11 18:15,late,279,90,,,,180,210
+Holland,2026,20,v07,2026-06-28 23:30,intermediate,0,90,,,,150,210
+Holland,2026,20,v07,2026-07-03 18:05,quiet,0,90,,,,210,210
+Holland,2026,20,v07,2026-07-27 16:40,intermediate,0,90,,,,120,210
+Holland,2026,20,v07,2026-07-27 17:40,intermediate,0,90,,,,210,210
+Holland,2026,20,v07,2026-07-27 18:40,intermediate,0,90,,,,300,210
+Holland,2026,20,v07,2026-07-27 19:45,intermediate,0,90,,,,90,210
+Holland,2026,20,v07,2026-08-11 14:55,intermediate,0,90,,,,330,210
+Holland,2026,20,v07,2026-08-11 16:00,intermediate,0,90,,,,150,210
+Holland,2026,20,v07,2026-09-03 18:30,quiet,0,90,,,,330,210
+Holland,2026,20,v07,2026-09-15 05:55,intermediate,0,90,,,,90,210
+Holland,2026,20,v07,2026-09-15 08:00,intermediate,0,90,,,,90,210
+Holland,2026,10,v09,2026-03-06 18:15,intermediate,0,90,,,,210,210
+Holland,2026,10,v09,2026-03-07 12:10,intermediate,0,90,,,,120,210
+Holland,2026,10,v09,2026-03-11 02:35,intermediate,0,90,,,,150,210
+Holland,2026,10,v09,2026-03-13 12:25,intermediate,0,90,,,,330,210
+Holland,2026,10,v09,2026-03-15 18:55,intermediate,0,90,,,,90,210
+Holland,2026,10,v09,2026-03-26 19:20,intermediate,0,90,,,,120,210
+Holland,2026,10,v09,2026-03-31 14:45,intermediate,0,90,,,,300,210
+Holland,2026,10,v09,2026-03-31 18:45,gap,0,90,,,,300,210
+Holland,2026,10,v09,2026-04-04 02:05,intermediate,0,90,,,,270,210
+Holland,2026,10,v09,2026-04-04 03:05,intermediate,0,90,,,,90,210
+Holland,2026,10,v09,2026-04-04 04:05,intermediate,0,90,,,,90,210
+Holland,2026,10,v09,2026-04-15 00:30,range,0,90,,,,150,210
+Holland,2026,10,v09,2026-04-16 01:55,intermediate,0,90,,,,180,210
+Holland,2026,10,v09,2026-04-16 03:05,intermediate,0,90,,,,240,210
+Holland,2026,10,v09,2026-04-16 05:35,gap,0,90,,,,240,210
+Holland,2026,10,v09,2026-04-18 00:00,intermediate,0,90,,,,90,210
+Holland,2026,10,v09,2026-04-18 01:00,intermediate,0,90,,,,330,210
+Holland,2026,10,v09,2026-04-18 02:00,intermediate,0,90,,,,90,210
+Holland,2026,10,v09,2026-04-18 03:00,intermediate,0,90,,,,120,210
+Holland,2026,10,v09,2026-04-18 04:55,intermediate,0,90,,,,270,210
+Holland,2026,10,v09,2026-04-27 16:40,late,170,90,,,,240,210
+Holland,2026,10,v09,2026-04-27 17:40,late,110,90,,,,210,210
+Holland,2026,10,v09,2026-04-27 18:40,on_time,0,90,,,,210,210
+Holland,2026,10,v09,2026-05-16 08:50,intermediate,0,90,,,,270,210
+Holland,2026,10,v09,2026-05-16 10:25,intermediate,0,90,,,,210,210
+Holland,2026,10,v09,2026-05-16 11:25,intermediate,0,90,,,,330,210
+Holland,2026,10,v09,2026-05-16 12:30,intermediate,0,90,,,,210,210
+Holland,2026,10,v09,2026-05-17 11:15,gap,0,90,,,,90,210
+Holland,2026,10,v09,2026-05-18 11:10,quiet,0,90,,,,90,210
+Holland,2026,10,v09,2026-06-06 06:05,intermediate,0,90,,,,90,210
+Holland,2026,10,v09,2026-06-11 03:45,intermediate,0,90,,,,210,210
+Holland,2026,10,v09,2026-06-11 05:15,intermediate,0,90,,,,210,210
+Holland,2026,10,v09,2026-06-11 17:05,late,349,90,,,,90,210
+Holland,2026,10,v09,2026-06-11 18:05,late,289,90,,,,180,210
+Holland,2026,10,v09,2026-07-03 17:55,quiet,0,90,,,,210,210
+Holland,2026,10,v09,2026-07-27 16:30,intermediate,0,90,,,,120,210
+Holland,2026,10,v09,2026-07-27 17:30,intermediate,0,90,,,,210,210
+Holland,2026,10,v09,2026-07-27 18:30,intermediate,0,90,,,,330,210
+Holland,2026,10,v09,2026-07-27 19:35,intermediate,0,90,,,,120,210
+Holland,2026,10,v09,2026-08-11 14:45,intermediate,0,90,,,,330,210
+Holland,2026,10,v09,2026-08-11 16:00,intermediate,0,90,,,,180,210
+Holland,2026,10,v09,2026-09-03 18:20,quiet,0,90,,,,330,210
+Holland,2026,10,v09,2026-09-15 07:50,intermediate,0,90,,,,90,210
+Holland,2026,20,v09,2026-03-07 07:40,intermediate,0,90,,,,270,210
+Holland,2026,20,v09,2026-03-07 12:20,intermediate,0,90,,,,120,210
+Holland,2026,20,v09,2026-03-11 01:50,intermediate,0,90,,,,300,210
+Holland,2026,20,v09,2026-03-11 02:50,intermediate,0,90,,,,120,210
+Holland,2026,20,v09,2026-03-15 19:30,intermediate,0,90,,,,270,210
+Holland,2026,20,v09,2026-03-22 09:55,intermediate,0,90,,,,120,210
+Holland,2026,20,v09,2026-03-26 19:30,intermediate,0,90,,,,180,210
+Holland,2026,20,v09,2026-03-31 14:55,intermediate,0,90,,,,300,210
+Holland,2026,20,v09,2026-03-31 19:00,gap,0,90,,,,210,210
+Holland,2026,20,v09,2026-04-04 01:15,intermediate,0,90,,,,90,210
+Holland,2026,20,v09,2026-04-04 02:15,intermediate,0,90,,,,270,210
+Holland,2026,20,v09,2026-04-04 03:15,intermediate,0,90,,,,270,210
+Holland,2026,20,v09,2026-04-04 04:15,intermediate,0,90,,,,150,210
+Holland,2026,20,v09,2026-04-04 07:20,intermediate,0,90,,,,90,210
+Holland,2026,20,v09,2026-04-15 00:40,late,350,90,,,,150,210
+Holland,2026,20,v09,2026-04-16 02:05,intermediate,0,90,,,,150,210
+Holland,2026,20,v09,2026-04-16 03:15,gap,0,90,,,,180,210
+Holland,2026,20,v09,2026-04-16 05:45,gap,0,90,,,,240,210
+Holland,2026,20,v09,2026-04-17 21:55,intermediate,0,90,,,,150,210
+Holland,2026,20,v09,2026-04-18 00:10,intermediate,0,90,,,,90,210
+Holland,2026,20,v09,2026-04-18 01:10,intermediate,0,90,,,,210,210
+Holland,2026,20,v09,2026-04-18 02:10,intermediate,0,90,,,,90,210
+Holland,2026,20,v09,2026-04-18 03:10,intermediate,0,90,,,,120,210
+Holland,2026,20,v09,2026-04-27 16:50,late,160,90,,,,90,210
+Holland,2026,20,v09,2026-04-27 17:50,late,100,90,,,,210,210
+Holland,2026,20,v09,2026-04-27 18:50,on_time,0,90,,,,180,210
+Holland,2026,20,v09,2026-05-12 15:35,intermediate,0,90,,,,90,210
+Holland,2026,20,v09,2026-05-12 17:05,intermediate,0,90,,,,120,210
+Holland,2026,20,v09,2026-05-16 09:00,intermediate,0,90,,,,270,210
+Holland,2026,20,v09,2026-05-16 11:00,intermediate,0,90,,,,210,210
+Holland,2026,20,v09,2026-05-16 12:05,intermediate,0,90,,,,180,210
+Holland,2026,20,v09,2026-05-16 13:05,intermediate,0,90,,,,180,210
+Holland,2026,20,v09,2026-05-17 11:25,gap,0,90,,,,90,210
+Holland,2026,20,v09,2026-05-18 11:20,quiet,0,90,,,,90,210
+Holland,2026,20,v09,2026-06-06 06:15,intermediate,0,90,,,,90,210
+Holland,2026,20,v09,2026-06-11 03:55,intermediate,0,90,,,,210,210
+Holland,2026,20,v09,2026-06-11 05:25,intermediate,0,90,,,,180,210
+Holland,2026,20,v09,2026-06-11 17:15,late,339,90,,,,90,210
+Holland,2026,20,v09,2026-06-11 18:15,late,279,90,,,,180,210
+Holland,2026,20,v09,2026-06-28 23:30,intermediate,0,90,,,,150,210
+Holland,2026,20,v09,2026-07-03 18:05,quiet,0,90,,,,210,210
+Holland,2026,20,v09,2026-07-27 16:40,intermediate,0,90,,,,120,210
+Holland,2026,20,v09,2026-07-27 17:40,intermediate,0,90,,,,210,210
+Holland,2026,20,v09,2026-07-27 18:40,intermediate,0,90,,,,300,210
+Holland,2026,20,v09,2026-07-27 19:45,intermediate,0,90,,,,90,210
+Holland,2026,20,v09,2026-08-11 14:55,intermediate,0,90,,,,330,210
+Holland,2026,20,v09,2026-08-11 16:00,intermediate,0,90,,,,150,210
+Holland,2026,20,v09,2026-09-03 18:30,quiet,0,90,,,,330,210
+Holland,2026,20,v09,2026-09-15 05:55,intermediate,0,90,,,,90,210
+Holland,2026,20,v09,2026-09-15 08:00,intermediate,0,90,,,,90,210
+Port Inland,2022,10,gauge17,2022-03-06 00:55,intermediate,0,90,,,,210,210
+Port Inland,2022,10,gauge17,2022-03-06 03:25,intermediate,0,90,,,,330,210
+Port Inland,2022,10,gauge17,2022-03-06 05:25,intermediate,0,90,,,,210,210
+Port Inland,2022,10,gauge17,2022-03-06 06:25,intermediate,0,90,,,,330,210
+Port Inland,2022,10,gauge17,2022-03-07 09:35,intermediate,0,90,,,,270,210
+Port Inland,2022,10,gauge17,2022-05-10 06:55,intermediate,0,90,,,,330,210
+Port Inland,2022,10,gauge17,2022-05-20 06:40,intermediate,0,90,90,,,150,210
+Port Inland,2022,10,gauge17,2022-06-13 22:15,intermediate,0,90,,,,300,210
+Port Inland,2022,10,gauge17,2022-07-11 16:05,intermediate,0,90,,,,330,210
+Port Inland,2022,10,gauge17,2022-07-23 21:35,quiet,0,90,,,,300,210
+Port Inland,2022,10,gauge17,2022-07-24 08:35,intermediate,0,90,,,,300,210
+Port Inland,2022,10,gauge17,2022-07-24 09:55,intermediate,0,90,,,,90,210
+Port Inland,2022,10,gauge17,2022-10-13 00:20,intermediate,0,90,,,,330,210
+Port Inland,2022,10,gauge17,2022-11-04 19:55,intermediate,0,90,,,,180,210
+Port Inland,2022,10,gauge17,2022-11-04 20:55,intermediate,0,90,,,,330,210
+Port Inland,2022,20,gauge17,2022-03-06 01:05,intermediate,0,90,,,,210,210
+Port Inland,2022,20,gauge17,2022-03-06 02:05,intermediate,0,90,,,,150,210
+Port Inland,2022,20,gauge17,2022-03-06 05:35,intermediate,0,90,,,,330,210
+Port Inland,2022,20,gauge17,2022-03-06 06:35,intermediate,0,90,,,,330,210
+Port Inland,2022,20,gauge17,2022-03-07 09:45,intermediate,0,90,,,,240,210
+Port Inland,2022,20,gauge17,2022-05-10 07:05,intermediate,0,90,,,,330,210
+Port Inland,2022,20,gauge17,2022-05-20 05:50,intermediate,0,90,90,,,270,210
+Port Inland,2022,20,gauge17,2022-05-20 06:50,intermediate,0,90,90,,,120,210
+Port Inland,2022,20,gauge17,2022-06-13 20:45,intermediate,0,90,,,,150,210
+Port Inland,2022,20,gauge17,2022-06-13 22:00,intermediate,0,90,,,,330,210
+Port Inland,2022,20,gauge17,2022-06-13 23:05,intermediate,0,90,,,,270,210
+Port Inland,2022,20,gauge17,2022-06-14 00:15,intermediate,0,90,,,,150,210
+Port Inland,2022,20,gauge17,2022-07-11 16:15,intermediate,0,90,,,,300,210
+Port Inland,2022,20,gauge17,2022-07-24 08:45,intermediate,0,90,,,,300,210
+Port Inland,2022,20,gauge17,2022-07-24 10:05,intermediate,0,90,,,,330,210
+Port Inland,2022,20,gauge17,2022-10-13 00:30,intermediate,0,90,,,,330,210
+Port Inland,2022,20,gauge17,2022-11-04 20:05,intermediate,0,90,,,,180,210
+Port Inland,2023,10,gauge17,2023-03-23 10:55,quiet,0,90,,,,330,210
+Port Inland,2023,10,gauge17,2023-04-04 18:05,intermediate,0,90,,,,300,210
+Port Inland,2023,10,gauge17,2023-04-04 19:05,intermediate,0,90,,,,240,210
+Port Inland,2023,10,gauge17,2023-04-04 20:05,intermediate,0,90,,,,330,210
+Port Inland,2023,10,gauge17,2023-04-05 04:00,late,276,90,,,,330,210
+Port Inland,2023,10,gauge17,2023-04-20 10:45,late,201,90,,,,300,210
+Port Inland,2023,10,gauge17,2023-04-20 11:45,late,141,90,,,,120,210
+Port Inland,2023,10,gauge17,2023-04-20 13:00,on_time,0,90,,,,120,210
+Port Inland,2023,10,gauge17,2023-07-28 05:30,intermediate,0,90,,,,300,210
+Port Inland,2023,10,gauge17,2023-07-28 06:40,intermediate,0,90,,,,120,210
+Port Inland,2023,10,gauge17,2023-07-29 03:35,intermediate,0,90,,,,300,210
+Port Inland,2023,10,gauge17,2023-07-29 04:35,intermediate,0,90,,,,330,210
+Port Inland,2023,10,gauge17,2023-07-29 05:35,intermediate,0,90,,,,120,210
+Port Inland,2023,10,gauge17,2023-10-24 13:10,intermediate,0,90,,,,120,210
+Port Inland,2023,20,gauge17,2023-03-23 11:05,quiet,0,90,,,,330,210
+Port Inland,2023,20,gauge17,2023-04-04 17:15,intermediate,0,90,,,,210,210
+Port Inland,2023,20,gauge17,2023-04-04 18:15,intermediate,0,90,,,,300,210
+Port Inland,2023,20,gauge17,2023-04-04 19:15,intermediate,0,90,,,,330,210
+Port Inland,2023,20,gauge17,2023-04-04 20:15,intermediate,0,90,,,,330,210
+Port Inland,2023,20,gauge17,2023-04-05 04:35,late,241,90,,,,120,210
+Port Inland,2023,20,gauge17,2023-04-19 21:05,intermediate,0,90,,,,330,210
+Port Inland,2023,20,gauge17,2023-04-20 11:15,late,171,90,,,,120,210
+Port Inland,2023,20,gauge17,2023-04-20 12:15,late,111,90,,,,90,210
+Port Inland,2023,20,gauge17,2023-04-20 13:15,on_time,0,90,,90,90,120,210
+Port Inland,2023,20,gauge17,2023-07-28 05:40,intermediate,0,90,,,,300,210
+Port Inland,2023,20,gauge17,2023-07-28 06:50,intermediate,0,90,,,,90,210
+Port Inland,2023,20,gauge17,2023-07-29 03:45,intermediate,0,90,,,,330,210
+Port Inland,2023,20,gauge17,2023-07-29 04:45,intermediate,0,90,,,,330,210
+Port Inland,2023,20,gauge17,2023-07-29 05:45,intermediate,0,90,,,,90,210
+Port Inland,2024,10,gauge17,2024-04-16 23:25,intermediate,0,90,,,,210,210
+Port Inland,2024,10,gauge17,2024-04-17 03:55,intermediate,0,90,,,,210,210
+Port Inland,2024,10,gauge17,2024-05-21 21:20,intermediate,0,90,,,,150,210
+Port Inland,2024,10,gauge17,2024-05-21 22:20,intermediate,0,90,,,,120,210
+Port Inland,2024,10,gauge17,2024-05-22 00:40,late,230,90,,,,300,210
+Port Inland,2024,10,gauge17,2024-05-22 01:50,late,160,90,,,,300,210
+Port Inland,2024,10,gauge17,2024-05-22 02:50,late,100,90,,,,240,210
+Port Inland,2024,10,gauge17,2024-05-22 03:50,on_time,0,90,,,,240,210
+Port Inland,2024,10,gauge17,2024-05-22 04:50,repeat,0,90,,90,90,120,210
+Port Inland,2024,10,gauge17,2024-05-24 19:55,intermediate,0,90,,,,330,210
+Port Inland,2024,10,gauge17,2024-06-25 06:40,late,326,90,,,,150,210
+Port Inland,2024,10,gauge17,2024-06-25 07:40,late,266,90,,,,120,210
+Port Inland,2024,10,gauge17,2024-06-25 08:40,late,206,90,,,,120,210
+Port Inland,2024,10,gauge17,2024-06-25 09:40,late,146,90,,,,120,210
+Port Inland,2024,10,gauge17,2024-06-25 11:00,on_time,0,90,,,,330,210
+Port Inland,2024,10,gauge17,2024-07-14 14:30,quiet,0,90,,,,300,210
+Port Inland,2024,10,gauge17,2024-08-06 04:20,intermediate,0,90,,,,240,210
+Port Inland,2024,10,gauge17,2024-08-06 08:30,intermediate,0,90,,,,330,210
+Port Inland,2024,10,gauge17,2024-08-27 15:50,intermediate,0,90,,,,300,210
+Port Inland,2024,10,gauge17,2024-08-27 17:20,intermediate,0,90,,,,120,210
+Port Inland,2024,10,gauge17,2024-10-25 05:40,quiet,0,90,,,,180,210
+Port Inland,2024,10,gauge17,2024-10-25 06:45,quiet,0,90,,,,330,210
+Port Inland,2024,10,gauge17,2024-10-31 07:30,intermediate,0,90,,,,180,210
+Port Inland,2024,10,gauge17,2024-10-31 09:55,intermediate,0,90,,,,270,210
+Port Inland,2024,20,gauge17,2024-04-17 02:25,intermediate,0,90,,,,210,210
+Port Inland,2024,20,gauge17,2024-05-21 21:45,intermediate,0,90,,,,90,210
+Port Inland,2024,20,gauge17,2024-05-22 00:50,late,220,90,,,,300,210
+Port Inland,2024,20,gauge17,2024-05-22 02:00,late,150,90,,,,240,210
+Port Inland,2024,20,gauge17,2024-05-22 03:00,late,90,90,,,,240,210
+Port Inland,2024,20,gauge17,2024-05-22 04:00,on_time,0,90,,,,240,210
+Port Inland,2024,20,gauge17,2024-05-24 20:15,intermediate,0,90,,,,330,210
+Port Inland,2024,20,gauge17,2024-06-13 22:40,quiet,0,90,,,,210,210
+Port Inland,2024,20,gauge17,2024-06-25 06:50,late,316,90,,,,120,210
+Port Inland,2024,20,gauge17,2024-06-25 07:50,late,256,90,,,,120,210
+Port Inland,2024,20,gauge17,2024-06-25 08:50,late,196,90,,,,120,210
+Port Inland,2024,20,gauge17,2024-06-25 09:55,late,131,90,,,,330,210
+Port Inland,2024,20,gauge17,2024-06-25 10:55,on_time,0,90,,90,,90,210
+Port Inland,2024,20,gauge17,2024-06-25 11:55,repeat,0,90,,,,210,210
+Port Inland,2024,20,gauge17,2024-07-14 14:40,quiet,0,90,,,,300,210
+Port Inland,2024,20,gauge17,2024-07-16 03:10,intermediate,0,90,,,,120,210
+Port Inland,2024,20,gauge17,2024-08-06 04:30,intermediate,0,90,,,,240,210
+Port Inland,2024,20,gauge17,2024-08-06 08:40,intermediate,0,90,,,,330,210
+Port Inland,2024,20,gauge17,2024-08-27 15:40,intermediate,0,90,,,,330,210
+Port Inland,2024,20,gauge17,2024-10-25 05:50,quiet,0,90,,,,330,210
+Port Inland,2024,20,gauge17,2024-10-25 06:55,quiet,0,90,,,,330,210
+Port Inland,2024,20,gauge17,2024-10-31 07:40,intermediate,0,90,,,,180,210
+Port Inland,2024,20,gauge17,2024-10-31 14:20,intermediate,0,90,,,,330,210
+Port Inland,2025,10,gauge17,2025-03-20 00:15,intermediate,0,90,,,,150,210
+Port Inland,2025,10,gauge17,2025-07-24 01:05,intermediate,0,90,,,,120,210
+Port Inland,2025,10,gauge17,2025-08-09 20:40,intermediate,0,90,,,,300,210
+Port Inland,2025,10,gauge17,2025-08-16 18:50,intermediate,0,90,,,,330,210
+Port Inland,2025,20,gauge17,2025-03-20 00:25,intermediate,0,90,,,,150,210
+Port Inland,2025,20,gauge17,2025-07-24 01:15,intermediate,0,90,,,,120,210
+Port Inland,2025,20,gauge17,2025-08-09 20:50,intermediate,0,90,,,,300,210
+Port Inland,2025,20,gauge17,2025-08-16 19:00,intermediate,0,90,,,,330,210
+Port Inland,2026,10,gauge17,2026-03-15 15:10,intermediate,0,90,,,,150,210
+Port Inland,2026,10,gauge17,2026-03-15 19:10,intermediate,0,90,,,,150,210
+Port Inland,2026,10,gauge17,2026-03-22 10:55,intermediate,0,90,,,,300,210
+Port Inland,2026,10,gauge17,2026-03-26 22:45,intermediate,0,90,,,,180,210
+Port Inland,2026,10,gauge17,2026-03-31 15:00,intermediate,0,90,90,90,90,150,210
+Port Inland,2026,10,gauge17,2026-04-04 01:25,intermediate,0,90,,,,270,210
+Port Inland,2026,10,gauge17,2026-04-04 07:30,intermediate,0,90,,,,240,210
+Port Inland,2026,10,gauge17,2026-04-16 02:00,intermediate,0,90,,,,330,210
+Port Inland,2026,10,gauge17,2026-04-18 02:50,intermediate,0,90,,,,150,210
+Port Inland,2026,10,gauge17,2026-05-12 14:30,intermediate,0,90,,,,240,210
+Port Inland,2026,10,gauge17,2026-05-16 07:55,intermediate,0,90,,,,330,210
+Port Inland,2026,10,gauge17,2026-05-16 12:30,intermediate,0,90,,,,240,210
+Port Inland,2026,10,gauge17,2026-05-17 16:50,intermediate,0,90,,,,150,210
+Port Inland,2026,10,gauge17,2026-05-17 18:20,intermediate,0,90,,,,330,210
+Port Inland,2026,10,gauge17,2026-05-18 07:00,intermediate,0,90,,,,240,210
+Port Inland,2026,10,gauge17,2026-05-19 11:05,intermediate,0,90,,,,330,210
+Port Inland,2026,10,gauge17,2026-06-11 17:05,intermediate,0,90,,,,150,210
+Port Inland,2026,10,gauge17,2026-06-11 18:05,intermediate,0,90,,,,270,210
+Port Inland,2026,10,gauge17,2026-06-11 19:05,intermediate,0,90,,,,330,210
+Port Inland,2026,10,gauge17,2026-06-17 15:00,intermediate,0,90,,,,300,210
+Port Inland,2026,10,gauge17,2026-06-17 16:00,intermediate,0,90,,,,210,210
+Port Inland,2026,10,gauge17,2026-06-17 20:25,intermediate,0,90,,,,330,210
+Port Inland,2026,10,gauge17,2026-07-02 05:25,intermediate,0,90,,,,270,210
+Port Inland,2026,10,gauge17,2026-08-11 15:30,intermediate,0,90,,,,330,210
+Port Inland,2026,20,gauge17,2026-03-07 07:55,intermediate,0,90,,,,300,210
+Port Inland,2026,20,gauge17,2026-03-15 15:20,intermediate,0,90,,,,120,210
+Port Inland,2026,20,gauge17,2026-03-15 19:20,intermediate,0,90,,,,150,210
+Port Inland,2026,20,gauge17,2026-03-22 09:40,intermediate,0,90,,,,240,210
+Port Inland,2026,20,gauge17,2026-03-22 11:15,intermediate,0,90,,,,90,210
+Port Inland,2026,20,gauge17,2026-03-31 15:00,intermediate,0,90,90,90,90,150,210
+Port Inland,2026,20,gauge17,2026-04-04 07:30,intermediate,0,90,,90,,120,210
+Port Inland,2026,20,gauge17,2026-04-14 04:30,intermediate,0,90,,,,330,210
+Port Inland,2026,20,gauge17,2026-04-18 01:55,intermediate,0,90,,,,120,210
+Port Inland,2026,20,gauge17,2026-04-18 03:00,intermediate,0,90,,,90,150,210
+Port Inland,2026,20,gauge17,2026-05-12 14:40,intermediate,0,90,,,,240,210
+Port Inland,2026,20,gauge17,2026-05-16 12:40,intermediate,0,90,,,,210,210
+Port Inland,2026,20,gauge17,2026-05-17 17:00,intermediate,0,90,,,,150,210
+Port Inland,2026,20,gauge17,2026-05-18 07:10,intermediate,0,90,,,,210,210
+Port Inland,2026,20,gauge17,2026-05-18 11:30,late,204,90,,,,330,210
+Port Inland,2026,20,gauge17,2026-05-19 11:15,intermediate,0,90,,,,330,210
+Port Inland,2026,20,gauge17,2026-06-11 17:15,intermediate,0,90,,,,150,210
+Port Inland,2026,20,gauge17,2026-06-11 18:15,intermediate,0,90,,,,270,210
+Port Inland,2026,20,gauge17,2026-06-11 19:15,intermediate,0,90,,,,300,210
+Port Inland,2026,20,gauge17,2026-06-11 21:30,late,246,90,,,,330,210
+Port Inland,2026,20,gauge17,2026-06-17 15:10,intermediate,0,90,,,,300,210
+Port Inland,2026,20,gauge17,2026-06-17 16:10,intermediate,0,90,,,,210,210
+Port Inland,2026,20,gauge17,2026-06-17 20:45,intermediate,0,90,,,,330,210
+Port Inland,2026,20,gauge17,2026-07-02 05:35,intermediate,0,90,,,,270,210
+Port Inland,2026,20,gauge17,2026-08-11 15:40,intermediate,0,90,,,,330,210
+Calumet Harbor,2022,10,gauge17,2022-03-05 17:15,intermediate,0,90,,,90,300,210
+Calumet Harbor,2022,10,gauge17,2022-03-05 22:20,intermediate,0,90,90,90,90,270,210
+Calumet Harbor,2022,10,gauge17,2022-03-06 05:10,late,230,90,90,90,90,300,210
+Calumet Harbor,2022,10,gauge17,2022-03-06 06:10,late,170,90,90,90,90,330,210
+Calumet Harbor,2022,10,gauge17,2022-03-07 10:45,late,183,90,90,90,90,180,210
+Calumet Harbor,2022,10,gauge17,2022-03-30 09:25,intermediate,0,90,,,,240,210
+Calumet Harbor,2022,10,gauge17,2022-03-30 10:25,intermediate,0,90,,,90,330,210
+Calumet Harbor,2022,10,gauge17,2022-03-30 11:25,intermediate,0,90,,,,330,210
+Calumet Harbor,2022,10,gauge17,2022-05-08 22:05,range,0,90,90,90,90,300,210
+Calumet Harbor,2022,10,gauge17,2022-05-20 06:45,intermediate,0,90,90,90,90,300,210
+Calumet Harbor,2022,10,gauge17,2022-05-28 19:35,intermediate,0,90,90,90,90,210,210
+Calumet Harbor,2022,10,gauge17,2022-05-29 21:40,intermediate,0,90,,,,330,210
+Calumet Harbor,2022,10,gauge17,2022-06-08 19:25,intermediate,0,90,,,,210,210
+Calumet Harbor,2022,10,gauge17,2022-06-13 19:25,late,239,90,,90,,120,210
+Calumet Harbor,2022,10,gauge17,2022-06-16 00:40,gap,0,90,90,90,90,330,210
+Calumet Harbor,2022,10,gauge17,2022-06-16 01:40,gap,0,90,,,,330,210
+Calumet Harbor,2022,10,gauge17,2022-06-25 16:05,intermediate,0,90,,,,180,210
+Calumet Harbor,2022,10,gauge17,2022-06-25 17:35,intermediate,0,90,,90,90,210,210
+Calumet Harbor,2022,10,gauge17,2022-06-25 18:40,intermediate,0,90,90,90,90,270,210
+Calumet Harbor,2022,10,gauge17,2022-07-04 21:40,intermediate,0,90,,,,210,210
+Calumet Harbor,2022,10,gauge17,2022-07-06 01:05,intermediate,0,90,,,,210,210
+Calumet Harbor,2022,10,gauge17,2022-07-06 05:30,intermediate,0,90,90,90,90,300,210
+Calumet Harbor,2022,10,gauge17,2022-07-10 23:25,late,239,90,,,90,210,210
+Calumet Harbor,2022,10,gauge17,2022-07-11 00:25,late,179,90,,90,90,330,210
+Calumet Harbor,2022,10,gauge17,2022-07-11 01:25,late,119,90,90,90,90,240,210
+Calumet Harbor,2022,10,gauge17,2022-07-11 02:30,on_time,0,90,90,,90,330,210
+Calumet Harbor,2022,10,gauge17,2022-07-15 14:30,intermediate,0,90,,90,90,270,210
+Calumet Harbor,2022,10,gauge17,2022-07-15 15:50,intermediate,0,90,,,,300,210
+Calumet Harbor,2022,10,gauge17,2022-07-15 16:55,intermediate,0,90,,90,90,180,210
+Calumet Harbor,2022,10,gauge17,2022-07-23 09:55,late,335,90,90,90,90,240,210
+Calumet Harbor,2022,10,gauge17,2022-08-29 18:20,intermediate,0,90,,,,300,210
+Calumet Harbor,2022,10,gauge17,2022-08-29 19:30,intermediate,0,90,,90,,120,210
+Calumet Harbor,2022,10,gauge17,2022-09-20 13:45,late,297,90,,,,300,210
+Calumet Harbor,2022,10,gauge17,2022-09-20 15:15,late,207,90,90,90,90,270,210
+Calumet Harbor,2022,10,gauge17,2022-09-26 01:15,repeat,0,90,,,,150,210
+Calumet Harbor,2022,10,gauge17,2022-10-13 02:05,intermediate,0,90,,,,210,210
+Calumet Harbor,2022,20,gauge17,2022-03-05 17:25,intermediate,0,90,90,90,90,330,210
+Calumet Harbor,2022,20,gauge17,2022-03-05 21:05,intermediate,0,90,90,90,90,330,210
+Calumet Harbor,2022,20,gauge17,2022-03-05 22:35,intermediate,0,90,90,90,90,270,210
+Calumet Harbor,2022,20,gauge17,2022-03-06 05:20,late,220,90,90,,,330,210
+Calumet Harbor,2022,20,gauge17,2022-03-06 06:20,late,160,90,90,90,90,300,210
+Calumet Harbor,2022,20,gauge17,2022-03-07 10:55,late,173,90,90,90,90,180,210
+Calumet Harbor,2022,20,gauge17,2022-03-30 10:35,intermediate,0,90,,,90,330,210
+Calumet Harbor,2022,20,gauge17,2022-03-30 11:35,intermediate,0,90,,,,330,210
+Calumet Harbor,2022,20,gauge17,2022-05-28 19:45,intermediate,0,90,90,90,90,210,210
+Calumet Harbor,2022,20,gauge17,2022-06-08 19:40,intermediate,0,90,,90,,150,210
+Calumet Harbor,2022,20,gauge17,2022-06-13 19:45,late,219,90,,90,90,300,210
+Calumet Harbor,2022,20,gauge17,2022-06-13 20:45,late,159,90,90,,,330,210
+Calumet Harbor,2022,20,gauge17,2022-06-15 22:40,gap,0,90,90,,,330,210
+Calumet Harbor,2022,20,gauge17,2022-06-15 23:50,gap,0,90,90,,,330,210
+Calumet Harbor,2022,20,gauge17,2022-06-16 00:50,gap,0,90,90,90,90,240,210
+Calumet Harbor,2022,20,gauge17,2022-06-16 01:50,gap,0,90,,,,330,210
+Calumet Harbor,2022,20,gauge17,2022-06-25 17:05,intermediate,0,90,,,,330,210
+Calumet Harbor,2022,20,gauge17,2022-06-25 18:05,intermediate,0,90,90,90,90,210,210
+Calumet Harbor,2022,20,gauge17,2022-07-04 21:50,intermediate,0,90,,,,180,210
+Calumet Harbor,2022,20,gauge17,2022-07-06 01:15,intermediate,0,90,90,90,,180,210
+Calumet Harbor,2022,20,gauge17,2022-07-06 05:40,intermediate,0,90,90,90,90,300,210
+Calumet Harbor,2022,20,gauge17,2022-07-10 22:40,late,284,90,90,90,90,330,210
+Calumet Harbor,2022,20,gauge17,2022-07-10 23:40,late,224,90,,90,90,270,210
+Calumet Harbor,2022,20,gauge17,2022-07-11 00:40,late,164,90,90,90,90,300,210
+Calumet Harbor,2022,20,gauge17,2022-07-11 01:40,late,104,90,90,90,90,240,210
+Calumet Harbor,2022,20,gauge17,2022-07-11 02:40,on_time,0,90,90,90,90,330,210
+Calumet Harbor,2022,20,gauge17,2022-07-15 14:40,intermediate,0,90,90,90,90,270,210
+Calumet Harbor,2022,20,gauge17,2022-07-15 16:00,intermediate,0,90,,,,330,210
+Calumet Harbor,2022,20,gauge17,2022-07-15 17:05,intermediate,0,90,,90,90,180,210
+Calumet Harbor,2022,20,gauge17,2022-09-20 14:55,late,227,90,,90,90,210,210
+Calumet Harbor,2022,20,gauge17,2022-11-04 21:25,intermediate,0,90,,,,330,210
+Calumet Harbor,2023,10,gauge17,2023-03-06 02:30,late,312,90,90,90,90,270,210
+Calumet Harbor,2023,10,gauge17,2023-03-06 03:30,late,252,90,90,90,90,330,210
+Calumet Harbor,2023,10,gauge17,2023-03-23 09:15,late,273,90,90,90,90,330,210
+Calumet Harbor,2023,10,gauge17,2023-04-19 16:55,late,257,90,90,90,90,270,210
+Calumet Harbor,2023,10,gauge17,2023-04-19 17:55,late,197,90,90,90,90,330,210
+Calumet Harbor,2023,10,gauge17,2023-05-08 00:25,intermediate,0,90,90,,,180,210
+Calumet Harbor,2023,10,gauge17,2023-05-08 01:25,intermediate,0,90,90,90,90,270,210
+Calumet Harbor,2023,10,gauge17,2023-05-08 02:25,intermediate,0,90,90,90,90,150,210
+Calumet Harbor,2023,10,gauge17,2023-07-26 15:45,intermediate,0,90,90,,,330,210
+Calumet Harbor,2023,10,gauge17,2023-07-26 17:05,intermediate,0,90,90,,90,330,210
+Calumet Harbor,2023,10,gauge17,2023-07-28 06:35,intermediate,0,90,,90,,180,210
+Calumet Harbor,2023,10,gauge17,2023-08-12 04:45,short,0,90,,90,90,180,210
+Calumet Harbor,2023,10,gauge17,2023-08-12 05:45,short,0,90,,90,,180,210
+Calumet Harbor,2023,10,gauge17,2023-10-23 15:40,intermediate,0,90,,,,330,210
+Calumet Harbor,2023,10,gauge17,2023-11-06 10:50,late,262,90,90,90,90,300,210
+Calumet Harbor,2023,20,gauge17,2023-03-06 02:40,late,302,90,90,90,90,240,210
+Calumet Harbor,2023,20,gauge17,2023-03-06 03:40,late,242,90,90,90,90,330,210
+Calumet Harbor,2023,20,gauge17,2023-03-23 09:25,late,263,90,90,90,90,300,210
+Calumet Harbor,2023,20,gauge17,2023-04-19 14:50,intermediate,0,90,90,90,90,330,210
+Calumet Harbor,2023,20,gauge17,2023-04-19 16:50,late,262,90,90,90,90,330,210
+Calumet Harbor,2023,20,gauge17,2023-04-19 17:50,late,202,90,90,90,90,300,210
+Calumet Harbor,2023,20,gauge17,2023-05-08 00:50,intermediate,0,90,90,90,90,240,210
+Calumet Harbor,2023,20,gauge17,2023-05-08 02:10,intermediate,0,90,90,90,90,120,210
+Calumet Harbor,2023,20,gauge17,2023-07-26 13:50,intermediate,0,90,90,90,90,330,210
+Calumet Harbor,2023,20,gauge17,2023-07-26 16:25,intermediate,0,90,90,90,90,270,210
+Calumet Harbor,2023,20,gauge17,2023-07-26 17:25,intermediate,0,90,90,90,90,330,210
+Calumet Harbor,2023,20,gauge17,2023-07-28 05:40,intermediate,0,90,90,,,300,210
+Calumet Harbor,2023,20,gauge17,2023-07-28 06:45,intermediate,0,90,90,90,,180,210
+Calumet Harbor,2023,20,gauge17,2023-07-28 08:10,intermediate,0,90,90,,,330,210
+Calumet Harbor,2023,20,gauge17,2023-08-12 04:55,short,0,90,,90,,180,210
+Calumet Harbor,2023,20,gauge17,2023-08-12 05:55,short,0,90,90,90,90,180,210
+Calumet Harbor,2023,20,gauge17,2023-10-23 16:25,intermediate,0,90,,,,270,210
+Calumet Harbor,2023,20,gauge17,2023-11-06 11:05,late,247,90,90,,,150,210
+Calumet Harbor,2024,10,gauge17,2024-03-05 00:05,intermediate,0,90,,,,210,210
+Calumet Harbor,2024,10,gauge17,2024-03-05 05:10,intermediate,0,90,90,90,90,300,210
+Calumet Harbor,2024,10,gauge17,2024-03-05 06:10,intermediate,0,90,90,90,90,240,210
+Calumet Harbor,2024,10,gauge17,2024-03-05 08:15,intermediate,0,90,90,90,90,210,210
+Calumet Harbor,2024,10,gauge17,2024-03-24 22:15,intermediate,0,90,90,90,,300,210
+Calumet Harbor,2024,10,gauge17,2024-03-24 23:20,intermediate,0,90,90,,,330,210
+Calumet Harbor,2024,10,gauge17,2024-04-01 18:10,late,350,90,90,90,90,210,210
+Calumet Harbor,2024,10,gauge17,2024-04-01 19:10,late,290,90,90,90,90,300,210
+Calumet Harbor,2024,10,gauge17,2024-04-17 02:15,intermediate,0,90,90,90,,300,210
+Calumet Harbor,2024,10,gauge17,2024-04-24 01:45,intermediate,0,90,90,90,90,210,210
+Calumet Harbor,2024,10,gauge17,2024-05-07 20:40,intermediate,0,90,90,90,90,300,210
+Calumet Harbor,2024,10,gauge17,2024-05-11 04:00,late,138,90,,,90,240,210
+Calumet Harbor,2024,10,gauge17,2024-05-11 05:25,on_time,0,90,90,90,90,150,210
+Calumet Harbor,2024,10,gauge17,2024-05-20 17:40,intermediate,0,90,90,90,90,300,210
+Calumet Harbor,2024,10,gauge17,2024-06-13 13:15,late,273,90,90,90,90,180,210
+Calumet Harbor,2024,10,gauge17,2024-06-23 03:35,late,169,90,90,90,,120,210
+Calumet Harbor,2024,10,gauge17,2024-06-25 02:35,short,0,90,90,90,90,240,210
+Calumet Harbor,2024,10,gauge17,2024-06-25 04:15,short,0,90,90,90,90,90,210
+Calumet Harbor,2024,10,gauge17,2024-06-25 05:15,short,0,90,90,90,90,150,210
+Calumet Harbor,2024,10,gauge17,2024-10-12 20:40,late,242,90,,,,240,210
+Calumet Harbor,2024,10,gauge17,2024-10-12 21:50,late,172,90,,,,330,210
+Calumet Harbor,2024,10,gauge17,2024-10-12 22:55,late,107,90,90,90,90,330,210
+Calumet Harbor,2024,10,gauge17,2024-10-25 06:45,on_time,0,90,,,90,330,210
+Calumet Harbor,2024,10,gauge17,2024-10-25 07:45,repeat,0,90,90,90,90,270,210
+Calumet Harbor,2024,10,gauge17,2024-10-31 14:10,late,224,90,,,,180,210
+Calumet Harbor,2024,20,gauge17,2024-03-05 00:15,intermediate,0,90,,,,210,210
+Calumet Harbor,2024,20,gauge17,2024-03-05 05:20,intermediate,0,90,90,90,90,300,210
+Calumet Harbor,2024,20,gauge17,2024-03-05 06:20,intermediate,0,90,90,90,90,240,210
+Calumet Harbor,2024,20,gauge17,2024-03-24 22:25,intermediate,0,90,90,90,90,300,210
+Calumet Harbor,2024,20,gauge17,2024-03-24 23:30,intermediate,0,90,90,90,,330,210
+Calumet Harbor,2024,20,gauge17,2024-04-01 18:20,late,340,90,90,90,90,180,210
+Calumet Harbor,2024,20,gauge17,2024-04-01 19:20,late,280,90,90,90,90,240,210
+Calumet Harbor,2024,20,gauge17,2024-04-17 02:25,intermediate,0,90,90,,,270,210
+Calumet Harbor,2024,20,gauge17,2024-04-24 01:55,intermediate,0,90,90,90,90,210,210
+Calumet Harbor,2024,20,gauge17,2024-05-11 03:45,late,153,90,,,90,300,210
+Calumet Harbor,2024,20,gauge17,2024-05-21 19:05,intermediate,0,90,90,,,330,210
+Calumet Harbor,2024,20,gauge17,2024-05-24 19:55,intermediate,0,90,90,90,90,330,210
+Calumet Harbor,2024,20,gauge17,2024-06-25 02:45,short,0,90,90,90,90,210,210
+Calumet Harbor,2024,20,gauge17,2024-06-25 04:25,short,0,90,90,90,90,90,210
+Calumet Harbor,2024,20,gauge17,2024-10-12 20:50,late,232,90,,,,240,210
+Calumet Harbor,2024,20,gauge17,2024-10-12 22:15,late,147,90,,,,150,210
+Calumet Harbor,2024,20,gauge17,2024-10-25 06:40,on_time,0,90,,90,,210,210
+Calumet Harbor,2024,20,gauge17,2024-10-25 07:40,repeat,0,90,90,90,90,210,210
+Calumet Harbor,2024,20,gauge17,2024-10-31 14:15,late,219,90,,,,210,210
+Calumet Harbor,2025,10,gauge17,2025-03-19 17:55,intermediate,0,90,,,,330,210
+Calumet Harbor,2025,10,gauge17,2025-03-19 18:55,intermediate,0,90,90,90,,300,210
+Calumet Harbor,2025,10,gauge17,2025-03-19 20:30,intermediate,0,90,,,,330,210
+Calumet Harbor,2025,10,gauge17,2025-03-19 22:45,intermediate,0,90,90,90,,270,210
+Calumet Harbor,2025,10,gauge17,2025-07-28 12:40,intermediate,0,90,90,90,90,240,210
+Calumet Harbor,2025,10,gauge17,2025-07-28 13:55,intermediate,0,90,90,90,90,330,210
+Calumet Harbor,2025,10,gauge17,2025-07-29 08:25,intermediate,0,90,,90,90,240,210
+Calumet Harbor,2025,10,gauge17,2025-07-29 09:25,intermediate,0,90,,90,90,210,210
+Calumet Harbor,2025,10,gauge17,2025-07-29 12:05,intermediate,0,90,90,90,90,300,210
+Calumet Harbor,2025,10,gauge17,2025-08-16 22:05,on_time,0,90,90,,90,330,210
+Calumet Harbor,2025,10,gauge17,2025-08-18 19:55,intermediate,0,90,,,,180,210
+Calumet Harbor,2025,20,gauge17,2025-03-19 18:05,intermediate,0,90,90,,,300,210
+Calumet Harbor,2025,20,gauge17,2025-03-19 19:10,intermediate,0,90,90,90,90,270,210
+Calumet Harbor,2025,20,gauge17,2025-03-23 08:55,quiet,0,90,,,,330,210
+Calumet Harbor,2025,20,gauge17,2025-07-28 14:05,intermediate,0,90,90,90,90,330,210
+Calumet Harbor,2025,20,gauge17,2025-07-29 08:35,intermediate,0,90,,,90,240,210
+Calumet Harbor,2025,20,gauge17,2025-07-29 09:35,intermediate,0,90,,90,,180,210
+Calumet Harbor,2025,20,gauge17,2025-07-29 10:45,intermediate,0,90,90,90,90,330,210
+Calumet Harbor,2025,20,gauge17,2025-07-29 12:25,intermediate,0,90,90,90,90,180,210
+Calumet Harbor,2025,20,gauge17,2025-08-16 22:15,on_time,0,90,90,90,90,330,210
+Calumet Harbor,2025,20,gauge17,2025-08-18 20:05,intermediate,0,90,,,,180,210
+Calumet Harbor,2026,10,gauge17,2026-03-11 00:30,intermediate,0,90,,,,300,210
+Calumet Harbor,2026,10,gauge17,2026-03-11 01:30,range,0,90,90,90,90,270,210
+Calumet Harbor,2026,10,gauge17,2026-03-11 02:40,late,290,90,90,90,90,330,210
+Calumet Harbor,2026,10,gauge17,2026-03-11 03:40,late,230,90,90,90,90,120,210
+Calumet Harbor,2026,10,gauge17,2026-03-13 07:35,late,337,90,,90,90,210,210
+Calumet Harbor,2026,10,gauge17,2026-03-13 08:35,late,277,90,90,90,90,300,210
+Calumet Harbor,2026,10,gauge17,2026-03-15 15:50,intermediate,0,90,,,,330,210
+Calumet Harbor,2026,10,gauge17,2026-03-15 20:05,late,163,90,90,90,90,330,210
+Calumet Harbor,2026,10,gauge17,2026-03-31 04:35,late,181,90,90,90,90,210,210
+Calumet Harbor,2026,10,gauge17,2026-04-02 19:35,intermediate,0,90,90,90,90,330,210
+Calumet Harbor,2026,10,gauge17,2026-04-03 22:25,intermediate,0,90,90,90,90,300,210
+Calumet Harbor,2026,10,gauge17,2026-04-03 23:30,late,354,90,90,90,90,180,210
+Calumet Harbor,2026,10,gauge17,2026-04-04 02:10,late,194,90,90,90,90,240,210
+Calumet Harbor,2026,10,gauge17,2026-04-10 05:20,intermediate,0,90,90,,,330,210
+Calumet Harbor,2026,10,gauge17,2026-04-18 00:00,intermediate,0,90,90,90,90,330,210
+Calumet Harbor,2026,10,gauge17,2026-05-16 07:55,range,0,90,,,,330,210
+Calumet Harbor,2026,10,gauge17,2026-05-16 10:25,late,221,90,90,90,90,210,210
+Calumet Harbor,2026,10,gauge17,2026-05-16 11:25,late,161,90,90,90,90,120,210
+Calumet Harbor,2026,10,gauge17,2026-05-17 11:10,intermediate,0,90,,,,270,210
+Calumet Harbor,2026,10,gauge17,2026-06-06 05:40,late,308,90,,,,300,210
+Calumet Harbor,2026,10,gauge17,2026-06-17 15:45,late,303,90,,,,330,210
+Calumet Harbor,2026,10,gauge17,2026-06-17 16:45,late,243,90,90,90,90,120,210
+Calumet Harbor,2026,10,gauge17,2026-06-28 18:45,late,249,90,90,,,330,210
+Calumet Harbor,2026,10,gauge17,2026-06-28 19:45,late,189,90,90,,,330,210
+Calumet Harbor,2026,10,gauge17,2026-06-28 20:45,late,129,90,90,90,90,300,210
+Calumet Harbor,2026,10,gauge17,2026-06-28 21:45,on_time,0,90,90,90,90,240,210
+Calumet Harbor,2026,10,gauge17,2026-06-28 22:45,repeat,0,90,90,90,90,150,210
+Calumet Harbor,2026,10,gauge17,2026-07-02 11:00,late,228,90,,90,90,240,210
+Calumet Harbor,2026,10,gauge17,2026-08-08 01:10,intermediate,0,90,,,,210,210
+Calumet Harbor,2026,10,gauge17,2026-08-09 18:15,late,129,90,,,,330,210
+Calumet Harbor,2026,10,gauge17,2026-08-09 19:20,on_time,0,90,,90,,150,210
+Calumet Harbor,2026,10,gauge17,2026-09-14 19:50,intermediate,0,90,,,,270,210
+Calumet Harbor,2026,10,gauge17,2026-09-14 20:50,intermediate,0,90,,,,300,210
+Calumet Harbor,2026,10,gauge17,2026-09-14 22:15,intermediate,0,90,,,,330,210
+Calumet Harbor,2026,10,gauge17,2026-10-14 01:05,intermediate,0,90,,,,300,210
+Calumet Harbor,2026,20,gauge17,2026-03-11 00:40,intermediate,0,90,,,,300,210
+Calumet Harbor,2026,20,gauge17,2026-03-11 01:40,late,350,90,90,90,90,240,210
+Calumet Harbor,2026,20,gauge17,2026-03-11 03:25,late,245,90,90,90,90,210,210
+Calumet Harbor,2026,20,gauge17,2026-03-13 07:45,late,327,90,90,90,90,180,210
+Calumet Harbor,2026,20,gauge17,2026-03-13 08:45,late,267,90,90,90,90,270,210
+Calumet Harbor,2026,20,gauge17,2026-03-15 20:15,late,153,90,90,90,90,330,210
+Calumet Harbor,2026,20,gauge17,2026-03-31 04:45,late,171,90,90,90,90,210,210
+Calumet Harbor,2026,20,gauge17,2026-04-02 14:40,intermediate,0,90,90,90,,330,210
+Calumet Harbor,2026,20,gauge17,2026-04-02 19:45,intermediate,0,90,90,90,90,330,210
+Calumet Harbor,2026,20,gauge17,2026-04-03 22:35,intermediate,0,90,90,90,90,270,210
+Calumet Harbor,2026,20,gauge17,2026-04-03 23:40,late,344,90,90,90,90,210,210
+Calumet Harbor,2026,20,gauge17,2026-04-04 01:20,late,244,90,90,90,90,330,210
+Calumet Harbor,2026,20,gauge17,2026-04-04 02:20,late,184,90,90,90,90,210,210
+Calumet Harbor,2026,20,gauge17,2026-04-17 23:10,intermediate,0,90,,,,300,210
+Calumet Harbor,2026,20,gauge17,2026-04-18 00:10,intermediate,0,90,90,90,90,330,210
+Calumet Harbor,2026,20,gauge17,2026-04-24 07:35,quiet,0,90,,,,330,210
+Calumet Harbor,2026,20,gauge17,2026-04-27 19:05,late,115,90,,,90,330,210
+Calumet Harbor,2026,20,gauge17,2026-05-16 08:20,late,346,90,,,,330,210
+Calumet Harbor,2026,20,gauge17,2026-05-16 10:35,late,211,90,90,90,90,210,210
+Calumet Harbor,2026,20,gauge17,2026-05-17 11:20,intermediate,0,90,90,90,,270,210
+Calumet Harbor,2026,20,gauge17,2026-06-06 04:50,late,358,90,,,,330,210
+Calumet Harbor,2026,20,gauge17,2026-06-10 21:10,gap,0,90,90,90,90,330,210
+Calumet Harbor,2026,20,gauge17,2026-06-17 14:55,late,353,90,90,,,270,210
+Calumet Harbor,2026,20,gauge17,2026-06-17 15:55,late,293,90,90,,,300,210
+Calumet Harbor,2026,20,gauge17,2026-06-17 16:55,late,233,90,90,90,90,180,210
+Calumet Harbor,2026,20,gauge17,2026-06-28 18:55,late,239,90,90,,,330,210
+Calumet Harbor,2026,20,gauge17,2026-06-28 19:55,late,179,90,90,,,330,210
+Calumet Harbor,2026,20,gauge17,2026-06-28 20:55,late,119,90,90,90,90,300,210
+Calumet Harbor,2026,20,gauge17,2026-06-28 21:55,on_time,0,90,90,90,90,180,210
+Calumet Harbor,2026,20,gauge17,2026-08-08 01:20,intermediate,0,90,,,,210,210
+Calumet Harbor,2026,20,gauge17,2026-08-09 18:25,late,119,90,,,,90,210
+Calumet Harbor,2026,20,gauge17,2026-09-14 20:00,intermediate,0,90,,,,270,210
+Calumet Harbor,2026,20,gauge17,2026-09-14 21:10,intermediate,0,90,,,,300,210
+Calumet Harbor,2026,20,gauge17,2026-10-14 01:15,intermediate,0,90,,,,330,210
+Menominee,2022,10,gauge17,2022-05-10 09:10,intermediate,0,90,,,,90,210
+Menominee,2022,10,gauge17,2022-05-20 14:05,intermediate,0,90,,,,330,210
+Menominee,2022,20,gauge17,2022-05-10 09:25,intermediate,0,90,,,,300,210
+Menominee,2023,10,gauge17,2023-04-05 11:40,intermediate,0,90,,,,90,210
+Menominee,2023,10,gauge17,2023-07-28 05:00,intermediate,0,90,,,,90,210
+Menominee,2023,10,gauge17,2023-07-28 06:15,intermediate,0,90,,,,90,210
+Menominee,2023,10,gauge17,2023-07-28 08:55,intermediate,0,90,,,,120,210
+Menominee,2023,20,gauge17,2023-04-05 11:25,intermediate,0,90,,,,120,210
+Menominee,2023,20,gauge17,2023-07-28 12:15,quiet,0,90,,,,330,210
+Menominee,2024,10,gauge17,2024-05-22 02:55,intermediate,0,90,,,,90,210
+Menominee,2024,10,gauge17,2024-05-22 03:55,intermediate,0,90,,,,90,210
+Menominee,2024,10,gauge17,2024-06-25 09:55,intermediate,0,90,,,,330,210
+Menominee,2024,20,gauge17,2024-05-22 03:05,intermediate,0,90,,,,90,210
+Menominee,2024,20,gauge17,2024-05-22 04:05,intermediate,0,90,,,,240,210
+Menominee,2026,10,gauge17,2026-05-17 20:00,quiet,0,90,,,,120,210
+Menominee,2026,10,gauge17,2026-05-18 16:55,intermediate,0,90,,,,90,210
+Menominee,2026,10,gauge17,2026-06-10 20:20,quiet,0,90,,,,90,210
+Menominee,2026,10,gauge17,2026-07-27 18:25,intermediate,0,90,,,,90,210
+Menominee,2026,20,gauge17,2026-03-31 14:55,intermediate,0,90,,,,330,210
+Menominee,2026,20,gauge17,2026-04-15 10:25,quiet,0,90,,,,150,210
+Menominee,2026,20,gauge17,2026-05-17 20:10,quiet,0,90,,,,90,210
+Menominee,2026,20,gauge17,2026-05-18 17:05,intermediate,0,90,,,,90,210
+Menominee,2026,20,gauge17,2026-06-10 20:30,quiet,0,90,,,,90,210
+Menominee,2026,20,gauge17,2026-07-27 18:35,intermediate,0,90,,,,90,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-03-05 21:30,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-03-05 22:35,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-03-07 07:25,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-03-07 08:35,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-03-07 09:35,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-03-07 10:35,intermediate,0,90,,,,90,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-04-06 11:15,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-04-12 23:15,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-04-13 05:40,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-04-13 06:50,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-04-13 07:50,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-04-13 22:00,late,276,90,,,,300,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-04-14 00:05,late,151,90,,,,330,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-05-10 07:30,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-05-10 09:10,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-05-20 15:25,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-05-20 16:55,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-05-21 13:50,intermediate,0,90,90,,,270,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-06-13 19:40,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-06-13 20:40,intermediate,0,90,,,,90,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-07-06 05:15,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-07-10 23:20,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-07-11 00:20,intermediate,0,90,,,,90,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-07-11 01:20,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-07-11 16:10,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-07-11 17:10,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-07-23 23:35,intermediate,0,90,,,,90,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-07-24 00:40,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-11-04 19:55,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-11-04 20:55,intermediate,0,90,,,,90,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-11-05 09:55,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2022,10,gauge17,2022-11-05 17:25,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-03-05 21:40,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-03-05 23:20,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-03-07 07:35,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-03-07 08:45,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-03-07 09:45,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-03-07 10:45,intermediate,0,90,,,,90,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-04-06 10:05,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-04-06 11:25,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-04-12 22:10,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-04-13 05:50,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-04-13 07:00,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-04-13 08:00,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-04-13 22:10,late,266,90,,,,270,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-04-14 00:15,late,141,90,,,,300,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-05-10 07:45,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-05-10 09:20,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-05-20 13:05,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-05-20 15:35,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-05-20 17:05,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-06-13 20:00,intermediate,0,90,,,,150,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-07-06 05:25,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-07-10 23:30,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-07-11 00:30,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-07-11 01:30,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-07-11 16:20,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-07-11 17:20,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-07-23 23:00,intermediate,0,90,,,,150,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-07-24 00:55,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-11-04 20:25,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-11-05 09:45,intermediate,0,90,,,,180,210
+Sturgeon Bay Canal,2022,20,gauge17,2022-11-05 17:35,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-03-06 08:15,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-03-23 13:10,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-04-04 16:15,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-04-04 17:15,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-04-04 18:15,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-04-04 19:15,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-04-04 20:15,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-04-19 14:35,intermediate,0,90,,,,150,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-04-20 10:45,late,117,90,,,,240,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-04-20 11:45,on_time,0,90,,,,330,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-07-26 17:20,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-07-28 04:40,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-07-28 06:15,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-07-28 10:00,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-07-28 11:25,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-07-29 02:30,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-07-29 03:30,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-07-29 04:30,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-07-29 05:35,intermediate,0,90,,,,180,210
+Sturgeon Bay Canal,2023,10,gauge17,2023-07-29 06:45,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-03-03 18:30,quiet,0,90,,,,240,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-03-06 08:25,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-04-04 16:20,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-04-04 17:20,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-04-04 19:20,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-04-04 20:20,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-04-19 14:45,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-04-20 09:55,late,167,90,,,,300,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-04-20 10:55,late,107,90,,,,240,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-04-20 11:55,on_time,0,90,,,,150,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-07-26 16:30,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-07-26 17:30,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-07-28 05:10,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-07-28 11:35,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-07-29 02:40,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-07-29 03:40,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-07-29 04:40,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2023,20,gauge17,2023-07-29 05:45,intermediate,0,90,,,,150,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-03-05 06:55,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-04-01 19:50,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-04-01 21:00,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-04-01 22:15,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-04-17 02:00,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-04-17 03:10,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-04-17 04:10,intermediate,0,90,,,,180,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-04-17 05:20,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-04-17 06:50,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-04-18 15:50,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-07 19:40,intermediate,0,90,,,,90,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-07 20:45,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-07 23:20,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-08 02:25,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-20 13:55,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-20 17:30,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-21 18:50,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-21 19:50,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-21 22:20,intermediate,0,90,,,,150,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-22 01:10,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-22 03:10,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-22 04:15,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-24 16:45,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-24 17:45,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-24 18:45,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-24 19:45,intermediate,0,90,,,,210,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-24 22:10,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-25 00:20,intermediate,0,90,,,,150,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-05-26 17:05,intermediate,0,90,,,,90,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-06-25 04:05,late,337,90,,,,180,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-06-25 09:50,repeat,0,90,90,90,90,120,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-07-14 12:20,intermediate,0,90,,,,210,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-07-15 17:20,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-08-27 15:30,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-10-25 06:25,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-10-31 10:45,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-10-31 11:55,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2024,10,gauge17,2024-10-31 12:55,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-04-01 20:00,intermediate,0,90,,,,90,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-04-01 21:10,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-04-01 22:25,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-04-17 02:10,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-04-17 03:50,intermediate,0,90,,,,90,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-04-17 04:55,intermediate,0,90,,,,90,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-04-17 07:00,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-04-18 16:00,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-07 17:35,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-07 19:50,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-07 23:30,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-08 02:35,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-20 17:45,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-21 19:00,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-21 20:00,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-21 22:30,intermediate,0,90,,,,150,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-22 01:10,intermediate,0,90,,,,210,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-22 02:10,intermediate,0,90,,,,210,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-22 03:10,intermediate,0,90,,,,90,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-22 04:10,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-24 16:55,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-24 17:55,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-24 18:55,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-24 19:55,intermediate,0,90,,,,210,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-24 22:30,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-25 00:30,intermediate,0,90,,,,150,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-26 15:25,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-05-26 16:25,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-06-25 04:15,late,327,90,,,,150,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-07-14 13:00,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-07-15 17:30,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-08-27 15:40,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-10-25 06:35,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-10-31 10:55,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-10-31 12:05,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2024,20,gauge17,2024-10-31 13:05,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2025,10,gauge17,2025-03-19 14:50,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2025,10,gauge17,2025-03-19 21:10,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2025,10,gauge17,2025-03-19 22:10,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2025,10,gauge17,2025-03-19 23:10,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2025,10,gauge17,2025-08-16 21:15,intermediate,0,90,,,,180,210
+Sturgeon Bay Canal,2025,10,gauge17,2025-08-16 22:15,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2025,20,gauge17,2025-03-19 15:00,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2025,20,gauge17,2025-03-19 21:20,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2025,20,gauge17,2025-03-19 22:20,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2025,20,gauge17,2025-03-19 23:20,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2025,20,gauge17,2025-08-16 21:25,intermediate,0,90,,,,180,210
+Sturgeon Bay Canal,2025,20,gauge17,2025-08-16 22:25,intermediate,0,90,,,,180,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-03-07 07:30,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-03-11 01:45,intermediate,0,90,,,,150,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-03-11 04:05,intermediate,0,90,,,90,330,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-03-11 05:20,intermediate,0,90,,,,210,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-03-15 19:10,intermediate,0,90,,,,90,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-03-16 05:00,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-03-22 16:00,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-03-22 17:00,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-03-26 20:30,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-03-26 21:30,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-04-02 13:40,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-04-03 22:50,intermediate,0,90,,,,180,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-04-04 01:25,intermediate,0,90,,,,90,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-04-14 04:50,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-04-14 06:10,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-04-14 07:15,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-04-14 08:45,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-04-18 03:05,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-04-18 04:55,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-04-27 17:15,intermediate,0,90,,,,210,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-04-27 18:15,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-04-27 19:15,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-04-28 04:00,intermediate,0,90,,,90,330,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-05-12 14:25,intermediate,0,90,,,,210,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-05-16 11:00,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-05-17 15:35,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-05-17 16:35,intermediate,0,90,,,,180,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-05-17 17:45,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-05-18 07:00,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-05-18 12:15,on_time,0,90,,,,300,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-05-18 13:15,repeat,0,90,,,,150,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-05-19 09:35,intermediate,0,90,,,,150,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-05-19 10:40,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-06-10 20:05,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-06-10 21:05,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-06-11 17:05,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-06-11 18:05,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-06-11 19:05,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-06-11 20:05,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-06-11 21:05,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-06-17 16:00,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-06-17 20:20,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-07-02 12:45,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-07-02 16:55,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-07-02 23:15,quiet,0,90,,,,270,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-07-27 16:40,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-07-27 17:40,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2026,10,gauge17,2026-07-27 18:45,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-03-07 07:40,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-03-11 01:55,intermediate,0,90,,,,150,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-03-11 04:15,intermediate,0,90,,,90,300,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-03-11 05:30,intermediate,0,90,,,,180,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-03-15 17:45,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-03-15 19:40,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-03-16 05:20,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-03-22 16:10,intermediate,0,90,,90,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-03-22 17:10,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-03-26 19:40,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-03-26 20:40,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-03-26 21:40,intermediate,0,90,,,,150,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-04-02 13:50,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-04-04 00:00,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-04-04 01:35,intermediate,0,90,,,,90,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-04-14 05:00,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-04-14 06:25,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-04-14 08:55,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-04-17 21:05,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-04-17 22:05,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-04-18 05:05,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-04-27 16:50,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-04-27 17:50,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-04-27 18:50,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-04-28 03:30,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-05-16 11:10,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-05-17 15:55,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-05-17 16:55,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-05-17 17:55,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-05-18 07:10,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-05-18 12:25,on_time,0,90,,,,300,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-05-18 13:25,intermediate,0,90,,,,150,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-05-19 09:45,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-06-10 20:25,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-06-10 21:25,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-06-11 17:15,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-06-11 18:15,intermediate,0,90,,,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-06-11 19:15,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-06-11 20:15,intermediate,0,90,,,,300,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-06-11 21:15,intermediate,0,90,,,,240,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-06-17 16:10,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-06-17 21:00,intermediate,0,90,,,,120,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-07-02 17:05,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-07-02 23:25,quiet,0,90,,,,330,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-07-27 16:05,intermediate,0,90,,,,270,210
+Sturgeon Bay Canal,2026,20,gauge17,2026-07-27 17:35,intermediate,0,90,,,,240,210
+Milwaukee,2022,10,gauge17,2022-03-06 05:25,late,161,90,,,,300,210
+Milwaukee,2022,10,gauge17,2022-03-30 09:25,intermediate,0,90,,,,150,210
+Milwaukee,2022,10,gauge17,2022-03-30 10:25,intermediate,0,90,,,,330,210
+Milwaukee,2022,10,gauge17,2022-03-30 12:05,intermediate,0,90,,,,300,210
+Milwaukee,2022,10,gauge17,2022-04-12 23:20,intermediate,0,90,,,,330,210
+Milwaukee,2022,10,gauge17,2022-04-13 06:30,intermediate,0,90,,,,300,210
+Milwaukee,2022,10,gauge17,2022-04-13 07:30,intermediate,0,90,,,,300,210
+Milwaukee,2022,10,gauge17,2022-04-24 07:55,quiet,0,90,,,,330,210
+Milwaukee,2022,10,gauge17,2022-05-10 06:45,intermediate,0,90,,,,240,210
+Milwaukee,2022,10,gauge17,2022-06-13 16:00,intermediate,0,90,,,,180,210
+Milwaukee,2022,10,gauge17,2022-06-13 17:15,intermediate,0,90,,,,330,210
+Milwaukee,2022,10,gauge17,2022-06-13 18:15,intermediate,0,90,,,,120,210
+Milwaukee,2022,10,gauge17,2022-06-13 19:15,late,345,90,,,,330,210
+Milwaukee,2022,10,gauge17,2022-06-15 13:20,intermediate,0,90,,,,180,210
+Milwaukee,2022,10,gauge17,2022-06-15 14:35,intermediate,0,90,,,,240,210
+Milwaukee,2022,10,gauge17,2022-06-15 23:35,intermediate,0,90,,,,300,210
+Milwaukee,2022,10,gauge17,2022-06-16 00:40,intermediate,0,90,,,,90,210
+Milwaukee,2022,10,gauge17,2022-07-06 01:05,intermediate,0,90,,,,180,210
+Milwaukee,2022,10,gauge17,2022-07-06 03:20,intermediate,0,90,,,,240,210
+Milwaukee,2022,10,gauge17,2022-07-23 10:30,late,198,90,,,,270,210
+Milwaukee,2022,10,gauge17,2022-08-29 17:30,intermediate,0,90,,,,210,210
+Milwaukee,2022,10,gauge17,2022-09-20 14:25,intermediate,0,90,,,,90,210
+Milwaukee,2022,10,gauge17,2022-10-13 00:15,intermediate,0,90,,,,180,210
+Milwaukee,2022,10,gauge17,2022-11-04 20:15,intermediate,0,90,,,,330,210
+Milwaukee,2022,10,gauge17,2022-11-05 09:40,late,224,90,,,,180,210
+Milwaukee,2022,20,gauge17,2022-03-05 17:00,intermediate,0,90,,,,120,210
+Milwaukee,2022,20,gauge17,2022-03-05 23:40,intermediate,0,90,,,,270,210
+Milwaukee,2022,20,gauge17,2022-03-06 05:35,late,151,90,,,,330,210
+Milwaukee,2022,20,gauge17,2022-03-30 09:35,intermediate,0,90,,,,150,210
+Milwaukee,2022,20,gauge17,2022-03-30 10:35,intermediate,0,90,,,,330,210
+Milwaukee,2022,20,gauge17,2022-04-13 06:15,intermediate,0,90,,,,300,210
+Milwaukee,2022,20,gauge17,2022-04-13 07:20,intermediate,0,90,,,,210,210
+Milwaukee,2022,20,gauge17,2022-04-13 23:05,intermediate,0,90,,90,,90,210
+Milwaukee,2022,20,gauge17,2022-05-10 06:55,intermediate,0,90,,,,240,210
+Milwaukee,2022,20,gauge17,2022-06-13 16:20,intermediate,0,90,,,,180,210
+Milwaukee,2022,20,gauge17,2022-06-13 17:25,intermediate,0,90,,,,330,210
+Milwaukee,2022,20,gauge17,2022-06-13 18:45,range,0,90,,,,300,210
+Milwaukee,2022,20,gauge17,2022-06-13 19:50,late,310,90,,,,180,210
+Milwaukee,2022,20,gauge17,2022-06-16 00:15,intermediate,0,90,,,,210,210
+Milwaukee,2022,20,gauge17,2022-07-06 03:30,intermediate,0,90,,,,240,210
+Milwaukee,2022,20,gauge17,2022-07-15 18:05,intermediate,0,90,,,,210,210
+Milwaukee,2022,20,gauge17,2022-07-23 10:40,late,188,90,,,,270,210
+Milwaukee,2022,20,gauge17,2022-08-29 17:40,intermediate,0,90,,,,210,210
+Milwaukee,2022,20,gauge17,2022-09-20 14:35,intermediate,0,90,,,,90,210
+Milwaukee,2022,20,gauge17,2022-11-04 20:25,intermediate,0,90,,,,330,210
+Milwaukee,2023,10,gauge17,2023-03-23 09:20,late,196,90,,,,90,210
+Milwaukee,2023,10,gauge17,2023-03-23 10:20,late,136,90,,,,180,210
+Milwaukee,2023,10,gauge17,2023-04-04 15:55,gap,0,90,,,90,180,210
+Milwaukee,2023,10,gauge17,2023-04-19 13:05,intermediate,0,90,,,,180,210
+Milwaukee,2023,10,gauge17,2023-04-19 14:45,late,303,90,,,,240,210
+Milwaukee,2023,10,gauge17,2023-04-19 15:45,late,243,90,,,,90,210
+Milwaukee,2023,10,gauge17,2023-04-19 16:45,late,183,90,,,,240,210
+Milwaukee,2023,10,gauge17,2023-04-19 17:45,late,123,90,90,,90,330,210
+Milwaukee,2023,10,gauge17,2023-07-12 17:25,intermediate,0,90,,,,330,210
+Milwaukee,2023,10,gauge17,2023-07-12 18:55,intermediate,0,90,,,,90,210
+Milwaukee,2023,10,gauge17,2023-07-26 17:05,late,331,90,,,,330,210
+Milwaukee,2023,10,gauge17,2023-07-28 04:30,intermediate,0,90,,,,180,210
+Milwaukee,2023,10,gauge17,2023-07-28 08:00,intermediate,0,90,,,,300,210
+Milwaukee,2023,10,gauge17,2023-07-28 09:00,intermediate,0,90,,,,150,210
+Milwaukee,2023,10,gauge17,2023-07-28 10:15,intermediate,0,90,,,,330,210
+Milwaukee,2023,10,gauge17,2023-10-24 13:55,intermediate,0,90,,,,120,210
+Milwaukee,2023,20,gauge17,2023-03-23 09:00,late,216,90,,,,300,210
+Milwaukee,2023,20,gauge17,2023-03-23 10:00,late,156,90,,,,330,210
+Milwaukee,2023,20,gauge17,2023-04-04 16:05,gap,0,90,,,90,180,210
+Milwaukee,2023,20,gauge17,2023-04-19 13:50,late,358,90,,,,270,210
+Milwaukee,2023,20,gauge17,2023-04-19 14:55,late,293,90,,,,240,210
+Milwaukee,2023,20,gauge17,2023-04-19 15:55,late,233,90,,,,90,210
+Milwaukee,2023,20,gauge17,2023-04-19 16:55,late,173,90,,90,,90,210
+Milwaukee,2023,20,gauge17,2023-04-19 17:55,late,113,90,90,,90,300,210
+Milwaukee,2023,20,gauge17,2023-07-12 17:35,intermediate,0,90,,,,330,210
+Milwaukee,2023,20,gauge17,2023-07-12 19:05,intermediate,0,90,,,,330,210
+Milwaukee,2023,20,gauge17,2023-07-28 04:40,intermediate,0,90,,,,180,210
+Milwaukee,2023,20,gauge17,2023-07-28 08:45,intermediate,0,90,,,,90,210
+Milwaukee,2023,20,gauge17,2023-07-28 10:25,intermediate,0,90,,,,300,210
+Milwaukee,2023,20,gauge17,2023-10-24 14:05,intermediate,0,90,,,,90,210
+Milwaukee,2024,10,gauge17,2024-03-05 03:35,intermediate,0,90,,,,150,210
+Milwaukee,2024,10,gauge17,2024-04-01 18:55,intermediate,0,90,,,,210,210
+Milwaukee,2024,10,gauge17,2024-04-16 21:05,intermediate,0,90,,,,240,210
+Milwaukee,2024,10,gauge17,2024-04-16 22:05,intermediate,0,90,,,,300,210
+Milwaukee,2024,10,gauge17,2024-04-16 23:05,intermediate,0,90,,,,180,210
+Milwaukee,2024,10,gauge17,2024-04-17 00:05,intermediate,0,90,,,,270,210
+Milwaukee,2024,10,gauge17,2024-04-26 21:45,intermediate,0,90,,,,300,210
+Milwaukee,2024,10,gauge17,2024-05-07 13:45,intermediate,0,90,,,,180,210
+Milwaukee,2024,10,gauge17,2024-05-20 00:50,intermediate,0,90,,,,300,210
+Milwaukee,2024,10,gauge17,2024-05-21 17:50,intermediate,0,90,,,,270,210
+Milwaukee,2024,10,gauge17,2024-05-21 18:50,intermediate,0,90,,,,180,210
+Milwaukee,2024,10,gauge17,2024-05-21 19:50,intermediate,0,90,,,,180,210
+Milwaukee,2024,10,gauge17,2024-05-24 16:30,intermediate,0,90,,,,330,210
+Milwaukee,2024,10,gauge17,2024-05-24 17:35,intermediate,0,90,,,,330,210
+Milwaukee,2024,10,gauge17,2024-05-24 18:35,intermediate,0,90,,,,300,210
+Milwaukee,2024,10,gauge17,2024-05-24 19:35,gap,0,90,,,,150,210
+Milwaukee,2024,10,gauge17,2024-05-26 15:05,intermediate,0,90,,,,180,210
+Milwaukee,2024,10,gauge17,2024-06-13 20:10,intermediate,0,90,,,,300,210
+Milwaukee,2024,10,gauge17,2024-06-16 12:10,intermediate,0,90,,,,300,210
+Milwaukee,2024,10,gauge17,2024-06-23 02:20,intermediate,0,90,,,,330,210
+Milwaukee,2024,10,gauge17,2024-06-28 16:10,intermediate,0,90,,,,300,210
+Milwaukee,2024,10,gauge17,2024-07-14 05:50,intermediate,0,90,,,,240,210
+Milwaukee,2024,10,gauge17,2024-07-14 06:55,intermediate,0,90,,,,180,210
+Milwaukee,2024,10,gauge17,2024-10-25 02:25,intermediate,0,90,,,,210,210
+Milwaukee,2024,10,gauge17,2024-10-25 03:25,intermediate,0,90,,,,180,210
+Milwaukee,2024,10,gauge17,2024-10-25 04:25,intermediate,0,90,,,,210,210
+Milwaukee,2024,10,gauge17,2024-10-25 05:35,intermediate,0,90,,,,330,210
+Milwaukee,2024,10,gauge17,2024-10-25 06:35,intermediate,0,90,,,,300,210
+Milwaukee,2024,10,gauge17,2024-10-31 11:55,intermediate,0,90,,,,300,210
+Milwaukee,2024,10,gauge17,2024-10-31 13:05,intermediate,0,90,,,,300,210
+Milwaukee,2024,10,gauge17,2024-11-17 03:00,intermediate,0,90,,,,330,210
+Milwaukee,2024,20,gauge17,2024-03-05 03:45,intermediate,0,90,,,,330,210
+Milwaukee,2024,20,gauge17,2024-04-01 19:05,intermediate,0,90,,,,210,210
+Milwaukee,2024,20,gauge17,2024-04-16 21:20,intermediate,0,90,,,,330,210
+Milwaukee,2024,20,gauge17,2024-04-16 22:25,intermediate,0,90,,,,270,210
+Milwaukee,2024,20,gauge17,2024-04-16 23:25,intermediate,0,90,,,,300,210
+Milwaukee,2024,20,gauge17,2024-05-07 13:55,intermediate,0,90,,,,180,210
+Milwaukee,2024,20,gauge17,2024-05-21 18:00,intermediate,0,90,,,,240,210
+Milwaukee,2024,20,gauge17,2024-05-21 19:00,intermediate,0,90,,,,330,210
+Milwaukee,2024,20,gauge17,2024-05-21 23:05,intermediate,0,90,,,,120,210
+Milwaukee,2024,20,gauge17,2024-05-24 16:40,intermediate,0,90,,,,330,210
+Milwaukee,2024,20,gauge17,2024-05-24 17:45,intermediate,0,90,,,,300,210
+Milwaukee,2024,20,gauge17,2024-05-24 18:45,intermediate,0,90,,,,240,210
+Milwaukee,2024,20,gauge17,2024-05-24 19:45,gap,0,90,,,,120,210
+Milwaukee,2024,20,gauge17,2024-05-26 15:15,intermediate,0,90,,,,180,210
+Milwaukee,2024,20,gauge17,2024-06-13 20:25,intermediate,0,90,,,,330,210
+Milwaukee,2024,20,gauge17,2024-06-16 12:20,intermediate,0,90,,,,300,210
+Milwaukee,2024,20,gauge17,2024-07-14 06:00,intermediate,0,90,,,,330,210
+Milwaukee,2024,20,gauge17,2024-07-14 07:05,intermediate,0,90,,,,180,210
+Milwaukee,2024,20,gauge17,2024-10-25 02:35,intermediate,0,90,,,,330,210
+Milwaukee,2024,20,gauge17,2024-10-25 03:35,intermediate,0,90,,,,210,210
+Milwaukee,2024,20,gauge17,2024-10-25 04:35,intermediate,0,90,,,,210,210
+Milwaukee,2024,20,gauge17,2024-10-25 06:00,intermediate,0,90,,,,330,210
+Milwaukee,2024,20,gauge17,2024-10-31 12:05,intermediate,0,90,,,,300,210
+Milwaukee,2024,20,gauge17,2024-11-17 03:10,intermediate,0,90,,,,330,210
+Milwaukee,2025,10,gauge17,2025-03-19 15:55,late,347,90,,,,180,210
+Milwaukee,2025,10,gauge17,2025-03-19 17:10,late,272,90,,,,330,210
+Milwaukee,2025,10,gauge17,2025-03-19 19:30,late,132,90,,,,180,210
+Milwaukee,2025,10,gauge17,2025-03-19 20:30,on_time,0,90,90,,,240,210
+Milwaukee,2025,10,gauge17,2025-07-28 10:45,quiet,0,90,,,,270,210
+Milwaukee,2025,10,gauge17,2025-07-28 12:40,intermediate,0,90,,,,120,210
+Milwaukee,2025,10,gauge17,2025-08-16 16:35,intermediate,0,90,,,,300,210
+Milwaukee,2025,10,gauge17,2025-08-16 19:45,late,207,90,,,,150,210
+Milwaukee,2025,20,gauge17,2025-03-19 16:05,late,337,90,,,,150,210
+Milwaukee,2025,20,gauge17,2025-03-19 19:40,late,122,90,,,,330,210
+Milwaukee,2025,20,gauge17,2025-03-19 21:15,repeat,0,90,90,,,180,210
+Milwaukee,2025,20,gauge17,2025-07-28 10:55,quiet,0,90,,,,240,210
+Milwaukee,2025,20,gauge17,2025-07-28 12:50,intermediate,0,90,,,,90,210
+Milwaukee,2025,20,gauge17,2025-08-16 17:05,intermediate,0,90,,,,330,210
+Milwaukee,2026,10,gauge17,2026-03-07 06:20,intermediate,0,90,,,,330,210
+Milwaukee,2026,10,gauge17,2026-03-07 07:55,intermediate,0,90,,,,330,210
+Milwaukee,2026,10,gauge17,2026-03-13 07:35,intermediate,0,90,,,,300,210
+Milwaukee,2026,10,gauge17,2026-03-13 08:45,late,357,90,,,,150,210
+Milwaukee,2026,10,gauge17,2026-03-15 14:55,intermediate,0,90,,,,210,210
+Milwaukee,2026,10,gauge17,2026-04-04 01:05,intermediate,0,90,,,,180,210
+Milwaukee,2026,10,gauge17,2026-04-14 04:10,intermediate,0,90,90,,,210,210
+Milwaukee,2026,10,gauge17,2026-04-17 23:20,late,346,90,,,,300,210
+Milwaukee,2026,10,gauge17,2026-04-18 00:30,late,276,90,,,,330,210
+Milwaukee,2026,10,gauge17,2026-04-18 01:30,late,216,90,,,,330,210
+Milwaukee,2026,10,gauge17,2026-04-18 02:50,late,136,90,,,,150,210
+Milwaukee,2026,10,gauge17,2026-04-27 16:40,late,242,90,,,,180,210
+Milwaukee,2026,10,gauge17,2026-04-27 17:45,late,177,90,,,90,270,210
+Milwaukee,2026,10,gauge17,2026-04-27 19:25,on_time,0,90,,90,,300,210
+Milwaukee,2026,10,gauge17,2026-05-12 11:10,intermediate,0,90,,,,300,210
+Milwaukee,2026,10,gauge17,2026-05-12 13:45,intermediate,0,90,,,,120,210
+Milwaukee,2026,10,gauge17,2026-05-12 15:40,intermediate,0,90,,,,300,210
+Milwaukee,2026,10,gauge17,2026-05-16 08:05,late,283,90,,,,330,210
+Milwaukee,2026,10,gauge17,2026-05-16 11:10,gap,98,90,,,,270,210
+Milwaukee,2026,10,gauge17,2026-05-18 08:35,intermediate,0,90,,,,300,210
+Milwaukee,2026,10,gauge17,2026-05-18 10:35,intermediate,0,90,,,,240,210
+Milwaukee,2026,10,gauge17,2026-05-18 11:50,intermediate,0,90,,,,240,210
+Milwaukee,2026,10,gauge17,2026-05-18 13:15,intermediate,0,90,,90,,90,210
+Milwaukee,2026,10,gauge17,2026-06-11 15:55,gap,0,90,,,,210,210
+Milwaukee,2026,10,gauge17,2026-06-17 14:35,intermediate,0,90,,,,270,210
+Milwaukee,2026,10,gauge17,2026-06-17 15:35,intermediate,0,90,,,,270,210
+Milwaukee,2026,10,gauge17,2026-06-17 16:35,intermediate,0,90,,,,240,210
+Milwaukee,2026,10,gauge17,2026-06-17 19:20,intermediate,0,90,,,,270,210
+Milwaukee,2026,10,gauge17,2026-06-17 21:45,intermediate,0,90,90,90,,150,210
+Milwaukee,2026,10,gauge17,2026-06-28 20:45,intermediate,0,90,,,,270,210
+Milwaukee,2026,10,gauge17,2026-07-02 09:35,intermediate,0,90,,,,270,210
+Milwaukee,2026,10,gauge17,2026-07-02 22:55,intermediate,0,90,,,,150,210
+Milwaukee,2026,10,gauge17,2026-09-02 10:10,intermediate,0,90,,,,180,210
+Milwaukee,2026,10,gauge17,2026-09-19 08:55,intermediate,0,90,,,,330,210
+Milwaukee,2026,20,gauge17,2026-03-07 08:05,intermediate,0,90,,,,210,210
+Milwaukee,2026,20,gauge17,2026-03-13 07:10,intermediate,0,90,,,,90,210
+Milwaukee,2026,20,gauge17,2026-03-13 08:10,intermediate,0,90,,,,90,210
+Milwaukee,2026,20,gauge17,2026-03-15 15:05,intermediate,0,90,,,,210,210
+Milwaukee,2026,20,gauge17,2026-04-17 23:30,late,336,90,,,,300,210
+Milwaukee,2026,20,gauge17,2026-04-18 00:50,late,256,90,,,,150,210
+Milwaukee,2026,20,gauge17,2026-04-27 16:50,late,232,90,,,,150,210
+Milwaukee,2026,20,gauge17,2026-04-27 17:55,late,167,90,,,90,270,210
+Milwaukee,2026,20,gauge17,2026-05-12 11:25,intermediate,0,90,,,,150,210
+Milwaukee,2026,20,gauge17,2026-05-12 13:55,intermediate,0,90,,,,90,210
+Milwaukee,2026,20,gauge17,2026-05-12 15:55,intermediate,0,90,,90,,330,210
+Milwaukee,2026,20,gauge17,2026-05-16 08:15,gap,273,90,,,,330,210
+Milwaukee,2026,20,gauge17,2026-05-16 11:20,gap,0,90,90,90,90,270,210
+Milwaukee,2026,20,gauge17,2026-05-18 11:30,intermediate,0,90,,,,270,210
+Milwaukee,2026,20,gauge17,2026-05-18 12:45,intermediate,0,90,,,,90,210
+Milwaukee,2026,20,gauge17,2026-05-19 12:00,intermediate,0,90,,,,330,210
+Milwaukee,2026,20,gauge17,2026-06-17 14:45,intermediate,0,90,,,,270,210
+Milwaukee,2026,20,gauge17,2026-06-17 15:45,intermediate,0,90,,,,330,210
+Milwaukee,2026,20,gauge17,2026-06-17 16:45,intermediate,0,90,,,,240,210
+Milwaukee,2026,20,gauge17,2026-06-17 19:30,intermediate,0,90,,,,270,210
+Milwaukee,2026,20,gauge17,2026-06-28 20:55,intermediate,0,90,,,,240,210
+Milwaukee,2026,20,gauge17,2026-07-02 09:45,intermediate,0,90,,,,330,210
+Milwaukee,2026,20,gauge17,2026-07-02 23:15,intermediate,0,90,,,,300,210
+Milwaukee,2026,20,gauge17,2026-09-02 10:20,intermediate,0,90,,,,180,210
+Milwaukee,2026,20,gauge17,2026-09-14 21:10,intermediate,0,90,,,,150,210
+Milwaukee,2026,20,gauge17,2026-09-19 09:05,intermediate,0,90,,,,330,210
+Kewaunee,2022,10,gauge17,2022-03-05 16:40,intermediate,0,90,,,,150,210
+Kewaunee,2022,10,gauge17,2022-03-05 20:25,intermediate,0,90,90,90,90,120,210
+Kewaunee,2022,10,gauge17,2022-03-30 10:25,intermediate,0,90,,,90,150,210
+Kewaunee,2022,10,gauge17,2022-03-30 11:25,intermediate,0,90,,,,120,210
+Kewaunee,2022,10,gauge17,2022-03-30 12:25,intermediate,0,90,,,,120,210
+Kewaunee,2022,10,gauge17,2022-04-06 09:55,intermediate,0,90,90,90,90,120,210
+Kewaunee,2022,10,gauge17,2022-04-14 00:05,late,259,90,90,90,90,210,210
+Kewaunee,2022,10,gauge17,2022-04-22 21:35,intermediate,0,90,90,90,,300,210
+Kewaunee,2022,10,gauge17,2022-05-06 00:30,intermediate,0,90,,,,90,210
+Kewaunee,2022,10,gauge17,2022-05-08 22:00,intermediate,0,90,,90,,240,210
+Kewaunee,2022,10,gauge17,2022-05-10 06:30,gap,0,90,,,,240,210
+Kewaunee,2022,10,gauge17,2022-05-10 07:35,gap,0,90,90,,,150,210
+Kewaunee,2022,10,gauge17,2022-05-20 15:25,intermediate,0,90,,,,180,210
+Kewaunee,2022,10,gauge17,2022-05-20 16:55,intermediate,0,90,,,,330,210
+Kewaunee,2022,10,gauge17,2022-06-13 16:30,late,270,90,,,,120,210
+Kewaunee,2022,10,gauge17,2022-06-13 17:50,late,190,90,,,,120,210
+Kewaunee,2022,10,gauge17,2022-06-25 15:05,intermediate,0,90,,,,180,210
+Kewaunee,2022,10,gauge17,2022-06-25 16:50,intermediate,0,90,,,,180,210
+Kewaunee,2022,10,gauge17,2022-06-25 18:50,intermediate,0,90,,,,150,210
+Kewaunee,2022,10,gauge17,2022-07-10 21:20,intermediate,0,90,,,,270,210
+Kewaunee,2022,10,gauge17,2022-07-10 22:20,intermediate,0,90,,,,150,210
+Kewaunee,2022,10,gauge17,2022-07-10 23:25,intermediate,0,90,,,,180,210
+Kewaunee,2022,10,gauge17,2022-07-11 00:25,intermediate,0,90,,,,300,210
+Kewaunee,2022,10,gauge17,2022-07-11 01:25,intermediate,0,90,,,,330,210
+Kewaunee,2022,10,gauge17,2022-07-15 15:25,quiet,0,90,,,,90,210
+Kewaunee,2022,10,gauge17,2022-07-23 10:55,intermediate,0,90,,,,210,210
+Kewaunee,2022,20,gauge17,2022-03-05 16:50,intermediate,0,90,,,,90,210
+Kewaunee,2022,20,gauge17,2022-03-05 20:35,intermediate,0,90,90,90,90,90,210
+Kewaunee,2022,20,gauge17,2022-03-30 10:35,intermediate,0,90,90,90,90,150,210
+Kewaunee,2022,20,gauge17,2022-03-30 11:35,intermediate,0,90,,,,120,210
+Kewaunee,2022,20,gauge17,2022-03-30 12:45,intermediate,0,90,90,90,,90,210
+Kewaunee,2022,20,gauge17,2022-04-22 19:50,intermediate,0,90,,,,90,210
+Kewaunee,2022,20,gauge17,2022-05-06 00:40,intermediate,0,90,,,,90,210
+Kewaunee,2022,20,gauge17,2022-05-08 22:10,intermediate,0,90,90,90,,210,210
+Kewaunee,2022,20,gauge17,2022-05-10 06:40,gap,0,90,,,,210,210
+Kewaunee,2022,20,gauge17,2022-05-20 15:35,intermediate,0,90,90,,,150,210
+Kewaunee,2022,20,gauge17,2022-05-20 17:05,intermediate,0,90,,,,330,210
+Kewaunee,2022,20,gauge17,2022-06-13 16:40,late,260,90,,,,330,210
+Kewaunee,2022,20,gauge17,2022-06-13 18:00,late,180,90,90,,,120,210
+Kewaunee,2022,20,gauge17,2022-06-25 15:15,intermediate,0,90,,,,180,210
+Kewaunee,2022,20,gauge17,2022-06-25 17:00,intermediate,0,90,,,,180,210
+Kewaunee,2022,20,gauge17,2022-06-25 18:00,intermediate,0,90,,,,150,210
+Kewaunee,2022,20,gauge17,2022-06-25 19:00,intermediate,0,90,,,,120,210
+Kewaunee,2022,20,gauge17,2022-07-10 21:30,intermediate,0,90,,,,270,210
+Kewaunee,2022,20,gauge17,2022-07-10 22:30,intermediate,0,90,,,,150,210
+Kewaunee,2022,20,gauge17,2022-07-10 23:35,intermediate,0,90,,,,150,210
+Kewaunee,2022,20,gauge17,2022-07-11 00:40,intermediate,0,90,,,,90,210
+Kewaunee,2022,20,gauge17,2022-07-11 01:45,intermediate,0,90,,,,240,210
+Kewaunee,2022,20,gauge17,2022-07-15 13:30,intermediate,0,90,,,,180,210
+Kewaunee,2022,20,gauge17,2022-07-15 15:35,quiet,0,90,,,,120,210
+Kewaunee,2022,20,gauge17,2022-07-23 11:05,intermediate,0,90,,,,210,210
+Kewaunee,2023,10,gauge17,2023-03-03 17:40,intermediate,0,90,90,90,,330,210
+Kewaunee,2023,10,gauge17,2023-03-23 08:25,intermediate,0,90,,,,120,210
+Kewaunee,2023,10,gauge17,2023-03-23 09:25,late,329,90,,,,210,210
+Kewaunee,2023,10,gauge17,2023-04-05 08:50,late,142,90,90,90,90,180,210
+Kewaunee,2023,10,gauge17,2023-07-12 17:25,intermediate,0,90,,,,180,210
+Kewaunee,2023,10,gauge17,2023-07-12 18:35,intermediate,0,90,,,,150,210
+Kewaunee,2023,10,gauge17,2023-07-26 16:15,intermediate,0,90,,,,210,210
+Kewaunee,2023,10,gauge17,2023-07-29 01:30,intermediate,0,90,,,,270,210
+Kewaunee,2023,10,gauge17,2023-07-29 03:30,intermediate,0,90,,,,90,210
+Kewaunee,2023,10,gauge17,2023-07-29 04:30,intermediate,0,90,,,,120,210
+Kewaunee,2023,10,gauge17,2023-07-29 05:35,intermediate,0,90,,,,330,210
+Kewaunee,2023,10,gauge17,2023-08-12 05:50,intermediate,0,90,,,,120,210
+Kewaunee,2023,20,gauge17,2023-03-03 17:50,intermediate,0,90,90,90,,330,210
+Kewaunee,2023,20,gauge17,2023-03-03 21:30,intermediate,0,90,90,90,90,330,210
+Kewaunee,2023,20,gauge17,2023-03-23 09:35,late,319,90,90,,,210,210
+Kewaunee,2023,20,gauge17,2023-07-12 17:35,intermediate,0,90,,,,180,210
+Kewaunee,2023,20,gauge17,2023-07-12 18:55,intermediate,0,90,90,90,,150,210
+Kewaunee,2023,20,gauge17,2023-07-26 16:25,intermediate,0,90,,,,180,210
+Kewaunee,2023,20,gauge17,2023-07-29 01:40,intermediate,0,90,,,,240,210
+Kewaunee,2023,20,gauge17,2023-07-29 03:40,intermediate,0,90,,,,150,210
+Kewaunee,2023,20,gauge17,2023-07-29 04:40,intermediate,0,90,,,,90,210
+Kewaunee,2023,20,gauge17,2023-07-29 05:45,intermediate,0,90,,,,210,210
+Kewaunee,2023,20,gauge17,2023-08-12 06:00,intermediate,0,90,,,,120,210
+Kewaunee,2023,20,gauge17,2023-10-24 12:20,intermediate,0,90,,,,270,210
+Kewaunee,2024,10,gauge17,2024-03-05 00:10,intermediate,0,90,,,,150,210
+Kewaunee,2024,10,gauge17,2024-04-02 19:35,intermediate,0,90,,,,210,210
+Kewaunee,2024,10,gauge17,2024-04-16 22:05,intermediate,0,90,,,,120,210
+Kewaunee,2024,10,gauge17,2024-04-16 23:05,intermediate,0,90,,,,90,210
+Kewaunee,2024,10,gauge17,2024-04-26 21:55,intermediate,0,90,,,,150,210
+Kewaunee,2024,10,gauge17,2024-05-07 13:45,intermediate,0,90,,,,180,210
+Kewaunee,2024,10,gauge17,2024-05-07 14:45,intermediate,0,90,,,,210,210
+Kewaunee,2024,10,gauge17,2024-05-07 16:25,intermediate,0,90,,,,330,210
+Kewaunee,2024,10,gauge17,2024-05-07 17:25,range,0,90,,90,90,300,210
+Kewaunee,2024,10,gauge17,2024-05-21 18:50,intermediate,0,90,,,,270,210
+Kewaunee,2024,10,gauge17,2024-05-21 19:50,intermediate,0,90,90,90,90,120,210
+Kewaunee,2024,10,gauge17,2024-05-22 04:15,intermediate,0,90,90,90,90,210,210
+Kewaunee,2024,10,gauge17,2024-05-24 16:50,intermediate,0,90,,,,150,210
+Kewaunee,2024,10,gauge17,2024-05-24 17:50,intermediate,0,90,,,,150,210
+Kewaunee,2024,10,gauge17,2024-05-24 18:55,intermediate,0,90,,,,210,210
+Kewaunee,2024,10,gauge17,2024-05-24 19:55,intermediate,0,90,90,90,90,240,210
+Kewaunee,2024,10,gauge17,2024-05-26 15:10,intermediate,0,90,,,,210,210
+Kewaunee,2024,10,gauge17,2024-05-26 16:15,intermediate,0,90,90,90,90,330,210
+Kewaunee,2024,10,gauge17,2024-06-23 01:30,intermediate,0,90,,,,210,210
+Kewaunee,2024,10,gauge17,2024-06-28 15:00,intermediate,0,90,,,,150,210
+Kewaunee,2024,10,gauge17,2024-07-14 03:40,intermediate,0,90,,,,90,210
+Kewaunee,2024,10,gauge17,2024-07-14 12:20,intermediate,0,90,,,,210,210
+Kewaunee,2024,10,gauge17,2024-07-14 13:20,intermediate,0,90,,,,150,210
+Kewaunee,2024,10,gauge17,2024-07-14 14:35,intermediate,0,90,,,,90,210
+Kewaunee,2024,10,gauge17,2024-07-15 03:35,intermediate,0,90,,,,240,210
+Kewaunee,2024,10,gauge17,2024-07-15 17:10,intermediate,0,90,,,,210,210
+Kewaunee,2024,10,gauge17,2024-07-16 02:20,late,340,90,,,,180,210
+Kewaunee,2024,10,gauge17,2024-07-16 03:20,late,280,90,,,,240,210
+Kewaunee,2024,10,gauge17,2024-07-16 04:45,late,195,90,90,90,90,270,210
+Kewaunee,2024,10,gauge17,2024-08-27 15:25,late,119,90,,,,180,210
+Kewaunee,2024,10,gauge17,2024-10-12 22:30,intermediate,0,90,,,,300,210
+Kewaunee,2024,10,gauge17,2024-10-25 03:25,intermediate,0,90,,,,150,210
+Kewaunee,2024,10,gauge17,2024-10-25 04:25,intermediate,0,90,,,,90,210
+Kewaunee,2024,10,gauge17,2024-10-25 05:25,intermediate,0,90,,,,120,210
+Kewaunee,2024,10,gauge17,2024-10-25 06:25,intermediate,0,90,,,,300,210
+Kewaunee,2024,10,gauge17,2024-10-31 11:15,intermediate,0,90,,,,180,210
+Kewaunee,2024,10,gauge17,2024-10-31 12:15,intermediate,0,90,,,,150,210
+Kewaunee,2024,10,gauge17,2024-10-31 13:20,intermediate,0,90,,,,300,210
+Kewaunee,2024,10,gauge17,2024-10-31 14:55,intermediate,0,90,,90,,90,210
+Kewaunee,2024,10,gauge17,2024-11-17 04:45,intermediate,0,90,,,,120,210
+Kewaunee,2024,20,gauge17,2024-03-05 00:20,intermediate,0,90,,,,120,210
+Kewaunee,2024,20,gauge17,2024-04-02 19:45,intermediate,0,90,,,,180,210
+Kewaunee,2024,20,gauge17,2024-04-16 22:15,intermediate,0,90,,,,120,210
+Kewaunee,2024,20,gauge17,2024-04-16 23:15,intermediate,0,90,,,,90,210
+Kewaunee,2024,20,gauge17,2024-04-26 22:05,intermediate,0,90,,,,150,210
+Kewaunee,2024,20,gauge17,2024-05-07 14:15,intermediate,0,90,,,,330,210
+Kewaunee,2024,20,gauge17,2024-05-07 15:20,intermediate,0,90,,,,300,210
+Kewaunee,2024,20,gauge17,2024-05-07 16:35,intermediate,0,90,,,,330,210
+Kewaunee,2024,20,gauge17,2024-05-07 17:35,range,0,90,90,90,90,300,210
+Kewaunee,2024,20,gauge17,2024-05-21 19:00,intermediate,0,90,,,,270,210
+Kewaunee,2024,20,gauge17,2024-05-22 04:25,intermediate,0,90,90,90,90,180,210
+Kewaunee,2024,20,gauge17,2024-05-24 16:55,intermediate,0,90,,,,210,210
+Kewaunee,2024,20,gauge17,2024-05-24 17:55,intermediate,0,90,,,,150,210
+Kewaunee,2024,20,gauge17,2024-05-24 19:05,intermediate,0,90,,,,210,210
+Kewaunee,2024,20,gauge17,2024-05-26 15:20,intermediate,0,90,,,,210,210
+Kewaunee,2024,20,gauge17,2024-05-26 16:25,intermediate,0,90,90,90,90,330,210
+Kewaunee,2024,20,gauge17,2024-06-23 01:40,intermediate,0,90,,,,180,210
+Kewaunee,2024,20,gauge17,2024-06-25 06:30,late,120,90,,,,240,210
+Kewaunee,2024,20,gauge17,2024-07-14 13:00,intermediate,0,90,,,,150,210
+Kewaunee,2024,20,gauge17,2024-07-14 14:05,intermediate,0,90,,,,120,210
+Kewaunee,2024,20,gauge17,2024-07-15 03:45,intermediate,0,90,,,,240,210
+Kewaunee,2024,20,gauge17,2024-07-15 17:20,intermediate,0,90,,,,210,210
+Kewaunee,2024,20,gauge17,2024-07-16 02:30,late,330,90,,,,180,210
+Kewaunee,2024,20,gauge17,2024-07-16 03:30,late,270,90,,,,240,210
+Kewaunee,2024,20,gauge17,2024-07-16 04:55,late,185,90,90,90,90,270,210
+Kewaunee,2024,20,gauge17,2024-10-12 21:00,intermediate,0,90,,,,90,210
+Kewaunee,2024,20,gauge17,2024-10-12 22:00,intermediate,0,90,,,,150,210
+Kewaunee,2024,20,gauge17,2024-10-25 03:35,intermediate,0,90,,,,150,210
+Kewaunee,2024,20,gauge17,2024-10-25 04:35,intermediate,0,90,,,,90,210
+Kewaunee,2024,20,gauge17,2024-10-25 05:50,intermediate,0,90,,,,210,210
+Kewaunee,2024,20,gauge17,2024-10-25 06:55,intermediate,0,90,,,,90,210
+Kewaunee,2024,20,gauge17,2024-10-31 11:25,intermediate,0,90,,,,150,210
+Kewaunee,2024,20,gauge17,2024-10-31 12:25,intermediate,0,90,,,,180,210
+Kewaunee,2024,20,gauge17,2024-10-31 14:25,intermediate,0,90,,,,330,210
+Kewaunee,2024,20,gauge17,2024-11-17 04:55,intermediate,0,90,,,,90,210
+Kewaunee,2025,10,gauge17,2025-03-04 15:10,intermediate,0,90,,,,330,210
+Kewaunee,2025,10,gauge17,2025-03-15 18:10,intermediate,0,90,,,,90,210
+Kewaunee,2025,10,gauge17,2025-03-19 14:50,intermediate,0,90,,,,150,210
+Kewaunee,2025,10,gauge17,2025-03-19 16:50,intermediate,0,90,,,,330,210
+Kewaunee,2025,10,gauge17,2025-03-19 17:55,intermediate,0,90,,,,210,210
+Kewaunee,2025,10,gauge17,2025-03-19 18:55,intermediate,0,90,90,,90,150,210
+Kewaunee,2025,10,gauge17,2025-03-19 19:55,intermediate,0,90,90,90,90,330,210
+Kewaunee,2025,10,gauge17,2025-03-28 12:00,intermediate,0,90,,,,330,210
+Kewaunee,2025,10,gauge17,2025-03-28 13:00,intermediate,0,90,,,,240,210
+Kewaunee,2025,10,gauge17,2025-07-12 02:30,intermediate,0,90,,,,330,210
+Kewaunee,2025,10,gauge17,2025-07-28 11:15,quiet,0,90,,,,180,210
+Kewaunee,2025,10,gauge17,2025-07-29 06:35,intermediate,0,90,,,,120,210
+Kewaunee,2025,10,gauge17,2025-07-29 12:05,intermediate,0,90,,,,150,210
+Kewaunee,2025,10,gauge17,2025-08-10 17:50,intermediate,0,90,,,,150,210
+Kewaunee,2025,10,gauge17,2025-08-16 18:30,intermediate,0,90,,,,150,210
+Kewaunee,2025,10,gauge17,2025-08-16 21:15,intermediate,0,90,,,,120,210
+Kewaunee,2025,10,gauge17,2025-08-16 22:15,intermediate,0,90,,,90,150,210
+Kewaunee,2025,20,gauge17,2025-03-04 15:20,intermediate,0,90,,,,330,210
+Kewaunee,2025,20,gauge17,2025-03-15 18:20,intermediate,0,90,,90,,90,210
+Kewaunee,2025,20,gauge17,2025-03-19 15:00,intermediate,0,90,,,90,150,210
+Kewaunee,2025,20,gauge17,2025-03-19 17:00,intermediate,0,90,,90,,90,210
+Kewaunee,2025,20,gauge17,2025-03-19 18:05,intermediate,0,90,,,,300,210
+Kewaunee,2025,20,gauge17,2025-03-19 19:05,intermediate,0,90,90,90,90,150,210
+Kewaunee,2025,20,gauge17,2025-03-28 12:10,intermediate,0,90,,,,300,210
+Kewaunee,2025,20,gauge17,2025-03-28 13:10,intermediate,0,90,,90,,210,210
+Kewaunee,2025,20,gauge17,2025-07-28 11:25,quiet,0,90,,,,180,210
+Kewaunee,2025,20,gauge17,2025-07-29 06:45,intermediate,0,90,,,,90,210
+Kewaunee,2025,20,gauge17,2025-08-10 18:00,intermediate,0,90,,,,150,210
+Kewaunee,2025,20,gauge17,2025-08-16 18:40,intermediate,0,90,,,,150,210
+Kewaunee,2025,20,gauge17,2025-08-16 21:45,intermediate,0,90,90,,,120,210
+Kewaunee,2026,10,gauge17,2026-03-07 06:15,intermediate,0,90,90,,,150,210
+Kewaunee,2026,10,gauge17,2026-03-07 07:35,intermediate,0,90,,,,180,210
+Kewaunee,2026,10,gauge17,2026-03-11 01:45,intermediate,0,90,,,,120,210
+Kewaunee,2026,10,gauge17,2026-03-11 04:05,intermediate,0,90,90,,,180,210
+Kewaunee,2026,10,gauge17,2026-03-11 05:20,intermediate,0,90,,,,150,210
+Kewaunee,2026,10,gauge17,2026-03-11 07:20,intermediate,0,90,90,90,,330,210
+Kewaunee,2026,10,gauge17,2026-03-13 07:35,intermediate,0,90,,,,150,210
+Kewaunee,2026,10,gauge17,2026-03-13 08:35,intermediate,0,90,,,,90,210
+Kewaunee,2026,10,gauge17,2026-03-15 15:35,intermediate,0,90,,,,120,210
+Kewaunee,2026,10,gauge17,2026-03-15 17:35,intermediate,0,90,,,,150,210
+Kewaunee,2026,10,gauge17,2026-03-22 08:50,intermediate,0,90,,,,120,210
+Kewaunee,2026,10,gauge17,2026-03-26 11:50,intermediate,0,90,,,,120,210
+Kewaunee,2026,10,gauge17,2026-03-26 18:30,intermediate,0,90,90,90,90,150,210
+Kewaunee,2026,10,gauge17,2026-03-26 22:40,intermediate,0,90,90,90,90,150,210
+Kewaunee,2026,10,gauge17,2026-03-31 05:45,intermediate,0,90,90,90,,210,210
+Kewaunee,2026,10,gauge17,2026-03-31 09:30,intermediate,0,90,90,90,,150,210
+Kewaunee,2026,10,gauge17,2026-04-03 22:25,intermediate,0,90,,,,150,210
+Kewaunee,2026,10,gauge17,2026-04-03 23:35,intermediate,0,90,90,,,330,210
+Kewaunee,2026,10,gauge17,2026-04-04 01:25,late,299,90,90,90,90,90,210
+Kewaunee,2026,10,gauge17,2026-04-10 05:20,intermediate,0,90,,,,150,210
+Kewaunee,2026,10,gauge17,2026-04-13 22:30,intermediate,0,90,,,,120,210
+Kewaunee,2026,10,gauge17,2026-04-14 05:10,late,350,90,90,,,120,210
+Kewaunee,2026,10,gauge17,2026-04-15 00:35,late,307,90,90,90,90,90,210
+Kewaunee,2026,10,gauge17,2026-04-15 01:40,late,242,90,90,90,,120,210
+Kewaunee,2026,10,gauge17,2026-04-18 01:35,range,0,90,,,,120,210
+Kewaunee,2026,10,gauge17,2026-05-16 08:05,intermediate,0,90,,,,150,210
+Kewaunee,2026,10,gauge17,2026-05-17 15:45,late,351,90,,,,120,210
+Kewaunee,2026,10,gauge17,2026-05-17 16:45,late,291,90,,,,150,210
+Kewaunee,2026,10,gauge17,2026-05-17 17:45,late,231,90,90,,,90,210
+Kewaunee,2026,10,gauge17,2026-05-18 07:00,intermediate,0,90,,,,270,210
+Kewaunee,2026,10,gauge17,2026-05-18 08:05,intermediate,0,90,,,,240,210
+Kewaunee,2026,10,gauge17,2026-05-18 12:15,late,129,90,,,,270,210
+Kewaunee,2026,10,gauge17,2026-05-18 13:15,on_time,0,90,,,,90,210
+Kewaunee,2026,10,gauge17,2026-05-19 10:05,intermediate,0,90,90,90,,90,210
+Kewaunee,2026,10,gauge17,2026-05-19 11:30,intermediate,0,90,90,90,90,180,210
+Kewaunee,2026,10,gauge17,2026-06-11 17:00,late,216,90,,,,240,210
+Kewaunee,2026,10,gauge17,2026-06-11 18:00,late,156,90,,90,90,150,210
+Kewaunee,2026,10,gauge17,2026-06-11 19:00,late,96,90,90,90,90,150,210
+Kewaunee,2026,10,gauge17,2026-06-17 13:55,intermediate,0,90,,,,240,210
+Kewaunee,2026,10,gauge17,2026-06-28 18:45,intermediate,0,90,,,,240,210
+Kewaunee,2026,10,gauge17,2026-06-28 19:45,intermediate,0,90,,,,150,210
+Kewaunee,2026,10,gauge17,2026-06-28 20:45,intermediate,0,90,,,,150,210
+Kewaunee,2026,10,gauge17,2026-06-28 21:55,intermediate,0,90,,,,180,210
+Kewaunee,2026,10,gauge17,2026-07-03 05:25,intermediate,0,90,,,,300,210
+Kewaunee,2026,10,gauge17,2026-07-03 19:00,late,168,90,90,,,330,210
+Kewaunee,2026,10,gauge17,2026-08-11 16:00,intermediate,0,90,,,,210,210
+Kewaunee,2026,10,gauge17,2026-08-11 17:05,intermediate,0,90,,,,210,210
+Kewaunee,2026,10,gauge17,2026-09-02 10:10,intermediate,0,90,,,,150,210
+Kewaunee,2026,10,gauge17,2026-09-03 16:10,intermediate,0,90,,,,330,210
+Kewaunee,2026,10,gauge17,2026-09-03 17:40,intermediate,0,90,,,,90,210
+Kewaunee,2026,20,gauge17,2026-03-07 06:25,intermediate,0,90,90,,,150,210
+Kewaunee,2026,20,gauge17,2026-03-07 07:45,intermediate,0,90,,,90,150,210
+Kewaunee,2026,20,gauge17,2026-03-11 01:55,intermediate,0,90,,,,270,210
+Kewaunee,2026,20,gauge17,2026-03-11 04:00,intermediate,0,90,90,90,90,240,210
+Kewaunee,2026,20,gauge17,2026-03-11 05:30,intermediate,0,90,90,90,90,150,210
+Kewaunee,2026,20,gauge17,2026-03-11 07:30,intermediate,0,90,90,90,,330,210
+Kewaunee,2026,20,gauge17,2026-03-13 07:45,intermediate,0,90,,,,150,210
+Kewaunee,2026,20,gauge17,2026-03-13 08:45,intermediate,0,90,,,,90,210
+Kewaunee,2026,20,gauge17,2026-03-15 15:45,intermediate,0,90,,,,120,210
+Kewaunee,2026,20,gauge17,2026-03-15 18:05,late,331,90,,,,300,210
+Kewaunee,2026,20,gauge17,2026-03-22 08:55,intermediate,0,90,,,,210,210
+Kewaunee,2026,20,gauge17,2026-03-22 09:55,late,353,90,90,90,90,90,210
+Kewaunee,2026,20,gauge17,2026-03-26 22:50,intermediate,0,90,90,90,90,150,210
+Kewaunee,2026,20,gauge17,2026-03-31 05:55,intermediate,0,90,90,90,90,330,210
+Kewaunee,2026,20,gauge17,2026-03-31 09:40,intermediate,0,90,90,90,,120,210
+Kewaunee,2026,20,gauge17,2026-04-03 23:00,intermediate,0,90,90,90,90,120,210
+Kewaunee,2026,20,gauge17,2026-04-04 00:00,intermediate,0,90,90,90,90,240,210
+Kewaunee,2026,20,gauge17,2026-04-04 03:30,late,174,90,90,90,90,150,210
+Kewaunee,2026,20,gauge17,2026-04-10 05:30,intermediate,0,90,,,,150,210
+Kewaunee,2026,20,gauge17,2026-04-13 22:40,intermediate,0,90,,,,120,210
+Kewaunee,2026,20,gauge17,2026-04-15 00:45,late,297,90,90,90,90,90,210
+Kewaunee,2026,20,gauge17,2026-04-15 01:50,late,232,90,90,90,,90,210
+Kewaunee,2026,20,gauge17,2026-04-18 01:45,late,357,90,90,,,90,210
+Kewaunee,2026,20,gauge17,2026-05-05 12:05,intermediate,0,90,90,90,,120,210
+Kewaunee,2026,20,gauge17,2026-05-12 11:20,gap,0,90,,,,150,210
+Kewaunee,2026,20,gauge17,2026-05-16 08:15,intermediate,0,90,,,,150,210
+Kewaunee,2026,20,gauge17,2026-05-17 15:55,late,341,90,90,,,90,210
+Kewaunee,2026,20,gauge17,2026-05-17 17:00,late,276,90,,,,120,210
+Kewaunee,2026,20,gauge17,2026-05-18 07:10,intermediate,0,90,,,,240,210
+Kewaunee,2026,20,gauge17,2026-05-18 08:15,intermediate,0,90,,,,240,210
+Kewaunee,2026,20,gauge17,2026-05-19 10:15,intermediate,0,90,90,90,,330,210
+Kewaunee,2026,20,gauge17,2026-05-19 11:40,intermediate,0,90,90,90,90,150,210
+Kewaunee,2026,20,gauge17,2026-06-11 17:10,late,206,90,,,,240,210
+Kewaunee,2026,20,gauge17,2026-06-11 18:10,late,146,90,,,,180,210
+Kewaunee,2026,20,gauge17,2026-06-11 19:10,on_time,0,90,90,90,90,150,210
+Kewaunee,2026,20,gauge17,2026-06-17 14:05,intermediate,0,90,,,,240,210
+Kewaunee,2026,20,gauge17,2026-06-28 18:05,intermediate,0,90,,,,300,210
+Kewaunee,2026,20,gauge17,2026-06-28 19:05,intermediate,0,90,,,,210,210
+Kewaunee,2026,20,gauge17,2026-06-28 20:05,intermediate,0,90,,,,90,210
+Kewaunee,2026,20,gauge17,2026-06-28 22:30,intermediate,0,90,,,,150,210
+Kewaunee,2026,20,gauge17,2026-08-11 16:10,intermediate,0,90,,,90,180,210
+Kewaunee,2026,20,gauge17,2026-08-11 17:15,intermediate,0,90,,,,210,210
+Kewaunee,2026,20,gauge17,2026-09-02 10:20,intermediate,0,90,,,,150,210
+Kewaunee,2026,20,gauge17,2026-09-03 16:20,intermediate,0,90,,,,330,210
+Kewaunee,2026,20,gauge17,2026-09-03 17:50,intermediate,0,90,,,,270,210
+Green Bay East,2022,10,gauge17,2022-03-07 04:45,intermediate,0,90,,,,300,210
+Green Bay East,2022,10,gauge17,2022-03-07 10:50,quiet,0,90,,,,330,210
+Green Bay East,2022,10,gauge17,2022-05-20 12:55,intermediate,0,90,,,,330,210
+Green Bay East,2022,10,gauge17,2022-05-20 14:30,intermediate,0,90,,,,330,210
+Green Bay East,2022,10,gauge17,2022-06-16 00:40,quiet,0,90,,,,270,210
+Green Bay East,2022,10,gauge17,2022-07-06 03:25,quiet,0,90,,,,330,210
+Green Bay East,2022,10,gauge17,2022-07-06 05:15,quiet,0,90,,,,300,210
+Green Bay East,2022,10,gauge17,2022-07-24 00:40,intermediate,0,90,,,,330,210
+Green Bay East,2022,10,gauge17,2022-07-24 05:55,intermediate,0,90,,,,300,210
+Green Bay East,2022,10,gauge17,2022-07-24 08:40,intermediate,0,90,,,,330,210
+Green Bay East,2022,20,gauge17,2022-03-07 04:55,intermediate,0,90,,,,330,210
+Green Bay East,2022,20,gauge17,2022-03-07 11:00,quiet,0,90,,,,330,210
+Green Bay East,2022,20,gauge17,2022-05-20 13:05,intermediate,0,90,,,,300,210
+Green Bay East,2022,20,gauge17,2022-05-20 14:40,intermediate,0,90,,,,330,210
+Green Bay East,2022,20,gauge17,2022-06-16 00:50,quiet,0,90,,,,330,210
+Green Bay East,2022,20,gauge17,2022-07-24 00:50,intermediate,0,90,,,,330,210
+Green Bay East,2022,20,gauge17,2022-07-24 06:45,quiet,0,90,,,,330,210
+Green Bay East,2022,20,gauge17,2022-07-24 08:50,intermediate,0,90,,,,330,210
+Green Bay East,2023,10,gauge17,2023-07-28 05:00,intermediate,0,90,,,,300,210
+Green Bay East,2023,10,gauge17,2023-07-29 04:30,quiet,0,90,,,,330,210
+Green Bay East,2023,10,gauge17,2023-07-29 05:35,quiet,0,90,,,,270,210
+Green Bay East,2023,20,gauge17,2023-04-20 19:00,quiet,0,90,,,,300,210
+Green Bay East,2023,20,gauge17,2023-07-29 04:40,quiet,0,90,,,,330,210
+Green Bay East,2023,20,gauge17,2023-07-29 05:45,quiet,0,90,,,,330,210
+Green Bay East,2024,10,gauge17,2024-05-08 02:25,intermediate,0,90,,,,300,210
+Green Bay East,2024,10,gauge17,2024-05-22 03:00,intermediate,0,90,,,,330,210
+Green Bay East,2024,10,gauge17,2024-06-25 11:25,intermediate,0,90,,,,300,210
+Green Bay East,2024,20,gauge17,2024-04-02 18:25,intermediate,0,90,,,,330,210
+Green Bay East,2024,20,gauge17,2024-05-08 02:45,intermediate,0,90,,,,330,210
+Green Bay East,2024,20,gauge17,2024-05-22 03:35,intermediate,0,90,,,,330,210
+Green Bay East,2025,10,gauge17,2025-08-16 22:20,quiet,0,90,,,,300,210
+Green Bay East,2025,20,gauge17,2025-03-15 18:00,quiet,0,90,,,,270,210
+Green Bay East,2025,20,gauge17,2025-08-16 22:30,quiet,0,90,,,,300,210
+Green Bay East,2026,10,gauge17,2026-04-15 03:55,quiet,0,90,,,,270,210
+Green Bay East,2026,10,gauge17,2026-04-15 06:05,quiet,0,90,,,,300,210
+Green Bay East,2026,10,gauge17,2026-04-28 03:20,quiet,0,90,,,,300,210
+Green Bay East,2026,10,gauge17,2026-06-11 04:25,quiet,0,90,,,,330,210
+Green Bay East,2026,10,gauge17,2026-06-11 17:00,quiet,0,90,,,,330,210
+Green Bay East,2026,10,gauge17,2026-07-27 17:25,intermediate,0,90,,,,330,210
+Green Bay East,2026,20,gauge17,2026-04-15 04:05,quiet,0,90,,,,240,210
+Green Bay East,2026,20,gauge17,2026-04-15 06:15,quiet,0,90,,,,300,210
+Green Bay East,2026,20,gauge17,2026-04-18 03:25,quiet,0,90,,,,330,210
+Green Bay East,2026,20,gauge17,2026-04-28 03:30,quiet,0,90,,,,300,210
+Green Bay East,2026,20,gauge17,2026-06-11 17:10,quiet,0,90,,,,330,210
+Green Bay East,2026,20,gauge17,2026-07-27 17:35,intermediate,0,90,,,,330,210
