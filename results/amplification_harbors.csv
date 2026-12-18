@@ -1,0 +1,705 @@
+period,delay,port,rule,sample,year,mode,pool,removed,saved,on_time_harm,late_messages,late_events,late_lost,late_shorter,large_any,other_crossings,quiet,intermediate,gap,expected_harm,keep_chance
+2022-2026,10,Calumet Harbor,primary,all,,osc,122,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Calumet Harbor,primary,all,,cell,122,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Calumet Harbor,primary,all,,pooled,122,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Calumet Harbor,primary,all,,site,122,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Calumet Harbor,primary,all,,median,122,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Calumet Harbor,primary,all,,history,122,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Calumet Harbor,primary,all,,common,122,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Calumet Harbor,primary,all,,slopes,122,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Calumet Harbor,primary,all,,timed_osc,122,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Calumet Harbor,primary,all,,timed_cell,122,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Calumet Harbor,primary,all,,timed_pooled,122,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Calumet Harbor,primary,all,,timed_site,122,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Calumet Harbor,primary,all,,timed_median,122,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Calumet Harbor,primary,all,,timed_history,122,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Calumet Harbor,primary,all,,timed_common,122,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Calumet Harbor,primary,all,,timed_slopes,122,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Green Bay East,primary,all,,osc,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Green Bay East,primary,all,,cell,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Green Bay East,primary,all,,pooled,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Green Bay East,primary,all,,site,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Green Bay East,primary,all,,median,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Green Bay East,primary,all,,history,23,17,17,0,0,0,0,0,0,0,9,8,0,0.0,1.0
+2022-2026,10,Green Bay East,primary,all,,common,23,17,17,0,0,0,0,0,0,0,8,9,0,0.0,1.0
+2022-2026,10,Green Bay East,primary,all,,slopes,23,16,16,0,0,0,0,0,0,0,8,8,0,0.0,1.0
+2022-2026,10,Green Bay East,primary,all,,timed_osc,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Green Bay East,primary,all,,timed_cell,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Green Bay East,primary,all,,timed_pooled,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Green Bay East,primary,all,,timed_site,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Green Bay East,primary,all,,timed_median,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Green Bay East,primary,all,,timed_history,23,4,4,0,0,0,0,0,0,0,2,2,0,0.0,1.0
+2022-2026,10,Green Bay East,primary,all,,timed_common,23,4,4,0,0,0,0,0,0,0,2,2,0,0.0,1.0
+2022-2026,10,Green Bay East,primary,all,,timed_slopes,23,4,4,0,0,0,0,0,0,0,2,2,0,0.0,1.0
+2022-2026,10,Holland,primary,all,,osc,97,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Holland,primary,all,,cell,97,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Holland,primary,all,,pooled,97,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Holland,primary,all,,site,97,2,2,0,0,3,0,0,0,0,1,1,0,0.0625,0.9375
+2022-2026,10,Holland,primary,all,,median,97,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Holland,primary,all,,history,97,37,35,2,3,3,1,0,5,0,7,24,1,0.7625,0.378125
+2022-2026,10,Holland,primary,all,,common,97,53,52,1,3,3,1,0,4,0,9,38,2,1.325,0.10625
+2022-2026,10,Holland,primary,all,,slopes,97,39,38,1,3,3,1,0,4,0,8,26,1,0.825,0.34375
+2022-2026,10,Holland,primary,all,,timed_osc,97,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Holland,primary,all,,timed_cell,97,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Holland,primary,all,,timed_pooled,97,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Holland,primary,all,,timed_site,97,1,1,0,0,3,0,0,0,0,0,1,0,0.0625,0.9375
+2022-2026,10,Holland,primary,all,,timed_median,97,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Holland,primary,all,,timed_history,97,1,1,0,0,3,0,0,0,0,1,0,0,0.025,0.975
+2022-2026,10,Holland,primary,all,,timed_common,97,5,5,0,0,3,0,0,0,0,2,3,0,0.275,0.73125
+2022-2026,10,Holland,primary,all,,timed_slopes,97,2,2,0,0,3,0,0,0,0,1,1,0,0.0875,0.9140625
+2022-2026,10,Kewaunee,primary,all,,osc,145,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Kewaunee,primary,all,,cell,145,23,22,1,0,13,0,0,1,0,0,21,1,0.155556,0.84444444
+2022-2026,10,Kewaunee,primary,all,,pooled,145,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Kewaunee,primary,all,,site,145,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Kewaunee,primary,all,,median,145,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Kewaunee,primary,all,,history,145,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Kewaunee,primary,all,,common,145,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Kewaunee,primary,all,,slopes,145,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Kewaunee,primary,all,,timed_osc,145,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Kewaunee,primary,all,,timed_cell,145,6,6,0,0,13,0,0,0,0,0,6,0,0.022222,0.97777778
+2022-2026,10,Kewaunee,primary,all,,timed_pooled,145,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Kewaunee,primary,all,,timed_site,145,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Kewaunee,primary,all,,timed_median,145,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Kewaunee,primary,all,,timed_history,145,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Kewaunee,primary,all,,timed_common,145,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Kewaunee,primary,all,,timed_slopes,145,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Ludington,primary,all,,osc,126,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Ludington,primary,all,,cell,126,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Ludington,primary,all,,pooled,126,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Ludington,primary,all,,site,126,2,2,0,0,11,0,0,0,0,0,2,0,0.157258,0.84677419
+2022-2026,10,Ludington,primary,all,,median,126,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Ludington,primary,all,,history,126,1,1,0,0,11,0,0,0,0,0,1,0,0.0,1.0
+2022-2026,10,Ludington,primary,all,,common,126,8,8,0,1,11,0,1,1,0,0,7,0,0.484801,0.59609822
+2022-2026,10,Ludington,primary,all,,slopes,126,4,4,0,1,11,0,1,1,0,0,3,0,0.298697,0.73120948
+2022-2026,10,Ludington,primary,all,,timed_osc,126,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Ludington,primary,all,,timed_cell,126,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Ludington,primary,all,,timed_pooled,126,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Ludington,primary,all,,timed_site,126,2,2,0,0,11,0,0,0,0,0,2,0,0.157258,0.84677419
+2022-2026,10,Ludington,primary,all,,timed_median,126,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Ludington,primary,all,,timed_history,126,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Ludington,primary,all,,timed_common,126,4,4,0,1,11,0,1,1,0,0,3,0,0.311104,0.7191067
+2022-2026,10,Ludington,primary,all,,timed_slopes,126,2,2,0,1,11,0,1,1,0,0,1,0,0.157258,0.84677419
+2022-2026,10,Menominee,primary,all,,osc,13,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Menominee,primary,all,,cell,13,4,4,0,0,0,0,0,0,0,0,4,0,0.0,1.0
+2022-2026,10,Menominee,primary,all,,pooled,13,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Menominee,primary,all,,site,13,1,1,0,0,0,0,0,0,0,0,1,0,0.0,1.0
+2022-2026,10,Menominee,primary,all,,median,13,13,13,0,0,0,0,0,0,0,2,11,0,0.0,1.0
+2022-2026,10,Menominee,primary,all,,history,13,13,13,0,0,0,0,0,0,0,2,11,0,0.0,1.0
+2022-2026,10,Menominee,primary,all,,common,13,13,13,0,0,0,0,0,0,0,2,11,0,0.0,1.0
+2022-2026,10,Menominee,primary,all,,slopes,13,13,13,0,0,0,0,0,0,0,2,11,0,0.0,1.0
+2022-2026,10,Menominee,primary,all,,timed_osc,13,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Menominee,primary,all,,timed_cell,13,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Menominee,primary,all,,timed_pooled,13,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Menominee,primary,all,,timed_site,13,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Menominee,primary,all,,timed_median,13,1,1,0,0,0,0,0,0,0,0,1,0,0.0,1.0
+2022-2026,10,Menominee,primary,all,,timed_history,13,1,1,0,0,0,0,0,0,0,0,1,0,0.0,1.0
+2022-2026,10,Menominee,primary,all,,timed_common,13,1,1,0,0,0,0,0,0,0,0,1,0,0.0,1.0
+2022-2026,10,Menominee,primary,all,,timed_slopes,13,1,1,0,0,0,0,0,0,0,0,1,0,0.0,1.0
+2022-2026,10,Milwaukee,primary,all,,osc,114,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Milwaukee,primary,all,,cell,114,2,2,0,0,13,0,0,0,0,1,1,0,0.125,0.875
+2022-2026,10,Milwaukee,primary,all,,pooled,114,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Milwaukee,primary,all,,site,114,1,1,0,0,13,0,0,0,0,1,0,0,0.125,0.875
+2022-2026,10,Milwaukee,primary,all,,median,114,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Milwaukee,primary,all,,history,114,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Milwaukee,primary,all,,common,114,3,3,0,0,13,0,0,0,0,1,2,0,0.125,0.875
+2022-2026,10,Milwaukee,primary,all,,slopes,114,2,2,0,0,13,0,0,0,0,1,1,0,0.125,0.875
+2022-2026,10,Milwaukee,primary,all,,timed_osc,114,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Milwaukee,primary,all,,timed_cell,114,2,2,0,0,13,0,0,0,0,1,1,0,0.125,0.875
+2022-2026,10,Milwaukee,primary,all,,timed_pooled,114,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Milwaukee,primary,all,,timed_site,114,1,1,0,0,13,0,0,0,0,1,0,0,0.125,0.875
+2022-2026,10,Milwaukee,primary,all,,timed_median,114,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Milwaukee,primary,all,,timed_history,114,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Milwaukee,primary,all,,timed_common,114,3,3,0,0,13,0,0,0,0,1,2,0,0.125,0.875
+2022-2026,10,Milwaukee,primary,all,,timed_slopes,114,2,2,0,0,13,0,0,0,0,1,1,0,0.125,0.875
+2022-2026,10,Port Inland,primary,all,,osc,81,0,0,0,0,4,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Port Inland,primary,all,,cell,81,1,1,0,0,4,0,0,0,0,1,0,0,0.086957,0.91304348
+2022-2026,10,Port Inland,primary,all,,pooled,81,0,0,0,0,4,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Port Inland,primary,all,,site,81,0,0,0,0,4,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Port Inland,primary,all,,median,81,0,0,0,0,4,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Port Inland,primary,all,,history,81,6,6,0,0,4,0,0,0,0,3,3,0,0.337793,0.69321982
+2022-2026,10,Port Inland,primary,all,,common,81,8,8,0,0,4,0,0,0,0,3,5,0,0.414716,0.63545151
+2022-2026,10,Port Inland,primary,all,,slopes,81,9,9,0,0,4,0,0,0,0,3,6,0,0.414716,0.63545151
+2022-2026,10,Port Inland,primary,all,,timed_osc,81,0,0,0,0,4,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Port Inland,primary,all,,timed_cell,81,1,1,0,0,4,0,0,0,0,1,0,0,0.086957,0.91304348
+2022-2026,10,Port Inland,primary,all,,timed_pooled,81,0,0,0,0,4,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Port Inland,primary,all,,timed_site,81,0,0,0,0,4,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Port Inland,primary,all,,timed_median,81,0,0,0,0,4,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Port Inland,primary,all,,timed_history,81,6,6,0,0,4,0,0,0,0,3,3,0,0.337793,0.69321982
+2022-2026,10,Port Inland,primary,all,,timed_common,81,8,8,0,0,4,0,0,0,0,3,5,0,0.414716,0.63545151
+2022-2026,10,Port Inland,primary,all,,timed_slopes,81,9,9,0,0,4,0,0,0,0,3,6,0,0.414716,0.63545151
+2022-2026,10,Sturgeon Bay Canal,primary,all,,osc,144,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Sturgeon Bay Canal,primary,all,,cell,144,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Sturgeon Bay Canal,primary,all,,pooled,144,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Sturgeon Bay Canal,primary,all,,site,144,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Sturgeon Bay Canal,primary,all,,median,144,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Sturgeon Bay Canal,primary,all,,history,144,6,6,0,0,3,0,0,1,1,0,5,0,0.143478,0.86086957
+2022-2026,10,Sturgeon Bay Canal,primary,all,,common,144,18,18,0,1,3,1,0,2,1,0,16,0,0.393478,0.62173913
+2022-2026,10,Sturgeon Bay Canal,primary,all,,slopes,144,14,14,0,1,3,1,0,2,1,0,12,0,0.293478,0.7173913
+2022-2026,10,Sturgeon Bay Canal,primary,all,,timed_osc,144,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Sturgeon Bay Canal,primary,all,,timed_cell,144,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Sturgeon Bay Canal,primary,all,,timed_pooled,144,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Sturgeon Bay Canal,primary,all,,timed_site,144,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Sturgeon Bay Canal,primary,all,,timed_median,144,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,10,Sturgeon Bay Canal,primary,all,,timed_history,144,2,2,0,0,3,0,0,0,0,0,2,0,0.1,0.9
+2022-2026,10,Sturgeon Bay Canal,primary,all,,timed_common,144,5,5,0,0,3,0,0,0,0,0,5,0,0.1,0.9
+2022-2026,10,Sturgeon Bay Canal,primary,all,,timed_slopes,144,5,5,0,0,3,0,0,0,0,0,5,0,0.1,0.9
+2022-2026,20,Calumet Harbor,primary,all,,osc,112,0,0,0,0,24,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Calumet Harbor,primary,all,,cell,112,0,0,0,0,24,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Calumet Harbor,primary,all,,pooled,112,0,0,0,0,24,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Calumet Harbor,primary,all,,site,112,0,0,0,0,24,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Calumet Harbor,primary,all,,median,112,0,0,0,0,24,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Calumet Harbor,primary,all,,history,112,0,0,0,0,24,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Calumet Harbor,primary,all,,common,112,0,0,0,0,24,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Calumet Harbor,primary,all,,slopes,112,0,0,0,0,24,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Calumet Harbor,primary,all,,timed_osc,112,0,0,0,0,24,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Calumet Harbor,primary,all,,timed_cell,112,0,0,0,0,24,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Calumet Harbor,primary,all,,timed_pooled,112,0,0,0,0,24,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Calumet Harbor,primary,all,,timed_site,112,0,0,0,0,24,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Calumet Harbor,primary,all,,timed_median,112,0,0,0,0,24,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Calumet Harbor,primary,all,,timed_history,112,0,0,0,0,24,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Calumet Harbor,primary,all,,timed_common,112,0,0,0,0,24,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Calumet Harbor,primary,all,,timed_slopes,112,0,0,0,0,24,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Green Bay East,primary,all,,osc,22,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Green Bay East,primary,all,,cell,22,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Green Bay East,primary,all,,pooled,22,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Green Bay East,primary,all,,site,22,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Green Bay East,primary,all,,median,22,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Green Bay East,primary,all,,history,22,15,15,0,0,0,0,0,0,0,9,6,0,0.0,1.0
+2022-2026,20,Green Bay East,primary,all,,common,22,16,16,0,0,0,0,0,0,0,8,8,0,0.0,1.0
+2022-2026,20,Green Bay East,primary,all,,slopes,22,16,16,0,0,0,0,0,0,0,8,8,0,0.0,1.0
+2022-2026,20,Green Bay East,primary,all,,timed_osc,22,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Green Bay East,primary,all,,timed_cell,22,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Green Bay East,primary,all,,timed_pooled,22,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Green Bay East,primary,all,,timed_site,22,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Green Bay East,primary,all,,timed_median,22,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Green Bay East,primary,all,,timed_history,22,3,3,0,0,0,0,0,0,0,1,2,0,0.0,1.0
+2022-2026,20,Green Bay East,primary,all,,timed_common,22,3,3,0,0,0,0,0,0,0,1,2,0,0.0,1.0
+2022-2026,20,Green Bay East,primary,all,,timed_slopes,22,3,3,0,0,0,0,0,0,0,1,2,0,0.0,1.0
+2022-2026,20,Holland,primary,all,,osc,103,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Holland,primary,all,,cell,103,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Holland,primary,all,,pooled,103,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Holland,primary,all,,site,103,1,1,0,0,3,0,0,0,0,0,1,0,0.021739,0.97826087
+2022-2026,20,Holland,primary,all,,median,103,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Holland,primary,all,,history,103,40,38,2,2,3,1,0,4,0,9,26,1,1.266304,0.17119565
+2022-2026,20,Holland,primary,all,,common,103,50,49,1,2,3,1,0,3,0,9,37,1,1.372283,0.13247283
+2022-2026,20,Holland,primary,all,,slopes,103,41,40,1,2,3,1,0,3,0,9,28,1,1.182065,0.20686141
+2022-2026,20,Holland,primary,all,,timed_osc,103,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Holland,primary,all,,timed_cell,103,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Holland,primary,all,,timed_pooled,103,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Holland,primary,all,,timed_site,103,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Holland,primary,all,,timed_median,103,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Holland,primary,all,,timed_history,103,3,3,0,0,3,0,0,0,0,0,3,0,0.084239,0.91711957
+2022-2026,20,Holland,primary,all,,timed_common,103,5,5,0,0,3,0,0,0,0,0,5,0,0.105978,0.89673913
+2022-2026,20,Holland,primary,all,,timed_slopes,103,3,3,0,0,3,0,0,0,0,0,3,0,0.084239,0.91711957
+2022-2026,20,Kewaunee,primary,all,,osc,130,1,1,0,0,11,0,0,0,0,0,1,0,0.0,1.0
+2022-2026,20,Kewaunee,primary,all,,cell,130,19,19,0,1,11,0,0,1,0,0,18,0,0.190476,0.80952381
+2022-2026,20,Kewaunee,primary,all,,pooled,130,1,1,0,0,11,0,0,0,0,0,1,0,0.0,1.0
+2022-2026,20,Kewaunee,primary,all,,site,130,1,1,0,0,11,0,0,0,0,0,1,0,0.0,1.0
+2022-2026,20,Kewaunee,primary,all,,median,130,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Kewaunee,primary,all,,history,130,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Kewaunee,primary,all,,common,130,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Kewaunee,primary,all,,slopes,130,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Kewaunee,primary,all,,timed_osc,130,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Kewaunee,primary,all,,timed_cell,130,7,7,0,0,11,0,0,0,0,0,7,0,0.02381,0.97619048
+2022-2026,20,Kewaunee,primary,all,,timed_pooled,130,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Kewaunee,primary,all,,timed_site,130,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Kewaunee,primary,all,,timed_median,130,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Kewaunee,primary,all,,timed_history,130,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Kewaunee,primary,all,,timed_common,130,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Kewaunee,primary,all,,timed_slopes,130,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Ludington,primary,all,,osc,131,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Ludington,primary,all,,cell,131,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Ludington,primary,all,,pooled,131,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Ludington,primary,all,,site,131,1,1,0,0,11,0,0,0,0,0,1,0,0.037037,0.96296296
+2022-2026,20,Ludington,primary,all,,median,131,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Ludington,primary,all,,history,131,1,1,0,0,11,0,0,0,0,0,1,0,0.064516,0.93548387
+2022-2026,20,Ludington,primary,all,,common,131,5,5,0,1,11,1,0,1,0,0,4,0,0.129032,0.87311828
+2022-2026,20,Ludington,primary,all,,slopes,131,1,1,0,0,11,0,0,0,0,0,1,0,0.0,1.0
+2022-2026,20,Ludington,primary,all,,timed_osc,131,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Ludington,primary,all,,timed_cell,131,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Ludington,primary,all,,timed_pooled,131,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Ludington,primary,all,,timed_site,131,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Ludington,primary,all,,timed_median,131,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Ludington,primary,all,,timed_history,131,1,1,0,0,11,0,0,0,0,0,1,0,0.064516,0.93548387
+2022-2026,20,Ludington,primary,all,,timed_common,131,4,4,0,1,11,1,0,1,0,0,3,0,0.064516,0.93548387
+2022-2026,20,Ludington,primary,all,,timed_slopes,131,1,1,0,0,11,0,0,0,0,0,1,0,0.0,1.0
+2022-2026,20,Menominee,primary,all,,osc,11,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Menominee,primary,all,,cell,11,5,5,0,0,0,0,0,0,0,2,3,0,0.0,1.0
+2022-2026,20,Menominee,primary,all,,pooled,11,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Menominee,primary,all,,site,11,2,2,0,0,0,0,0,0,0,0,2,0,0.0,1.0
+2022-2026,20,Menominee,primary,all,,median,11,11,11,0,0,0,0,0,0,0,4,7,0,0.0,1.0
+2022-2026,20,Menominee,primary,all,,history,11,11,11,0,0,0,0,0,0,0,4,7,0,0.0,1.0
+2022-2026,20,Menominee,primary,all,,common,11,11,11,0,0,0,0,0,0,0,4,7,0,0.0,1.0
+2022-2026,20,Menominee,primary,all,,slopes,11,11,11,0,0,0,0,0,0,0,4,7,0,0.0,1.0
+2022-2026,20,Menominee,primary,all,,timed_osc,11,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Menominee,primary,all,,timed_cell,11,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Menominee,primary,all,,timed_pooled,11,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Menominee,primary,all,,timed_site,11,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Menominee,primary,all,,timed_median,11,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Menominee,primary,all,,timed_history,11,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Menominee,primary,all,,timed_common,11,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Menominee,primary,all,,timed_slopes,11,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Milwaukee,primary,all,,osc,90,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Milwaukee,primary,all,,cell,90,1,1,0,0,8,0,0,0,0,1,0,0,0.0,1.0
+2022-2026,20,Milwaukee,primary,all,,pooled,90,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Milwaukee,primary,all,,site,90,1,1,0,0,8,0,0,0,0,1,0,0,0.0,1.0
+2022-2026,20,Milwaukee,primary,all,,median,90,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Milwaukee,primary,all,,history,90,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Milwaukee,primary,all,,common,90,4,4,0,0,8,0,0,0,0,1,3,0,0.0,1.0
+2022-2026,20,Milwaukee,primary,all,,slopes,90,4,4,0,0,8,0,0,0,0,1,3,0,0.0,1.0
+2022-2026,20,Milwaukee,primary,all,,timed_osc,90,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Milwaukee,primary,all,,timed_cell,90,1,1,0,0,8,0,0,0,0,1,0,0,0.0,1.0
+2022-2026,20,Milwaukee,primary,all,,timed_pooled,90,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Milwaukee,primary,all,,timed_site,90,1,1,0,0,8,0,0,0,0,1,0,0,0.0,1.0
+2022-2026,20,Milwaukee,primary,all,,timed_median,90,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Milwaukee,primary,all,,timed_history,90,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Milwaukee,primary,all,,timed_common,90,4,4,0,0,8,0,0,0,0,1,3,0,0.0,1.0
+2022-2026,20,Milwaukee,primary,all,,timed_slopes,90,4,4,0,0,8,0,0,0,0,1,3,0,0.0,1.0
+2022-2026,20,Port Inland,primary,all,,osc,84,0,0,0,0,6,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Port Inland,primary,all,,cell,84,2,2,0,1,6,1,0,1,0,1,0,0,0.1,0.9
+2022-2026,20,Port Inland,primary,all,,pooled,84,0,0,0,0,6,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Port Inland,primary,all,,site,84,0,0,0,0,6,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Port Inland,primary,all,,median,84,0,0,0,0,6,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Port Inland,primary,all,,history,84,5,5,0,0,6,0,0,0,0,3,2,0,0.3,0.71578947
+2022-2026,20,Port Inland,primary,all,,common,84,10,10,0,1,6,1,0,1,0,4,5,0,0.3,0.71578947
+2022-2026,20,Port Inland,primary,all,,slopes,84,9,9,0,1,6,1,0,1,0,4,4,0,0.3,0.71578947
+2022-2026,20,Port Inland,primary,all,,timed_osc,84,0,0,0,0,6,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Port Inland,primary,all,,timed_cell,84,2,2,0,1,6,1,0,1,0,1,0,0,0.1,0.9
+2022-2026,20,Port Inland,primary,all,,timed_pooled,84,0,0,0,0,6,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Port Inland,primary,all,,timed_site,84,0,0,0,0,6,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Port Inland,primary,all,,timed_median,84,0,0,0,0,6,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Port Inland,primary,all,,timed_history,84,5,5,0,0,6,0,0,0,0,3,2,0,0.3,0.71578947
+2022-2026,20,Port Inland,primary,all,,timed_common,84,10,10,0,1,6,1,0,1,0,4,5,0,0.3,0.71578947
+2022-2026,20,Port Inland,primary,all,,timed_slopes,84,9,9,0,1,6,1,0,1,0,4,4,0,0.3,0.71578947
+2022-2026,20,Sturgeon Bay Canal,primary,all,,osc,137,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Sturgeon Bay Canal,primary,all,,cell,137,1,1,0,0,3,0,0,0,0,0,1,0,0.02381,0.97619048
+2022-2026,20,Sturgeon Bay Canal,primary,all,,pooled,137,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Sturgeon Bay Canal,primary,all,,site,137,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Sturgeon Bay Canal,primary,all,,median,137,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Sturgeon Bay Canal,primary,all,,history,137,7,7,0,0,3,0,0,0,0,0,7,0,0.235294,0.76470588
+2022-2026,20,Sturgeon Bay Canal,primary,all,,common,137,17,17,0,1,3,1,0,1,0,0,16,0,0.330532,0.69187675
+2022-2026,20,Sturgeon Bay Canal,primary,all,,slopes,137,13,13,0,1,3,1,0,1,0,0,12,0,0.247899,0.76470588
+2022-2026,20,Sturgeon Bay Canal,primary,all,,timed_osc,137,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Sturgeon Bay Canal,primary,all,,timed_cell,137,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Sturgeon Bay Canal,primary,all,,timed_pooled,137,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Sturgeon Bay Canal,primary,all,,timed_site,137,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Sturgeon Bay Canal,primary,all,,timed_median,137,0,0,0,0,3,0,0,0,0,0,0,0,0.0,1.0
+2022-2026,20,Sturgeon Bay Canal,primary,all,,timed_history,137,3,3,0,0,3,0,0,0,0,0,3,0,0.176471,0.82352941
+2022-2026,20,Sturgeon Bay Canal,primary,all,,timed_common,137,5,5,0,0,3,0,0,0,0,0,5,0,0.117647,0.88235294
+2022-2026,20,Sturgeon Bay Canal,primary,all,,timed_slopes,137,6,6,0,0,3,0,0,0,0,0,6,0,0.117647,0.88235294
+2000-2009,10,Holland,primary,all,,osc,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Holland,primary,all,,cell,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Holland,primary,all,,pooled,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Holland,primary,all,,site,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Holland,primary,all,,median,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Holland,primary,all,,history,23,2,2,0,0,0,0,0,0,0,0,2,0,0.0,1.0
+2000-2009,10,Holland,primary,all,,common,23,4,4,0,0,0,0,0,0,0,1,3,0,0.0,1.0
+2000-2009,10,Holland,primary,all,,slopes,23,3,3,0,0,0,0,0,0,0,0,3,0,0.0,1.0
+2000-2009,10,Holland,primary,all,,timed_osc,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Holland,primary,all,,timed_cell,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Holland,primary,all,,timed_pooled,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Holland,primary,all,,timed_site,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Holland,primary,all,,timed_median,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Holland,primary,all,,timed_history,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Holland,primary,all,,timed_common,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Holland,primary,all,,timed_slopes,23,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Kewaunee,primary,all,,osc,124,6,6,0,0,11,0,0,0,0,0,6,0,0.05,0.95
+2000-2009,10,Kewaunee,primary,all,,cell,124,37,37,0,2,11,0,0,2,0,0,35,0,0.35,0.65
+2000-2009,10,Kewaunee,primary,all,,pooled,124,6,6,0,0,11,0,0,0,0,0,6,0,0.05,0.95
+2000-2009,10,Kewaunee,primary,all,,site,124,1,1,0,0,11,0,0,0,0,0,1,0,0.0,1.0
+2000-2009,10,Kewaunee,primary,all,,median,124,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Kewaunee,primary,all,,history,124,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Kewaunee,primary,all,,common,124,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Kewaunee,primary,all,,slopes,124,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Kewaunee,primary,all,,timed_osc,124,6,6,0,0,11,0,0,0,0,0,6,0,0.05,0.95
+2000-2009,10,Kewaunee,primary,all,,timed_cell,124,30,30,0,2,11,0,0,2,0,0,28,0,0.25,0.75
+2000-2009,10,Kewaunee,primary,all,,timed_pooled,124,6,6,0,0,11,0,0,0,0,0,6,0,0.05,0.95
+2000-2009,10,Kewaunee,primary,all,,timed_site,124,1,1,0,0,11,0,0,0,0,0,1,0,0.0,1.0
+2000-2009,10,Kewaunee,primary,all,,timed_median,124,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Kewaunee,primary,all,,timed_history,124,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Kewaunee,primary,all,,timed_common,124,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Kewaunee,primary,all,,timed_slopes,124,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Ludington,primary,all,,osc,87,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Ludington,primary,all,,cell,87,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Ludington,primary,all,,pooled,87,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Ludington,primary,all,,site,87,2,2,0,0,9,0,0,0,0,0,2,0,0.0,1.0
+2000-2009,10,Ludington,primary,all,,median,87,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Ludington,primary,all,,history,87,5,5,0,0,9,0,0,0,0,0,4,1,0.366667,0.66666667
+2000-2009,10,Ludington,primary,all,,common,87,11,11,0,0,9,0,0,0,0,0,9,2,0.533333,0.53333333
+2000-2009,10,Ludington,primary,all,,slopes,87,9,9,0,0,9,0,0,0,0,0,8,1,0.45,0.6
+2000-2009,10,Ludington,primary,all,,timed_osc,87,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Ludington,primary,all,,timed_cell,87,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Ludington,primary,all,,timed_pooled,87,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Ludington,primary,all,,timed_site,87,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Ludington,primary,all,,timed_median,87,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Ludington,primary,all,,timed_history,87,3,3,0,0,9,0,0,0,0,0,2,1,0.166667,0.83333333
+2000-2009,10,Ludington,primary,all,,timed_common,87,5,5,0,0,9,0,0,0,0,0,4,1,0.25,0.75
+2000-2009,10,Ludington,primary,all,,timed_slopes,87,4,4,0,0,9,0,0,0,0,0,3,1,0.166667,0.83333333
+2000-2009,10,Milwaukee,primary,all,,osc,97,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Milwaukee,primary,all,,cell,97,2,2,0,0,9,0,0,0,0,0,2,0,0.0,1.0
+2000-2009,10,Milwaukee,primary,all,,pooled,97,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Milwaukee,primary,all,,site,97,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Milwaukee,primary,all,,median,97,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Milwaukee,primary,all,,history,97,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Milwaukee,primary,all,,common,97,7,7,0,0,9,0,0,0,0,0,7,0,0.0,1.0
+2000-2009,10,Milwaukee,primary,all,,slopes,97,7,7,0,0,9,0,0,0,0,0,7,0,0.0,1.0
+2000-2009,10,Milwaukee,primary,all,,timed_osc,97,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Milwaukee,primary,all,,timed_cell,97,1,1,0,0,9,0,0,0,0,0,1,0,0.0,1.0
+2000-2009,10,Milwaukee,primary,all,,timed_pooled,97,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Milwaukee,primary,all,,timed_site,97,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Milwaukee,primary,all,,timed_median,97,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Milwaukee,primary,all,,timed_history,97,0,0,0,0,9,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,10,Milwaukee,primary,all,,timed_common,97,6,6,0,0,9,0,0,0,0,0,6,0,0.0,1.0
+2000-2009,10,Milwaukee,primary,all,,timed_slopes,97,6,6,0,0,9,0,0,0,0,0,6,0,0.0,1.0
+2000-2009,20,Holland,primary,all,,osc,28,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Holland,primary,all,,cell,28,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Holland,primary,all,,pooled,28,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Holland,primary,all,,site,28,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Holland,primary,all,,median,28,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Holland,primary,all,,history,28,6,6,0,0,0,0,0,0,0,0,6,0,0.0,1.0
+2000-2009,20,Holland,primary,all,,common,28,11,11,0,0,0,0,0,0,0,1,10,0,0.0,1.0
+2000-2009,20,Holland,primary,all,,slopes,28,5,5,0,0,0,0,0,0,0,0,5,0,0.0,1.0
+2000-2009,20,Holland,primary,all,,timed_osc,28,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Holland,primary,all,,timed_cell,28,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Holland,primary,all,,timed_pooled,28,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Holland,primary,all,,timed_site,28,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Holland,primary,all,,timed_median,28,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Holland,primary,all,,timed_history,28,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Holland,primary,all,,timed_common,28,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Holland,primary,all,,timed_slopes,28,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Kewaunee,primary,all,,osc,114,6,6,0,0,8,0,0,0,0,0,6,0,0.0,1.0
+2000-2009,20,Kewaunee,primary,all,,cell,114,29,29,0,2,8,1,0,2,0,0,27,0,0.0,1.0
+2000-2009,20,Kewaunee,primary,all,,pooled,114,6,6,0,0,8,0,0,0,0,0,6,0,0.0,1.0
+2000-2009,20,Kewaunee,primary,all,,site,114,3,3,0,0,8,0,0,0,0,0,3,0,0.0,1.0
+2000-2009,20,Kewaunee,primary,all,,median,114,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Kewaunee,primary,all,,history,114,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Kewaunee,primary,all,,common,114,1,1,0,0,8,0,0,0,0,0,1,0,0.0,1.0
+2000-2009,20,Kewaunee,primary,all,,slopes,114,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Kewaunee,primary,all,,timed_osc,114,6,6,0,0,8,0,0,0,0,0,6,0,0.0,1.0
+2000-2009,20,Kewaunee,primary,all,,timed_cell,114,25,25,0,2,8,1,0,2,0,0,23,0,0.0,1.0
+2000-2009,20,Kewaunee,primary,all,,timed_pooled,114,6,6,0,0,8,0,0,0,0,0,6,0,0.0,1.0
+2000-2009,20,Kewaunee,primary,all,,timed_site,114,3,3,0,0,8,0,0,0,0,0,3,0,0.0,1.0
+2000-2009,20,Kewaunee,primary,all,,timed_median,114,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Kewaunee,primary,all,,timed_history,114,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Kewaunee,primary,all,,timed_common,114,1,1,0,0,8,0,0,0,0,0,1,0,0.0,1.0
+2000-2009,20,Kewaunee,primary,all,,timed_slopes,114,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Ludington,primary,all,,osc,90,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Ludington,primary,all,,cell,90,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Ludington,primary,all,,pooled,90,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Ludington,primary,all,,site,90,2,2,0,0,8,0,0,0,0,0,2,0,0.076923,0.92307692
+2000-2009,20,Ludington,primary,all,,median,90,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Ludington,primary,all,,history,90,4,4,0,0,8,0,0,0,0,0,3,1,0.076923,0.92307692
+2000-2009,20,Ludington,primary,all,,common,90,12,12,0,0,8,0,0,0,0,0,10,2,0.474359,0.57692308
+2000-2009,20,Ludington,primary,all,,slopes,90,7,7,0,0,8,0,0,0,0,0,6,1,0.153846,0.84615385
+2000-2009,20,Ludington,primary,all,,timed_osc,90,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Ludington,primary,all,,timed_cell,90,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Ludington,primary,all,,timed_pooled,90,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Ludington,primary,all,,timed_site,90,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Ludington,primary,all,,timed_median,90,0,0,0,0,8,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Ludington,primary,all,,timed_history,90,3,3,0,0,8,0,0,0,0,0,2,1,0.076923,0.92307692
+2000-2009,20,Ludington,primary,all,,timed_common,90,7,7,0,0,8,0,0,0,0,0,6,1,0.397436,0.64102564
+2000-2009,20,Ludington,primary,all,,timed_slopes,90,4,4,0,0,8,0,0,0,0,0,3,1,0.076923,0.92307692
+2000-2009,20,Milwaukee,primary,all,,osc,84,0,0,0,0,7,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Milwaukee,primary,all,,cell,84,1,1,0,0,7,0,0,0,0,0,1,0,0.0,1.0
+2000-2009,20,Milwaukee,primary,all,,pooled,84,0,0,0,0,7,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Milwaukee,primary,all,,site,84,0,0,0,0,7,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Milwaukee,primary,all,,median,84,0,0,0,0,7,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Milwaukee,primary,all,,history,84,0,0,0,0,7,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Milwaukee,primary,all,,common,84,4,4,0,0,7,0,0,0,0,0,4,0,0.0,1.0
+2000-2009,20,Milwaukee,primary,all,,slopes,84,3,3,0,0,7,0,0,0,0,0,3,0,0.0,1.0
+2000-2009,20,Milwaukee,primary,all,,timed_osc,84,0,0,0,0,7,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Milwaukee,primary,all,,timed_cell,84,1,1,0,0,7,0,0,0,0,0,1,0,0.0,1.0
+2000-2009,20,Milwaukee,primary,all,,timed_pooled,84,0,0,0,0,7,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Milwaukee,primary,all,,timed_site,84,0,0,0,0,7,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Milwaukee,primary,all,,timed_median,84,0,0,0,0,7,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Milwaukee,primary,all,,timed_history,84,0,0,0,0,7,0,0,0,0,0,0,0,0.0,1.0
+2000-2009,20,Milwaukee,primary,all,,timed_common,84,4,4,0,0,7,0,0,0,0,0,4,0,0.0,1.0
+2000-2009,20,Milwaukee,primary,all,,timed_slopes,84,3,3,0,0,7,0,0,0,0,0,3,0,0.0,1.0
+2010-2021,10,Calumet Harbor,primary,all,,osc,303,0,0,0,0,56,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Calumet Harbor,primary,all,,cell,303,1,1,0,0,56,0,0,0,0,0,1,0,0.0,1.0
+2010-2021,10,Calumet Harbor,primary,all,,pooled,303,0,0,0,0,56,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Calumet Harbor,primary,all,,site,303,1,1,0,0,56,0,0,0,0,0,1,0,0.0,1.0
+2010-2021,10,Calumet Harbor,primary,all,,median,303,0,0,0,0,56,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Calumet Harbor,primary,all,,history,303,0,0,0,0,56,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Calumet Harbor,primary,all,,common,303,0,0,0,0,56,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Calumet Harbor,primary,all,,slopes,303,0,0,0,0,56,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Calumet Harbor,primary,all,,timed_osc,303,0,0,0,0,56,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Calumet Harbor,primary,all,,timed_cell,303,1,1,0,0,56,0,0,0,0,0,1,0,0.0,1.0
+2010-2021,10,Calumet Harbor,primary,all,,timed_pooled,303,0,0,0,0,56,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Calumet Harbor,primary,all,,timed_site,303,1,1,0,0,56,0,0,0,0,0,1,0,0.0,1.0
+2010-2021,10,Calumet Harbor,primary,all,,timed_median,303,0,0,0,0,56,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Calumet Harbor,primary,all,,timed_history,303,0,0,0,0,56,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Calumet Harbor,primary,all,,timed_common,303,0,0,0,0,56,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Calumet Harbor,primary,all,,timed_slopes,303,0,0,0,0,56,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Green Bay East,primary,all,,osc,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Green Bay East,primary,all,,cell,2,1,1,0,0,0,0,0,0,0,1,0,0,0.0,1.0
+2010-2021,10,Green Bay East,primary,all,,pooled,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Green Bay East,primary,all,,site,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Green Bay East,primary,all,,median,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Green Bay East,primary,all,,history,2,2,2,0,0,0,0,0,0,0,2,0,0,0.0,1.0
+2010-2021,10,Green Bay East,primary,all,,common,2,2,2,0,0,0,0,0,0,0,2,0,0,0.0,1.0
+2010-2021,10,Green Bay East,primary,all,,slopes,2,2,2,0,0,0,0,0,0,0,2,0,0,0.0,1.0
+2010-2021,10,Green Bay East,primary,all,,timed_osc,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Green Bay East,primary,all,,timed_cell,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Green Bay East,primary,all,,timed_pooled,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Green Bay East,primary,all,,timed_site,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Green Bay East,primary,all,,timed_median,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Green Bay East,primary,all,,timed_history,2,1,1,0,0,0,0,0,0,0,1,0,0,0.0,1.0
+2010-2021,10,Green Bay East,primary,all,,timed_common,2,1,1,0,0,0,0,0,0,0,1,0,0,0.0,1.0
+2010-2021,10,Green Bay East,primary,all,,timed_slopes,2,1,1,0,0,0,0,0,0,0,1,0,0,0.0,1.0
+2010-2021,10,Holland,primary,all,,osc,274,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Holland,primary,all,,cell,274,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Holland,primary,all,,pooled,274,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Holland,primary,all,,site,274,1,1,0,0,5,0,0,0,0,0,1,0,0.0,1.0
+2010-2021,10,Holland,primary,all,,median,274,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Holland,primary,all,,history,274,111,111,0,0,5,0,0,0,0,9,98,4,0.0,1.0
+2010-2021,10,Holland,primary,all,,common,274,116,116,0,0,5,0,0,0,0,8,105,3,0.0,1.0
+2010-2021,10,Holland,primary,all,,slopes,274,108,108,0,0,5,0,0,0,0,9,95,4,0.0,1.0
+2010-2021,10,Holland,primary,all,,timed_osc,274,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Holland,primary,all,,timed_cell,274,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Holland,primary,all,,timed_pooled,274,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Holland,primary,all,,timed_site,274,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Holland,primary,all,,timed_median,274,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Holland,primary,all,,timed_history,274,20,20,0,0,5,0,0,0,0,0,20,0,0.0,1.0
+2010-2021,10,Holland,primary,all,,timed_common,274,20,20,0,0,5,0,0,0,0,0,20,0,0.0,1.0
+2010-2021,10,Holland,primary,all,,timed_slopes,274,16,16,0,0,5,0,0,0,0,0,16,0,0.0,1.0
+2010-2021,10,Kewaunee,primary,all,,osc,333,19,19,0,3,37,0,2,3,0,0,16,0,0.129754,0.87622008
+2010-2021,10,Kewaunee,primary,all,,cell,333,78,78,0,8,37,5,2,8,0,0,67,3,1.785115,0.12242915
+2010-2021,10,Kewaunee,primary,all,,pooled,333,19,19,0,3,37,0,2,3,0,0,16,0,0.129754,0.87622008
+2010-2021,10,Kewaunee,primary,all,,site,333,2,2,0,0,37,0,0,0,0,0,2,0,0.025641,0.97435897
+2010-2021,10,Kewaunee,primary,all,,median,333,0,0,0,0,37,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Kewaunee,primary,all,,history,333,0,0,0,0,37,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Kewaunee,primary,all,,common,333,1,1,0,1,37,1,0,1,0,0,0,0,0.0,1.0
+2010-2021,10,Kewaunee,primary,all,,slopes,333,1,1,0,0,37,0,0,0,0,0,1,0,0.066667,0.93333333
+2010-2021,10,Kewaunee,primary,all,,timed_osc,333,10,10,0,0,37,0,0,0,0,0,10,0,0.049451,0.95115995
+2010-2021,10,Kewaunee,primary,all,,timed_cell,333,50,50,0,5,37,4,1,5,0,0,45,0,1.035231,0.3106015
+2010-2021,10,Kewaunee,primary,all,,timed_pooled,333,10,10,0,0,37,0,0,0,0,0,10,0,0.049451,0.95115995
+2010-2021,10,Kewaunee,primary,all,,timed_site,333,2,2,0,0,37,0,0,0,0,0,2,0,0.025641,0.97435897
+2010-2021,10,Kewaunee,primary,all,,timed_median,333,0,0,0,0,37,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Kewaunee,primary,all,,timed_history,333,0,0,0,0,37,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Kewaunee,primary,all,,timed_common,333,1,1,0,1,37,1,0,1,0,0,0,0,0.0,1.0
+2010-2021,10,Kewaunee,primary,all,,timed_slopes,333,1,1,0,0,37,0,0,0,0,0,1,0,0.066667,0.93333333
+2010-2021,10,Ludington,primary,all,,osc,322,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Ludington,primary,all,,cell,322,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Ludington,primary,all,,pooled,322,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Ludington,primary,all,,site,322,5,5,0,0,12,0,0,0,0,0,5,0,0.139206,0.86666667
+2010-2021,10,Ludington,primary,all,,median,322,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Ludington,primary,all,,history,322,5,5,0,2,12,1,0,2,0,0,3,0,0.067778,0.93333333
+2010-2021,10,Ludington,primary,all,,common,322,29,29,0,2,12,0,1,2,0,1,26,0,0.390397,0.66031746
+2010-2021,10,Ludington,primary,all,,slopes,322,17,17,0,1,12,0,0,1,0,1,15,0,0.313413,0.72107584
+2010-2021,10,Ludington,primary,all,,timed_osc,322,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Ludington,primary,all,,timed_cell,322,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Ludington,primary,all,,timed_pooled,322,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Ludington,primary,all,,timed_site,322,3,3,0,0,12,0,0,0,0,0,3,0,0.04,0.96
+2010-2021,10,Ludington,primary,all,,timed_median,322,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Ludington,primary,all,,timed_history,322,3,3,0,1,12,1,0,1,0,0,2,0,0.04,0.96
+2010-2021,10,Ludington,primary,all,,timed_common,322,16,16,0,1,12,0,1,1,0,1,14,0,0.235635,0.78240741
+2010-2021,10,Ludington,primary,all,,timed_slopes,322,10,10,0,0,12,0,0,0,0,1,9,0,0.189206,0.82333333
+2010-2021,10,Menominee,primary,all,,osc,44,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Menominee,primary,all,,cell,44,12,12,0,0,0,0,0,0,0,5,7,0,0.0,1.0
+2010-2021,10,Menominee,primary,all,,pooled,44,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Menominee,primary,all,,site,44,8,8,0,0,0,0,0,0,0,1,7,0,0.0,1.0
+2010-2021,10,Menominee,primary,all,,median,44,44,44,0,0,0,0,0,0,0,14,30,0,0.0,1.0
+2010-2021,10,Menominee,primary,all,,history,44,44,44,0,0,0,0,0,0,0,14,30,0,0.0,1.0
+2010-2021,10,Menominee,primary,all,,common,44,43,43,0,0,0,0,0,0,0,14,29,0,0.0,1.0
+2010-2021,10,Menominee,primary,all,,slopes,44,43,43,0,0,0,0,0,0,0,14,29,0,0.0,1.0
+2010-2021,10,Menominee,primary,all,,timed_osc,44,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Menominee,primary,all,,timed_cell,44,1,1,0,0,0,0,0,0,0,1,0,0,0.0,1.0
+2010-2021,10,Menominee,primary,all,,timed_pooled,44,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Menominee,primary,all,,timed_site,44,1,1,0,0,0,0,0,0,0,0,1,0,0.0,1.0
+2010-2021,10,Menominee,primary,all,,timed_median,44,3,3,0,0,0,0,0,0,0,1,2,0,0.0,1.0
+2010-2021,10,Menominee,primary,all,,timed_history,44,3,3,0,0,0,0,0,0,0,1,2,0,0.0,1.0
+2010-2021,10,Menominee,primary,all,,timed_common,44,2,2,0,0,0,0,0,0,0,1,1,0,0.0,1.0
+2010-2021,10,Menominee,primary,all,,timed_slopes,44,2,2,0,0,0,0,0,0,0,1,1,0,0.0,1.0
+2010-2021,10,Milwaukee,primary,all,,osc,264,0,0,0,0,26,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Milwaukee,primary,all,,cell,264,0,0,0,0,26,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Milwaukee,primary,all,,pooled,264,0,0,0,0,26,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Milwaukee,primary,all,,site,264,0,0,0,0,26,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Milwaukee,primary,all,,median,264,0,0,0,0,26,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Milwaukee,primary,all,,history,264,2,2,0,0,26,0,0,0,0,0,2,0,0.0,1.0
+2010-2021,10,Milwaukee,primary,all,,common,264,4,4,0,0,26,0,0,0,0,1,3,0,0.0,1.0
+2010-2021,10,Milwaukee,primary,all,,slopes,264,8,8,0,1,26,1,0,1,0,2,5,0,0.108333,0.89375
+2010-2021,10,Milwaukee,primary,all,,timed_osc,264,0,0,0,0,26,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Milwaukee,primary,all,,timed_cell,264,0,0,0,0,26,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Milwaukee,primary,all,,timed_pooled,264,0,0,0,0,26,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Milwaukee,primary,all,,timed_site,264,0,0,0,0,26,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Milwaukee,primary,all,,timed_median,264,0,0,0,0,26,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Milwaukee,primary,all,,timed_history,264,2,2,0,0,26,0,0,0,0,0,2,0,0.0,1.0
+2010-2021,10,Milwaukee,primary,all,,timed_common,264,4,4,0,0,26,0,0,0,0,1,3,0,0.0,1.0
+2010-2021,10,Milwaukee,primary,all,,timed_slopes,264,8,8,0,1,26,1,0,1,0,2,5,0,0.108333,0.89375
+2010-2021,10,Port Inland,primary,all,,osc,185,0,0,0,0,10,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Port Inland,primary,all,,cell,185,3,3,0,0,10,0,0,0,0,0,3,0,0.152632,0.85263158
+2010-2021,10,Port Inland,primary,all,,pooled,185,0,0,0,0,10,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Port Inland,primary,all,,site,185,0,0,0,0,10,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Port Inland,primary,all,,median,185,0,0,0,0,10,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Port Inland,primary,all,,history,185,13,13,0,2,10,1,0,2,0,3,8,0,0.252632,0.75789474
+2010-2021,10,Port Inland,primary,all,,common,185,20,20,0,0,10,0,0,0,0,4,16,0,0.710526,0.39473684
+2010-2021,10,Port Inland,primary,all,,slopes,185,22,22,0,0,10,0,0,0,0,4,18,0,0.710526,0.39473684
+2010-2021,10,Port Inland,primary,all,,timed_osc,185,0,0,0,0,10,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Port Inland,primary,all,,timed_cell,185,3,3,0,0,10,0,0,0,0,0,3,0,0.152632,0.85263158
+2010-2021,10,Port Inland,primary,all,,timed_pooled,185,0,0,0,0,10,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Port Inland,primary,all,,timed_site,185,0,0,0,0,10,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Port Inland,primary,all,,timed_median,185,0,0,0,0,10,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Port Inland,primary,all,,timed_history,185,11,11,0,1,10,0,1,1,0,3,7,0,0.252632,0.75789474
+2010-2021,10,Port Inland,primary,all,,timed_common,185,19,19,0,0,10,0,0,0,0,4,15,0,0.710526,0.39473684
+2010-2021,10,Port Inland,primary,all,,timed_slopes,185,20,20,0,0,10,0,0,0,0,4,16,0,0.610526,0.47368421
+2010-2021,10,Sturgeon Bay Canal,primary,all,,osc,364,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Sturgeon Bay Canal,primary,all,,cell,364,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Sturgeon Bay Canal,primary,all,,pooled,364,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Sturgeon Bay Canal,primary,all,,site,364,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Sturgeon Bay Canal,primary,all,,median,364,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Sturgeon Bay Canal,primary,all,,history,364,25,25,0,0,12,0,0,0,0,4,20,1,0.04918,0.95081967
+2010-2021,10,Sturgeon Bay Canal,primary,all,,common,364,31,31,0,0,12,0,0,0,0,5,26,0,0.146483,0.85880487
+2010-2021,10,Sturgeon Bay Canal,primary,all,,slopes,364,37,37,0,0,12,0,0,0,0,5,31,1,0.212057,0.79746166
+2010-2021,10,Sturgeon Bay Canal,primary,all,,timed_osc,364,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Sturgeon Bay Canal,primary,all,,timed_cell,364,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Sturgeon Bay Canal,primary,all,,timed_pooled,364,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Sturgeon Bay Canal,primary,all,,timed_site,364,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Sturgeon Bay Canal,primary,all,,timed_median,364,0,0,0,0,12,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,10,Sturgeon Bay Canal,primary,all,,timed_history,364,9,9,0,0,12,0,0,0,0,1,8,0,0.016393,0.98360656
+2010-2021,10,Sturgeon Bay Canal,primary,all,,timed_common,364,12,12,0,0,12,0,0,0,0,3,9,0,0.08091,0.92014807
+2010-2021,10,Sturgeon Bay Canal,primary,all,,timed_slopes,364,15,15,0,0,12,0,0,0,0,3,11,1,0.13009,0.87414067
+2010-2021,20,Calumet Harbor,primary,all,,osc,276,0,0,0,0,52,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Calumet Harbor,primary,all,,cell,276,0,0,0,0,52,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Calumet Harbor,primary,all,,pooled,276,0,0,0,0,52,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Calumet Harbor,primary,all,,site,276,4,4,0,3,52,1,0,3,0,0,1,0,0.284818,0.73846154
+2010-2021,20,Calumet Harbor,primary,all,,median,276,0,0,0,0,52,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Calumet Harbor,primary,all,,history,276,0,0,0,0,52,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Calumet Harbor,primary,all,,common,276,0,0,0,0,52,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Calumet Harbor,primary,all,,slopes,276,0,0,0,0,52,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Calumet Harbor,primary,all,,timed_osc,276,0,0,0,0,52,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Calumet Harbor,primary,all,,timed_cell,276,0,0,0,0,52,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Calumet Harbor,primary,all,,timed_pooled,276,0,0,0,0,52,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Calumet Harbor,primary,all,,timed_site,276,3,3,0,2,52,1,0,2,0,0,1,0,0.284818,0.73846154
+2010-2021,20,Calumet Harbor,primary,all,,timed_median,276,0,0,0,0,52,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Calumet Harbor,primary,all,,timed_history,276,0,0,0,0,52,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Calumet Harbor,primary,all,,timed_common,276,0,0,0,0,52,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Calumet Harbor,primary,all,,timed_slopes,276,0,0,0,0,52,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Green Bay East,primary,all,,osc,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Green Bay East,primary,all,,cell,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Green Bay East,primary,all,,pooled,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Green Bay East,primary,all,,site,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Green Bay East,primary,all,,median,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Green Bay East,primary,all,,history,2,2,2,0,0,0,0,0,0,0,2,0,0,0.0,1.0
+2010-2021,20,Green Bay East,primary,all,,common,2,1,1,0,0,0,0,0,0,0,1,0,0,0.0,1.0
+2010-2021,20,Green Bay East,primary,all,,slopes,2,2,2,0,0,0,0,0,0,0,2,0,0,0.0,1.0
+2010-2021,20,Green Bay East,primary,all,,timed_osc,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Green Bay East,primary,all,,timed_cell,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Green Bay East,primary,all,,timed_pooled,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Green Bay East,primary,all,,timed_site,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Green Bay East,primary,all,,timed_median,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Green Bay East,primary,all,,timed_history,2,1,1,0,0,0,0,0,0,0,1,0,0,0.0,1.0
+2010-2021,20,Green Bay East,primary,all,,timed_common,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Green Bay East,primary,all,,timed_slopes,2,1,1,0,0,0,0,0,0,0,1,0,0,0.0,1.0
+2010-2021,20,Holland,primary,all,,osc,271,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Holland,primary,all,,cell,271,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Holland,primary,all,,pooled,271,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Holland,primary,all,,site,271,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Holland,primary,all,,median,271,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Holland,primary,all,,history,271,106,106,0,0,5,0,0,0,0,6,97,3,0.0,1.0
+2010-2021,20,Holland,primary,all,,common,271,121,121,0,0,5,0,0,0,0,6,110,5,0.0,1.0
+2010-2021,20,Holland,primary,all,,slopes,271,114,114,0,0,5,0,0,0,0,7,101,6,0.0,1.0
+2010-2021,20,Holland,primary,all,,timed_osc,271,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Holland,primary,all,,timed_cell,271,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Holland,primary,all,,timed_pooled,271,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Holland,primary,all,,timed_site,271,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Holland,primary,all,,timed_median,271,0,0,0,0,5,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Holland,primary,all,,timed_history,271,20,20,0,0,5,0,0,0,0,0,20,0,0.0,1.0
+2010-2021,20,Holland,primary,all,,timed_common,271,20,20,0,0,5,0,0,0,0,0,20,0,0.0,1.0
+2010-2021,20,Holland,primary,all,,timed_slopes,271,17,17,0,0,5,0,0,0,0,0,17,0,0.0,1.0
+2010-2021,20,Kewaunee,primary,all,,osc,299,18,18,0,2,27,0,1,2,0,0,16,0,0.205993,0.80605927
+2010-2021,20,Kewaunee,primary,all,,cell,299,56,56,0,3,27,2,1,4,1,1,50,1,0.706305,0.45443923
+2010-2021,20,Kewaunee,primary,all,,pooled,299,18,18,0,2,27,0,1,2,0,0,16,0,0.205993,0.80605927
+2010-2021,20,Kewaunee,primary,all,,site,299,1,1,0,0,27,0,0,0,0,0,1,0,0.0,1.0
+2010-2021,20,Kewaunee,primary,all,,median,299,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Kewaunee,primary,all,,history,299,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Kewaunee,primary,all,,common,299,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Kewaunee,primary,all,,slopes,299,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Kewaunee,primary,all,,timed_osc,299,11,11,0,0,27,0,0,0,0,0,11,0,0.170279,0.83591331
+2010-2021,20,Kewaunee,primary,all,,timed_cell,299,37,37,0,3,27,2,1,3,0,1,33,0,0.471855,0.59373095
+2010-2021,20,Kewaunee,primary,all,,timed_pooled,299,11,11,0,0,27,0,0,0,0,0,11,0,0.170279,0.83591331
+2010-2021,20,Kewaunee,primary,all,,timed_site,299,1,1,0,0,27,0,0,0,0,0,1,0,0.0,1.0
+2010-2021,20,Kewaunee,primary,all,,timed_median,299,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Kewaunee,primary,all,,timed_history,299,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Kewaunee,primary,all,,timed_common,299,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Kewaunee,primary,all,,timed_slopes,299,0,0,0,0,27,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Ludington,primary,all,,osc,332,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Ludington,primary,all,,cell,332,1,1,0,0,13,0,0,0,0,0,1,0,0.034483,0.96551724
+2010-2021,20,Ludington,primary,all,,pooled,332,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Ludington,primary,all,,site,332,3,3,0,0,13,0,0,0,0,0,3,0,0.056222,0.94452774
+2010-2021,20,Ludington,primary,all,,median,332,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Ludington,primary,all,,history,332,4,4,0,2,13,1,0,2,0,0,2,0,0.025,0.975
+2010-2021,20,Ludington,primary,all,,common,332,18,18,0,1,13,0,0,1,0,2,15,0,0.174481,0.83613193
+2010-2021,20,Ludington,primary,all,,slopes,332,14,14,0,1,13,0,0,1,0,1,12,0,0.233257,0.7857009
+2010-2021,20,Ludington,primary,all,,timed_osc,332,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Ludington,primary,all,,timed_cell,332,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Ludington,primary,all,,timed_pooled,332,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Ludington,primary,all,,timed_site,332,2,2,0,0,13,0,0,0,0,0,2,0,0.021739,0.97826087
+2010-2021,20,Ludington,primary,all,,timed_median,332,0,0,0,0,13,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Ludington,primary,all,,timed_history,332,2,2,0,1,13,1,0,1,0,0,1,0,0.0,1.0
+2010-2021,20,Ludington,primary,all,,timed_common,332,13,13,0,0,13,0,0,0,0,2,11,0,0.114998,0.88933311
+2010-2021,20,Ludington,primary,all,,timed_slopes,332,11,11,0,0,13,0,0,0,0,1,10,0,0.173774,0.83569326
+2010-2021,20,Menominee,primary,all,,osc,44,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Menominee,primary,all,,cell,44,8,8,0,0,0,0,0,0,0,4,4,0,0.0,1.0
+2010-2021,20,Menominee,primary,all,,pooled,44,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Menominee,primary,all,,site,44,6,6,0,0,0,0,0,0,0,2,4,0,0.0,1.0
+2010-2021,20,Menominee,primary,all,,median,44,44,44,0,0,0,0,0,0,0,18,26,0,0.0,1.0
+2010-2021,20,Menominee,primary,all,,history,44,44,44,0,0,0,0,0,0,0,18,26,0,0.0,1.0
+2010-2021,20,Menominee,primary,all,,common,44,43,43,0,0,0,0,0,0,0,18,25,0,0.0,1.0
+2010-2021,20,Menominee,primary,all,,slopes,44,43,43,0,0,0,0,0,0,0,18,25,0,0.0,1.0
+2010-2021,20,Menominee,primary,all,,timed_osc,44,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Menominee,primary,all,,timed_cell,44,1,1,0,0,0,0,0,0,0,1,0,0,0.0,1.0
+2010-2021,20,Menominee,primary,all,,timed_pooled,44,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Menominee,primary,all,,timed_site,44,2,2,0,0,0,0,0,0,0,1,1,0,0.0,1.0
+2010-2021,20,Menominee,primary,all,,timed_median,44,4,4,0,0,0,0,0,0,0,2,2,0,0.0,1.0
+2010-2021,20,Menominee,primary,all,,timed_history,44,4,4,0,0,0,0,0,0,0,2,2,0,0.0,1.0
+2010-2021,20,Menominee,primary,all,,timed_common,44,3,3,0,0,0,0,0,0,0,2,1,0,0.0,1.0
+2010-2021,20,Menominee,primary,all,,timed_slopes,44,3,3,0,0,0,0,0,0,0,2,1,0,0.0,1.0
+2010-2021,20,Milwaukee,primary,all,,osc,230,0,0,0,0,19,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Milwaukee,primary,all,,cell,230,0,0,0,0,19,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Milwaukee,primary,all,,pooled,230,0,0,0,0,19,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Milwaukee,primary,all,,site,230,0,0,0,0,19,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Milwaukee,primary,all,,median,230,0,0,0,0,19,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Milwaukee,primary,all,,history,230,0,0,0,0,19,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Milwaukee,primary,all,,common,230,3,3,0,0,19,0,0,0,0,1,2,0,0.0625,0.9375
+2010-2021,20,Milwaukee,primary,all,,slopes,230,6,6,0,0,19,0,0,0,0,1,5,0,0.167763,0.83881579
+2010-2021,20,Milwaukee,primary,all,,timed_osc,230,0,0,0,0,19,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Milwaukee,primary,all,,timed_cell,230,0,0,0,0,19,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Milwaukee,primary,all,,timed_pooled,230,0,0,0,0,19,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Milwaukee,primary,all,,timed_site,230,0,0,0,0,19,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Milwaukee,primary,all,,timed_median,230,0,0,0,0,19,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Milwaukee,primary,all,,timed_history,230,0,0,0,0,19,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Milwaukee,primary,all,,timed_common,230,3,3,0,0,19,0,0,0,0,1,2,0,0.0625,0.9375
+2010-2021,20,Milwaukee,primary,all,,timed_slopes,230,6,6,0,0,19,0,0,0,0,1,5,0,0.167763,0.83881579
+2010-2021,20,Port Inland,primary,all,,osc,194,0,0,0,0,10,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Port Inland,primary,all,,cell,194,2,2,0,0,10,0,0,0,0,0,2,0,0.0,1.0
+2010-2021,20,Port Inland,primary,all,,pooled,194,0,0,0,0,10,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Port Inland,primary,all,,site,194,0,0,0,0,10,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Port Inland,primary,all,,median,194,0,0,0,0,10,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Port Inland,primary,all,,history,194,15,15,0,0,10,0,0,0,0,3,12,0,0.4,0.6
+2010-2021,20,Port Inland,primary,all,,common,194,24,24,0,0,10,0,0,0,0,4,20,0,0.672727,0.44628099
+2010-2021,20,Port Inland,primary,all,,slopes,194,22,22,0,0,10,0,0,0,0,4,18,0,0.627273,0.47107438
+2010-2021,20,Port Inland,primary,all,,timed_osc,194,0,0,0,0,10,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Port Inland,primary,all,,timed_cell,194,1,1,0,0,10,0,0,0,0,0,1,0,0.0,1.0
+2010-2021,20,Port Inland,primary,all,,timed_pooled,194,0,0,0,0,10,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Port Inland,primary,all,,timed_site,194,0,0,0,0,10,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Port Inland,primary,all,,timed_median,194,0,0,0,0,10,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Port Inland,primary,all,,timed_history,194,13,13,0,0,10,0,0,0,0,3,10,0,0.4,0.6
+2010-2021,20,Port Inland,primary,all,,timed_common,194,21,21,0,0,10,0,0,0,0,4,17,0,0.572727,0.52066116
+2010-2021,20,Port Inland,primary,all,,timed_slopes,194,19,19,0,0,10,0,0,0,0,4,15,0,0.527273,0.54958678
+2010-2021,20,Sturgeon Bay Canal,primary,all,,osc,361,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Sturgeon Bay Canal,primary,all,,cell,361,1,1,0,0,11,0,0,0,0,0,1,0,0.017241,0.98275862
+2010-2021,20,Sturgeon Bay Canal,primary,all,,pooled,361,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Sturgeon Bay Canal,primary,all,,site,361,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Sturgeon Bay Canal,primary,all,,median,361,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Sturgeon Bay Canal,primary,all,,history,361,21,21,0,0,11,0,0,0,0,5,16,0,0.083982,0.91768632
+2010-2021,20,Sturgeon Bay Canal,primary,all,,common,361,34,34,0,0,11,0,0,0,0,5,29,0,0.232481,0.78086763
+2010-2021,20,Sturgeon Bay Canal,primary,all,,slopes,361,36,36,0,0,11,0,0,0,0,5,31,0,0.200222,0.80978865
+2010-2021,20,Sturgeon Bay Canal,primary,all,,timed_osc,361,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Sturgeon Bay Canal,primary,all,,timed_cell,361,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Sturgeon Bay Canal,primary,all,,timed_pooled,361,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Sturgeon Bay Canal,primary,all,,timed_site,361,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Sturgeon Bay Canal,primary,all,,timed_median,361,0,0,0,0,11,0,0,0,0,0,0,0,0.0,1.0
+2010-2021,20,Sturgeon Bay Canal,primary,all,,timed_history,361,11,11,0,0,11,0,0,0,0,3,8,0,0.034483,0.96551724
+2010-2021,20,Sturgeon Bay Canal,primary,all,,timed_common,361,22,22,0,0,11,0,0,0,0,4,18,0,0.11624,0.88709677
+2010-2021,20,Sturgeon Bay Canal,primary,all,,timed_slopes,361,22,22,0,0,11,0,0,0,0,4,18,0,0.083982,0.91768632

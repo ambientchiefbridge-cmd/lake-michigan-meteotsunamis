@@ -15,6 +15,7 @@ RELATIVE = np.arange(-100, 385)
 # Earlier samples support a second, simultaneous view from the other shores.
 # The suffix used by the existing issue-time forecast stays identical.
 HISTORY = root / "cache" / "trajectory_history.npz"
+CELLS = root / "cache" / "trajectory_cells.npz"
 EXTENDED = np.arange(-720, RELATIVE[-1] + 1)
 BINS = ("p30", "p90", "p150", "p210", "p270", "p330")
 
@@ -24,14 +25,17 @@ def build():
     periods = {r["port"]: 720 / int(r["bin"]) for r in read("energy_sites.csv")}
     checks = []
     result = {}
+    cells = {}
     for (port, speed, heading), curve in ev.responses(
-        g, ev.Mesh(g), periods, checks, relative=EXTENDED
+        g, ev.Mesh(g), periods, checks, relative=EXTENDED, unfiltered=cells
     ):
         result[f"{port}_{speed}_{heading}"] = curve
     assert len(checks) == 546 and len(result) == len(periods) * 91
     BANK.parent.mkdir(exist_ok=True, parents=True)
     assert np.array_equal(EXTENDED[-len(RELATIVE) :], RELATIVE)
     np.savez(HISTORY, **result)
+    assert cells.keys() == result.keys()
+    np.savez(CELLS, **{k: v[:, -len(RELATIVE) :] for k, v in cells.items()})
     np.savez(
         BANK, **{name: curve[:, -len(RELATIVE) :] for name, curve in result.items()}
     )

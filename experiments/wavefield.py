@@ -43,7 +43,7 @@ def impulses(g, nodes, steps):
     return values
 
 
-def covariance(g, nodes, periods):
+def covariance(g, nodes, periods, *, include_cells=False):
     """Filter the free-wave covariance through the two distinct harbor responses."""
     assert 360 % g.dt == 0
     step = 360 // g.dt
@@ -63,12 +63,24 @@ def covariance(g, nodes, periods):
             c = fftconvolve(np.r_[v[:0:-1], v], h, mode="valid")[::step]
             out[i, j] = c
             out[j, i] = c[::-1]
-    return out / out[:, :, LAG].diagonal().mean()
+    norm = out[:, :, LAG].diagonal().mean()
+    if not include_cells:
+        return out / norm
+    # Cov(cell_i(t+lag), gauge_j(t)) retains the filter on the measured
+    # source j only. Index the same raw response at lag + source filter age.
+    cells = np.empty_like(out)
+    for i in range(n):
+        for j, h in enumerate(filters):
+            v = raw[:, i, j]
+            cells[i, j] = np.correlate(np.r_[v[:0:-1], v], h, mode="valid")[tail::step]
+    return out / norm, cells / norm
 
 
-def operator(cov):
+def operator(cov, *, receiver=None):
     """Compute one linear predictor per available gauge set, with unit noise."""
     basis = np.column_stack((np.ones(len(PAST)), PAST))
+    if receiver is None:
+        receiver = cov
     q = np.linalg.qr(basis, mode="complete")[0][:, 2:]
 
     @lru_cache(maxsize=48)
@@ -83,7 +95,9 @@ def operator(cov):
         a = contrast.T @ matrix @ contrast
         a += np.eye(len(a))
         inv = contrast @ solve(a, contrast.T, assume_a="pos")
-        cross = cov[np.arange(len(cov))[:, None, None], p, LAG + FUTURE[:, None] - t]
+        cross = receiver[
+            np.arange(len(cov))[:, None, None], p, LAG + FUTURE[:, None] - t
+        ]
         return cross @ inv
 
     return weights
@@ -116,7 +130,7 @@ def front(curves, profile, offset, phase):
     return (base + (ix - left) * (levels[a, b, left + 1] - base)).sum(axis=1)
 
 
-def reconstruct(weights, w, t, curves, profile, tr):
+def reconstruct(weights, w, t, curves, profile, tr, *, receiver_curve=None):
     p = lake.PORTS.index(tr["port"])
     active, h = history(w, t)
     target = active.index(p)
@@ -130,9 +144,9 @@ def reconstruct(weights, w, t, curves, profile, tr):
     sl = slice(begin - t // 6 - 5, begin - t // 6 - 5 + 60)
     local = weights((p,))[p, sl] @ residual[target]
     network = weights(active)[p, sl] @ residual.ravel()
-    driven = predict(
-        curves[p, :, -len(trajectory.RELATIVE) :], profile, eta, (begin, t)
-    )
+    if receiver_curve is None:
+        receiver_curve = curves[p, :, -len(trajectory.RELATIVE) :]
+    driven = predict(receiver_curve, profile, eta, (begin, t))
     peaks = np.array(
         [round(float(max(spans(x))), 1) for i, x in enumerate(h) if i != target]
     )

@@ -136,7 +136,9 @@ def tracks(rows, mesh, *, include_past=False):
                     yield tr, values, coverage
 
 
-def responses(g, mesh, periods, balance, relative=RELATIVE, outflow=None):
+def responses(
+    g, mesh, periods, balance, relative=RELATIVE, outflow=None, *, unfiltered=None
+):
     """One five-minute unit step per knot and plane. Linearity covers every history."""
     ports = sorted(periods)
     targets, nodes, _ = lake.points(g, {p: SITES[p] for p in ports})
@@ -148,6 +150,8 @@ def responses(g, mesh, periods, balance, relative=RELATIVE, outflow=None):
             arrival = (targets @ direction - along.min()) / speed + 600
             until = max(finish.max(), arrival.max()) + relative[-1] * 60 + g.dt
             traces = np.empty((len(ports), 6, len(relative)))
+            if unfiltered is not None:
+                cells = np.empty_like(traces)
             for j, weight in enumerate(mesh.load):
                 t, x, w, e, drift = lake.simulate(
                     g, finish, nodes, until, loading=weight, rise=300, outflow=outflow
@@ -165,10 +169,18 @@ def responses(g, mesh, periods, balance, relative=RELATIVE, outflow=None):
                     }
                 )
                 for i, p in enumerate(ports):
+                    if unfiltered is not None:
+                        cells[i, j] = 100 * np.interp(
+                            arrival[i] + 60 * relative, t, x[:, i], left=0
+                        )
                     y = lake.oscillator(x[:, i], g.dt, periods[p])
                     traces[i, j] = 100 * np.interp(
                         arrival[i] + 60 * relative, t, y, left=0
                     )
+            if unfiltered is not None:
+                unfiltered.update(
+                    {f"{p}_{speed}_{angle}": cells[i] for i, p in enumerate(ports)}
+                )
             for p, curve in zip(ports, traces, strict=True):
                 yield (p, speed, angle), curve
 
