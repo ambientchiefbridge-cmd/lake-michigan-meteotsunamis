@@ -78,22 +78,15 @@ def fit(rows):
                 r["guard_" + label] = int(r["original"] and s >= guard)
 
 
-def run():
-    rows = model.inputs()
-    save("returns_quiet_limits.csv", list(fit(rows)))
+def compare(rows, suffix, policies):
     reference = model.starts()
     for prefix, period in (
         ("returns", range(2022, 2027)),
         ("returns_archive", range(2000, 2010)),
     ):
         group = [r for r in rows if r["year"] in period]
-        previous = {key(r): r for r in read(prefix + "_messages.csv")}
-        for r in group:
-            for name in SETS:
-                assert r[f"large_{name}_score"] == float(
-                    previous[key(r)][name + "_score"]
-                )
-        nowcast_test.warnings(group, ("original", *POLICIES), prefix + "_quiet", period)
+        prefix += "_" + suffix
+        nowcast_test.warnings(group, ("original", *policies), prefix, period)
         audit, events = [], []
         for d in (10, 20):
             for rule, selector in (
@@ -105,11 +98,28 @@ def run():
                     for r in group
                     if r["delay"] == d and r["original"] and selector(r)
                 ]
-                audit.extend(model.audit(use, d, rule, POLICIES))
+                audit.extend(model.audit(use, d, rule, policies))
                 if rule == "primary":
-                    events.extend(model.base.associations(use, d, reference, POLICIES))
-        save(prefix + "_quiet_audit.csv", audit)
-        save(prefix + "_quiet_events.csv", events)
+                    events.extend(model.base.associations(use, d, reference, policies))
+        save(prefix + "_audit.csv", audit)
+        save(prefix + "_events.csv", events)
+
+
+def run():
+    rows = model.inputs()
+    save("returns_quiet_limits.csv", list(fit(rows)))
+    previous = {
+        key(r): r
+        for p in ("returns", "returns_archive")
+        for r in read(p + "_messages.csv")
+    }
+    for r in rows:
+        if r["year"] < 2010 or r["year"] > 2021:
+            for name in SETS:
+                assert r[f"large_{name}_score"] == float(
+                    previous[key(r)][name + "_score"]
+                )
+    compare(rows, "quiet", POLICIES)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,9 @@
+# Check whether the opposite-shore safeguard generalizes across years
+
+`status: unvalidated-hypothesis`
+
+The six [opposite-shore vetoes](returns-veto-plan.md) kept every observed lead in 2022–26 and 2000–09, including the known September 2022 failure. Savings were small. Test whether any success depends on that one case.
+
+1. Reuse the existing gauge17 schedule, atmospheric tracks and original pressure decisions. Hold out each calendar year from 2010 through 2021. Of the 11 other years reserve the latest three for calibration and fit on the remaining eight. Refit the baseline path and combined RCS models for the original large-response outcome only. Use each fold's own minimum score among protected calibration rows at both delays. Exclude the held year from fitting, scaling and calibration of both new scores. Upstream filters have already used the period. This is a conditional stress test, not a prospective or untouched trial.
+2. Compare both scores alone, with the recent veto and with the timed veto. Six comparisons, no new tuning. Preserve all warning minutes, and track lost and shortened late associations. Keep existing clock reports for 2010–18 and 2019–21, along with the full pooled record, annual results and annual omissions. Use the same matched cancellation null and report counts of quiet, unresolved and missing outcomes.
+3. For every veto, also match random removals *within* the cancellations proposed by the underlying score and harbor, year, prior range band and delay. Calculate the probability of avoiding harm to on-time leads and separately of avoiding any protected or incomplete record. Count the number of eligible proposals in strata where the choice can vary. This tests how much the new observation contributes beyond reducing the number of cancellations. No new decisions use these diagnostics.

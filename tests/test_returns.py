@@ -11,6 +11,39 @@ from experiments.upstream_watches import minute
 
 
 class DistantShore(unittest.TestCase):
+    def test_opposite_timing_and_gaps(self):
+        from experiments.returns_veto import prior
+
+        w = np.zeros(120)
+        w[75] = 0.18
+        w[95] = 0.04
+        w[100:] = 0.65
+        self.assertEqual(prior(w, 603, 88), {"recent": 18, "timed": 4})
+        w[75] = np.nan
+        self.assertEqual(prior(w, 603, 88), {"recent": None, "timed": 4})
+        w[99] = np.nan
+        self.assertIsNone(prior(w, 603, 88)["timed"])
+        self.assertIsNone(prior(np.zeros(120), 603, 360)["timed"])
+
+    def test_opposite_veto_can_only_preserve(self):
+        from experiments.returns_veto import SCORES, WINDOWS
+        from study.cohort import read
+
+        for era in ("returns", "returns_archive"):
+            veto = read(era + "_veto_messages.csv")
+            for suffix in ("", "_quiet"):
+                for m, v in zip(
+                    read(era + suffix + "_messages.csv"), veto, strict=True
+                ):
+                    for s in SCORES:
+                        if s not in m:
+                            continue
+                        for w in WINDOWS:
+                            self.assertLessEqual(m[s], v[w + "_" + s])
+                            self.assertLessEqual(v[w + "_" + s], m["original"])
+                            if v[w + "_" + s] == "0" and m["original"] == "1":
+                                self.assertLess(float(v[w + "_opposite_cm"]), 10)
+
     def test_second_track_pressure_and_timing(self):
         x = np.full(70, 1000.0)
         x[35:] += 1

@@ -43,6 +43,7 @@ jobs:
       - run: python -m experiments.returns_test
       - run: python -m experiments.returns_evidence
       - run: python -m experiments.returns_quiet
+      - run: python -m experiments.returns_veto
       - run: git diff --exit-code -- 'results/returns_*.csv'
       - run: python -m unittest discover -s tests -p test_returns.py -v
   replay:
