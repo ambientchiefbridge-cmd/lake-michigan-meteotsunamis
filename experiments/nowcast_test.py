@@ -57,9 +57,10 @@ def decisions():
     assert used == set(scores)
 
 
-def warnings():
-    messages = list(decisions())
-    save("nowcast_messages.csv", messages)
+def warnings(messages=None, policies=POLICIES, prefix="nowcast"):
+    if messages is None:
+        messages = list(decisions())
+    save(f"{prefix}_messages.csv", messages)
     alerts, events = defaultdict(list), defaultdict(list)
     for m in messages:
         alerts[report.clock(m)].append(m)
@@ -73,24 +74,24 @@ def warnings():
         base.pop("false", None)
         group = alerts.pop(k, [])
         for row in report.evaluate_year(
-            base, events.pop(k, []), group, ledger, POLICIES
+            base, events.pop(k, []), group, ledger, policies
         ):
             mode = row["mode"]
             false = [m for m in group if m["outcome"] == "false"]
             row["new_cancellations"] = (
                 sum(m["original"] and not m[mode] for m in false)
-                if mode in POLICIES
+                if mode in policies
                 else 0
             )
             row["restored_false"] = (
                 sum(not m["original"] and m[mode] for m in false)
-                if mode in POLICIES
+                if mode in policies
                 else 0
             )
             annual.append(row)
     assert not alerts and not events
-    save("nowcast_leads.csv", ledger)
-    save("nowcast_scores.csv", list(report.summary(annual, POLICIES)))
+    save(f"{prefix}_leads.csv", ledger)
+    save(f"{prefix}_scores.csv", list(report.summary(annual, policies)))
 
 
 def atmospheric_target(levels, issue, sign):

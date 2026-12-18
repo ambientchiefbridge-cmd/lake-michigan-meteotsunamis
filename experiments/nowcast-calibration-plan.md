@@ -1,0 +1,9 @@
+# Can we recover storm timing after correcting the early bias?
+
+`status: unvalidated-hypothesis`
+
+Follow-up after the [radar shuffle](nowcast-audit-plan.md). Radar beat shuffled motion for atmospheric timing, yet the 75-minute center of the pressure scoring window beat the original blend. Both barometers have been inspected. Test whether a correction learned from the other years can beat that simple control. No threshold search or operational change.
+
+* For each delay independently, fit three nested least-squares predictors on the two barometers' observed jump times. Fit a constant, then a constant plus the original airport ETA and the radar availability indicator, then add the actual radar ETA minus 75 when available (zero otherwise). Use minutes from issue, round to the nearest integer and retain the original 30–100 minute model bounds. The second fit can use whether a storm appears on radar, the third also knows its motion.
+* Hold out an entire year across both sites and all harbors. No water labels enter the fit. Predict 2026 with 2022–25 barometers. Repeat using strictly earlier years only from 2023 on. Use the unchanged airport model in 2022 for that second warning replay, and exclude 2022 from forward timing comparisons. Report coefficients and sample counts. All six screens act on the original pressure waveform alone at issue. Do not delay or reissue any message.
+* Compare arrival errors at both barometers and the improved water starts against the original, the 60 and 75 minute controls and the nested fits. Report paired differences for adding motion, including block resampling with fits held fixed. Recompute warning consequences on the identical primary and plain clocks, year omissions and matched random retention. The shuffle in the earlier audit tests the uncalibrated blend. Uncertainty here does not account for choosing a new study after looking at the first results.

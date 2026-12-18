@@ -7,6 +7,7 @@ import numpy as np
 from experiments import evolution as ev
 from experiments import lake
 from experiments import nowcast as forecast
+from experiments import nowcast_audit as controls
 from experiments import nowcast_lake as water
 from experiments import nowcast_motion as motion
 from experiments import nowcast_test as audit
@@ -46,6 +47,26 @@ class SurfaceStress(unittest.TestCase):
 
 
 class ArrivalClocks(unittest.TestCase):
+    def test_window_and_placeholders(self):
+        eta = np.array([55, 55, 55, 55])
+        raw = np.array([-1, 0, 120, 45])
+        output = controls.controls(eta, raw)
+        np.testing.assert_array_equal(output["interior"], [55, 55, 55, 50])
+        np.testing.assert_array_equal(output["radar"], [55, 30, 88, 50])
+        np.testing.assert_array_equal(output["blend60"], [55, 58, 58, 58])
+
+    def test_shuffle_keeps_coverage_and_seasons(self):
+        rows = [
+            {"port": port, "issue": f"2023-{month:02}-22 18:00"}
+            for port, month in zip("AAAAB", [3, 4, 5, 6, 3], strict=True)
+        ]
+        raw = np.array([5, -1, 30, 95, 120])
+        swaps = controls.shuffle(rows, raw, 40)
+        self.assertGreater(len(np.unique(swaps[:, 0])), 1)
+        for sample in swaps:
+            np.testing.assert_array_equal(sample[[1, 3, 4]], [-1, 95, 120])
+            self.assertEqual(sorted(sample[[0, 2]]), [5, 30])
+
     def test_motion_sign(self):
         x = np.zeros((55, 70))
         x[23:29, 20:26] = np.arange(36).reshape(6, 6)

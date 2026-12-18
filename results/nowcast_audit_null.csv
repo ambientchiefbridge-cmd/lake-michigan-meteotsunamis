@@ -1,0 +1,7 @@
+target,delay,n,used,at_zero,at_120,draws,metric,observed,mean_shuffled,low,high,equal_or_better,chance_no_harm
+pressure,10,117,66,3,10,10000,mae_min,26.0684,29.4025,27.3333,31.4103,0.0005,
+pressure,20,115,61,4,5,10000,mae_min,26.887,28.9662,27.2609,30.6348,0.0089,
+warnings,10,891,261,18,33,10000,false_saved,31.0,28.9535,26.975,32.0,0.133,1.0
+warnings,20,842,261,25,38,10000,false_saved,25.0,23.7504,22.0,26.0,0.2394,1.0
+water,10,22,9,1,1,10000,mae_min,21.0455,20.7247,20.4091,21.0455,1.0,
+water,20,19,13,1,2,10000,mae_min,16.7368,16.6838,16.6316,16.7368,1.0,

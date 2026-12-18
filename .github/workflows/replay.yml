@@ -25,6 +25,7 @@ jobs:
       - run: python -m unittest discover -s tests -p test_evolution.py -v
       - run: python -m experiments.nowcast
       - run: python -m experiments.nowcast_test
+      - run: python -m experiments.nowcast_audit
       - run: git diff --exit-code -- 'results/nowcast_*.csv'
       - run: python -m unittest discover -s tests -p test_nowcast.py -v
   replay:
