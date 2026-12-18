@@ -17,15 +17,15 @@ NAMES = ("path", "RCS")
 POLICIES = (*NAMES, *(f"{w}_{s}" for s in NAMES for w in veto.WINDOWS))
 
 
-def folds(rows):
-    features = [model.features(r) for r in rows]
+def folds(rows, *, names=NAMES, transform=model.features, models=model.MODELS):
+    features = [transform(r) for r in rows]
     years = np.array([r["year"] for r in rows])
     fit_ok = np.array([r["delay"] == 10 and bool(r["complete"]) for r in rows])
     protect = np.array([bool(r["protected"]) for r in rows])
     y = np.array([bool(r["any_large"]) for r in rows])
     assert all(main_schedule(r) and r["rule"] == "gauge17" for r in rows)
-    for name in NAMES:
-        x = np.array([[f[k] for k in model.MODELS[name]] for f in features])
+    for name in names:
+        x = np.array([[f[k] for k in models[name]] for f in features])
         for omit in YEARS:
             other = [yr for yr in YEARS if yr != omit]
             training = np.isin(years, other[:-3]) & fit_ok

@@ -12,6 +12,10 @@ BANK = root / "cache" / "trajectory.npz"
 # 30 <= start < 360, plus 30 minutes for the last range. The earliest
 # arrival is 30 minutes and the oldest pressure increment ends at -25.
 RELATIVE = np.arange(-100, 385)
+# Earlier samples support a second, simultaneous view from the other shores.
+# The suffix used by the existing issue-time forecast stays identical.
+HISTORY = root / "cache" / "trajectory_history.npz"
+EXTENDED = np.arange(-720, RELATIVE[-1] + 1)
 BINS = ("p30", "p90", "p150", "p210", "p270", "p330")
 
 
@@ -21,12 +25,16 @@ def build():
     checks = []
     result = {}
     for (port, speed, heading), curve in ev.responses(
-        g, ev.Mesh(g), periods, checks, relative=RELATIVE
+        g, ev.Mesh(g), periods, checks, relative=EXTENDED
     ):
         result[f"{port}_{speed}_{heading}"] = curve
     assert len(checks) == 546 and len(result) == len(periods) * 91
     BANK.parent.mkdir(exist_ok=True, parents=True)
-    np.savez(BANK, **result)
+    assert np.array_equal(EXTENDED[-len(RELATIVE) :], RELATIVE)
+    np.savez(HISTORY, **result)
+    np.savez(
+        BANK, **{name: curve[:, -len(RELATIVE) :] for name, curve in result.items()}
+    )
     print("Computed", len(checks), "unit responses", flush=True)
 
 

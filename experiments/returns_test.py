@@ -81,7 +81,7 @@ def audit(rows, delay, rule, policies=POLICIES):
             }
 
 
-def skill(rows, d):
+def skill(rows, d, *, models=MODELS, baseline="path", interval=base.interval):
     complete = [r for r in rows if r["complete"]]
     false = [r for r in complete if not r["start"]]
     for case, group in (("large", complete), ("late", false)):
@@ -93,8 +93,8 @@ def skill(rows, d):
                 ]
             )
             ports = np.array([r["port"] for r in part])
-            reference = np.array([r["path_score"] for r in part])
-            for name in MODELS:
+            reference = np.array([r[baseline + "_score"] for r in part])
+            for name in models:
                 s = np.array([r[name + "_score"] for r in part])
                 pairs, auc = energy_local.local_auc(y, s, ports)
                 out = report.performance(y, s)
@@ -104,7 +104,7 @@ def skill(rows, d):
                     delta = (reference - y) ** 2 - (s - y) ** 2
                     out.update(
                         brier_gain=round(float(delta.mean()), 8),
-                        **base.interval(part, delta),
+                        **interval(part, delta),
                     )
                 yield {
                     "delay": d,
