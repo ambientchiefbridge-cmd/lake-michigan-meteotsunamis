@@ -47,7 +47,7 @@ def shuffle(rows, raw, draws=DRAWS):
     return values
 
 
-def masks(motion):
+def masks(motion, include_missing=False):
     """Replay the same pressure profile at all possible integer blended times."""
     mesh = ev.Mesh(lake.lake("base"))
     floor = float(
@@ -59,7 +59,7 @@ def masks(motion):
     cases = [
         t
         for k, t in nc.cases().items()
-        if t["port"] in lake.PORTS and motion[k]["radar_eta"]
+        if t["port"] in lake.PORTS and (include_missing or motion[k]["radar_eta"])
     ]
     for tr, grid, _, tick in nc.groups(cases):
         profile = ev.fields(grid, tick, tr, mesh)[0][3]

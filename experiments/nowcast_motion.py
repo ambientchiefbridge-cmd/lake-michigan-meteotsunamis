@@ -137,7 +137,9 @@ def velocity(a, b, mask, scale):
     speed = np.hypot(east, north)
     score[(east <= 0) | (speed < 5) | (speed > 45) | (power < 0.5)] = -1
     j = np.unravel_index(np.argmax(score.round(9)), score.shape)
-    if score[j] < 0:
+    # Non-overlapping echoes can leave a tiny FFT residual of either sign.
+    # Use the same precision as the shift selection to identify zero overlap.
+    if score[j].round(9) <= 0:
         return None
     return float(east[j]), float(north[j]), round(float(score[j]), 6)
 

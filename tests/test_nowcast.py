@@ -8,9 +8,12 @@ from experiments import evolution as ev
 from experiments import lake
 from experiments import nowcast as forecast
 from experiments import nowcast_audit as controls
+from experiments import nowcast_calibration as calibration
 from experiments import nowcast_lake as water
 from experiments import nowcast_motion as motion
 from experiments import nowcast_test as audit
+from experiments.response import main_schedule
+from study.cohort import read
 
 
 class SurfaceStress(unittest.TestCase):
@@ -46,7 +49,68 @@ class SurfaceStress(unittest.TestCase):
         np.testing.assert_allclose(water.peak(x[:, 0]), 30)
 
 
+class HistoricalAudit(unittest.TestCase):
+    def test_every_issued_lead(self):
+        rows = [r for r in read("nowcast_calibration_leads.csv") if main_schedule(r)]
+        self.assertEqual(len(rows), 624)
+        original = {
+            (r["port"], r["delay"], r["start"]): r
+            for r in read("nowcast_leads.csv")
+            if main_schedule(r)
+        }
+        for r in rows:
+            ref = original[r["port"], r["delay"], r["start"]]
+            for mode in audit.POLICIES:
+                self.assertEqual(ref[mode], r["previous"])
+            self.assertEqual(r["past_motion"], r["previous"])
+        lost = sorted(
+            (r["port"], r["start"], r["delay"], r["previous"], r["held_motion"])
+            for r in rows
+            if r["held_motion"] != r["previous"]
+        )
+        self.assertEqual(
+            lost,
+            [
+                ("Calumet Harbor", "2022-07-11 03:24", "10", "54", "0"),
+                ("Calumet Harbor", "2022-07-11 03:24", "20", "44", "0"),
+            ],
+        )
+
+    def test_later_motion(self):
+        rows = read("nowcast_horizon.csv")
+        for d, n, later in (("10", 35, 34), ("20", 28, 26)):
+            part = [r for r in rows if r["mode"] == "past_motion" and r["delay"] == d]
+            self.assertEqual(len(part), n)
+            self.assertEqual(sum(int(r["passes_later"]) for r in part), later)
+            self.assertEqual(sum(float(r["later_observed_cm"]) >= 30 for r in part), 1)
+
+
 class ArrivalClocks(unittest.TestCase):
+    def test_atmospheric_training_exclusions(self):
+        rows = [
+            {"target": target, "year": str(y), "delay": delay, "observed": value}
+            for target in ("pressure", "water")
+            for y in (2022, 2023, 2024)
+            for delay in (10, 20)
+            for value in ("", "65")
+        ]
+        for split, expected in (("held", ["2022", "2024"]), ("past", ["2022"])):
+            use = [r for r in rows if calibration.eligible(r, 2023, 10, split)]
+            self.assertEqual([r["year"] for r in use], expected)
+            self.assertTrue(
+                all(
+                    r["target"] == "pressure" and r["delay"] == 10 and r["observed"]
+                    for r in use
+                )
+            )
+
+    def test_no_overlap_does_not_imply_motion(self):
+        x = np.zeros((55, 70))
+        x[25, 32] = 1
+        y = np.zeros_like(x)
+        y[25, 22] = 1
+        self.assertIsNone(motion.velocity(x, y, np.ones_like(x, dtype=bool), 80))
+
     def test_window_and_placeholders(self):
         eta = np.array([55, 55, 55, 55])
         raw = np.array([-1, 0, 120, 45])
