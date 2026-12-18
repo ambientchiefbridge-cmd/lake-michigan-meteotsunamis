@@ -1,0 +1,113 @@
+scope,delay,metric,n,positive,shuffle_mean,low,high,draws,as_many
+Calumet Harbor,10,sensitive,27,13,14.2841,11,18,10000,0.8534
+Calumet Harbor,10,opposite_motion,27,14,15.5519,13,19,10000,0.9127
+Calumet Harbor,10,return_support,27,9,8.8524,6,12,10000,0.5831
+Calumet Harbor,10,phase_direction,27,11,12.3705,7,17,10000,0.7693
+Calumet Harbor,10,continuing,27,0,0.0,0,0,10000,1.0
+Calumet Harbor,10,later_track,27,10,8.1598,5,11,10000,0.1936
+Calumet Harbor,10,later_weather,27,4,2.5557,0,5,10000,0.2062
+Holland,10,sensitive,3,0,0.3436,0,1,10000,1.0
+Holland,10,opposite_motion,3,3,3.0,3,3,10000,1.0
+Holland,10,return_support,3,0,0.3436,0,1,10000,1.0
+Holland,10,phase_direction,3,0,1.3464,0,2,10000,1.0
+Holland,10,continuing,3,0,0.0,0,0,10000,1.0
+Holland,10,later_track,3,1,0.6547,0,2,10000,0.4941
+Holland,10,later_weather,3,0,0.3296,0,1,10000,1.0
+Kewaunee,10,sensitive,13,8,10.5443,8,13,10000,0.9947
+Kewaunee,10,opposite_motion,13,13,12.6102,11,13,10000,0.6564
+Kewaunee,10,return_support,13,8,10.1545,8,12,10000,0.9831
+Kewaunee,10,phase_direction,13,7,6.1317,3,9,10000,0.421
+Kewaunee,10,continuing,13,0,0.0,0,0,10000,1.0
+Kewaunee,10,later_track,13,6,6.542,4,9,10000,0.8163
+Kewaunee,10,later_weather,13,2,1.2297,0,3,10000,0.3573
+Ludington,10,sensitive,11,6,5.5449,3,8,10000,0.5182
+Ludington,10,opposite_motion,11,8,8.094,7,9,10000,0.8406
+Ludington,10,return_support,11,5,4.1878,2,6,10000,0.3977
+Ludington,10,phase_direction,11,5,6.4644,4,9,10000,0.9085
+Ludington,10,continuing,11,0,0.0,0,0,10000,1.0
+Ludington,10,later_track,11,5,5.3472,3,8,10000,0.7384
+Ludington,10,later_weather,11,0,0.0,0,0,10000,1.0
+Milwaukee,10,sensitive,13,12,11.8537,11,13,10000,0.7593
+Milwaukee,10,opposite_motion,13,12,9.013,6,12,10000,0.0368
+Milwaukee,10,return_support,13,11,8.0898,5,11,10000,0.0487
+Milwaukee,10,phase_direction,13,10,6.624,3,10,10000,0.0518
+Milwaukee,10,continuing,13,0,0.0,0,0,10000,1.0
+Milwaukee,10,later_track,13,4,2.9259,1,5,10000,0.3113
+Milwaukee,10,later_weather,13,2,1.556,0,3,10000,0.5167
+Port Inland,10,sensitive,4,0,0.2372,0,1,10000,1.0
+Port Inland,10,opposite_motion,4,2,1.5053,0,2,10000,0.588
+Port Inland,10,return_support,4,0,0.0,0,0,10000,1.0
+Port Inland,10,phase_direction,4,3,2.2615,1,4,10000,0.3358
+Port Inland,10,continuing,4,0,0.0,0,0,10000,1.0
+Port Inland,10,later_track,4,3,2.9962,2,4,10000,0.8281
+Port Inland,10,later_weather,4,0,0.0,0,0,10000,1.0
+Sturgeon Bay Canal,10,sensitive,3,3,2.6686,2,3,10000,0.6686
+Sturgeon Bay Canal,10,opposite_motion,3,3,2.6672,2,3,10000,0.6672
+Sturgeon Bay Canal,10,return_support,3,3,2.3358,2,3,10000,0.3358
+Sturgeon Bay Canal,10,phase_direction,3,2,1.6639,1,2,10000,0.6639
+Sturgeon Bay Canal,10,continuing,3,0,0.0,0,0,10000,1.0
+Sturgeon Bay Canal,10,later_track,3,0,1.3295,0,2,10000,1.0
+Sturgeon Bay Canal,10,later_weather,3,0,0.0,0,0,10000,1.0
+all,10,sensitive,74,42,45.4764,40,51,10000,0.9325
+all,10,opposite_motion,74,55,52.4416,48,57,10000,0.2007
+all,10,return_support,74,36,33.9639,28,40,10000,0.2961
+all,10,phase_direction,74,38,36.8624,29,45,10000,0.4379
+all,10,continuing,74,0,0.0,0,0,10000,1.0
+all,10,later_track,74,29,27.9553,22,33,10000,0.4306
+all,10,later_weather,74,8,5.671,2,9,10000,0.1505
+Calumet Harbor,20,sensitive,24,15,15.6183,12,19,10000,0.7528
+Calumet Harbor,20,opposite_motion,24,14,14.8152,12,18,10000,0.7868
+Calumet Harbor,20,return_support,24,9,10.6048,7,14,10000,0.8825
+Calumet Harbor,20,phase_direction,24,10,13.0561,9,18,10000,0.9381
+Calumet Harbor,20,continuing,24,0,0.0,0,0,10000,1.0
+Calumet Harbor,20,later_track,24,8,7.4052,4,10,10000,0.4811
+Calumet Harbor,20,later_weather,24,3,2.552,0,5,10000,0.5074
+Holland,20,sensitive,3,1,1.3238,1,2,10000,1.0
+Holland,20,opposite_motion,3,3,3.0,3,3,10000,1.0
+Holland,20,return_support,3,1,1.3238,1,2,10000,1.0
+Holland,20,phase_direction,3,2,1.6636,1,2,10000,0.6636
+Holland,20,continuing,3,0,0.0,0,0,10000,1.0
+Holland,20,later_track,3,2,0.9996,0,2,10000,0.1638
+Holland,20,later_weather,3,0,0.0,0,0,10000,1.0
+Kewaunee,20,sensitive,11,7,7.9935,6,10,10000,0.9243
+Kewaunee,20,opposite_motion,11,11,10.9036,10,11,10000,0.9036
+Kewaunee,20,return_support,11,7,7.8971,6,10,10000,0.8953
+Kewaunee,20,phase_direction,11,5,4.9925,2,8,10000,0.6112
+Kewaunee,20,continuing,11,0,0.0,0,0,10000,1.0
+Kewaunee,20,later_track,11,5,6.8018,5,9,10000,0.977
+Kewaunee,20,later_weather,11,1,1.288,0,3,10000,0.8607
+Ludington,20,sensitive,11,6,4.8183,3,7,10000,0.271
+Ludington,20,opposite_motion,11,8,8.6373,7,9,10000,0.9716
+Ludington,20,return_support,11,5,3.91,2,6,10000,0.2972
+Ludington,20,phase_direction,11,5,5.4733,2,9,10000,0.7252
+Ludington,20,continuing,11,0,0.0,0,0,10000,1.0
+Ludington,20,later_track,11,4,3.6392,1,6,10000,0.5405
+Ludington,20,later_weather,11,1,0.4502,0,1,10000,0.4502
+Milwaukee,20,sensitive,8,6,6.0059,4,8,10000,0.7219
+Milwaukee,20,opposite_motion,8,8,6.2484,4,8,10000,0.1072
+Milwaukee,20,return_support,8,6,4.8832,3,7,10000,0.2948
+Milwaukee,20,phase_direction,8,6,4.37,2,7,10000,0.1975
+Milwaukee,20,continuing,8,0,0.0,0,0,10000,1.0
+Milwaukee,20,later_track,8,1,1.7546,0,4,10000,0.954
+Milwaukee,20,later_weather,8,1,1.5042,0,3,10000,0.9415
+Port Inland,20,sensitive,6,1,0.8277,0,2,10000,0.6443
+Port Inland,20,opposite_motion,6,2,1.4923,0,2,10000,0.5279
+Port Inland,20,return_support,6,0,0.3268,0,1,10000,1.0
+Port Inland,20,phase_direction,6,5,4.1728,2,6,10000,0.4077
+Port Inland,20,continuing,6,0,0.0,0,0,10000,1.0
+Port Inland,20,later_track,6,5,4.6816,3,6,10000,0.606
+Port Inland,20,later_weather,6,0,0.5,0,2,10000,1.0
+Sturgeon Bay Canal,20,sensitive,3,3,3.0,3,3,10000,1.0
+Sturgeon Bay Canal,20,opposite_motion,3,3,3.0,3,3,10000,1.0
+Sturgeon Bay Canal,20,return_support,3,3,3.0,3,3,10000,1.0
+Sturgeon Bay Canal,20,phase_direction,3,2,1.3296,0,3,10000,0.3299
+Sturgeon Bay Canal,20,continuing,3,0,0.0,0,0,10000,1.0
+Sturgeon Bay Canal,20,later_track,3,1,1.3364,1,2,10000,1.0
+Sturgeon Bay Canal,20,later_weather,3,0,0.3334,0,1,10000,1.0
+all,20,sensitive,66,39,39.5875,34,45,10000,0.6645
+all,20,opposite_motion,66,49,48.0968,44,52,10000,0.4258
+all,20,return_support,66,31,31.9457,27,37,10000,0.7048
+all,20,phase_direction,66,35,35.0579,28,43,10000,0.5578
+all,20,continuing,66,0,0.0,0,0,10000,1.0
+all,20,later_track,66,26,26.6184,21,32,10000,0.665
+all,20,later_weather,66,6,6.6278,3,10,10000,0.7305

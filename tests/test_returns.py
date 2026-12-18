@@ -5,12 +5,61 @@ import unittest
 import numpy as np
 
 from experiments import evolution as ev
-from experiments import lake, response_data, returns, upstream
+from experiments import lake, response_data, returns, returns_evidence, upstream
 from experiments import returns_features as features
 from experiments.upstream_watches import minute
 
 
 class DistantShore(unittest.TestCase):
+    def test_second_track_pressure_and_timing(self):
+        x = np.full(70, 1000.0)
+        x[35:] += 1
+
+        def check(at=160, arrival=210, sign=1, lead=150):
+            return returns_evidence.weather(
+                ("test", 6, x), 100, 50, [(at, arrival, sign)], lead
+            )
+
+        self.assertEqual(check()["later_weather"], 1)
+        self.assertEqual(check(sign=-1)["later_weather"], 0)
+        self.assertEqual(check(at=100)["later_track"], 0)
+        self.assertEqual(check(arrival=209)["later_track"], 0)
+        self.assertEqual(check(lead=109)["later_track"], 0)
+        self.assertEqual(check(lead=201)["later_track"], 0)
+        x[35:] -= 0.1
+        self.assertEqual(check()["later_weather"], 0)
+        x[33] = np.nan
+        self.assertEqual(check()["pressure_unknown"], 1)
+
+    def test_evidence_overlaps_and_missing_water(self):
+        x = np.arange(6) * 4
+        a = returns_evidence.signature([x, x / 2, x], 0.5, 0, 4, 32)
+        self.assertEqual((a["sensitive"], a["continuing"]), (1, 1))
+        b = returns_evidence.signature([x, x, -x], 0.9, 0, 4, 32)
+        self.assertEqual((b["sensitive"], b["continuing"]), (0, 0))
+        w = np.zeros(80)
+        w[20] = 0.1
+        self.assertEqual(returns_evidence.opposite_motion(w, 120)["opposite_motion"], 1)
+        w[21] = np.nan
+        self.assertEqual(
+            returns_evidence.opposite_motion(w, 120)["opposite_unknown"], 1
+        )
+
+    def test_conservative_scores_only_preserve_more(self):
+        from study.cohort import read
+
+        for era in ("returns", "returns_archive"):
+            for m in read(era + "_quiet_messages.csv"):
+                for name in ("path", "RCS"):
+                    self.assertLessEqual(m["motion_" + name], m["guard_motion_" + name])
+                    for target in ("motion", "large"):
+                        self.assertLessEqual(
+                            m["guard_" + target + "_" + name], m["original"]
+                        )
+            for e in read(era + "_events.csv"):
+                self.assertNotEqual(e["standard_lead"], "")
+                self.assertTrue(90 <= int(e["earliest"]) < 360)
+
     def test_radiation_in_channel(self):
         g = lake.grid(np.full((1, 101), 20.0), 1000, 1000, 20)
         rate = np.zeros(101)

@@ -43,16 +43,16 @@ def decisions(rows):
         yield r
 
 
-def audit(rows, delay, rule):
+def audit(rows, delay, rule, policies=POLICIES):
     """Condition random removals on having survived the pressure screen."""
-    events = list(base.associations(rows, delay, {}, POLICIES))
+    events = list(base.associations(rows, delay, {}, policies))
     for sample, year, part in report.subsets(rows, annual=True):
         years = {r["year"] for r in part}
         late = [r for r in events if r["year"] in years]
         strata = defaultdict(list)
         for r in part:
             strata[r["year"], r["port"]].append(r)
-        for name in POLICIES:
+        for name in policies:
             removed = [r for r in part if not r[name]]
             nulls = [report.null(g, name) for g in strata.values()]
             yield {
@@ -74,6 +74,7 @@ def audit(rows, delay, rule):
                     r["class"] in ("repeat", "short") for r in removed
                 ),
                 "quiet": sum(r["class"] == "quiet" for r in removed),
+                "intermediate": sum(r["class"] == "intermediate" for r in removed),
                 "gap": sum(not r["complete"] for r in removed),
                 "expected_harm": round(sum(x for x, _ in nulls), 6),
                 "keep_chance": round(prod(x for _, x in nulls), 8),
@@ -117,9 +118,9 @@ def skill(rows, d):
                 }
 
 
-def run():
+def inputs():
     extra = {key(r): r for r in read("returns_features.csv")}
-    rows = [
+    return [
         {
             **r,
             **{
@@ -131,6 +132,19 @@ def run():
         for archive in (False, True)
         for r in base.inputs(archive)
     ]
+
+
+def starts():
+    return {
+        (r["port"], int(r["delay"]), r["start"]): int(r["fade"])
+        for r in read("evolution_leads.csv")
+        if main_schedule(r)
+    }
+
+
+def run():
+    rows = inputs()
+    reference = starts()
     save("returns_models.csv", list(base.fit(rows, transform=features, models=MODELS)))
     messages = list(decisions(rows))
     for prefix, period, prior in (
@@ -157,7 +171,9 @@ def run():
                 output["audit"].extend(audit(use, delay, rule))
                 if rule == "primary":
                     output["skill"].extend(skill(use, delay))
-                    output["events"].extend(base.associations(use, delay, {}, POLICIES))
+                    output["events"].extend(
+                        base.associations(use, delay, reference, POLICIES)
+                    )
         for label, records in output.items():
             save(f"{prefix}_{label}.csv", records)
 
